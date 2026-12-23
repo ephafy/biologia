@@ -1,0 +1,245 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" viewBox="0 0 700 270" role="img" aria-labelledby="tfigdvojzavitnica">
+<style data-standalone="1">
+svg{--paper:#fff;--raised:#fff;--on-accent:#fff;--color-bg:#f3f2f2;--color-surface:#eae9e9;--color-text:#201e1d;--color-accent:#0088b0;--color-accent-2:#d6006c;--color-divider:color-mix(in srgb,var(--color-text) 16%,transparent);--color-neutral-100:#f8f4f4;--color-neutral-200:#eae7e7;--color-neutral-300:#d7d3d3;--color-neutral-400:#bab6b6;--color-neutral-500:#9b9797;--color-neutral-600:#7d7979;--color-neutral-700:#605d5d;--color-neutral-800:#444141;--color-neutral-900:#2d2b2b;--color-accent-100:#e9f8ff;--color-accent-200:#cbeeff;--color-accent-300:#99e0ff;--color-accent-400:#62c5ee;--color-accent-500:#38a6cf;--color-accent-600:#1186ac;--color-accent-700:#006786;--color-accent-800:#004961;--color-accent-900:#0a303e;--color-accent-2-100:#fff1f4;--color-accent-2-200:#ffdee6;--color-accent-2-300:#ffc0d0;--color-accent-2-400:#ff90b1;--color-accent-2-500:#ff458e;--color-accent-2-600:#d82071;--color-accent-2-700:#aa0b56;--color-accent-2-800:#790e3d;--color-accent-2-900:#4b1528;--color-process-yellow:#edbb00;--font-heading:"Source Serif 4",system-ui,serif;--font-heading-weight:600;--font-body:"Source Serif 4",system-ui,serif;--font-mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;--space-1:5px;--space-2:10px;--space-3:15px;--space-4:20px;--space-6:30px;--space-8:40px;--radius-sm:1px;--radius-md:2px;--radius-lg:4px;--shadow-sm:0 1px 2px color-mix(in srgb,rgb(45,43,43) 14%,transparent);--shadow-md:0 3px 10px color-mix(in srgb,rgb(45,43,43) 16%,transparent);--shadow-lg:0 12px 32px color-mix(in srgb,rgb(45,43,43) 22%,transparent);--color-accent:#a1306e;--color-accent-2:#4f46a8;--color-accent-100:#f7eef3;--color-accent-200:#efdce6;--color-accent-300:#deb7cc;--color-accent-400:#cb8daf;--color-accent-500:#b65e8e;--color-accent-600:#a1306e;--color-accent-700:#84275a;--color-accent-800:#641e44;--color-accent-900:#40132c;--color-accent-2-100:#f1f0f8;--color-accent-2-200:#e1e0f0;--color-accent-2-300:#c1bee1;--color-accent-2-400:#9e99cf;--color-accent-2-500:#766fbb;--color-accent-2-600:#4f46a8;--color-accent-2-700:#41398a;--color-accent-2-800:#312b68;--color-accent-2-900:#201c43;--site-accent:#a1306e;--site-accent-2:#4f46a8;font-family:"Source Serif 4",Georgia,serif}
+svg{margin:12px 0;break-inside:avoid;max-width:700px}
+svg{width:100%;height:auto;display:block;font-family:var(--font-body)}
+.ax{stroke:var(--color-neutral-400);stroke-width:1}
+.grid{stroke:var(--color-neutral-300);stroke-width:1;stroke-dasharray:2 3}
+.ser{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.s-c{stroke:var(--color-accent)}
+.s-m{stroke:var(--color-accent-2)}
+.s-k{stroke:var(--color-neutral-700)}
+.f-c{fill:var(--color-accent);opacity:.13}
+.f-m{fill:var(--color-accent-2);opacity:.13}
+.band-c{fill:var(--color-accent-100)}
+.band-m{fill:var(--color-accent-2-100)}
+.tick{font-size:9.5px;fill:var(--color-neutral-600);font-variant-numeric:tabular-nums}
+.lbl{font-size:10.5px;fill:var(--color-neutral-800)}
+.lbl-c{font-size:10.5px;fill:var(--color-accent-700)}
+.lbl-m{font-size:10.5px;fill:var(--color-accent-2-700)}
+.cap{font-size:9.5px;fill:var(--color-neutral-600);letter-spacing:.08em;text-transform:uppercase}
+.mark{stroke:var(--color-neutral-800);stroke-width:1;stroke-dasharray:3 3}
+.bar-c{fill:var(--color-accent-500)}
+.bar-m{fill:var(--color-accent-2-500)}
+.bx{fill:var(--color-neutral-200)}
+.bx-c{fill:var(--color-accent-200)}
+.bx-m{fill:var(--color-accent-2-200)}
+.bx-k{fill:var(--color-neutral-100);stroke:var(--color-neutral-400)}
+.mk{fill:var(--color-neutral-700)}
+.arw{fill:none;stroke:var(--color-neutral-700);stroke-width:1.5}
+.arwd{fill:none;stroke:var(--color-neutral-600);stroke-width:1.3;stroke-dasharray:5 4}
+.cell{fill:var(--color-accent-100);stroke:var(--color-accent-600);stroke-width:1.5}
+.nuc{fill:var(--color-accent-400);stroke:var(--color-accent-800);stroke-width:1}
+.cellm{fill:var(--color-accent-2-100);stroke:var(--color-accent-2-600);stroke-width:1.5}
+.nucm{fill:var(--color-accent-2-500);stroke:var(--color-accent-2-800);stroke-width:1}
+.dot{fill:var(--color-neutral-700)}
+.dotm{fill:var(--color-accent-2-600)}
+.lblb{font-size:11px;font-weight:600;fill:var(--color-neutral-900)}
+.sub{font-size:9.5px;fill:var(--color-neutral-700)}
+.zone-r{fill:var(--color-accent-2-100)}
+.zone-i{fill:var(--color-accent-100)}
+.s-d{stroke:var(--color-neutral-700);stroke-dasharray:6 4}
+.s-t{stroke:var(--color-neutral-700);stroke-dasharray:2 4}
+.fill-acc{fill:var(--color-accent-500)}
+.fill-acc2{fill:var(--color-accent-2-500)}
+.stk-acc{fill:none;stroke:var(--color-accent-600);stroke-width:2}
+.stk-acc2{fill:none;stroke:var(--color-accent-2-600);stroke-width:2}
+.stk-n{fill:none;stroke:var(--color-neutral-600);stroke-width:1.3}
+svg{--sch-koe:#fae28c;--sch-koe-s:#c2940a;--sch-koe-t:#3a2d00;--sch-akt:#1f7d38;--sch-inh:#cd2b26}
+.bd{fill:none;stroke:var(--color-neutral-900);stroke-width:1.25;stroke-linecap:round}
+.bd.bb{stroke-width:3.6;stroke-linecap:butt}
+.wg{fill:var(--color-neutral-900);stroke:var(--color-neutral-900);stroke-width:.5;stroke-linejoin:round}
+.at{font-size:10.5px;fill:var(--color-neutral-900)}
+.at .ix{font-size:7.4px}
+.pc{fill:var(--paper);stroke:var(--color-neutral-900);stroke-width:1.1}
+.at.pt{font-size:9px;font-weight:600}
+.nm{font-size:7px;fill:var(--color-neutral-600)}
+.bd.hl{stroke:var(--color-accent-600);stroke-width:1.7}
+.bd.bb.hl{stroke-width:3.6}
+.wg.hl{fill:var(--color-accent-600);stroke:var(--color-accent-600)}
+.at.hl{fill:var(--color-accent-700);font-weight:600}
+.pc.hl{fill:var(--color-accent-100);stroke:var(--color-accent-600);stroke-width:1.5}
+.bd.hl2{stroke:var(--color-accent-2-600);stroke-width:1.7}
+.bd.bb.hl2{stroke-width:3.6}
+.wg.hl2{fill:var(--color-accent-2-600);stroke:var(--color-accent-2-600)}
+.at.hl2{fill:var(--color-accent-2-700);font-weight:600}
+.pc.hl2{fill:var(--color-accent-2-100);stroke:var(--color-accent-2-600);stroke-width:1.5}
+.t-zv{font-size:10.5px;font-weight:700;fill:var(--color-accent-700)}
+.t-zv2{font-size:10.5px;font-weight:700;fill:var(--color-accent-2-700)}
+.mk-zv{fill:var(--color-accent-500)}
+.zv-s{fill:none;stroke:var(--color-accent-500);stroke-width:1.2}
+.zv2-s{fill:none;stroke:var(--color-accent-2-500);stroke-width:1.2}
+.halo{fill:none;stroke:var(--paper);stroke-width:5.5;stroke-linecap:butt}
+text.lem,.lem text{paint-order:stroke;stroke:var(--paper);stroke-width:4px;stroke-linejoin:round}
+.br-zv{fill:none;stroke:var(--color-accent-600);stroke-width:1.3}
+.br-zv2{fill:none;stroke:var(--color-accent-2-600);stroke-width:1.3}
+.mk-zv2{fill:var(--color-accent-2-500)}
+.mn{font-size:10.5px;font-weight:600;fill:var(--color-neutral-900)}
+.ms{font-size:9px;fill:var(--color-neutral-700)}
+.rx{fill:none;stroke:var(--color-neutral-800);stroke-width:1.5}
+.rx.nv{stroke:var(--color-neutral-900);stroke-width:2.8}
+.enz{font-size:10px;font-style:italic;fill:var(--color-accent-700)}
+.enz .kr{font-style:normal;font-weight:600;fill:var(--color-neutral-900)}
+.koe{fill:var(--sch-koe);stroke:var(--sch-koe-s);stroke-width:.8}
+.koet{font-size:9.5px;font-weight:600;fill:var(--sch-koe-t)}
+.koa{fill:none;stroke:var(--sch-koe-s);stroke-width:1.3}
+.akt{fill:none;stroke:var(--sch-akt);stroke-width:1.4;stroke-dasharray:5 3.5}
+.inh{fill:none;stroke:var(--sch-inh);stroke-width:1.4;stroke-dasharray:5 3.5}
+.vz{fill:none;stroke:var(--color-neutral-600);stroke-width:1.3;stroke-dasharray:5 3.5}
+.akt.plna,.inh.plna,.vz.plna{stroke-dasharray:none}
+.t-akt{font-size:10px;font-weight:600;fill:var(--sch-akt)}
+.t-inh{font-size:10px;font-weight:600;fill:var(--sch-inh)}
+.mk-nv{fill:var(--color-neutral-900)}
+.mk-n{fill:var(--color-neutral-600)}
+.mk-akt{fill:var(--sch-akt)}
+.mk-koe{fill:var(--sch-koe-s)}
+.mk-inh{fill:none;stroke:var(--sch-inh);stroke-width:2.2}
+.komp{fill:var(--color-neutral-100);stroke:var(--color-neutral-400);stroke-width:1;stroke-dasharray:2 3}
+.komp-m{fill:var(--color-accent-100);stroke:var(--color-accent-400);stroke-width:1.2}
+.rk,.rk-a{cursor:pointer;outline:none}
+.rk-hit{fill:transparent;stroke:transparent;stroke-width:14;pointer-events:all}
+.rk-b circle{fill:var(--color-accent-600);stroke:var(--paper);stroke-width:1.3}
+.rk-b path{fill:none;stroke:var(--on-accent);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.rk-b.rk-l circle{fill:var(--color-neutral-700)}
+.rk.is-open>.rk-b .rk-v{display:none}
+.rk.is-open>.rk-b circle{fill:var(--color-accent-800)}
+.rk:hover>.rk-b circle,.rk:focus-visible>.rk-b circle{fill:var(--color-accent-800)}
+.rk-a:hover>.rk-b circle,.rk-a:focus-visible>.rk-b circle{fill:var(--color-neutral-900)}
+.rk:hover>rect:not(.rk-hit),.rk-a:hover>rect:not(.rk-hit),.rk:focus-visible>rect:not(.rk-hit),.rk-a:focus-visible>rect:not(.rk-hit),.rk.is-open>rect:not(.rk-hit){stroke:var(--color-accent-600);stroke-width:1.4}
+.rk:hover>.rk-hit,.rk-a:hover>.rk-hit,.rk:focus-visible>.rk-hit,.rk-a:focus-visible>.rk-hit{fill:var(--color-accent-100)}
+.rk-panel{display:none}
+.rk-panel.is-open{display:inline}
+.rk-bg{fill:var(--color-neutral-100)}
+.rk-line{fill:none;stroke:var(--color-accent-600);stroke-width:1.5}
+.rk-t{font-size:10.5px;font-weight:600;letter-spacing:.02em;fill:var(--color-accent-800)}
+.rk-x circle{fill:var(--paper);stroke:var(--color-neutral-400);stroke-width:1}
+.rk-x path{fill:none;stroke:var(--color-neutral-700);stroke-width:1.5;stroke-linecap:round}
+.rk-x:hover circle,.rk-x:focus-visible circle{stroke:var(--color-accent-600);fill:var(--color-accent-100)}
+.rk-n{font-size:9.5px;fill:var(--color-neutral-800)}
+.rk-n b,.rk-n .b{font-weight:600}
+a[href]{cursor:pointer}
+a[href] rect{transition:stroke-width .15s, filter .15s}
+a[href]:hover rect,a[href]:focus-visible rect{stroke-width:2.2;filter:brightness(.96)}
+a[href]:focus-visible{outline:none}
+</style>
+<title id="tfigdvojzavitnica">Dve protibežné vlákna DNA tvoria pravotočivú dvojzávitnicu s veľkým a malým žliabkom. Vľavo horné beží od konca 5′ ku koncu 3′, dolné opačne. Zvonka je kostra z cukru a fosfátu spojená pevnými väzbami, vnútri páry báz: adenín s tymínom držia dve vodíkové väzby, guanín s cytozínom tri. Purín stojí vždy oproti pyrimidínu, preto platí A = T a G = C a závitnica je všade rovnako široká.</title>
+<defs><linearGradient id="dnagc" x2="0" y2="1"><stop offset="0.0" stop-color="#bb568d"/><stop offset="0.25" stop-color="#f3cce2"/><stop offset="0.5" stop-color="#fcebf4"/><stop offset="0.75" stop-color="#e7aaca"/><stop offset="1.0" stop-color="#bd568e"/></linearGradient><linearGradient id="dnaat" x2="0" y2="1"><stop offset="0.0" stop-color="#7770bb"/><stop offset="0.25" stop-color="#cecbf4"/><stop offset="0.5" stop-color="#f1f0ff"/><stop offset="0.75" stop-color="#b6b1e6"/><stop offset="1.0" stop-color="#756bbc"/></linearGradient><linearGradient id="dnacone" x2="0" y2="1"><stop offset="0.0" stop-color="#40393b"/><stop offset="0.3333333333333333" stop-color="#c6bfc0"/><stop offset="0.6666666666666666" stop-color="#82797c"/><stop offset="1.0" stop-color="#453f42"/></linearGradient><radialGradient id="dnasugar" cx=".34" cy=".28" r=".75"><stop offset="0.0" stop-color="#fffaf6"/><stop offset="0.5" stop-color="#d5c7c3"/><stop offset="1.0" stop-color="#918381"/></radialGradient><radialGradient id="dnaball" cx=".34" cy=".28" r=".75"><stop offset="0.0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#b6adae"/><stop offset="1.0" stop-color="#50484c"/></radialGradient></defs>
+<g id="illustration" inkscape:groupmode="layer" inkscape:label="Ilustrácia" data-kontrola="nie"><rect class="bx-k" x="8" y="8" width="466" height="254" rx="4"/>
+<polyline points="66.44,207.99 69.57,207.92 72.71,207.77 75.84,207.57 78.97,207.29 82.10,206.95 85.23,206.53 88.35,206.06 91.46,205.51 94.57,204.90 97.67,204.23 100.77,203.49 103.85,202.68 106.93,201.82 110.00,200.89 113.06,199.90 116.10,198.85 119.14,197.74 122.17,196.57 125.18,195.34 128.18,194.06 131.16,192.72 134.13,191.33 137.09,189.88 140.03,188.39 142.95,186.84 145.86,185.25 148.75,183.61 151.63,181.92 154.48,180.19 157.32,178.42 160.14,176.61 162.94,174.76 165.72,172.87 168.48,170.95 171.22,168.99 173.94,167.00 176.64,164.98 179.32,162.94 181.97,160.86 184.61,158.77 187.22,156.65 189.81,154.51 192.38,152.35 194.92,150.18 197.44,147.99 199.94,145.79 202.42,143.58 204.87,141.36 212.59,135.80 220.16,130.23 227.59,124.68 234.88,119.20 242.02,113.81 249.02,108.54 255.89,103.43 262.62,98.50 269.23,93.78 275.72,89.31 282.10,85.10 288.37,81.18 294.54,77.57 300.62,74.30 306.62,71.39 312.55,68.84 314.23,67.93 315.90,67.08 317.56,66.29 319.22,65.57 320.86,64.92 322.50,64.33 324.14,63.80 325.76,63.34 327.39,62.95 329.01,62.62 330.63,62.37 332.24,62.18 333.86,62.06 335.47,62.00 337.08,62.02 338.69,62.10 340.31,62.25 341.92,62.47 343.54,62.76 345.16,63.11 346.79,63.53 348.42,64.02 350.06,64.57 351.70,65.19 353.35,65.87 355.01,66.62 356.67,67.44 358.34,68.31 360.03,69.25 361.72,70.25 363.43,71.31 365.14,72.43 366.87,73.60 368.61,74.84 370.36,76.13 372.13,77.48 373.91,78.87 375.71,80.33 377.52,81.83 379.35,83.38 381.19,84.98 383.05,86.63 384.93,88.32 386.83,90.06 388.74,91.83 390.67,93.65 392.63,95.51 394.60,97.40" fill="none" stroke="#40393b" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/><polyline points="66.44,207.99 69.57,207.92 72.71,207.77 75.84,207.57 78.97,207.29 82.10,206.95 85.23,206.53 88.35,206.06 91.46,205.51 94.57,204.90 97.67,204.23 100.77,203.49 103.85,202.68 106.93,201.82 110.00,200.89 113.06,199.90 116.10,198.85 119.14,197.74 122.17,196.57 125.18,195.34 128.18,194.06 131.16,192.72 134.13,191.33 137.09,189.88 140.03,188.39 142.95,186.84 145.86,185.25 148.75,183.61 151.63,181.92 154.48,180.19 157.32,178.42 160.14,176.61 162.94,174.76 165.72,172.87 168.48,170.95 171.22,168.99 173.94,167.00 176.64,164.98 179.32,162.94 181.97,160.86 184.61,158.77 187.22,156.65 189.81,154.51 192.38,152.35 194.92,150.18 197.44,147.99 199.94,145.79 202.42,143.58 204.87,141.36 212.59,135.80 220.16,130.23 227.59,124.68 234.88,119.20 242.02,113.81 249.02,108.54 255.89,103.43 262.62,98.50 269.23,93.78 275.72,89.31 282.10,85.10 288.37,81.18 294.54,77.57 300.62,74.30 306.62,71.39 312.55,68.84 314.23,67.93 315.90,67.08 317.56,66.29 319.22,65.57 320.86,64.92 322.50,64.33 324.14,63.80 325.76,63.34 327.39,62.95 329.01,62.62 330.63,62.37 332.24,62.18 333.86,62.06 335.47,62.00 337.08,62.02 338.69,62.10 340.31,62.25 341.92,62.47 343.54,62.76 345.16,63.11 346.79,63.53 348.42,64.02 350.06,64.57 351.70,65.19 353.35,65.87 355.01,66.62 356.67,67.44 358.34,68.31 360.03,69.25 361.72,70.25 363.43,71.31 365.14,72.43 366.87,73.60 368.61,74.84 370.36,76.13 372.13,77.48 373.91,78.87 375.71,80.33 377.52,81.83 379.35,83.38 381.19,84.98 383.05,86.63 384.93,88.32 386.83,90.06 388.74,91.83 390.67,93.65 392.63,95.51 394.60,97.40" fill="none" stroke="#75696e" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/><polyline points="66.44,206.99 69.57,206.92 72.71,206.77 75.84,206.57 78.97,206.29 82.10,205.95 85.23,205.53 88.35,205.06 91.46,204.51 94.57,203.90 97.67,203.23 100.77,202.49 103.85,201.68 106.93,200.82 110.00,199.89 113.06,198.90 116.10,197.85 119.14,196.74 122.17,195.57 125.18,194.34 128.18,193.06 131.16,191.72 134.13,190.33 137.09,188.88 140.03,187.39 142.95,185.84 145.86,184.25 148.75,182.61 151.63,180.92 154.48,179.19 157.32,177.42 160.14,175.61 162.94,173.76 165.72,171.87 168.48,169.95 171.22,167.99 173.94,166.00 176.64,163.98 179.32,161.94 181.97,159.86 184.61,157.77 187.22,155.65 189.81,153.51 192.38,151.35 194.92,149.18 197.44,146.99 199.94,144.79 202.42,142.58 204.87,140.36 212.59,134.80 220.16,129.23 227.59,123.68 234.88,118.20 242.02,112.81 249.02,107.54 255.89,102.43 262.62,97.50 269.23,92.78 275.72,88.31 282.10,84.10 288.37,80.18 294.54,76.57 300.62,73.30 306.62,70.39 312.55,67.84 314.23,66.93 315.90,66.08 317.56,65.29 319.22,64.57 320.86,63.92 322.50,63.33 324.14,62.80 325.76,62.34 327.39,61.95 329.01,61.62 330.63,61.37 332.24,61.18 333.86,61.06 335.47,61.00 337.08,61.02 338.69,61.10 340.31,61.25 341.92,61.47 343.54,61.76 345.16,62.11 346.79,62.53 348.42,63.02 350.06,63.57 351.70,64.19 353.35,64.87 355.01,65.62 356.67,66.44 358.34,67.31 360.03,68.25 361.72,69.25 363.43,70.31 365.14,71.43 366.87,72.60 368.61,73.84 370.36,75.13 372.13,76.48 373.91,77.87 375.71,79.33 377.52,80.83 379.35,82.38 381.19,83.98 383.05,85.63 384.93,87.32 386.83,89.06 388.74,90.83 390.67,92.65 392.63,94.51 394.60,96.40" fill="none" stroke="#968d90" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><polyline points="66.44,205.99 69.57,205.92 72.71,205.77 75.84,205.57 78.97,205.29 82.10,204.95 85.23,204.53 88.35,204.06 91.46,203.51 94.57,202.90 97.67,202.23 100.77,201.49 103.85,200.68 106.93,199.82 110.00,198.89 113.06,197.90 116.10,196.85 119.14,195.74 122.17,194.57 125.18,193.34 128.18,192.06 131.16,190.72 134.13,189.33 137.09,187.88 140.03,186.39 142.95,184.84 145.86,183.25 148.75,181.61 151.63,179.92 154.48,178.19 157.32,176.42 160.14,174.61 162.94,172.76 165.72,170.87 168.48,168.95 171.22,166.99 173.94,165.00 176.64,162.98 179.32,160.94 181.97,158.86 184.61,156.77 187.22,154.65 189.81,152.51 192.38,150.35 194.92,148.18 197.44,145.99 199.94,143.79 202.42,141.58 204.87,139.36 212.59,133.80 220.16,128.23 227.59,122.68 234.88,117.20 242.02,111.81 249.02,106.54 255.89,101.43 262.62,96.50 269.23,91.78 275.72,87.31 282.10,83.10 288.37,79.18 294.54,75.57 300.62,72.30 306.62,69.39 312.55,66.84 314.23,65.93 315.90,65.08 317.56,64.29 319.22,63.57 320.86,62.92 322.50,62.33 324.14,61.80 325.76,61.34 327.39,60.95 329.01,60.62 330.63,60.37 332.24,60.18 333.86,60.06 335.47,60.00 337.08,60.02 338.69,60.10 340.31,60.25 341.92,60.47 343.54,60.76 345.16,61.11 346.79,61.53 348.42,62.02 350.06,62.57 351.70,63.19 353.35,63.87 355.01,64.62 356.67,65.44 358.34,66.31 360.03,67.25 361.72,68.25 363.43,69.31 365.14,70.43 366.87,71.60 368.61,72.84 370.36,74.13 372.13,75.48 373.91,76.87 375.71,78.33 377.52,79.83 379.35,81.38 381.19,82.98 383.05,84.63 384.93,86.32 386.83,88.06 388.74,89.83 390.67,91.65 392.63,93.51 394.60,95.40" fill="none" stroke="#cfc7c8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="87.40,97.40 89.37,95.51 91.33,93.65 93.26,91.83 95.17,90.06 97.07,88.32 98.95,86.63 100.81,84.98 102.65,83.38 104.48,81.83 106.29,80.33 108.09,78.87 109.87,77.48 111.64,76.13 113.39,74.84 115.13,73.60 116.86,72.43 118.57,71.31 120.28,70.25 121.97,69.25 123.66,68.31 125.33,67.44 126.99,66.62 128.65,65.87 130.30,65.19 131.94,64.57 133.58,64.02 135.21,63.53 136.84,63.11 138.46,62.76 140.08,62.47 141.69,62.25 143.31,62.10 144.92,62.02 146.53,62.00 148.14,62.06 149.76,62.18 151.37,62.37 152.99,62.62 154.61,62.95 156.24,63.34 157.86,63.80 159.50,64.33 161.14,64.92 162.78,65.57 164.44,66.29 166.10,67.08 167.77,67.93 169.45,68.84 175.38,71.39 181.38,74.30 187.46,77.57 193.63,81.18 199.90,85.10 206.28,89.31 212.77,93.78 219.38,98.50 226.11,103.43 232.98,108.54 239.98,113.81 247.12,119.20 254.41,124.68 261.84,130.23 269.41,135.80 277.13,141.36 279.58,143.58 282.06,145.79 284.56,147.99 287.08,150.18 289.62,152.35 292.19,154.51 294.78,156.65 297.39,158.77 300.03,160.86 302.68,162.94 305.36,164.98 308.06,167.00 310.78,168.99 313.52,170.95 316.28,172.87 319.06,174.76 321.86,176.61 324.68,178.42 327.52,180.19 330.37,181.92 333.25,183.61 336.14,185.25 339.05,186.84 341.97,188.39 344.91,189.88 347.87,191.33 350.84,192.72 353.82,194.06 356.82,195.34 359.83,196.57 362.86,197.74 365.90,198.85 368.94,199.90 372.00,200.89 375.07,201.82 378.15,202.68 381.23,203.49 384.33,204.23 387.43,204.90 390.54,205.51 393.65,206.06 396.77,206.53 399.90,206.95 403.03,207.29 406.16,207.57 409.29,207.77 412.43,207.92 415.56,207.99" fill="none" stroke="#40393b" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/><polyline points="87.40,97.40 89.37,95.51 91.33,93.65 93.26,91.83 95.17,90.06 97.07,88.32 98.95,86.63 100.81,84.98 102.65,83.38 104.48,81.83 106.29,80.33 108.09,78.87 109.87,77.48 111.64,76.13 113.39,74.84 115.13,73.60 116.86,72.43 118.57,71.31 120.28,70.25 121.97,69.25 123.66,68.31 125.33,67.44 126.99,66.62 128.65,65.87 130.30,65.19 131.94,64.57 133.58,64.02 135.21,63.53 136.84,63.11 138.46,62.76 140.08,62.47 141.69,62.25 143.31,62.10 144.92,62.02 146.53,62.00 148.14,62.06 149.76,62.18 151.37,62.37 152.99,62.62 154.61,62.95 156.24,63.34 157.86,63.80 159.50,64.33 161.14,64.92 162.78,65.57 164.44,66.29 166.10,67.08 167.77,67.93 169.45,68.84 175.38,71.39 181.38,74.30 187.46,77.57 193.63,81.18 199.90,85.10 206.28,89.31 212.77,93.78 219.38,98.50 226.11,103.43 232.98,108.54 239.98,113.81 247.12,119.20 254.41,124.68 261.84,130.23 269.41,135.80 277.13,141.36 279.58,143.58 282.06,145.79 284.56,147.99 287.08,150.18 289.62,152.35 292.19,154.51 294.78,156.65 297.39,158.77 300.03,160.86 302.68,162.94 305.36,164.98 308.06,167.00 310.78,168.99 313.52,170.95 316.28,172.87 319.06,174.76 321.86,176.61 324.68,178.42 327.52,180.19 330.37,181.92 333.25,183.61 336.14,185.25 339.05,186.84 341.97,188.39 344.91,189.88 347.87,191.33 350.84,192.72 353.82,194.06 356.82,195.34 359.83,196.57 362.86,197.74 365.90,198.85 368.94,199.90 372.00,200.89 375.07,201.82 378.15,202.68 381.23,203.49 384.33,204.23 387.43,204.90 390.54,205.51 393.65,206.06 396.77,206.53 399.90,206.95 403.03,207.29 406.16,207.57 409.29,207.77 412.43,207.92 415.56,207.99" fill="none" stroke="#75696e" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/><polyline points="87.40,96.40 89.37,94.51 91.33,92.65 93.26,90.83 95.17,89.06 97.07,87.32 98.95,85.63 100.81,83.98 102.65,82.38 104.48,80.83 106.29,79.33 108.09,77.87 109.87,76.48 111.64,75.13 113.39,73.84 115.13,72.60 116.86,71.43 118.57,70.31 120.28,69.25 121.97,68.25 123.66,67.31 125.33,66.44 126.99,65.62 128.65,64.87 130.30,64.19 131.94,63.57 133.58,63.02 135.21,62.53 136.84,62.11 138.46,61.76 140.08,61.47 141.69,61.25 143.31,61.10 144.92,61.02 146.53,61.00 148.14,61.06 149.76,61.18 151.37,61.37 152.99,61.62 154.61,61.95 156.24,62.34 157.86,62.80 159.50,63.33 161.14,63.92 162.78,64.57 164.44,65.29 166.10,66.08 167.77,66.93 169.45,67.84 175.38,70.39 181.38,73.30 187.46,76.57 193.63,80.18 199.90,84.10 206.28,88.31 212.77,92.78 219.38,97.50 226.11,102.43 232.98,107.54 239.98,112.81 247.12,118.20 254.41,123.68 261.84,129.23 269.41,134.80 277.13,140.36 279.58,142.58 282.06,144.79 284.56,146.99 287.08,149.18 289.62,151.35 292.19,153.51 294.78,155.65 297.39,157.77 300.03,159.86 302.68,161.94 305.36,163.98 308.06,166.00 310.78,167.99 313.52,169.95 316.28,171.87 319.06,173.76 321.86,175.61 324.68,177.42 327.52,179.19 330.37,180.92 333.25,182.61 336.14,184.25 339.05,185.84 341.97,187.39 344.91,188.88 347.87,190.33 350.84,191.72 353.82,193.06 356.82,194.34 359.83,195.57 362.86,196.74 365.90,197.85 368.94,198.90 372.00,199.89 375.07,200.82 378.15,201.68 381.23,202.49 384.33,203.23 387.43,203.90 390.54,204.51 393.65,205.06 396.77,205.53 399.90,205.95 403.03,206.29 406.16,206.57 409.29,206.77 412.43,206.92 415.56,206.99" fill="none" stroke="#968d90" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><polyline points="87.40,95.40 89.37,93.51 91.33,91.65 93.26,89.83 95.17,88.06 97.07,86.32 98.95,84.63 100.81,82.98 102.65,81.38 104.48,79.83 106.29,78.33 108.09,76.87 109.87,75.48 111.64,74.13 113.39,72.84 115.13,71.60 116.86,70.43 118.57,69.31 120.28,68.25 121.97,67.25 123.66,66.31 125.33,65.44 126.99,64.62 128.65,63.87 130.30,63.19 131.94,62.57 133.58,62.02 135.21,61.53 136.84,61.11 138.46,60.76 140.08,60.47 141.69,60.25 143.31,60.10 144.92,60.02 146.53,60.00 148.14,60.06 149.76,60.18 151.37,60.37 152.99,60.62 154.61,60.95 156.24,61.34 157.86,61.80 159.50,62.33 161.14,62.92 162.78,63.57 164.44,64.29 166.10,65.08 167.77,65.93 169.45,66.84 175.38,69.39 181.38,72.30 187.46,75.57 193.63,79.18 199.90,83.10 206.28,87.31 212.77,91.78 219.38,96.50 226.11,101.43 232.98,106.54 239.98,111.81 247.12,117.20 254.41,122.68 261.84,128.23 269.41,133.80 277.13,139.36 279.58,141.58 282.06,143.79 284.56,145.99 287.08,148.18 289.62,150.35 292.19,152.51 294.78,154.65 297.39,156.77 300.03,158.86 302.68,160.94 305.36,162.98 308.06,165.00 310.78,166.99 313.52,168.95 316.28,170.87 319.06,172.76 321.86,174.61 324.68,176.42 327.52,178.19 330.37,179.92 333.25,181.61 336.14,183.25 339.05,184.84 341.97,186.39 344.91,187.88 347.87,189.33 350.84,190.72 353.82,192.06 356.82,193.34 359.83,194.57 362.86,195.74 365.90,196.85 368.94,197.90 372.00,198.89 375.07,199.82 378.15,200.68 381.23,201.49 384.33,202.23 387.43,202.90 390.54,203.51 393.65,204.06 396.77,204.53 399.90,204.95 403.03,205.29 406.16,205.57 409.29,205.77 412.43,205.92 415.56,205.99" fill="none" stroke="#cfc7c8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(87.4 97.4) rotate(180.0)"><rect width="15" y="-5" height="10" rx="5" fill="url(#dnacone)"/><circle cx="16" r="5" fill="url(#dnaball)" stroke="#514749"/></g>
+<path d="M111.1 76.54 L111.48 83.53 M117.67 198.28 L117.29 191.29" stroke="#534799" stroke-width="3"/>
+<path d="M139.15 62.63 L140.67 69.46 M163.98 174.05 L162.46 167.22" stroke="#534799" stroke-width="3"/>
+<path d="M169.45 68.84 L165.6 83.49 M204.87 141.36 L191.85 137.23" stroke="#922961" stroke-width="3"/>
+<path d="M277.13 141.36 L290.15 137.23 M312.55 68.84 L316.4 83.49" stroke="#922961" stroke-width="3"/>
+<path d="M318.02 174.05 L319.54 167.22 M342.85 62.63 L341.33 69.46" stroke="#534799" stroke-width="3"/>
+<path d="M364.33 198.28 L364.71 191.29 M370.9 76.54 L370.52 83.53" stroke="#922961" stroke-width="3"/>
+<path d="M415.56 207.99 L414.26 201.11 M394.6 97.4 L395.9 104.28" stroke="#534799" stroke-width="3"/>
+<path d="M87.4 97.4 L86.1 104.28 M66.44 207.99 L67.74 201.11" stroke="#922961" stroke-width="3"/>
+<g transform="translate(87.4 97.4) rotate(100.74)"><rect x="6" y="-9" width="50.13" height="18" rx="4" fill="url(#dnagc)" stroke="#922961"/></g>
+<path transform="translate(87.4 97.4) rotate(100.74)" d="M57.13 -6.0h15" stroke="#51464f" stroke-width="1.4" stroke-dasharray="3 2"/>
+<path transform="translate(87.4 97.4) rotate(100.74)" d="M57.13 0.0h15" stroke="#51464f" stroke-width="1.4" stroke-dasharray="3 2"/>
+<path transform="translate(87.4 97.4) rotate(100.74)" d="M57.13 6.0h15" stroke="#51464f" stroke-width="1.4" stroke-dasharray="3 2"/>
+<g transform="translate(111.1 76.54) rotate(86.91)"><rect x="6" y="-9" width="55.75" height="18" rx="4" fill="url(#dnaat)" stroke="#534799"/></g>
+<path transform="translate(111.1 76.54) rotate(86.91)" d="M62.75 -3.0h15" stroke="#51464f" stroke-width="1.4" stroke-dasharray="3 2"/>
+<path transform="translate(111.1 76.54) rotate(86.91)" d="M62.75 3.0h15" stroke="#51464f" stroke-width="1.4" stroke-dasharray="3 2"/>
+<g transform="translate(111.1 76.54) rotate(86.91)"><rect x="78.75" y="-9" width="37.17" height="18" rx="4" fill="url(#dnaat)" stroke="#534799"/></g>
+<g transform="translate(139.15 62.63) rotate(77.43)"><rect x="57.07" y="-9" width="51.1" height="18" rx="4" fill="url(#dnaat)" stroke="#534799"/></g>
+<g transform="translate(87.4 97.4) rotate(100.74)"><rect x="73.13" y="-9" width="33.42" height="18" rx="4" fill="url(#dnagc)" stroke="#922961"/></g>
+<path transform="translate(139.15 62.63) rotate(77.43)" d="M41.07 -3.0h15" stroke="#51464f" stroke-width="1.4" stroke-dasharray="3 2"/>
+<path transform="translate(139.15 62.63) rotate(77.43)" d="M41.07 3.0h15" stroke="#51464f" stroke-width="1.4" stroke-dasharray="3 2"/>
+<g transform="translate(158.45 68.84) rotate(63.97)"><rect x="44.82" y="-9" width="32.29" height="18" rx="4" fill="url(#dnagc)" stroke="#922961"/></g>
+<g transform="translate(66.44 207.99) rotate(180.0)"><rect width="15" y="-5" height="10" rx="5" fill="url(#dnacone)"/><path d="M14 -9 Q10 0 14 9 L30 0Z" fill="url(#dnacone)" stroke="#443c40"/></g>
+<g transform="translate(139.15 62.63) rotate(77.43)"><rect x="6" y="-9" width="34.07" height="18" rx="4" fill="url(#dnaat)" stroke="#534799"/></g>
+<path transform="translate(158.45 68.84) rotate(63.97)" d="M37.82 -6.0h6" stroke="#51464f" stroke-width="1.4" stroke-dasharray="2 2"/>
+<path transform="translate(158.45 68.84) rotate(63.97)" d="M37.82 0.0h6" stroke="#51464f" stroke-width="1.4" stroke-dasharray="2 2"/>
+<path transform="translate(158.45 68.84) rotate(63.97)" d="M37.82 6.0h6" stroke="#51464f" stroke-width="1.4" stroke-dasharray="2 2"/>
+<g transform="translate(158.45 68.84) rotate(63.97)"><rect x="15.3" y="-9" width="21.52" height="18" rx="4" fill="url(#dnagc)" stroke="#922961"/></g>
+<g transform="translate(288.13 141.36) rotate(-63.97)"><rect x="33.12" y="-9" width="32.29" height="18" rx="4" fill="url(#dnagc)" stroke="#922961"/></g>
+<path transform="translate(288.13 141.36) rotate(-63.97)" d="M26.12 -6.0h6" stroke="#51464f" stroke-width="1.4" stroke-dasharray="2 2"/>
+<path transform="translate(288.13 141.36) rotate(-63.97)" d="M26.12 0.0h6" stroke="#51464f" stroke-width="1.4" stroke-dasharray="2 2"/>
+<path transform="translate(288.13 141.36) rotate(-63.97)" d="M26.12 6.0h6" stroke="#51464f" stroke-width="1.4" stroke-dasharray="2 2"/>
+<g transform="translate(318.02 174.05) rotate(-77.43)"><rect x="74.1" y="-9" width="34.07" height="18" rx="4" fill="url(#dnaat)" stroke="#534799"/></g>
+<g transform="translate(415.56 207.99) rotate(0.0)"><rect width="15" y="-5" height="10" rx="5" fill="url(#dnacone)"/><path d="M14 -9 Q10 0 14 9 L30 0Z" fill="url(#dnacone)" stroke="#443c40"/></g>
+<path transform="translate(318.02 174.05) rotate(-77.43)" d="M58.1 -3.0h15" stroke="#51464f" stroke-width="1.4" stroke-dasharray="3 2"/>
+<path transform="translate(318.02 174.05) rotate(-77.43)" d="M58.1 3.0h15" stroke="#51464f" stroke-width="1.4" stroke-dasharray="3 2"/>
+<g transform="translate(288.13 141.36) rotate(-63.97)"><rect x="3.6" y="-9" width="21.52" height="18" rx="4" fill="url(#dnagc)" stroke="#922961"/></g>
+<g transform="translate(415.56 207.99) rotate(-100.74)"><rect x="6" y="-9" width="33.42" height="18" rx="4" fill="url(#dnaat)" stroke="#534799"/></g>
+<g transform="translate(87.4 97.4) rotate(0.0) scale(0.86)" stroke="#514749" stroke-width="1"><path d="M-7 -2 Q-8 -4 -5 -5 L0 -8 Q1 -9 3 -7 L8 -2 Q9 -1 8 1 L5 7 Q4 8 2 8 L-5 7 Q-7 7 -7 5 Z" fill="url(#dnasugar)"/></g>
+<g transform="translate(318.02 174.05) rotate(-77.43)"><rect x="6" y="-9" width="51.1" height="18" rx="4" fill="url(#dnaat)" stroke="#534799"/></g>
+<g transform="translate(364.33 198.28) rotate(-86.91)"><rect x="6" y="-9" width="55.75" height="18" rx="4" fill="url(#dnagc)" stroke="#922961"/></g>
+<path transform="translate(364.33 198.28) rotate(-86.91)" d="M62.75 -6.0h15" stroke="#51464f" stroke-width="1.4" stroke-dasharray="3 2"/>
+<path transform="translate(364.33 198.28) rotate(-86.91)" d="M62.75 0.0h15" stroke="#51464f" stroke-width="1.4" stroke-dasharray="3 2"/>
+<path transform="translate(364.33 198.28) rotate(-86.91)" d="M62.75 6.0h15" stroke="#51464f" stroke-width="1.4" stroke-dasharray="3 2"/>
+<g transform="translate(98.95 86.63) rotate(0.0) scale(1)" stroke="#514749" stroke-width="1"><circle r="5" fill="url(#dnaball)"/></g>
+<g transform="translate(364.33 198.28) rotate(-86.91)"><rect x="78.75" y="-9" width="37.17" height="18" rx="4" fill="url(#dnagc)" stroke="#922961"/></g>
+<path transform="translate(415.56 207.99) rotate(-100.74)" d="M40.42 -3.0h15" stroke="#51464f" stroke-width="1.4" stroke-dasharray="3 2"/>
+<path transform="translate(415.56 207.99) rotate(-100.74)" d="M40.42 3.0h15" stroke="#51464f" stroke-width="1.4" stroke-dasharray="3 2"/>
+<g transform="translate(185.01 158.44) rotate(0.0) scale(1)" stroke="#514749" stroke-width="1"><circle r="5" fill="url(#dnaball)"/></g>
+<g transform="translate(111.1 76.54) rotate(0.0) scale(0.86)" stroke="#514749" stroke-width="1"><path d="M-7 -2 Q-8 -4 -5 -5 L0 -8 Q1 -9 3 -7 L8 -2 Q9 -1 8 1 L5 7 Q4 8 2 8 L-5 7 Q-7 7 -7 5 Z" fill="url(#dnasugar)"/></g>
+<g transform="translate(163.98 174.05) rotate(0.0) scale(0.86)" stroke="#514749" stroke-width="1"><path d="M-7 -2 Q-8 -4 -5 -5 L0 -8 Q1 -9 3 -7 L8 -2 Q9 -1 8 1 L5 7 Q4 8 2 8 L-5 7 Q-7 7 -7 5 Z" fill="url(#dnasugar)"/></g>
+<g transform="translate(415.56 207.99) rotate(-100.74)"><rect x="56.42" y="-9" width="50.13" height="18" rx="4" fill="url(#dnaat)" stroke="#534799"/></g>
+<g transform="translate(204.87 141.36) rotate(0.0) scale(0.86)" stroke="#514749" stroke-width="1"><path d="M-7 -2 Q-8 -4 -5 -5 L0 -8 Q1 -9 3 -7 L8 -2 Q9 -1 8 1 L5 7 Q4 8 2 8 L-5 7 Q-7 7 -7 5 Z" fill="url(#dnasugar)"/></g>
+<g transform="translate(141.56 187.58) rotate(0.0) scale(1)" stroke="#514749" stroke-width="1"><circle r="5" fill="url(#dnaball)"/></g>
+<g transform="translate(117.67 198.28) rotate(0.0) scale(0.86)" stroke="#514749" stroke-width="1"><path d="M-7 -2 Q-8 -4 -5 -5 L0 -8 Q1 -9 3 -7 L8 -2 Q9 -1 8 1 L5 7 Q4 8 2 8 L-5 7 Q-7 7 -7 5 Z" fill="url(#dnasugar)"/></g>
+<g transform="translate(394.6 97.4) rotate(0.0)"><rect width="15" y="-5" height="10" rx="5" fill="url(#dnacone)"/><circle cx="16" r="5" fill="url(#dnaball)" stroke="#514749"/></g>
+<g transform="translate(92.46 205.32) rotate(0.0) scale(1)" stroke="#514749" stroke-width="1"><circle r="5" fill="url(#dnaball)"/></g>
+<g transform="translate(124.34 67.95) rotate(0.0) scale(1)" stroke="#514749" stroke-width="1"><circle r="5" fill="url(#dnaball)"/></g>
+<g transform="translate(66.44 207.99) rotate(0.0) scale(0.86)" stroke="#514749" stroke-width="1"><path d="M-7 -2 Q-8 -4 -5 -5 L0 -8 Q1 -9 3 -7 L8 -2 Q9 -1 8 1 L5 7 Q4 8 2 8 L-5 7 Q-7 7 -7 5 Z" fill="url(#dnasugar)"/></g>
+<g transform="translate(257.09 102.54) rotate(0.0) scale(1)" stroke="#514749" stroke-width="1"><circle r="5" fill="url(#dnaball)"/></g>
+<g transform="translate(139.15 62.63) rotate(0.0) scale(0.86)" stroke="#514749" stroke-width="1"><path d="M-7 -2 Q-8 -4 -5 -5 L0 -8 Q1 -9 3 -7 L8 -2 Q9 -1 8 1 L5 7 Q4 8 2 8 L-5 7 Q-7 7 -7 5 Z" fill="url(#dnasugar)"/></g>
+<g transform="translate(154.83 63.0) rotate(0.0) scale(1)" stroke="#514749" stroke-width="1"><circle r="5" fill="url(#dnaball)"/></g>
+<g transform="translate(312.55 68.84) rotate(0.0) scale(0.86)" stroke="#514749" stroke-width="1"><path d="M-7 -2 Q-8 -4 -5 -5 L0 -8 Q1 -9 3 -7 L8 -2 Q9 -1 8 1 L5 7 Q4 8 2 8 L-5 7 Q-7 7 -7 5 Z" fill="url(#dnasugar)"/></g>
+<g transform="translate(169.45 68.84) rotate(0.0) scale(0.86)" stroke="#514749" stroke-width="1"><path d="M-7 -2 Q-8 -4 -5 -5 L0 -8 Q1 -9 3 -7 L8 -2 Q9 -1 8 1 L5 7 Q4 8 2 8 L-5 7 Q-7 7 -7 5 Z" fill="url(#dnasugar)"/></g>
+<g transform="translate(327.17 63.0) rotate(0.0) scale(1)" stroke="#514749" stroke-width="1"><circle r="5" fill="url(#dnaball)"/></g>
+<g transform="translate(342.85 62.63) rotate(0.0) scale(0.86)" stroke="#514749" stroke-width="1"><path d="M-7 -2 Q-8 -4 -5 -5 L0 -8 Q1 -9 3 -7 L8 -2 Q9 -1 8 1 L5 7 Q4 8 2 8 L-5 7 Q-7 7 -7 5 Z" fill="url(#dnasugar)"/></g>
+<g transform="translate(224.91 102.54) rotate(0.0) scale(1)" stroke="#514749" stroke-width="1"><circle r="5" fill="url(#dnaball)"/></g>
+<g transform="translate(415.56 207.99) rotate(0.0) scale(0.86)" stroke="#514749" stroke-width="1"><path d="M-7 -2 Q-8 -4 -5 -5 L0 -8 Q1 -9 3 -7 L8 -2 Q9 -1 8 1 L5 7 Q4 8 2 8 L-5 7 Q-7 7 -7 5 Z" fill="url(#dnasugar)"/></g>
+<g transform="translate(357.66 67.95) rotate(0.0) scale(1)" stroke="#514749" stroke-width="1"><circle r="5" fill="url(#dnaball)"/></g>
+<g transform="translate(389.54 205.32) rotate(0.0) scale(1)" stroke="#514749" stroke-width="1"><circle r="5" fill="url(#dnaball)"/></g>
+<g transform="translate(364.33 198.28) rotate(0.0) scale(0.86)" stroke="#514749" stroke-width="1"><path d="M-7 -2 Q-8 -4 -5 -5 L0 -8 Q1 -9 3 -7 L8 -2 Q9 -1 8 1 L5 7 Q4 8 2 8 L-5 7 Q-7 7 -7 5 Z" fill="url(#dnasugar)"/></g>
+<g transform="translate(340.44 187.58) rotate(0.0) scale(1)" stroke="#514749" stroke-width="1"><circle r="5" fill="url(#dnaball)"/></g>
+<g transform="translate(277.13 141.36) rotate(0.0) scale(0.86)" stroke="#514749" stroke-width="1"><path d="M-7 -2 Q-8 -4 -5 -5 L0 -8 Q1 -9 3 -7 L8 -2 Q9 -1 8 1 L5 7 Q4 8 2 8 L-5 7 Q-7 7 -7 5 Z" fill="url(#dnasugar)"/></g>
+<g transform="translate(318.02 174.05) rotate(0.0) scale(0.86)" stroke="#514749" stroke-width="1"><path d="M-7 -2 Q-8 -4 -5 -5 L0 -8 Q1 -9 3 -7 L8 -2 Q9 -1 8 1 L5 7 Q4 8 2 8 L-5 7 Q-7 7 -7 5 Z" fill="url(#dnasugar)"/></g>
+<g transform="translate(370.9 76.54) rotate(0.0) scale(0.86)" stroke="#514749" stroke-width="1"><path d="M-7 -2 Q-8 -4 -5 -5 L0 -8 Q1 -9 3 -7 L8 -2 Q9 -1 8 1 L5 7 Q4 8 2 8 L-5 7 Q-7 7 -7 5 Z" fill="url(#dnasugar)"/></g>
+<g transform="translate(296.99 158.44) rotate(0.0) scale(1)" stroke="#514749" stroke-width="1"><circle r="5" fill="url(#dnaball)"/></g>
+<g transform="translate(383.05 86.63) rotate(0.0) scale(1)" stroke="#514749" stroke-width="1"><circle r="5" fill="url(#dnaball)"/></g>
+<g transform="translate(394.6 97.4) rotate(0.0) scale(0.86)" stroke="#514749" stroke-width="1"><path d="M-7 -2 Q-8 -4 -5 -5 L0 -8 Q1 -9 3 -7 L8 -2 Q9 -1 8 1 L5 7 Q4 8 2 8 L-5 7 Q-7 7 -7 5 Z" fill="url(#dnasugar)"/></g></g>
+<g id="labels" inkscape:groupmode="layer" inkscape:label="Popisy">
+<text class="lblb" x="55.4" y="101.2" text-anchor="middle">5′</text>
+<text class="lblb" x="456.56" y="211.79" text-anchor="middle">3′</text>
+<text class="lblb" x="25.44" y="211.79" text-anchor="middle">3′</text>
+<text class="lblb" x="426.6" y="101.2" text-anchor="middle">5′</text>
+<text class="lblb" x="81.61" y="131.73" text-anchor="middle">G</text>
+<text class="lblb" x="70.67" y="189.48" text-anchor="middle">C</text>
+<text class="lblb" x="112.93" y="114.16" text-anchor="middle">A</text>
+<text class="lblb" x="116.34" y="177.53" text-anchor="middle">T</text>
+<text class="lblb" x="144.16" y="88.91" text-anchor="middle">T</text>
+<text class="lblb" x="157.12" y="147.06" text-anchor="middle">A</text>
+<text class="lblb" x="169.89" y="96.06" text-anchor="middle">C</text>
+<text class="lblb" x="185.21" y="127.42" text-anchor="middle">G</text>
+<text class="lblb" x="294.43" y="132.26" text-anchor="middle">C</text>
+<text class="lblb" x="309.75" y="100.89" text-anchor="middle">G</text>
+<text class="lblb" x="324.88" y="147.06" text-anchor="middle">A</text>
+<text class="lblb" x="337.84" y="88.91" text-anchor="middle">T</text>
+<text class="lblb" x="366.16" y="168.25" text-anchor="middle">G</text>
+<text class="lblb" x="369.58" y="104.89" text-anchor="middle">C</text>
+<text class="lblb" x="411.33" y="189.48" text-anchor="middle">T</text>
+<text class="lblb" x="400.39" y="131.73" text-anchor="middle">A</text><text class="lbl-c" x="241" y="26" text-anchor="middle">kostra: cukor a fosfát, pevné väzby</text>
+<text class="sub" x="241" y="41" text-anchor="middle">uhlík 5′ → uhlík 3′ susedného cukru</text>
+<text class="lbl-c" x="241" y="234" text-anchor="middle">druhé vlákno beží opačne</text>
+<text class="sub" x="241" y="250" text-anchor="middle">vysoký obdĺžnik = purín (A, G), nízky = pyrimidín (C, T)</text>
+<g transform="translate(-8 0)"><rect class="bx-m" x="488" y="8" width="212" height="72" rx="3"/>
+<text class="lblb" x="594" y="33" text-anchor="middle">A–T</text>
+<text class="sub" x="594" y="48" text-anchor="middle">dve vodíkové väzby</text>
+<text class="sub" x="594" y="63" text-anchor="middle">ľahšie sa rozdelí</text>
+<rect class="bx-c" x="488" y="99" width="212" height="72" rx="3"/>
+<text class="lblb" x="594" y="124" text-anchor="middle">G–C</text>
+<text class="sub" x="594" y="139" text-anchor="middle">tri vodíkové väzby</text>
+<text class="sub" x="594" y="154" text-anchor="middle">ťažšie sa rozdelí</text>
+<rect class="bx-k" x="488" y="190" width="212" height="72" rx="3"/>
+<text class="lblb" x="594" y="215" text-anchor="middle">purín + pyrimidín</text>
+<text class="sub" x="594" y="230" text-anchor="middle">preto A = T a G = C</text>
+<text class="sub" x="594" y="245" text-anchor="middle">a všade rovnaká šírka</text>
+
+</g></g></svg>

@@ -1,0 +1,25 @@
+{
+  "titul": "Mapa kapitoly 1: bunka ako najmenšia jednotka života; spoločné princípy všetkých buniek (pamäť, membrána, cytoskelet, otvorený systém); delenie podľa jadra na prokaryotickú a eukaryotickú bunku; eukaryotické bunky živočíchov, rastlín a húb; živočíšna bunka mimo tela v kultúre.",
+  "sirka": 720,
+  "nadpis": "BUNKA: OD SPOLOČNÉHO K ROZDIELNEMU",
+  "rady": [
+    [ { "id": "bunka", "nazov": "BUNKA · 1.1", "text": ["najmenšia jednotka stavby, funkcie a rozmnožovania", "vzniká len z bunky"], "trieda": "bx-c", "odkaz": "#sec-1-1" } ],
+    [ { "id": "spolocne", "nazov": "SPOLOČNÉ PRINCÍPY · 1.2", "text": ["pamäť: DNA → RNA → bielkovina", "membrána · cytoskelet (+ otvorený systém)"], "trieda": "bx-k", "odkaz": "#sec-1-2" } ],
+    [ { "id": "prokaryot", "nazov": "PROKARYOT · 1.3", "text": ["bez jadra a organel", "nukleoid, 70S, peptidoglykán"], "trieda": "bx-m", "odkaz": "#sec-1-3" },
+      { "id": "eukaryot", "nazov": "EUKARYOT · 1.3", "text": ["jadro a organely", "80S ribozómy"], "trieda": "bx-m", "odkaz": "#sec-1-3" } ],
+    [ { "id": "zivocisna", "nazov": "ŽIVOČÍŠNA · 1.4", "text": ["bez steny, centrozóm"], "trieda": "bx-k", "odkaz": "#sec-1-4" },
+      { "id": "rastlinna", "nazov": "RASTLINNÁ · 1.4", "text": ["celulóza, plastidy, vakuola"], "trieda": "bx-k", "odkaz": "#sec-1-4" },
+      { "id": "huba", "nazov": "HUBY · 1.4", "text": ["chitín, ergosterol"], "trieda": "bx-k", "odkaz": "#sec-1-4" } ],
+    [ { "id": "kultura", "nazov": "MIMO TELA · 1.5", "text": ["primárna kultúra → nesmrteľná línia (HeLa)"], "trieda": "bx-c", "odkaz": "#sec-1-5" } ]
+  ],
+  "sipky": [
+    { "od": "bunka", "do": "spolocne", "popis": "každá bunka má" },
+    { "od": "spolocne", "do": "prokaryot", "popis": "bez jadrového obalu" },
+    { "od": "spolocne", "do": "eukaryot", "popis": "s jadrovým obalom" },
+    { "od": "eukaryot", "do": "zivocisna" },
+    { "od": "eukaryot", "do": "rastlinna" },
+    { "od": "eukaryot", "do": "huba" },
+    { "od": "zivocisna", "do": "kultura", "popis": "ľudské bunky mimo tela", "styl": "arwd" }
+  ],
+  "pata": "Delenie: najprv podľa jadra, potom podľa obalu mimo membrány a zdroja energie."
+}

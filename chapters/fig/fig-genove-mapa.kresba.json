@@ -1,0 +1,22 @@
+{
+  "titul": "Mapa kapitoly 35. Hore génová mutácia, zmena poradia nukleotidov v jednom géne. V druhom rade tri otázky po smere toku informácie: čo sa zmenilo v DNA (počet nukleotidov: substitúcia, inzercia, delécia, inverzia), čo z toho prečíta ribozóm (čítací rámec a nový kodón: tichá, missense, nonsense, posun rámca) a čo zostane z funkcie (strata alebo zisk, haploinsuficiencia, dominantne negatívny účinok). V treťom rade: kedy sa mutácia prejaví a či sa vráti (podmienené mutácie, reverzia, supresia), repetície, ktoré rastú z generácie na generáciu (dynamické mutácie, anticipácia), a dve choroby, pri ktorých typ mutácie predpovie závažnosť (osteogenesis imperfecta, Duchennova a Beckerova dystrofia).",
+  "sirka": 720,
+  "rady": [
+    [ { "id": "gen", "nazov": "GÉNOVÁ MUTÁCIA · 35.1", "text": ["zmena poradia nukleotidov", "v jednom géne"], "trieda": "bx-k", "odkaz": "#sec-35-1" } ],
+    [ { "id": "dna", "nazov": "DNA · 35.2", "text": ["počet nukleotidov:", "substitúcia, inzercia,", "delécia, inverzia"], "trieda": "bx-c", "odkaz": "#sec-35-2" },
+      { "id": "bie", "nazov": "BIELKOVINA · 35.3", "text": ["rámec a nový kodón:", "tichá, missense,", "nonsense, posun"], "trieda": "bx-c", "odkaz": "#sec-35-3" },
+      { "id": "fun", "nazov": "FUNKCIA · 35.4", "text": ["strata alebo zisk;", "stačí polovica?"], "trieda": "bx-c", "odkaz": "#sec-35-4" } ],
+    [ { "id": "dyn", "nazov": "DYNAMICKÉ · 35.6", "text": ["repetícia rastie", "→ anticipácia"], "trieda": "bx-m", "odkaz": "#sec-35-6" },
+      { "id": "cas", "nazov": "KEDY A ČI SA VRÁTI · 35.5", "text": ["podmienené mutácie,", "reverzia, supresia"], "trieda": "bx-m", "odkaz": "#sec-35-5" },
+      { "id": "zav", "nazov": "ZÁVAŽNOSŤ · 35.7", "text": ["OI: množstvo × kvalita", "DMD/BMD: rámec"], "trieda": "bx-m", "odkaz": "#sec-35-7" } ]
+  ],
+  "sipky": [
+    { "od": "gen", "do": "dna" },
+    { "od": "dna", "do": "bie" },
+    { "od": "bie", "do": "fun" },
+    { "od": "dna", "do": "dyn", "popis": "dĺžka" },
+    { "od": "fun", "do": "cas", "popis": "prejav" },
+    { "od": "fun", "do": "zav" }
+  ],
+  "pata": "Os knihy: molekula → bunka → dedičnosť → porucha → dôkaz a zásah. Kapitola stojí medzi molekulou a poruchou."
+}

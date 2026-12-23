@@ -1,0 +1,1882 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>37 · Hemoglobín a hemoglobinopatie</title>
+<script>/* stránka v náhľade (assets/js/peek.js) — skryť hlavičku skôr, než sa vykreslí */if(/[?&]embed=/.test(location.search))document.documentElement.classList.add("pk-embed")</script>
+<script>/* pri F5/Späť ukázať stránku až na obnovenej pozícii (peek.js odkryje; poistka 2 s) */(function(){try{var h=document.documentElement,n=performance.getEntriesByType("navigation")[0],t=n&&n.type,s=location.search;if(/[?&]y=[1-9]/.test(s)||(!/[?&]embed=/.test(s)&&(t==="reload"||t==="back_forward")&&parseInt(sessionStorage.getItem("pk-y:"+location.pathname),10)>0)){h.classList.add("pk-restoring");setTimeout(function f(){if(/(^|\s)pf-wait-/.test(h.className)&&performance.now()<6000)return setTimeout(f,100);h.classList.remove("pk-restoring")},2000)}}catch(e){}})()</script>
+<script>/* úvodné načítanie (assets/js/peek.js): pf-intro vždy (okrem náhľadu, maximalizácie z náhľadu ?ni=1 a zníženého pohybu); pf-mid, keď sa kapitola otvára uprostred (F5/Späť na uloženej pozícii, ?y=, odkaz na sekciu) */(function(){try{var h=document.documentElement,s=location.search,n=performance.getEntriesByType("navigation")[0],t=n&&n.type;if(/[?&](embed|ni)=/.test(s)||(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches))return;h.classList.add("pf-intro");if(/[?&]y=[1-9]/.test(s)||location.hash.length>1||((t==="reload"||t==="back_forward")&&parseInt(sessionStorage.getItem("pk-y:"+location.pathname),10)>0))h.classList.add("pf-mid");setTimeout(function(){h.classList.remove("pf-intro","pf-hero","pf-go","pf-mid")},8000)}catch(e){}})()</script>
+<script>/* skrytý bočný obsah (assets/js/toc-collapse.js) — zapnúť pred vykreslením, nech stránka neblikne */try{if(localStorage.getItem("pf-toc-collapsed")==="1")document.documentElement.classList.add("toc-collapsed")}catch(e){}</script>
+
+<script src="../assets/js/view-early.js"></script>
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/SourceSerif4Variable-Roman.ttf.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/SourceSerif4Variable-Italic.ttf.woff2">
+<link rel="stylesheet" href="../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../assets/styles/site.css">
+<link rel="stylesheet" href="../assets/styles/glossary.css">
+<link rel="stylesheet" href="../assets/styles/view-toggle.css">
+<style>
+/* ══ Broadsheet — design-system tokens ══════════════════════════════════ */
+:root{
+  /* plocha stránky · okno nad stránkou · písmo na akcentovej ploche (tmavé hodnoty: tools/tmavy.js) */
+  --paper:#fff; --raised:#fff; --on-accent:#fff;
+  --color-bg:#f3f2f2;
+  --color-surface:#eae9e9;
+  --color-text:#201e1d;
+  --color-accent:#0088b0;
+  --color-accent-2:#d6006c;
+  --color-divider:color-mix(in srgb,var(--color-text) 16%,transparent);
+
+  --color-neutral-100:#f8f4f4; --color-neutral-200:#eae7e7; --color-neutral-300:#d7d3d3;
+  --color-neutral-400:#bab6b6; --color-neutral-500:#9b9797; --color-neutral-600:#7d7979;
+  --color-neutral-700:#605d5d; --color-neutral-800:#444141; --color-neutral-900:#2d2b2b;
+
+  --color-accent-100:#e9f8ff; --color-accent-200:#cbeeff; --color-accent-300:#99e0ff;
+  --color-accent-400:#62c5ee; --color-accent-500:#38a6cf; --color-accent-600:#1186ac;
+  --color-accent-700:#006786; --color-accent-800:#004961; --color-accent-900:#0a303e;
+
+  --color-accent-2-100:#fff1f4; --color-accent-2-200:#ffdee6; --color-accent-2-300:#ffc0d0;
+  --color-accent-2-400:#ff90b1; --color-accent-2-500:#ff458e; --color-accent-2-600:#d82071;
+  --color-accent-2-700:#aa0b56; --color-accent-2-800:#790e3d; --color-accent-2-900:#4b1528;
+
+  --color-process-yellow:#edbb00;
+
+  --font-heading:"Source Serif 4",system-ui,serif;
+  --font-heading-weight:600;
+  --font-body:"Source Serif 4",system-ui,serif;
+  --font-mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+
+  --space-1:5px; --space-2:10px; --space-3:15px; --space-4:20px; --space-6:30px; --space-8:40px;
+  --radius-sm:1px; --radius-md:2px; --radius-lg:4px;
+
+  --shadow-sm:0 1px 2px color-mix(in srgb,rgb(45,43,43) 14%,transparent);
+  --shadow-md:0 3px 10px color-mix(in srgb,rgb(45,43,43) 16%,transparent);
+  --shadow-lg:0 12px 32px color-mix(in srgb,rgb(45,43,43) 22%,transparent);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--color-text);font-family:var(--font-body);
+  font-size:calc(15px*var(--z,1));line-height:1.55;font-weight:400;padding:0}
+h1,h2,h3,h4,h5,h6{font-family:var(--font-heading);font-weight:var(--font-heading-weight);
+  line-height:1.12;letter-spacing:-0.015em;margin:0 0 var(--space-2)}
+p{margin:0 0 var(--space-3)}
+a{color:var(--color-accent);text-underline-offset:3px}
+img{display:block;max-width:100%}
+figure{margin:0}
+figcaption{font-size:calc(11px*var(--z,1));margin-top:var(--space-1);
+  color:color-mix(in srgb,var(--color-text) 55%,transparent)}
+.text-muted{color:color-mix(in srgb,var(--color-text) 55%,transparent)}
+:focus{outline:none}
+:focus-visible{outline:2px solid var(--color-accent);outline-offset:2px}
+::selection{background:color-mix(in srgb,var(--color-accent) 30%,transparent)}
+.hr{height:1px;border:0;margin:var(--space-4) 0;background:var(--color-divider)}
+
+/* — tables — */
+.table{width:100%;border-collapse:collapse;font-size:calc(14px*var(--z,1))}
+.table th{text-align:left;font-size:calc(11px*var(--z,1));letter-spacing:0.08em;text-transform:uppercase;
+  color:color-mix(in srgb,var(--color-text) 60%,transparent);
+  padding:var(--space-2);border-bottom:1px solid var(--color-divider)}
+.table td{padding:var(--space-2);
+  border-bottom:1px solid color-mix(in srgb,var(--color-text) 8%,transparent)}
+.table tbody tr:hover{background:color-mix(in srgb,var(--color-text) 4%,transparent)}
+
+/* — tags — */
+.tag{display:inline-flex;align-items:center;font-size:calc(11px*var(--z,1));letter-spacing:0.02em;
+  padding:3px 10px;border-radius:calc(var(--radius-md)*0.75)}
+.tag-accent{background:var(--color-accent-100);color:var(--color-accent-800)}
+.tag-accent-2{background:var(--color-accent-2-100);color:var(--color-accent-2-800)}
+.tag-neutral{background:var(--color-neutral-100);color:var(--color-neutral-800)}
+
+/* — the plate numeral: three process inks, no black plate — */
+.cmyk-num{--cmyk-num-ground:var(--color-bg);position:relative;width:fit-content;
+  line-height:0.9;font-feature-settings:"pnum" 1;
+  padding:0.12em;margin:-0.12em}
+.cmyk-num .paper{color:var(--color-bg);
+  text-shadow:0.036em 0.025em 0 var(--color-bg),-0.031em -0.023em 0 var(--color-bg)}
+.cmyk-num .plate{position:absolute;inset:0.12em;mix-blend-mode:multiply}
+.cmyk-num .plate-c{color:var(--color-accent)}
+.cmyk-num .plate-m{color:var(--color-accent-2);translate:0.036em 0.025em}
+.cmyk-num .plate-y{color:var(--color-process-yellow);translate:-0.031em -0.023em}
+
+/* ══ doc-page — the printed sheet ═══════════════════════════════════════ */
+.page{--color-bg:var(--paper);margin:0 auto;background:var(--paper);
+  padding:50px;box-shadow:none;border:0;
+  font-size:calc(13.5px*var(--z,1));line-height:1.42;text-wrap:pretty}
+.page p{margin:0 0 6px;orphans:3;widows:3}
+.page ul,.page ol{margin:0 0 6px;padding-left:15px}
+.page li{margin:0 0 2px;orphans:3;widows:3}
+.page table.table{font-size:calc(12px*var(--z,1));line-height:1.3}
+.page table.table th,.page table.table td{padding:3px 8px 3px 0;vertical-align:top}
+.keep{break-inside:avoid}
+.page sup{font-size:calc(9px*var(--z,1));line-height:0}
+
+.running-head{display:flex;justify-content:space-between;align-items:baseline;
+  font-size:calc(10px*var(--z,1));letter-spacing:0.1em;text-transform:uppercase;color:var(--color-neutral-600);
+  padding-bottom:4px;border-bottom:1px solid var(--color-neutral-300);margin-bottom:14px}
+.running-foot{display:flex;justify-content:space-between;align-items:baseline;
+  font-size:calc(10px*var(--z,1));color:var(--color-neutral-600);
+  padding-top:4px;border-top:1px solid var(--color-neutral-300);margin-top:22px}
+
+/* — chapter opener — */
+.opener{display:flex;align-items:flex-start;gap:18px;margin-bottom:10px}
+.opener .num{font-family:var(--font-heading);font-size:calc(64px*var(--z,1));font-weight:600;
+  letter-spacing:-0.03em;--cmyk-num-ground:var(--paper)}
+.eyebrow{font-size:calc(10px*var(--z,1));letter-spacing:0.14em;text-transform:uppercase;
+  color:var(--color-accent-2);margin-bottom:4px}
+.opener h1{font-size:calc(29px*var(--z,1));line-height:1.05;font-weight:600;letter-spacing:-0.015em}
+.standfirst{margin:6px 0 0;font-size:calc(13px*var(--z,1));font-style:italic;
+  color:var(--color-neutral-700);max-width:46em}
+
+/* — contents block — */
+.contents{column-count:3;column-gap:22px;font-size:calc(11.5px*var(--z,1));line-height:1.35;padding:8px 0;
+  border-top:2px solid var(--color-text);border-bottom:1px solid var(--color-neutral-300);
+  margin-bottom:16px}
+.contents .label{column-span:all;font-size:calc(10px*var(--z,1));letter-spacing:0.12em;text-transform:uppercase;
+  color:var(--color-neutral-600);margin-bottom:5px}
+.contents .row{display:flex;gap:6px;break-inside:avoid}
+.contents .row span:first-child{color:var(--color-accent);font-variant-numeric:tabular-nums}
+
+/* — numbered sections — */
+.sec-h{display:flex;gap:10px;font-size:calc(16px*var(--z,1));font-weight:600;margin:0 0 5px}
+.sec-h .n{color:var(--color-accent);font-variant-numeric:tabular-nums}
+.sec-body{padding-left:calc(2.6em + 10px);margin-bottom:14px}
+.sub-h{font-size:calc(15.5px*var(--z,1));font-weight:600;margin:16px 0 5px -1.7em}
+.sub-h .n{color:var(--color-accent-700);font-variant-numeric:tabular-nums;margin-right:8px}
+.micro{font-size:calc(11px*var(--z,1));letter-spacing:0.1em;text-transform:uppercase;
+  color:var(--color-neutral-600);margin-bottom:4px}
+
+/* — callouts — */
+.flag{margin:10px 0;padding:8px 10px;background:var(--color-accent-2-100);
+  border-left:3px solid var(--color-accent-2)}
+.flag .label{font-size:calc(10px*var(--z,1));letter-spacing:0.12em;text-transform:uppercase;
+  color:var(--color-accent-2-800);margin-bottom:3px}
+.flag .body{font-size:calc(12px*var(--z,1));line-height:1.38;color:var(--color-accent-2-900)}
+.flag .body p{margin:0 0 5px}.flag .body p:last-child{margin:0}
+
+.note{margin:10px 0;padding:8px 10px;background:var(--color-accent-100);
+  border-left:3px solid var(--color-accent)}
+.note .label{font-size:calc(10px*var(--z,1));letter-spacing:0.12em;text-transform:uppercase;
+  color:var(--color-accent-800);margin-bottom:3px}
+.note .body{font-size:calc(12px*var(--z,1));line-height:1.38;color:var(--color-accent-900)}
+.note .body p{margin:0 0 5px}.note .body p:last-child{margin:0}
+
+.plain{margin:10px 0;padding:8px 10px;background:var(--color-neutral-100);
+  border-left:3px solid var(--color-neutral-400)}
+.plain .label{font-size:calc(10px*var(--z,1));letter-spacing:0.12em;text-transform:uppercase;
+  color:var(--color-neutral-700);margin-bottom:3px}
+.plain .body{font-size:calc(12px*var(--z,1));line-height:1.38;color:var(--color-neutral-900)}
+.plain .body p{margin:0 0 5px}.plain .body p:last-child{margin:0}
+
+/* — REVÍZIA block (CLAUDE.md §1.3, značka [R]) ————————————————————————
+   Zámerne NIE .note/.flag/.plain: site.js tie tri triedy vyplaví do
+   bočného stĺpca ako poznámky na okraji, a revízia patrí do hlavného
+   toku textu — je to obsah, nie komentár. Preto vlastná trieda.        */
+.rev{margin:11px 0;padding:9px 12px;break-inside:avoid;
+  background:linear-gradient(180deg,var(--rev-bg,#fffaf0),var(--paper));
+  border:1px solid color-mix(in srgb,var(--color-process-yellow) 55%,transparent);
+  border-left:4px solid var(--color-process-yellow)}
+/* štítok je blok, nie flex: v flexe by bol každý pojem glosára samostatná položka bez zalomenia (bočný posuv na mobile) */
+.rev .label{display:block;
+  font-size:calc(9.5px*var(--z,1));letter-spacing:0.12em;text-transform:uppercase;
+  color:var(--rev-lab,#7a5c00);margin-bottom:4px;font-weight:600}
+.rev .label .r{display:inline-flex;align-items:center;justify-content:center;vertical-align:-3px;margin-right:6px;
+  width:15px;height:15px;border-radius:50%;background:var(--color-process-yellow);
+  color:#3d2e00/* aj v tmavom: na žltom krúžku */;font-size:calc(9px*var(--z,1));font-weight:700;letter-spacing:0}
+.rev .body{font-size:calc(12px*var(--z,1));line-height:1.4}
+.rev .body p{margin:0 0 5px}.rev .body p:last-child{margin:0}
+.rev table.table{margin:6px 0 5px}
+
+/* — mechanism diagram in the press's own monospace — */
+.diagram{font-family:var(--font-mono);font-size:calc(10px*var(--z,1));line-height:1.35;
+  background:var(--color-surface);border-left:2px solid var(--color-neutral-400);
+  padding:9px 11px;margin:9px 0;overflow-x:auto;white-space:pre;
+  color:var(--color-neutral-900);border-radius:var(--radius-sm)}
+
+/* — kaskáda v riadku a rozvetvenie (CLAUDE.md §2.5) — */
+.chain{font-size:calc(12.5px*var(--z,1));line-height:1.5;margin:8px 0;padding:7px 10px;
+  background:var(--color-accent-100);border-left:3px solid var(--color-accent-400)}
+.chain b{color:var(--color-accent-800)}
+.fork{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;
+  margin:9px 0;font-size:calc(12px*var(--z,1));line-height:1.38}
+.fork>div{padding:7px 9px;background:var(--color-neutral-100);
+  border-top:2px solid var(--color-neutral-400)}
+.fork>div b{display:block;margin-bottom:2px;color:var(--color-neutral-900)}
+
+/* — charts — */
+.chart{margin:12px 0;break-inside:avoid;max-width:700px}
+.chart svg{width:100%;height:auto;display:block;font-family:var(--font-body)}
+.chart figcaption{font-size:calc(10.5px*var(--z,1));line-height:1.35;margin-top:4px;color:var(--color-neutral-700)}
+.chart figcaption b{color:var(--color-text)}
+.chart .ax{stroke:var(--color-neutral-400);stroke-width:1}
+.chart .grid{stroke:var(--color-neutral-300);stroke-width:1;stroke-dasharray:2 3}
+.chart .ser{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.chart .s-c{stroke:var(--color-accent)}
+.chart .s-m{stroke:var(--color-accent-2)}
+.chart .s-k{stroke:var(--color-neutral-700)}
+.chart .f-c{fill:var(--color-accent);opacity:.13}
+.chart .f-m{fill:var(--color-accent-2);opacity:.13}
+.chart .band-c{fill:var(--color-accent-100)}
+.chart .band-m{fill:var(--color-accent-2-100)}
+.chart .tick{font-size:9.5px;fill:var(--color-neutral-600);font-variant-numeric:tabular-nums}
+.chart .lbl{font-size:10.5px;fill:var(--color-neutral-800)}
+.chart .lbl-c{font-size:10.5px;fill:var(--color-accent-700)}
+.chart .lbl-m{font-size:10.5px;fill:var(--color-accent-2-700)}
+.chart .cap{font-size:9.5px;fill:var(--color-neutral-600);letter-spacing:.08em;text-transform:uppercase}
+.chart .mark{stroke:var(--color-neutral-800);stroke-width:1;stroke-dasharray:3 3}
+.chart .bar-c{fill:var(--color-accent-500)}
+.chart .bar-m{fill:var(--color-accent-2-500)}
+
+/* — krížové odkazy (CLAUDE.md §3.1) ————————————————————————————————————
+   a.xref  = odkaz na kapitolu, ktorá už existuje. Ostáva skutočným
+             <a href>, takže funguje aj bez JS a bez shellu; keď pribudne
+             split.js, otvorí sa vedľa v druhom paneli.
+   .xref-soon = tá istá informácia pre kapitolu, ktorá ešte nie je
+             napísaná. Zámerne NIE <a>: mŕtvy odkaz je horší než žiadny.
+             Text nesie číslo aj názov, takže dáva zmysel aj v tlači.   */
+.xref{color:var(--color-accent-700);text-decoration:none;
+  border-bottom:1px solid color-mix(in srgb,var(--color-accent) 45%,transparent);
+  white-space:nowrap}
+.xref:hover{background:var(--color-accent-100);border-bottom-color:var(--color-accent)}
+.xref-soon{color:var(--color-neutral-600);
+  border-bottom:1px dotted var(--color-neutral-400);white-space:nowrap;cursor:help}
+
+.deps,.next{font-size:calc(11.5px*var(--z,1));line-height:1.5;margin:0 0 10px;padding:7px 10px;
+  background:var(--color-neutral-100);border-top:2px solid var(--color-neutral-400)}
+.deps b,.next b{font-size:calc(10px*var(--z,1));letter-spacing:.1em;text-transform:uppercase;
+  color:var(--color-neutral-700);margin-right:6px}
+.next{border-top-color:var(--color-accent);background:var(--color-accent-100);margin:16px 0 0}
+.next b{color:var(--color-accent-800)}
+
+/* — two/three column content blocks — */
+.cols-2{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;
+  font-size:calc(12.5px*var(--z,1));line-height:1.35}
+.cols-3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;
+  font-size:calc(12.5px*var(--z,1));line-height:1.35}
+.flow-2{column-count:2;column-gap:22px;font-size:calc(12.5px*var(--z,1));line-height:1.38}
+
+.lede{font-size:calc(12.5px*var(--z,1));color:var(--color-neutral-700)}
+b,strong{font-weight:600}
+.tnum{font-variant-numeric:tabular-nums}
+
+@media screen and (min-width:981px){
+  .sec-h,.sub-h,.micro,.hr,.diagram,.chart,.table,.running-foot,
+  .cols-2,.cols-3,.flow-2,.note,.flag,.plain,.rev,.fork,.chain{clear:both}
+  .sec-body::after{content:"";display:block;clear:both}
+}
+
+@media (max-width:820px){
+  body{padding:0}
+  .page{padding:20px 16px}
+  .contents{column-count:2}
+  .cols-3,.cols-2,.flow-2{grid-template-columns:1fr;column-count:1;display:block}
+  .cols-3>div,.cols-2>div{margin-bottom:12px}
+  .sec-body{padding-left:0}
+  .sub-h{margin-left:0}
+  .opener{gap:12px}
+  .opener .num{font-size:calc(46px*var(--z,1))}
+  .table{display:block;overflow-x:auto}
+  .chart{overflow-x:auto}
+  .chart svg{max-width:none;min-width:100%}
+  .xref,.xref-soon{white-space:normal}
+}
+@media print{
+  body{background:#fff;padding:0}
+  .page{max-width:none;padding:0.7in}
+  .diagram{overflow:visible}
+  .cols-2,.cols-3{display:block}
+  .cols-2>div,.cols-3>div{margin-bottom:8px}
+  .flow-2{column-count:1}
+  .contents{column-count:1}
+  .xref{color:#000;border-bottom:0}
+  .xref-soon{color:#444;border-bottom:0}
+  .rev{background:#fff;border:1px solid #999;border-left:4px solid #999}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+/* — doplnky pre generované kapitoly (tools/build.js) — */
+.src p,.src li{font-size:calc(11.5px*var(--z,1));line-height:1.4}
+.src ul{padding-left:16px}
+.src .micro{font-size:calc(10px*var(--z,1))}
+figure.keep>.diagram{margin:9px 0 3px}
+figure.keep>figcaption{font-size:calc(10.5px*var(--z,1));line-height:1.35;color:var(--color-neutral-700);margin:0 0 9px}
+figure.keep>figcaption b{color:var(--color-text)}
+.page code{font-family:var(--font-mono);font-size:.92em}
+.chart .bx{fill:var(--color-neutral-200)}
+.chart .bx-c{fill:var(--color-accent-200)}
+.chart .bx-m{fill:var(--color-accent-2-200)}
+.chart .bx-k{fill:var(--color-neutral-100);stroke:var(--color-neutral-400)}
+
+/* ══ farebné boxy = vrstvy výkladu (CLAUDE.md §1.1, §5.1); každá kniha používa svoju podmnožinu (book.json → boxes) ══
+   Vlastné triedy (.box), NIE .note/.flag/.plain — tie site.js vyplavuje do
+   okraja ako poznámky, kým boxy sú jadro textu.  --c = farba pásika,
+   --cl = tmavší odtieň pre štítok (kontrast na tónovanom pozadí).        */
+.box{--c:var(--color-neutral-500);--cl:var(--color-neutral-800);
+  margin:10px 0;padding:8px 10px;break-inside:avoid;
+  background:color-mix(in srgb,var(--c) var(--bx,8%),var(--paper));border-left:3px solid var(--c)}
+.box .label{font-size:calc(10px*var(--z,1));letter-spacing:.12em;text-transform:uppercase;font-weight:600;
+  color:var(--cl);margin-bottom:3px}
+/* jednotka v nadpise veľkými písmenami (build.js → jednotky()): µm nesmie byť MM */
+.jedn{text-transform:none}
+.box .body{font-size:calc(12px*var(--z,1));line-height:1.38}
+.box .body>*:last-child{margin-bottom:0}
+.box .body p{margin:0 0 5px}
+.box .body ul,.box .body ol{margin:0 0 5px}
+.box .body table.table{margin:5px 0}
+/* reťaz vnútri boxu alebo revízie: ľavú čiaru už má box – druhá by bola „dvojitá ľavá čiara“ (pripomienka autora 31. 10. 2026) */
+.box .chain,.rev .chain,.box .fork,.rev .fork{border-left:0}
+.box .chain,.rev .chain{padding-left:9px}
+.k-mech{--c:var(--color-accent);--cl:var(--color-accent-800)}
+.k-morf,.k-reg{--c:var(--color-accent-2);--cl:var(--color-accent-2-800)}
+.k-detek,.k-lab,.k-kvant{--c:var(--color-neutral-500);--cl:var(--color-neutral-800)}
+.k-klin{--c:var(--color-accent-800);--cl:var(--color-accent-900)}
+.k-pozor{--c:#d9601a;--cl:#8a3b08}
+.k-zap{--c:#1f8a8a;--cl:#0f5555}
+.k-fyz,.k-chem{--c:#3f8a55;--cl:#24582f}
+/* „Môžeš počuť“ – pojem alebo údaj z osnovy, ktorý sa nepodarilo doložiť: bez farebnej plochy, prerušovaný pásik */
+.k-pocut{--c:var(--color-neutral-500);--cl:var(--color-neutral-700);background:none;border-left:2px dashed var(--color-neutral-500)}
+.box.k-pocut .body{color:var(--color-neutral-800)}
+
+/* ══ okraj stránky (CLAUDE.md §5.3) ═══════════════════════════════
+   Jadro (hlavná myšlienka sekcie) a Skratky nie sú vrstva výkladu → bez farebnej
+   plochy a bez ľavého pásika. Šírka pásika 0 zároveň znamená, že site.js k nim
+   nekreslí čiaru cez text (čiara má hrúbku ľavého okraja poznámky).           */
+.k-jadro{--cl:var(--color-neutral-900);background:none;border-left:0;
+  border-top:2px solid var(--color-neutral-900);padding:5px 0 1px}
+.k-jadro .body{line-height:1.42}
+.k-skr{background:var(--color-neutral-100);border-left:0;padding:4px 8px;margin:3px 0 9px}
+.box.k-skr .body{font-size:calc(10.5px*var(--z,1));line-height:1.4;color:var(--color-neutral-700)}
+.k-skr .sk b{font-weight:600;color:var(--color-text)}
+.k-skr .sk+.sk::before{content:"· "}
+@media screen and (min-width:981px){
+  /* na okraji jedna skratka na riadok; v texte (mobil, tlač) idú za sebou */
+  .k-skr.side-note .sk{display:block;margin:0 0 2px}
+  .k-skr.side-note .sk+.sk::before{content:none}
+}
+/* mobil: skratky rastú s ostatným písmom (blok na konci súboru ich pre vyššiu špecifickosť nezachytí) */
+@media screen and (max-width:820px){.box.k-skr .body{font-size:calc(11.5px*var(--z,1))}}
+
+/* ══ obrázky (rovnaké pravidlá vo všetkých knihách) ═
+   --fw = najväčšia rozumná šírka zobrazenia; malý obrázok sa nerozmaže.   */
+.fig{margin:11px auto;break-inside:avoid;max-width:min(100%,var(--fw,100%))}
+.fig img{display:block;width:100%;height:auto;background:transparent;border:0;cursor:zoom-in}
+.fig figcaption{font-size:calc(10.5px*var(--z,1));line-height:1.35;margin-top:4px;color:var(--color-neutral-700)}
+.fig figcaption b{color:var(--color-text)}
+.fig figcaption .src-link{display:inline-flex;align-items:center;gap:3px;
+  color:var(--color-neutral-500);text-decoration:none}
+.fig figcaption .src-link:hover{color:var(--color-accent);text-decoration:underline}
+.fig figcaption .src-link svg{width:10px;height:10px;flex:none;
+  fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.fig-row{display:flex;flex-wrap:wrap;align-items:flex-start;gap:14px;margin:11px 0}
+.fig-row .fig{flex:var(--ar,1) 1 0;min-width:0;margin:0;max-width:none}
+/* stĺpce z editora (md: :::stlpce 60 40 … :::stlpec … :::, smú sa vnárať; 12. 11. 2026) – pomer šírok nesie inline grid-template-columns */
+.stlpce{display:grid;gap:12px 18px;align-items:start;margin:10px 0;clear:both}
+.stlpce .stlpce{gap:10px 12px;margin:8px 0 0}
+/* zvislé zarovnanie kratšieho stĺpca (md: :::stlpce 60 40 stred | dole; 16. 11. 2026) */
+.stlpce[data-zvislo="stred"]{align-items:center}
+.stlpce[data-zvislo="dole"]{align-items:end}
+/* mriežka (md: :::mriezka 30 30 40 … :::bunka 2x1 … :::; 16. 11. 2026) – tie isté bunky ako stĺpce, zlúčenie nesie inline grid-column / grid-row */
+.mriezka>.stlpec:empty{min-height:1px}
+.stlpec{min-width:0}
+.stlpec>:first-child{margin-top:0}
+.stlpec>:last-child{margin-bottom:0}
+.stlpec .fig{max-width:none;margin:0 0 10px}
+.stlpec .fig.side{float:none;width:auto;margin:0 0 10px}
+.stlpec .fig:last-child{margin-bottom:0}
+.stlpec>ul,.stlpec>ol{margin-top:0}
+/* vnorené stĺpce bývajú úzke (aj < 100 px) – popis obrázka delí slová a v tretej úrovni má menšie písmo */
+.stlpce .stlpce figcaption{-webkit-hyphens:auto;hyphens:auto;overflow-wrap:break-word}
+/* odkaz na zdroj (inline-flex) by sa v úzkom stĺpci nezalomil – dlhé DOI vytlačilo stránku do strany (mobil, 12. 11. 2026) */
+.stlpec figcaption{overflow-wrap:anywhere}
+.stlpec figcaption .src-link{display:inline;overflow-wrap:anywhere}
+.stlpec figcaption .src-link svg{display:inline;vertical-align:-1px;margin-right:2px}
+.stlpce .stlpce .stlpce figcaption{font-size:calc(9.5px*var(--z,1));line-height:1.3}
+@media screen and (max-width:820px){
+  /* na mobile vonkajšie stĺpce pod seba (len obrazovka – tlačová strana je tiež užšia než 820 px, tam ostávajú vedľa seba); vnorené (obrázky v stĺpci) ostávajú vedľa seba */
+  .stlpce{display:block}
+  .stlpce>.stlpec+.stlpec{margin-top:12px}
+  .stlpce .stlpce{display:grid}
+  .stlpce .stlpce>.stlpec+.stlpec{margin-top:0}
+  /* mriežka na mobile: bunky pod seba, prázdne (držia miesto v rozložení) sa vynechajú */
+  .mriezka>.stlpec:empty{display:none}
+}
+@media screen and (min-width:981px){
+  .box,.fig,.fig-row{clear:both}
+  .fig-row .fig{clear:none}
+  /* obrázok obtekaný textom (md: titulok obrázka … | side [right] fw=340): vľavo alebo vpravo vedľa odseku;
+     tabuľky, schémy, nadpisy a boxy ho neobtekajú */
+  .fig.side{float:left;clear:both;width:min(38%,var(--fw,340px));margin:2px 22px 10px 0}
+  .fig.side.right{float:right;margin:2px 0 10px 22px}
+  .sec-h,.sub-h,.micro,.diagram,.chart,.table,.cols,.fork,.chain,.flow-2,.quiz,.contents{clear:both}
+  .sec-body::after{content:"";display:block;clear:both}
+}
+@media (max-width:820px){
+  .fig-row{display:block}
+  .fig-row .fig{margin-bottom:12px;max-width:min(100%,var(--fw,100%))}
+  /* rad s 3 a viac obrázkami (12. 11. 2026, PATOLA 12.4.1 – štyri nálezy vedľa seba): na mobile po dvoch, nie každý na celú šírku */
+  .fig-row:has(>.fig:nth-child(3)){display:grid;grid-template-columns:1fr 1fr;gap:12px 10px;align-items:start}
+  .fig-row:has(>.fig:nth-child(3)) .fig{margin:0;max-width:none}
+}
+@media print{
+  .box{background:#fff;border:1px solid #999;border-left:4px solid var(--c)}
+  .box.k-jadro{border:0;border-top:1.5px solid #000}
+  .box.k-skr{border:0}
+  .fig figcaption .src-link{display:inline;color:#555}
+  .fig figcaption .src-link svg{display:none}
+  .fig figcaption .src-link[href]::after{content:" (" attr(href) ")";font-size:calc(8px*var(--z,1));word-break:break-all}
+  .fig-row{display:block;overflow:hidden}
+  /* po dvoch v riadku: nepárny vľavo, párny vpravo (pri 3 a viac obrázkoch sa tretí predtým postavil pod druhý vpravo) */
+  .fig-row .fig{float:left;clear:left;width:calc(50% - 8px);margin:0 0 10px}
+  .fig-row .fig:nth-child(even){float:right;clear:right}
+  /* tlačová strana je užšia než 981 px, obtekanie sa preto zapína zvlášť */
+  .fig.side{float:left;clear:both;width:38%;margin:0 16px 8px 0}
+  .fig.side.right{float:right;margin:0 0 8px 16px}
+  .sec-body::after{content:"";display:block;clear:both}
+}
+
+/* ══ náhľad inej kapitoly (assets/js/peek.js) ═════════════════════
+   Panel prekryje stred a pravý stĺpec; hlavička a ľavý obsah ostávajú.
+   --pk-left / --pk-top dopočíta skript z polohy bočného panela a hlavičky.
+   Maximalizácia = --pk-m → 0 (prechod na left/top/right/bottom, 0,5 s).   */
+.pk-backdrop{position:fixed;z-index:44;left:var(--pk-left,0px);top:var(--pk-top,52px);right:0;bottom:0;
+  background:rgba(32,28,40,.30);-webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px);
+  opacity:0;transition:opacity .22s ease}
+.pk-backdrop.pk-in{opacity:1}
+.pk-backdrop.pk-max-on{opacity:0;transition:opacity .5s ease}
+.pk{--pk-m:16px;--pk-ease:cubic-bezier(.4,0,.2,1);
+  position:fixed;z-index:45;
+  left:calc(var(--pk-left,0px) + var(--pk-m));top:calc(var(--pk-top,52px) + var(--pk-m));
+  right:var(--pk-m);bottom:var(--pk-m);
+  display:flex;flex-direction:column;overflow:hidden;
+  background:var(--paper);border:1px solid var(--color-neutral-300);border-radius:12px;
+  box-shadow:0 22px 56px rgba(20,16,32,.30),0 2px 8px rgba(20,16,32,.12);
+  opacity:0;transform:translateY(12px) scale(.985);
+  transition:opacity .22s ease,transform .28s cubic-bezier(.2,.7,.2,1)}
+.pk.pk-in{opacity:1;transform:none}
+.pk.pk-max-on{--pk-m:0px;border-radius:0;border-color:transparent;box-shadow:0 0 0 rgba(0,0,0,0);
+  transition:left .5s var(--pk-ease),top .5s var(--pk-ease),right .5s var(--pk-ease),bottom .5s var(--pk-ease),
+    border-radius .5s var(--pk-ease),box-shadow .5s ease,border-color .5s ease}
+.pk-bar{flex:none;display:flex;align-items:center;gap:4px;height:44px;padding:0 8px 0 14px;overflow:hidden;
+  border-bottom:1px solid var(--color-neutral-200);background:var(--color-neutral-50,#faf9fb);
+  font-family:var(--site-font,system-ui,sans-serif);font-size:calc(12.5px*var(--z,1));color:var(--color-text);
+  transition:height .5s var(--pk-ease),opacity .3s ease,border-color .5s ease}
+.pk.pk-max-on .pk-bar{height:0;opacity:0;border-color:transparent}
+.pk-kind{flex:none;font-size:calc(10px*var(--z,1));letter-spacing:.12em;text-transform:uppercase;font-weight:600;
+  color:var(--color-accent-700);padding:3px 7px;border-radius:4px;
+  background:color-mix(in srgb,var(--color-accent) 10%,transparent);margin-right:6px}
+.pk-title{flex:1;min-width:0;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pk-btn{flex:none;display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;
+  border:0;border-radius:7px;background:transparent;color:var(--color-neutral-600);cursor:pointer;
+  transition:background .15s ease,color .15s ease}
+.pk-btn svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.pk-btn-max:hover{background:color-mix(in srgb,var(--color-accent) 12%,transparent);color:var(--color-accent-700)}
+.pk-btn-close:hover{background:color-mix(in srgb,var(--color-accent-2) 14%,transparent);color:var(--color-accent-2-700)}
+.pk-btn:focus-visible{outline:2px solid var(--color-accent);outline-offset:1px}
+.pk-btn:active{transform:scale(.94)}
+.pk-frame{flex:1;display:block;width:100%;min-height:0;border:0;background:var(--paper)}
+/* rám je skrytý, kým sa vnútri kapitola nenačíta a nenastaví na cieľový odsek – inak by bolo vidieť skok zo začiatku */
+.pk:not(.pk-ready) .pk-frame{opacity:0}
+.pk:not(.pk-ready),.pk:not(.pk-ready) *{cursor:progress}
+.pk-load{position:relative;flex:none;height:0;overflow:visible;pointer-events:none}
+.pk-load i{position:absolute;left:0;top:0;height:3px;width:40%;opacity:0;transform:translateX(-100%);
+  background:linear-gradient(90deg,var(--color-accent),var(--color-accent-2))}
+.pk-load.on i{opacity:1;animation:pk-slide 1.1s ease-in-out infinite}
+@keyframes pk-slide{0%{transform:translateX(-100%)}100%{transform:translateX(250%)}}
+@media (max-width:980px){.pk{--pk-m:8px}}
+
+/* kým je náhľad otvorený: stránka pod ním stojí, posuvník nahradí odsadenie */
+html.pk-lock{overflow:hidden}
+html.pk-lock body{padding-right:var(--pk-sbw,0px)}
+
+/* bočný obsah pri maximalizácii (skript presunie body a animuje posun) */
+.pk-nav-gap{height:18px;margin:6px 8px 0;border-bottom:1px dashed var(--color-neutral-300)}
+.site-header .crumb{transition:opacity .25s ease}
+.site-header .crumb.pk-fade{opacity:0}
+
+/* ── úvodné načítanie kapitoly (assets/js/peek.js, skorá trieda v tools/build.js) ──────────────
+   Pri otvorení od začiatku (pf-intro): 
+   biela plocha s kolieskom → hlavička kapitoly (po načítaní písma) sa zjaví za .2 s →
+   po načítaní všetkého zvyšok „odmaskuje“ zhora nadol (prvá obrazovka 0,6 s, ostatok ďalších 0,3 s; popri tom sa obsah zo zmenšenia a rozmazania zaostrí).
+   Pri otvorení uprostred (F5/Späť, odkaz na sekciu; pf-mid) sa hlavička nezjavuje zvlášť: po obnovení pozície sa odmaskuje viditeľná časť zhora nadol a zväčšuje sa od stredu obrazovky. Horná lišta ostáva stále. Všetko je pod html.pf-intro, ktorú skript po animácii (alebo po 8 s) zloží. */
+@property --pf-p{syntax:"<length>";inherits:false;initial-value:0px}
+@property --pf-t{syntax:"<number>";inherits:true;initial-value:0}
+@property --pf-hb{syntax:"<length>";inherits:false;initial-value:0px}
+@keyframes pf-spin{to{transform:rotate(360deg)}}
+@media screen{
+  html.pf-intro{background:var(--paper)}
+  html.pf-intro::after{opacity:1;transition:opacity .2s ease;
+    content:"";position:fixed;z-index:5;left:50%;top:50%;width:34px;height:34px;margin:-17px 0 0 -17px;
+    box-sizing:border-box;border:3px solid color-mix(in srgb,var(--color-accent) 18%,transparent);
+    border-top-color:var(--color-accent);border-radius:50%;animation:pf-spin .8s linear infinite;pointer-events:none}
+  html.pf-intro.pf-hero::after{opacity:0}
+  html.pf-intro .site-shell{
+    --pf-edge:240px;
+    -webkit-mask-image:linear-gradient(180deg,#000 calc(var(--pf-p) - var(--pf-edge)),transparent var(--pf-p)),linear-gradient(180deg,#000 var(--pf-hb),transparent var(--pf-hb));
+    mask-image:linear-gradient(180deg,#000 calc(var(--pf-p) - var(--pf-edge)),transparent var(--pf-p)),linear-gradient(180deg,#000 var(--pf-hb),transparent var(--pf-hb))}
+  .pf-veil{position:fixed;left:0;right:0;bottom:0;top:var(--site-header-h,52px);z-index:30;pointer-events:none;
+    -webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px)}
+  /* zväčšenie celej stránky (vrátane okrajových poznámok a ich čiar); hlavička sa vyrovná opačným pohybom */
+  html.pf-intro.pf-go .page{transform:translateY(calc((1 - var(--pf-t))*36px)) scale(calc(.93 + .07*var(--pf-t)))}
+  html.pf-intro.pf-go:not(.pf-mid) .chapter-hero{transform:translateY(calc(-36px*(1 - var(--pf-t))/(.93 + .07*var(--pf-t)))) scale(calc(1/(.93 + .07*var(--pf-t))))}
+  html.pf-intro:not(.pf-mid) .chapter-hero{opacity:0}
+  html.pf-intro.pf-hero .chapter-hero{opacity:1;transition:opacity .2s ease}
+  html.pf-intro .site-sidebar,html.pf-intro .toc-expand{opacity:0}
+  html.pf-intro.pf-go .site-sidebar,html.pf-intro.pf-go .toc-expand{opacity:1;transition:opacity .5s ease}
+}
+@media (prefers-reduced-motion:reduce){html.pf-intro::after{animation:none}}
+
+/* stránka vnútri náhľadu: len obsah, bez hlavičky a bočného panela */
+html.pk-restoring body{visibility:hidden}
+/* fork: na samostatnom riadku je len nadpis stĺpca; tučné slová v texte ostávajú vo vete */
+.fork>div>b:not(:first-child){display:inline;margin:0}
+.pk-embed .site-header,.pk-embed .site-sidebar,.pk-embed .reading-progress,
+.pk-embed .reading-pct,.pk-embed .skip-link{display:none!important}
+
+/* návrat tlačidlom Späť */
+.pk-back-in .site-main{animation:pk-back .35s cubic-bezier(.2,.7,.2,1)}
+.pk-back-in .site-sidebar nav{animation:pk-fadein .35s ease}
+@keyframes pk-back{from{opacity:0;transform:translateX(-32px)}to{opacity:1;transform:none}}
+@keyframes pk-fadein{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){
+  .pk,.pk.pk-max-on,.pk-bar,.pk-backdrop{transition:none}
+  .pk-back-in .site-main,.pk-back-in .site-sidebar nav{animation:none}
+}
+@media print{.pk,.pk-backdrop{display:none!important}}
+
+/* ══ tlač ═════════════════════════════════════════════════════════
+   Strana A4 má ~700 px, takže sa v tlači zapínajú mobilné pravidlá
+   z chapter.css (@media max-width:820px): graf s posuvníkom, tabuľka ako blok.
+   Tu ich vraciame a riešime zlom strán.                                    */
+@page{size:A4;margin:14mm 15mm 16mm}
+@media print{
+  .page{padding:0!important}
+  .chart{overflow:visible!important;max-width:100%}
+  .chart svg{min-width:0!important;max-width:100%!important}
+  .table{display:table!important;overflow:visible!important;width:100%}
+  .diagram{white-space:pre-wrap}
+  /* fotografia nezaberie celú stranu – inak ostávajú polovičné prázdne strany */
+  .fig{max-width:100%!important}
+  .fig img{width:auto;max-width:100%;max-height:6.5cm;margin:0 auto}
+  .fig-row .fig img{max-height:5.2cm}
+  .chart svg{max-height:9.5cm}
+  /* úspornejšia tlač (4. 10. 2026): obsah kapitoly v dvoch stĺpcoch, zdroje drobnejším písmom v dvoch stĺpcoch */
+  .contents{column-count:2;column-gap:24px}
+  .sec-body.src{font-size:calc(9.5px*var(--z,1));line-height:1.35}
+  .sec-body.src ul{column-count:2;column-gap:22px;margin-top:3px}
+  .sec-body.src li{break-inside:avoid;margin-bottom:2px}
+  /* nadpis nikdy sám na spodku strany */
+  .sec-h,.sub-h,h2,h3,.box .label{break-after:avoid;page-break-after:avoid}
+  /* dlhé boxy sa smú zlomiť (inak nechajú prázdnu pol stranu); tabuľky a riadky nie */
+  .box.keep{break-inside:auto}
+  tr,.fig,.chart,figure.keep{break-inside:avoid}
+  p,li{orphans:3;widows:3}
+  .reader-ctl,#pt-zoom{display:none!important}
+}
+
+/* lupa (assets/js/zoom.js) */
+#pt-zoom{position:fixed;inset:0;z-index:90;display:none;align-items:center;justify-content:center;
+  padding:24px;background:rgba(20,18,26,.82);-webkit-backdrop-filter:blur(5px);backdrop-filter:blur(5px);cursor:zoom-out}
+#pt-zoom.on{display:flex}
+#pt-zoom img{max-width:100%;max-height:100%;background:#fff/* aj v tmavom: priehľadný obrázok */;box-shadow:var(--shadow-lg)}
+
+/* okrajové poznámky (site.js): na pôvodnom mieste v texte ostane čiara vo farbe a hrúbke
+   ľavého okraja poznámky, ktorá vedie až k nej; poznámka na čiare sedí spodkom.
+   Dlhé odkazy sa musia zalamovať, inak presiahnu úzky stĺpec (204–254 px, --side-w v site.css) a stránka dostane vodorovný posuv */
+.side-anchor{display:block;height:0;margin:10px 0;padding:0;position:relative;z-index:4;pointer-events:none}
+/* zalomenie čiary k poznámke, ktorú iná odtlačila nižšie (zvislý + vodorovný úsek, site.js) */
+.side-anchor i{display:none;position:absolute;background-color:inherit}
+/* prerušovaná čiara od nadpisu sekcie k Jadru na okraji (site.js: drawLead) */
+.jadro-lead{position:absolute;z-index:4;pointer-events:none;overflow:visible}
+.jadro-lead path{fill:none;stroke:var(--color-neutral-500);stroke-width:1;stroke-dasharray:3 4}
+@media (max-width:980px){.side-anchor,.jadro-lead{display:none!important}}
+@media print{.jadro-lead{display:none!important}}
+@media (min-width:981px){.box.side-note{margin:0}}
+@media print{.side-anchor{display:none}}
+@media screen and (min-width:981px){.side-note{transform:none!important;overflow-wrap:anywhere}}
+.xref,.xref-soon{white-space:normal}
+/* dlhé slovo alebo adresa (DOI, URL v Zdrojoch) sa zalomí, keď by sa do riadku nezmestila – inak na mobile vznikne
+   bočný posuv celej stránky (kap. 6 BIOCHEM, 30. 10. 2026; stráži tools/rozlozenie.js). break-word nemení
+   min. šírku stĺpcov tabuliek ani bežné delenie textu. */
+.page{overflow-wrap:break-word}
+/* tabuľka širšia než stĺpec (site.js → markWideTables) sa posúva vo vnútri, nie celá stránka */
+@media screen{.page table.table.t-siroka{display:block;overflow-x:auto;max-width:100%}}
+
+/* ══ vlastné schémy (chapters/fig/*.svg) ═════════════════════════ */
+.chart .mk{fill:var(--color-neutral-700)}
+.chart .arw{fill:none;stroke:var(--color-neutral-700);stroke-width:1.5}
+.chart .arwd{fill:none;stroke:var(--color-neutral-600);stroke-width:1.3;stroke-dasharray:5 4}
+.chart .cell{fill:var(--color-accent-100);stroke:var(--color-accent-600);stroke-width:1.5}
+.chart .nuc{fill:var(--color-accent-400);stroke:var(--color-accent-800);stroke-width:1}
+.chart .cellm{fill:var(--color-accent-2-100);stroke:var(--color-accent-2-600);stroke-width:1.5}
+.chart .nucm{fill:var(--color-accent-2-500);stroke:var(--color-accent-2-800);stroke-width:1}
+.chart .dot{fill:var(--color-neutral-700)}
+.chart .dotm{fill:var(--color-accent-2-600)}
+.chart .lblb{font-size:11px;font-weight:600;fill:var(--color-neutral-900)}
+.chart .sub{font-size:9.5px;fill:var(--color-neutral-700)}
+.chart .zone-r{fill:var(--color-accent-2-100)}
+.chart .zone-i{fill:var(--color-accent-100)}
+.chart .s-d{stroke:var(--color-neutral-700);stroke-dasharray:6 4}
+.chart .s-t{stroke:var(--color-neutral-700);stroke-dasharray:2 4}
+.chart .fill-acc{fill:var(--color-accent-500)}
+.chart .fill-acc2{fill:var(--color-accent-2-500)}
+.chart .stk-acc{fill:none;stroke:var(--color-accent-600);stroke-width:2}
+.chart .stk-acc2{fill:none;stroke:var(--color-accent-2-600);stroke-width:2}
+.chart .stk-n{fill:none;stroke:var(--color-neutral-600);stroke-width:1.3}
+
+/* ══ štruktúrne vzorce a schémy dráh (CLAUDE.md §5.2) ═════════════
+   Vzorce kreslí tools/vzorce.js z opisov v chapters/fig/mol/, schémy skladá
+   tools/schema.js. Farebný kód je v celej knihe rovnaký:
+     žltá     = koenzým, kosubstrát          modrá (akcent) = enzým a skupina, o ktorú v reakcii ide
+     zelená ↑ = aktivuje                     červená ↓      = inhibuje (čiara končí priečkou)
+     plná čiara = premena látky              prerušovaná    = vplyv (regulácia, signál)
+     hrubá šípka = nevratný (riadiaci) krok
+   Veľkosti písma .at/.ix/.nm musia sedieť s konštantami FS/IX/NUM v tools/vzorce.js. */
+.chart{--sch-koe:#fae28c;--sch-koe-s:#c2940a;--sch-koe-t:#3a2d00;--sch-akt:#1f7d38;--sch-inh:#cd2b26}
+/* vzorec */
+.chart .bd{fill:none;stroke:var(--color-neutral-900);stroke-width:1.25;stroke-linecap:round}
+.chart .bd.bb{stroke-width:3.6;stroke-linecap:butt}
+.chart .wg{fill:var(--color-neutral-900);stroke:var(--color-neutral-900);stroke-width:.5;stroke-linejoin:round}
+.chart .at{font-size:10.5px;fill:var(--color-neutral-900)}
+.chart .at .ix{font-size:7.4px}
+.chart .pc{fill:var(--paper);stroke:var(--color-neutral-900);stroke-width:1.1}
+.chart .at.pt{font-size:9px;font-weight:600}
+.chart .nm{font-size:7px;fill:var(--color-neutral-600)}
+.chart .bd.hl{stroke:var(--color-accent-600);stroke-width:1.7}
+.chart .bd.bb.hl{stroke-width:3.6}
+.chart .wg.hl{fill:var(--color-accent-600);stroke:var(--color-accent-600)}
+.chart .at.hl{fill:var(--color-accent-700);font-weight:600}
+.chart .pc.hl{fill:var(--color-accent-100);stroke:var(--color-accent-600);stroke-width:1.5}
+/* druhá sledovaná skupina (zv2) – karmínová; len v schéme, ktorá sleduje dve skupiny naraz a nemá reguláciu */
+.chart .bd.hl2{stroke:var(--color-accent-2-600);stroke-width:1.7}
+.chart .bd.bb.hl2{stroke-width:3.6}
+.chart .wg.hl2{fill:var(--color-accent-2-600);stroke:var(--color-accent-2-600)}
+.chart .at.hl2{fill:var(--color-accent-2-700);font-weight:600}
+.chart .pc.hl2{fill:var(--color-accent-2-100);stroke:var(--color-accent-2-600);stroke-width:1.5}
+.chart .t-zv{font-size:10.5px;font-weight:700;fill:var(--color-accent-700)}
+.chart .t-zv2{font-size:10.5px;font-weight:700;fill:var(--color-accent-2-700)}
+.chart .mk-zv{fill:var(--color-accent-500)}
+/* prenos sledovanej skupiny: tenká farebná čiara POD čiernymi šípkami reakcie; .halo = podklad čiernej šípky
+   vo farbe pozadia, aby ju farebná čiara neprerušila (kreslí sa: farebné → .halo → .rx) */
+.chart .zv-s{fill:none;stroke:var(--color-accent-500);stroke-width:1.2}
+.chart .zv2-s{fill:none;stroke:var(--color-accent-2-500);stroke-width:1.2}
+.chart .halo{fill:none;stroke:var(--paper);stroke-width:5.5;stroke-linecap:butt}
+/* popis nad tenkou čiarou (mriežka, deliaca čiara fáz): biely lem preruší čiaru pod textom – text sa musí
+   kresliť ZA čiarou (tools/schemy.js to uzná len vtedy; 2. 11. 2026) */
+.chart text.lem,.chart .lem text{paint-order:stroke;stroke:var(--paper);stroke-width:4px;stroke-linejoin:round}
+.chart .br-zv{fill:none;stroke:var(--color-accent-600);stroke-width:1.3}
+.chart .br-zv2{fill:none;stroke:var(--color-accent-2-600);stroke-width:1.3}
+.chart .mk-zv2{fill:var(--color-accent-2-500)}
+.chart .mn{font-size:10.5px;font-weight:600;fill:var(--color-neutral-900)}
+.chart .ms{font-size:9px;fill:var(--color-neutral-700)}
+/* reakcia: šípka, enzým, koenzýmy */
+.chart .rx{fill:none;stroke:var(--color-neutral-800);stroke-width:1.5}
+.chart .rx.nv{stroke:var(--color-neutral-900);stroke-width:2.8}
+.chart .enz{font-size:10px;font-style:italic;fill:var(--color-accent-700)}
+.chart .enz .kr{font-style:normal;font-weight:600;fill:var(--color-neutral-900)}
+.chart .koe{fill:var(--sch-koe);stroke:var(--sch-koe-s);stroke-width:.8}
+.chart .koet{font-size:9.5px;font-weight:600;fill:var(--sch-koe-t)}
+.chart .koa{fill:none;stroke:var(--sch-koe-s);stroke-width:1.3}
+/* regulácia a iné vzťahy */
+.chart .akt{fill:none;stroke:var(--sch-akt);stroke-width:1.4;stroke-dasharray:5 3.5}
+.chart .inh{fill:none;stroke:var(--sch-inh);stroke-width:1.4;stroke-dasharray:5 3.5}
+.chart .vz{fill:none;stroke:var(--color-neutral-600);stroke-width:1.3;stroke-dasharray:5 3.5}
+.chart .akt.plna,.chart .inh.plna,.chart .vz.plna{stroke-dasharray:none}
+.chart .t-akt{font-size:10px;font-weight:600;fill:var(--sch-akt)}
+.chart .t-inh{font-size:10px;font-weight:600;fill:var(--sch-inh)}
+/* hroty */
+.chart .mk-nv{fill:var(--color-neutral-900)}
+.chart .mk-n{fill:var(--color-neutral-600)}
+.chart .mk-akt{fill:var(--sch-akt)}
+.chart .mk-koe{fill:var(--sch-koe-s)}
+.chart .mk-inh{fill:none;stroke:var(--sch-inh);stroke-width:2.2}
+/* kompartment (cytosol, mitochondria…) a jeho popis */
+.chart .komp{fill:var(--color-neutral-100);stroke:var(--color-neutral-400);stroke-width:1;stroke-dasharray:2 3}
+.chart .komp-m{fill:var(--color-accent-100);stroke:var(--color-accent-400);stroke-width:1.2}
+@media print{.chart .koe,.chart .pc,.chart .komp,.chart .komp-m{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+/* rozkliknutie (CLAUDE.md §5.2, bod 7): krúžok ⊕ rozbalí výrez pod schémou, krúžok → skočí na podrobnú
+   schému. Správanie: assets/js/schema.js; značky rk=, href=, <vyrez>: tools/schema.js. */
+.chart .rk,.chart .rk-a{cursor:pointer;outline:none}
+.chart .rk-hit{fill:transparent;stroke:transparent;stroke-width:14;pointer-events:all}
+.chart .rk-b circle{fill:var(--color-accent-600);stroke:var(--paper);stroke-width:1.3}
+.chart .rk-b path{fill:none;stroke:var(--on-accent);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.chart .rk-b.rk-l circle{fill:var(--color-neutral-700)}
+.chart .rk.is-open>.rk-b .rk-v{display:none}
+.chart .rk.is-open>.rk-b circle{fill:var(--color-accent-800)}
+.chart .rk:hover>.rk-b circle,.chart .rk:focus-visible>.rk-b circle{fill:var(--color-accent-800)}
+.chart .rk-a:hover>.rk-b circle,.chart .rk-a:focus-visible>.rk-b circle{fill:var(--color-neutral-900)}
+.chart .rk:hover>rect:not(.rk-hit),.chart .rk-a:hover>rect:not(.rk-hit),
+.chart .rk:focus-visible>rect:not(.rk-hit),.chart .rk-a:focus-visible>rect:not(.rk-hit),
+.chart .rk.is-open>rect:not(.rk-hit){stroke:var(--color-accent-600);stroke-width:1.4}
+.chart .rk:hover>.rk-hit,.chart .rk-a:hover>.rk-hit,.chart .rk:focus-visible>.rk-hit,.chart .rk-a:focus-visible>.rk-hit{fill:var(--color-accent-100)}
+.chart .rk-panel{display:none}
+.chart .rk-panel.is-open{display:inline}
+.chart .rk-bg{fill:var(--color-neutral-100)}
+.chart .rk-line{fill:none;stroke:var(--color-accent-600);stroke-width:1.5}
+.chart .rk-t{font-size:10.5px;font-weight:600;letter-spacing:.02em;fill:var(--color-accent-800)}
+.chart .rk-x circle{fill:var(--paper);stroke:var(--color-neutral-400);stroke-width:1}
+.chart .rk-x path{fill:none;stroke:var(--color-neutral-700);stroke-width:1.5;stroke-linecap:round}
+.chart .rk-x:hover circle,.chart .rk-x:focus-visible circle{stroke:var(--color-accent-600);fill:var(--color-accent-100)}
+.chart .rk-n{font-size:9.5px;fill:var(--color-neutral-800)}
+.chart .rk-n b,.chart .rk-n .b{font-weight:600}
+.rk-bar{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;margin:3px 0 2px;font-size:10.5px;line-height:1.3;color:var(--color-neutral-600)}
+.rk-bar button{font:inherit;font-weight:600;color:var(--color-accent-800);background:var(--color-accent-100);border:1px solid var(--color-accent-400);border-radius:2px;padding:2px 8px;cursor:pointer}
+.rk-bar button:hover,.rk-bar button:focus-visible{background:var(--color-accent-200);border-color:var(--color-accent-600)}
+.rk-bar i{font-style:normal;display:inline-block;width:12px;height:12px;line-height:12px;text-align:center;border-radius:50%;background:var(--color-accent-600);color:var(--on-accent);font-weight:600;font-size:10px;vertical-align:1px}
+.rk-bar i.l{background:var(--color-neutral-700)}
+@media print{
+  .rk-bar,.chart .rk-b,.chart .rk-x{display:none}
+  .chart .rk-bg{fill:none;stroke:var(--color-neutral-400);stroke-width:1}
+  figure.chart.has-rk-open svg{max-height:none}
+}
+/* ══ Odborná kontrola a otázky na zopakovanie (CLAUDE.md §1.3, §2.2) ═══════
+   Rovnaké vo všetkých knihách (KNIHY-CORE). */
+.reviewed{font-size:calc(10.5px*var(--z,1));line-height:1.4;margin:-4px 0 12px;padding:0 10px;color:var(--color-neutral-700)}
+.reviewed b{font-size:calc(9.5px*var(--z,1));letter-spacing:.1em;text-transform:uppercase;font-weight:600}
+.reviewed a{color:var(--color-accent-800)}
+ol.quiz{margin:8px 0 4px;padding-left:26px}
+ol.quiz li{margin:0 0 6px}
+ol.quiz li::marker{color:var(--color-accent-800);font-weight:600}
+/* vlastná šípka za číslom — natívny trojuholník <summary> by sa prekrýval s číslom otázky */
+ol.quiz summary{display:block;list-style:none;cursor:pointer;font-weight:600;line-height:1.45;padding-left:14px;position:relative}
+ol.quiz summary::-webkit-details-marker{display:none}
+ol.quiz summary::before{content:"▸";position:absolute;left:0;top:0;color:var(--color-accent);transition:transform .15s ease}
+ol.quiz details[open]>summary::before{transform:rotate(90deg)}
+ol.quiz summary:hover{color:var(--color-accent-800)}
+ol.quiz .ans{margin:4px 0 2px 14px;padding:6px 10px;font-size:calc(12.5px*var(--z,1));line-height:1.45;
+  background:var(--color-accent-100);border-left:3px solid var(--color-accent)}
+@media print{
+  ol.quiz summary::before{content:none}
+  ol.quiz summary{padding-left:0}
+  ol.quiz .ans{margin-left:0}
+  ol.quiz .ans{background:none;border-left:1px solid var(--color-neutral-400);font-size:calc(10px*var(--z,1))}
+}
+
+/* stĺpce vedľa seba (blok ```cols) – vodorovné členenie rovnocenných vetiev */
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px 14px;margin:9px 0 11px}
+.cols.n4{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.cols>div{padding:7px 11px 5px;background:var(--color-neutral-100);border-top:2px solid var(--color-accent-400);break-inside:avoid}
+.cols>div>p{margin:0 0 4px}
+.cols>div>ul,.cols>div>ol{margin:0 0 3px}
+@media print{.cols>div{background:none;border:1px solid var(--color-neutral-400);border-top-width:2px}}
+
+/* otázky na zopakovanie: reflektor pojmov okolo kurzora by napovedal a klik na pojem by namiesto
+   odpovede otvoril vysvetlivku → pojmy tu svietia a dajú sa otvoriť len pri zapnutom prepínači „Pojmy“ */
+html:not(.pf-terms-always) ol.quiz .pf-term{pointer-events:none;cursor:inherit}
+html:not(.pf-terms-always) ol.quiz .pf-term.is-lit{background-color:transparent;box-shadow:0 0 0 1.5px transparent}
+/* text otázky sa pri rýchlom otváraní a zatváraní (dvojklik) nemá označovať */
+ol.quiz summary{-webkit-user-select:none;user-select:none}
+/* schéma pri odpovedi otázky („@ fig-meno“ v bloku quiz) */
+ol.quiz .quiz-fig{margin:8px 0 2px}
+ol.quiz .quiz-fig img{display:block;max-width:100%;height:auto;background:#fff/* aj v tmavom: schému otočí filter, tools/tmavy.css */;border-radius:3px}
+ol.quiz .quiz-fig figcaption{margin-top:3px;font-size:calc(11.5px*var(--z,1));color:var(--color-neutral-600)}
+
+/* ══ mobil — o stupeň väčšie písmo (≈ +7 %) ══════════════════════
+   Veľkosti v chapter.css sú v px (sadzba na tlačenú stranu), takže sa na
+   úzkej obrazovke zväčšujú po jednej, každá o rovnaký krok. `screen`, lebo
+   strana A4 je užšia než 820 px a tlač by pravidlo chytila tiež.
+   Musí ostať na konci súboru — prebíja pravidlá vyššie.
+   Od 8. 10. 2026 sa každá veľkosť ešte násobí mierkou --z (site.css): nová veľkosť = calc(Npx*var(--z,1)).                    */
+@media screen and (max-width:820px){
+  .page{font-size:calc(14.5px*var(--z,1))}
+  .sec-h{font-size:calc(17px*var(--z,1))}
+  .sub-h{font-size:calc(16.5px*var(--z,1))}
+  .standfirst{font-size:calc(14px*var(--z,1))}
+  .chain,.cols-2,.cols-3,.flow-2,.lede,ol.quiz .ans{font-size:calc(13.5px*var(--z,1))}
+  .page table.table,.box .body,.rev .body,.note .body,.flag .body,.plain .body,.fork{font-size:calc(13px*var(--z,1))}
+  .contents,.deps,.next,.src p,.src li{font-size:calc(12.5px*var(--z,1))}
+  .micro{font-size:calc(12px*var(--z,1))}
+  .fig figcaption,.chart figcaption,figure.keep>figcaption,.reviewed{font-size:calc(11.5px*var(--z,1))}
+  .box .label,.rev .label,.note .label,.flag .label,.plain .label,
+  .contents .label,.deps b,.next b,.eyebrow,.src .micro{font-size:calc(10.5px*var(--z,1))}
+  /* vysvetlivky a popis v lupe (glossary.css je zdieľaný, preto tu) */
+  .pf-tip{font-size:calc(14px*var(--z,1))}
+  .pf-tip h4{font-size:calc(19px*var(--z,1))}
+  .pf-tip .kicker{font-size:calc(15px*var(--z,1))}
+  .pf-tip-body .fork > div{font-size:calc(13px*var(--z,1))}
+  .pf-tip-body .chain,.pf-tip-body .why,.pf-lb-cap{font-size:calc(13.5px*var(--z,1))}
+  .pf-tip figcaption{font-size:calc(12px*var(--z,1))}
+}
+
+/* „V tejto kapitole“: riadky sú odkazy na sekcie; vzhľad sa nemení, podčiarknutie až pri prejdení myšou */
+.contents a.row,.contents a.row:visited{color:inherit;text-decoration:none;border:0;background:none}
+.contents a.row:hover span:last-child,.contents a.row:focus-visible span:last-child{text-decoration:underline}
+
+/* okraj stránky (.page) sa odvíja od šírky okna: na užšom okne menej prázdneho miesta, na širokom viac
+   (chapter.css má pevných 50 px; mobil ≤ 820 px a tlač majú vlastné pravidlá) */
+@media screen and (min-width:821px){
+  .page{--pg-x:clamp(20px,3.6vw,84px);padding:clamp(22px,3.4vw,72px) var(--pg-x)}
+  /* hlavička kapitoly presahuje text do strán o 40 px (site.css) – najviac však o okraj stránky, inak na
+     tablete (821–980 px, kde vedľa stránky nie je stĺpec na poznámky) vytŕča z okna a stránka sa posúva do strán */
+  .chapter-hero{margin-left:calc(-1*min(40px,var(--pg-x)));margin-right:calc(-1*min(40px,var(--pg-x)))}
+}
+
+/* ══ tabuľky: hlavička stĺpcov ako zreteľný pás kategórií, jemne oddelené stĺpce a odstup od
+   okolitých odsekov – tabuľka za „…delia sa na:“ sa nesmie zlievať s textom (pripomienka autora 16. 10. 2026) */
+.page table.table{margin:12px 0 14px!important;border-top:2px solid color-mix(in srgb,var(--color-accent) 55%,var(--paper));
+  border-bottom:1px solid color-mix(in srgb,var(--color-text) 22%,transparent)}
+.page table.table thead th{background:color-mix(in srgb,var(--color-accent) 9%,var(--paper));
+  color:var(--color-accent-800);font-weight:700;letter-spacing:.07em;padding:6px 8px 5px;
+  border-bottom:1.5px solid color-mix(in srgb,var(--color-accent) 35%,var(--paper));vertical-align:bottom}
+.page table.table td{padding:4px 8px}
+.page table.table td+td,.page table.table th+th{border-left:1px solid color-mix(in srgb,var(--color-text) 9%,transparent)}
+.page table.table tbody tr:last-child td{border-bottom:0}
+.box .body table.table,.rev table.table{margin:7px 0 8px!important}
+@media print{.page table.table thead th{background:none}}
+
+/* farebné stĺpce tabuľky (hlavička v .md končí {zel} | {fial} | {ruz} | {tyrk}) – keď sú stĺpce
+   rovnocenné kategórie, ktoré si má čitateľ zapamätať ako trojicu.
+   {fial} = akcent knihy, {ruz} = akcent-2 knihy */
+.c-zel{--tc:#3f8a55}.c-fial{--tc:var(--color-accent)}.c-ruz{--tc:var(--color-accent-2)}.c-tyrk{--tc:#1f8a8a}
+.page table.table th[class^="c-"]{color:var(--tc);font-weight:700;border-top:3px solid var(--tc);
+  background:color-mix(in srgb,var(--tc) 13%,var(--paper));padding:4px 8px}
+.page table.table td[class^="c-"]{background:color-mix(in srgb,var(--tc) 5%,var(--paper));padding-left:8px}
+@media print{.page table.table th[class^="c-"],.page table.table td[class^="c-"]{background:none}}
+
+/* vlastné schémy (SVG) idú na celú šírku textu, ale nikdy nie väčšie, než aby hlavné písmo schémy
+   (10,5 jednotky viewBoxu) prerástlo písmo odseku: šírka plátna / 10,5 em, kde em je písmo odseku (.page).
+   Šírku plátna (--vb) zapisuje build.js z viewBoxu každej schémy (plátno 700 → 66,67 em, plátno 524 → 49,9 em).
+   Písmo v schéme sa nemení – mení sa len šírka schémy; užšia schéma je vycentrovaná. Stráži tools/schemy.js („písmo“). */
+figure.chart{max-width:min(100%,calc(var(--vb,700)/10.5*1em));margin-left:auto;margin-right:auto}
+
+/* ══ skrytie bočného obsahu (assets/js/toc-collapse.js) ═════════════
+   ← v paneli obsah skryje, → pod hornou lištou ho vráti; len počítač (≥ 981 px), tablet a mobile majú šuplík. */
+.site-sidebar .toc-title{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.toc-collapse,.toc-expand{
+  display:none;align-items:center;justify-content:center;flex:none;
+  width:calc(30px*var(--z,1));height:calc(30px*var(--z,1));padding:0;
+  border:1px solid var(--site-border);border-radius:6px;
+  background:var(--site-bg);color:var(--site-text);
+  font:inherit;font-size:calc(15px*var(--z,1));line-height:1;text-transform:none;letter-spacing:0;cursor:pointer;
+}
+.toc-collapse:hover,.toc-expand:hover{background:color-mix(in srgb,var(--site-text) 10%,var(--site-bg))}
+.toc-expand{position:fixed;top:calc(var(--site-header-h) + 12px);left:12px;z-index:37}
+@media (min-width:981px){
+  .toc-collapse{display:inline-flex}
+  html.toc-collapsed .site-sidebar{display:none}
+  html.toc-collapsed .toc-expand{display:inline-flex}
+}
+@media print{.toc-collapse,.toc-expand{display:none!important}}
+.pk-embed .toc-expand{display:none!important}
+
+/* ══ odhad času na kapitolu (tools/build.js, timeHtml) ═════════════
+   „Prejsť“ = prvé prečítanie, „Naučiť sa“ = naučiť sa na skúšku; rozklikne sa na predpoklady výpočtu.
+   Nová veľkosť písma = aj riadok v bloku @media max-width:820 nižšie.                                */
+.cas{margin:12px 0 0;font-family:var(--site-font,system-ui,sans-serif);font-size:calc(12px*var(--z,1));
+  color:color-mix(in srgb,var(--color-text) 78%,transparent)}
+.cas summary{display:inline-flex;flex-wrap:wrap;align-items:center;gap:4px 8px;cursor:pointer;list-style:none;
+  padding:5px 10px;border:1px solid var(--color-divider);border-radius:var(--radius-lg);background:var(--paper)}
+.cas summary::-webkit-details-marker{display:none}
+.cas summary:hover,.cas[open] summary{border-color:var(--color-accent)}
+.cas summary svg{width:14px;height:14px;flex:none;fill:none;stroke:var(--color-accent);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.cas summary b{font-weight:600;color:var(--color-text)}
+.cas summary i{font-style:normal;opacity:.45}
+.cas summary em{font-style:normal;font-size:calc(10px*var(--z,1));letter-spacing:.08em;text-transform:uppercase;opacity:.6}
+.cas p{margin:6px 0 0;max-width:46em;line-height:1.45;font-size:calc(11.5px*var(--z,1))}
+@media screen and (max-width:820px){.cas{font-size:calc(12.5px*var(--z,1))}.cas p{font-size:calc(12px*var(--z,1))}.cas summary em{font-size:calc(10.5px*var(--z,1))}}
+@media print{.cas summary{border:0;padding:0}}
+
+/* glosár: riadky „Patrí do skupiny“ / „Ďalší v skupine“ na konci okna vysvetlivky (assets/glossary/99-skupiny.js) */
+.pf-tip-body .sib{margin:10px 0 0;padding:7px 0 0;border-top:1px solid color-mix(in srgb,currentColor 18%,transparent);font-size:calc(12.5px*var(--z,1));line-height:1.7}
+.pf-tip-body .sib p{margin:0 0 3px}
+.pf-tip-body .sib p:last-child{margin-bottom:0}
+.pf-tip-body .sib b{font-weight:650;opacity:.7}
+/* zástupcovia skupiny pod sebou; .sib-h = jednovýrazový doplnok za názvom (neoznačuje sa ako pojem) */
+.pf-tip-body .sib-l{list-style:none;margin:0;padding:0}
+.pf-tip-body .sib-l li{margin:0;padding:1px 0}
+/* zoznam zástupcov nemá odrážky: bodka z `.pf-tip-body li::before` by ležala na prvom písmene názvu */
+.pf-tip-body .sib-l li::before{display:none}
+.pf-tip-body .sib-h{opacity:.65;font-size:.92em}
+.pf-tip-body .sib-h::before{content:"— "}
+
+/* ── odkaz na obrázok v texte („Obr. 7.4“) a jeho rozbalenie pod odsekom ── */
+a.figref{
+  color:inherit;text-decoration:underline dotted;text-decoration-thickness:1.5px;text-underline-offset:3px;
+  text-decoration-color:var(--color-accent,#5f42a8);cursor:zoom-in;white-space:nowrap;
+}
+a.figref:hover,a.figref[aria-expanded="true"]{color:var(--color-accent,#5f42a8)}
+a.figref[aria-expanded="true"]{cursor:pointer}
+.figref-peek{
+  position:relative;margin:10px 0 14px;overflow:hidden;
+  border:1px solid var(--color-neutral-300,#d8d6d4);background:var(--color-bg,#fff);padding:8px 10px 6px;
+  transition:height .2s ease,opacity .2s ease;
+}
+.figref-peek > figure{margin:0 auto}
+.figref-peek img,.figref-peek svg{max-width:100%;height:auto;cursor:zoom-in}
+.figref-peek img{display:block;margin:0 auto;max-height:70vh;width:auto}
+.figref-peek .figref-close{
+  position:absolute;top:4px;right:4px;z-index:2;width:26px;height:26px;padding:0;
+  display:inline-flex;align-items:center;justify-content:center;
+  border:0;border-radius:50%;background:color-mix(in srgb,var(--color-text,#201e1d) 8%,transparent);
+  color:inherit;font:inherit;line-height:1;cursor:pointer;
+}
+.figref-peek .figref-close:hover{background:color-mix(in srgb,var(--color-text,#201e1d) 16%,transparent)}
+@media (prefers-reduced-motion:reduce){.figref-peek{transition:none}}
+@media print{.figref-peek,.figref-close{display:none!important}a.figref{text-decoration:none}}
+
+/* boxy schémy ako odkazy na sekcie (napr. mapa kapitoly: <a href="#sec-8-3"> okolo boxu) */
+.chart a[href]{cursor:pointer}
+.chart a[href] rect{transition:stroke-width .15s, filter .15s}
+.chart a[href]:hover rect,.chart a[href]:focus-visible rect{stroke-width:2.2;filter:brightness(.96)}
+.chart a[href]:focus-visible{outline:none}
+
+/* ══ rozšírená verzia kapitoly (10. 11. 2026; tools/build.js → :::rozsirenie, správanie site.js) ═══════
+   Rozšírenie = text navyše pre toho, kto základ už vie. Bežne skryté, prepínač „Rozšírená verzia“ hore
+   v kapitole zapne html.pf-rozsir. Všetky rozšírenia vyzerajú rovnako (štítok „+ Rozšírenie“, pásik vľavo,
+   jemný podklad), aby bolo hneď vidno, čo je navyše. Tlač sa riadi tým, čo je práve zapnuté.
+   Nová veľkosť písma = aj riadok v bloku @media max-width:820 nižšie.                                 */
+.rozsir{display:none}
+.pf-rozsir .rozsir{display:block;position:relative;margin:14px 0 16px;padding:9px 14px 11px 16px;
+  background:var(--paper);border:1px dashed var(--color-accent-300);border-left:3px solid var(--color-accent-500);
+  animation:rozsirIn .35s ease-out both}
+@keyframes rozsirIn{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.pf-rozsir .rozsir{animation:none}}
+/* hlavička: krúžok s plusom, ROZŠÍRENIE a názov na jednej strednej osi (13. 11. 2026, opravy.docx „centruj pekne“ –
+   pri align-items:baseline sedel krúžok na účiarí a znak „+“ z písma nebol v krúžku v strede). Plus je kreslený dvoma
+   pruhmi pozadia, takže je v strede pri každom písme a zväčšení; znak „+“ v HTML ostáva pre čítačku a kopírovanie. */
+.rozsir-tag{display:flex;flex-wrap:wrap;align-items:center;gap:2px 8px;margin:0 0 6px;
+  font-family:var(--site-font,system-ui,sans-serif);font-size:calc(10.5px*var(--z,1));font-weight:600;line-height:1.3;
+  letter-spacing:.1em;text-transform:uppercase;color:var(--color-accent-700)}
+.rozsir-tag .pl{flex:none;width:calc(16px*var(--z,1));height:calc(16px*var(--z,1));margin-right:-1px;border-radius:50%;
+  font-size:0;color:transparent;overflow:hidden;
+  background:linear-gradient(var(--on-accent),var(--on-accent)) center/50% 2px no-repeat,linear-gradient(var(--on-accent),var(--on-accent)) center/2px 50% no-repeat,var(--color-accent-500)}
+.rozsir-tag .t{letter-spacing:0;text-transform:none;font-weight:600;font-size:calc(12.5px*var(--z,1));color:var(--color-text)}
+.rozsir-body>:first-child{margin-top:0}
+.rozsir-body>:last-child{margin-bottom:0}
+.rozsir-toggle{display:inline-flex;flex-wrap:wrap;align-items:center;gap:4px 9px;margin:10px 0 0;padding:5px 12px 5px 8px;
+  font:inherit;font-family:var(--site-font,system-ui,sans-serif);font-size:calc(12px*var(--z,1));cursor:pointer;
+  color:color-mix(in srgb,var(--color-text) 80%,transparent);background:var(--paper);
+  border:1px solid var(--color-divider);border-radius:var(--radius-lg)}
+.rozsir-toggle:hover,.rozsir-toggle:focus-visible{border-color:var(--color-accent)}
+.rozsir-toggle .sw{position:relative;flex:none;width:28px;height:16px;border-radius:8px;background:var(--color-neutral-300,#ccc);transition:background .2s}
+.rozsir-toggle .sw::after{content:"";position:absolute;top:2px;left:2px;width:12px;height:12px;border-radius:50%;background:#fff/* aj v tmavom: gombík prepínača */;transition:transform .2s}
+.rozsir-toggle .t{font-weight:600;color:var(--color-text)}
+.rozsir-toggle .n{font-size:calc(10.5px*var(--z,1));letter-spacing:.06em;text-transform:uppercase;opacity:.65}
+.pf-rozsir .rozsir-toggle{border-color:var(--color-accent-400);background:color-mix(in srgb,var(--color-accent-100) 70%,var(--paper))}
+.pf-rozsir .rozsir-toggle .sw{background:var(--color-accent-400)}
+.pf-rozsir .rozsir-toggle .sw::after{transform:translateX(12px)}
+@media screen and (max-width:820px){.rozsir-tag{font-size:calc(11px*var(--z,1))}.rozsir-tag .t{font-size:calc(13px*var(--z,1))}
+  .rozsir-toggle{font-size:calc(12.5px*var(--z,1))}.rozsir-toggle .n{font-size:calc(11px*var(--z,1))}}
+@media print{.rozsir-toggle{display:none}.pf-rozsir .rozsir{border:1px dashed #999;border-left:2px solid #666;animation:none}}
+
+/* ══ tlač na iPade a iPhone (26. 11. 2026, tools/build.js → ?tlac=1) ═══════
+   Safari na iOS kapitolu v ráme hlavnej stránky nevytlačí; otvorí sa preto samostatne s touto lištou
+   a tlač spustí ťuknutie na „Tlačiť / uložiť PDF“. Lišta sa netlačí. */
+.pf-tlac{position:fixed;left:50%;top:calc(var(--site-header-h,52px) + 10px);transform:translateX(-50%);z-index:95;
+  box-sizing:border-box;width:min(520px,calc(100vw - 24px));padding:11px 14px 12px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;
+  background:var(--raised);border:1px solid var(--color-accent-400);border-top:3px solid var(--color-accent);border-radius:var(--radius,3px);
+  box-shadow:0 10px 28px rgba(0,0,0,.18);font-family:var(--font-body);font-size:calc(13px*var(--z,1));line-height:1.4;color:var(--color-text)}
+.pf-tlac>b{flex:1 0 auto;font-weight:600}
+.pf-tlac-st{flex:1 0 100%;order:5;color:var(--color-neutral-700);font-size:calc(12px*var(--z,1))}
+.pf-tlac-st:empty{display:none}
+.pf-tlac button{font:inherit;font-size:calc(13px*var(--z,1));line-height:1;padding:9px 14px;border-radius:999px;cursor:pointer;
+  border:1px solid var(--color-neutral-300);background:var(--color-neutral-50,#fafafa);color:var(--color-text);-webkit-tap-highlight-color:transparent}
+.pf-tlac .pf-tlac-go{background:var(--color-accent);border-color:var(--color-accent);color:var(--on-accent);font-weight:600}
+.pf-tlac .pf-tlac-go[disabled]{opacity:.5;cursor:default}
+.pf-tlac p{flex:1 0 100%;order:6;margin:0;color:var(--color-neutral-700);font-size:calc(12px*var(--z,1))}
+.pf-tlac p[hidden]{display:none}
+.pf-tlac p.pf-tlac-help{color:var(--color-text)}
+@media screen and (max-width:820px){.pf-tlac{font-size:calc(14px*var(--z,1))}.pf-tlac button{font-size:calc(14px*var(--z,1))}
+  .pf-tlac-st,.pf-tlac p{font-size:calc(12.5px*var(--z,1))}}
+@media print{.pf-tlac{display:none!important}}
+</style>
+<link rel="stylesheet" href="../assets/styles/palette.css">
+<link rel="stylesheet" href="../assets/styles/tmavy.css">
+<link rel="manifest" href="../manifest.json">
+<meta name="theme-color" content="#a1306e">
+<meta name="pf-book" content="biola">
+<meta name="pf-subject" content="lekárskej biológie a genetiky">
+<meta name="pf-admin-port" content="8793">
+<link rel="icon" href="../assets/img/icon-32.png">
+<link rel="apple-touch-icon" href="../assets/img/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="BIOLA">
+<script src="../assets/js/pwa.js" defer></script>
+</head>
+<body>
+<!-- Súbor je GENEROVANÝ z 37_hemoglobinopatie.md nástrojom tools/build.js — uprav .md, nie tento súbor. -->
+<a class="skip-link" href="#sec-37-1">Preskočiť na obsah</a>
+<header class="site-header">
+  <a class="brand" href="../index.html"><span class="mark" aria-hidden="true"></span>BIOLA</a>
+  <span class="crumb">Mutácie — <b>Hemoglobinopatie</b></span>
+  <span class="spacer"></span>
+  <button class="site-toc-toggle" type="button" aria-label="Obsah kapitoly" aria-expanded="false">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+  </button>
+</header>
+
+<div class="reading-progress" role="progressbar" aria-label="Priebeh čítania kapitoly" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="bar"></div></div>
+<div class="reading-pct" aria-hidden="true">0 %</div>
+
+<button class="toc-expand" type="button" aria-label="Zobraziť obsah kapitoly" title="Zobraziť obsah">→</button>
+<div class="site-shell">
+  <aside class="site-sidebar">
+    <div class="toc-title"><span>Obsah kapitoly</span><button class="toc-collapse" type="button" aria-label="Skryť obsah kapitoly" title="Skryť obsah">←</button></div>
+    <nav></nav>
+  </aside>
+
+  <div class="site-main">
+<main class="page">
+
+<div class="chapter-hero">
+<div class="running-head">
+  <span>37 · Hemoglobín a hemoglobinopatie</span>
+  <span style="color:var(--color-accent-700)">Mutácie</span>
+</div>
+
+<div class="opener">
+  <div class="cmyk-num num">
+    <span class="paper">37</span>
+    <span class="plate plate-c" aria-hidden="true">37</span>
+    <span class="plate plate-m" aria-hidden="true">37</span>
+    <span class="plate plate-y" aria-hidden="true">37</span>
+  </div>
+  <div style="padding-top:2px">
+    <div class="eyebrow">Mutácie · globínové gény</div>
+    <h1>Hemoglobín a hemoglobinopatie</h1>
+    <p class="standfirst">Kapitola stojí na osi pri poruche: sleduje, ako mutácia jedného globínového génu zmení bielkovinu, erytrocyt a pacienta a ako sa to dokáže a lieči. Hemoglobinopatie delí podľa toho, čo mutácia zmení – zloženie reťazca (štrukturálne varianty), jeho množstvo (talasémie), alebo čas, keď sa gén prepisuje (pretrvávajúci fetálny hemoglobín).</p>
+    <details class="cas"><summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><b>Prejsť</b> ≈ 30 min</span><i aria-hidden="true">·</i><span><b>Naučiť sa</b> ≈ 1 h 55 min</span><em>odhad</em></summary><p>Orientačný odhad z rozsahu kapitoly (2 512 slov, 4 schém, 7 otázok), nie meranie. <b>Prejsť</b> = prvé prečítanie s porozumením (≈ 100 slov za minútu, schéma ≈ 1,5 min). <b>Naučiť sa</b> = prvé čítanie ×2,5 (druhé čítanie s poznámkami, kreslenie dráh z pamäti) plus 5 min na každú otázku na zopakovanie. Platí pre študenta, ktorý látku ešte nepozná; rozlož to na viac dní, Anki karty sú navyše.</p></details>
+  </div>
+</div>
+</div>
+
+<p class="deps"><b>Predpoklady:</b>
+  <a class="xref" href="03_bielkoviny_glycidy.html#sec-3-2">→ 3.2</a> ·
+  <a class="xref" href="22_transkripcia.html#sec-22-4">→ 22.4</a> ·
+  <a class="xref" href="28_interakcie_genov.html#sec-28-6">→ 28.6</a>
+</p>
+<p class="reviewed"><b>Odborná kontrola:</b> zatiaľ neprebehla — fakty sú overené len podľa zdrojov uvedených na konci kapitoly · <a href="https://github.com/ephafy/biologia/issues/new?title=Kap.%2037%3A%20" target="_blank" rel="noopener noreferrer">Nahlásiť chybu</a></p>
+
+<div class="contents keep">
+  <div class="label">V tejto kapitole</div>
+  <a class="row" href="#sec-37-1"><span>37.1</span><span>Východisko a mapa</span></a>
+  <a class="row" href="#sec-37-2"><span>37.2</span><span>Dve rodiny génov, tri obdobia</span></a>
+  <a class="row" href="#sec-37-3"><span>37.3</span><span>Zmenený reťazec: štrukturálne varianty</span></a>
+  <a class="row" href="#sec-37-4"><span>37.4</span><span>Málo reťazca: talasémie</span></a>
+  <a class="row" href="#sec-37-5"><span>37.5</span><span>Pretrvávajúci HbF: gén γ sa nevypne</span></a>
+  <a class="row" href="#sec-37-6"><span>37.6</span><span>Dôkaz a zásah</span></a>
+  <a class="row" href="#sec-37-7"><span>37.7</span><span>Súhrn a rýchle rozlíšenie</span></a>
+  <a class="row" href="#sec-37-8"><span>37.8</span><span>Otázky na zopakovanie</span></a>
+  <a class="row" href="#sec-37-9"><span>37.9</span><span>Zdroje</span></a>
+</div>
+
+<!-- ══ 37.1 ════════════════════════════════════════════════════════════ -->
+<h2 class="sec-h" id="sec-37-1"><span class="n">37.1</span><span>Východisko a mapa</span></h2>
+<div class="sec-body">
+  <p>Na génoch hemoglobínu sa dá prejsť celá os knihy: od zámeny jedného nukleotidu cez tvar molekuly a erytrocytu po príznaky, riziko v rodine a liečbu.</p>
+
+  <div class="box k-jadro aside keep">
+    <div class="label">Jadro</div>
+    <div class="body">
+      <p>Hemoglobín = 2 α + 2 reťazce β-rodiny, každý s hemom. Mutácia globínového génu zmení zloženie reťazca (variant), jeho množstvo (talasémia), alebo čas prepisu (HPFH).</p>
+    </div>
+  </div>
+
+  <p>Molekula je tetramér dvoch reťazcov α a dvoch reťazcov β-rodiny (<b>kvartérna štruktúra</b>, <a class="xref" href="03_bielkoviny_glycidy.html#sec-3-2">→ 3.2</a>). Každý nesie hem so železom Fe<sup>2+</sup> pre jednu molekulu O<sub>2</sub>. Naviazaná molekula uľahčí väzbu ďalšej (<b>kooperativita</b>), preto má väzbová krivka tvar písmena S.</p>
+
+  <p><b>Hemoglobinopatie</b> sa tu delia podľa toho, čo mutácia zmení (<a class="figref" href="#fig-hemoglobin-mapa" data-fig="fig-hemoglobin-mapa">Obr. 37.1</a>): zloženie reťazca (<a class="xref" href="#sec-37-3">37.3</a>), jeho množstvo (<a class="xref" href="#sec-37-4">37.4</a>), alebo obdobie prepisu (<a class="xref" href="#sec-37-5">37.5</a>). Východiskom je usporiadanie génov (<a class="xref" href="#sec-37-2">37.2</a>), záverom dôkaz a liečba (<a class="xref" href="#sec-37-6">37.6</a>).</p>
+
+  <figure class="chart keep" id="fig-hemoglobin-mapa" style="--vb:720">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 244.9" role="img" aria-labelledby="tfighemoglobinmapa">
+<!-- vygenerované nástrojom tools/kresli.js z fig-hemoglobin-mapa.kresba.json – NEUPRAVUJ, uprav .json (prepíše sa pri ďalšom builde) -->
+<title id="tfighemoglobinmapa">Mapa kapitoly 37. Horný rad delí hemoglobinopatie podľa toho, čo mutácia globínového génu zmení: zloženie reťazca, teda inú aminokyselinu (štrukturálne varianty HbS, HbC, HbE, Hb Zürich, 37.3; HbE zmení aj množstvo mRNA), množstvo reťazca (talasémie β a α, 37.4), alebo čas prepisu, keď sa gén γ v dospelosti nevypne (HPFH, 37.5). Dolný rad ukazuje, čo z toho vznikne: kosáčik a kryštál s vazooklúziou a hemolýzou; nadbytok partnerského reťazca, zrazené α pri β-talasémii a tetraméry β₄ (HbH) a γ₄ (Hb Bart) pri α-talasémii; fetálny hemoglobín v dospelosti, ktorý je neškodný a zmierni β-talasémiu aj kosáčikovú chorobu.</title>
+<defs><marker id="mfighemoglobinmapa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="mk"/></marker></defs>
+<text class="cap" x="360" y="18.8" text-anchor="middle">ČO MUTÁCIA GLOBÍNOVÉHO GÉNU ZMENÍ</text>
+<a href="#sec-37-3" class="map-link">
+<rect class="bx-m" x="12" y="30.7" width="217.3" height="73.3" rx="3"/>
+<text class="lblb" x="120.7" y="48.7" text-anchor="middle">ZLOŽENIE · 37.3</text>
+<text class="sub" x="120.7" y="64.7" text-anchor="middle">iná aminokyselina:</text>
+<text class="sub" x="120.7" y="78.4" text-anchor="middle">HbS, HbC, HbE*, Zürich</text>
+<text class="sub" x="120.7" y="92.2" text-anchor="middle">*HbE aj málo mRNA</text>
+</a>
+<a href="#sec-37-4" class="map-link">
+<rect class="bx-m" x="251.3" y="30.7" width="217.3" height="73.3" rx="3"/>
+<text class="lblb" x="360" y="55.5" text-anchor="middle">MNOŽSTVO · 37.4</text>
+<text class="sub" x="360" y="71.6" text-anchor="middle">reťazca vzniká málo:</text>
+<text class="sub" x="360" y="85.3" text-anchor="middle">talasémia β a α</text>
+</a>
+<a href="#sec-37-5" class="map-link">
+<rect class="bx-m" x="490.7" y="30.7" width="217.3" height="73.3" rx="3"/>
+<text class="lblb" x="599.3" y="55.5" text-anchor="middle">ČAS PREPISU · 37.5</text>
+<text class="sub" x="599.3" y="71.6" text-anchor="middle">gén γ sa nevypne:</text>
+<text class="sub" x="599.3" y="85.3" text-anchor="middle">HPFH</text>
+</a>
+<a href="#sub-37-3-1" class="map-link">
+<rect class="bx-k" x="12" y="138.8" width="217.3" height="59.6" rx="3"/>
+<text class="lblb" x="120.7" y="156.7" text-anchor="middle">KOSÁČIK, KRYŠTÁL</text>
+<text class="sub" x="120.7" y="172.8" text-anchor="middle">vazooklúzia,</text>
+<text class="sub" x="120.7" y="186.5" text-anchor="middle">hemolýza</text>
+</a>
+<a href="#sec-37-4" class="map-link">
+<rect class="bx-k" x="251.3" y="138.8" width="217.3" height="59.6" rx="3"/>
+<text class="lblb" x="360" y="156.7" text-anchor="middle">NADBYTOK PARTNERA</text>
+<text class="sub" x="360" y="172.8" text-anchor="middle">zrazené α; tetraméry</text>
+<text class="sub" x="360" y="186.5" text-anchor="middle">β₄ (HbH), γ₄ (Hb Bart)</text>
+</a>
+<a href="#sec-37-5" class="map-link">
+<rect class="bx-c" x="490.7" y="138.8" width="217.3" height="59.6" rx="3"/>
+<text class="lblb" x="599.3" y="156.7" text-anchor="middle">HbF V DOSPELOSTI</text>
+<text class="sub" x="599.3" y="172.8" text-anchor="middle">neškodné; zmierni</text>
+<text class="sub" x="599.3" y="186.5" text-anchor="middle">β-talasémiu aj HbS</text>
+</a>
+<path class="arw" d="M120.7,104.1 L120.7,136.8" marker-end="url(#mfighemoglobinmapa)"/>
+<path class="arw" d="M360,104.1 L360,136.8" marker-end="url(#mfighemoglobinmapa)"/>
+<path class="arw" d="M599.3,104.1 L599.3,136.8" marker-end="url(#mfighemoglobinmapa)"/>
+<text class="sub" x="127.7" y="123.9">polymér, kryštál</text>
+<text class="sub" x="367" y="123.9">chýba partner</text>
+<text class="sub" x="606.3" y="123.9">viac γ</text>
+<text class="sub" x="360" y="217.3" text-anchor="middle">Východisko (37.2): rodina α na chromozóme 16, rodina β na chromozóme 11, prepnutie γ → β. Dôkaz a zásah (37.6): krvný obraz, analýza</text>
+<text class="sub" x="360" y="231" text-anchor="middle">hemoglobínov, DNA; transfúzie, HbF, transplantácia, génová terapia.</text>
+</svg>
+    <figcaption><b>Obr. 37.1 — Mapa kapitoly.</b> Horný rad: čo mutácia globínového génu zmení. Dolný rad: čo z toho vznikne v erytrocyte a u pacienta.</figcaption>
+  </figure>
+</div>
+
+<!-- ══ 37.2 ════════════════════════════════════════════════════════════ -->
+<h2 class="sec-h" id="sec-37-2"><span class="n">37.2</span><span>Dve rodiny génov, tri obdobia</span></h2>
+<div class="sec-body">
+  <p>Reťazce kódujú dve rodiny génov; obdobie vývinu určuje, ktorý gén rodiny je zapnutý, a tým hemoglobín erytrocytu.</p>
+
+  <div class="box k-jadro aside keep">
+    <div class="label">Jadro</div>
+    <div class="body">
+      <p>α-rodina: chromozóm 16; β-rodina: chromozóm 11, gény v poradí zapínania od LCR. Embryo → Gower, Portland; plod → HbF (α₂γ₂); dospelý → HbA (α₂β₂). Prepnutie γ → β riadi <i>BCL11A</i>.</p>
+    </div>
+  </div>
+
+  <p><b>Rodina α</b> na chromozóme 16 (16p13.3) má gén ζ (<i>HBZ</i>) pre embryo, dva gény α (<i>HBA2</i>, <i>HBA1</i>) a <i>HBQ1</i>; v erytroidných bunkách ich zapína zosilňovač HS-40 (≈ 40 kb pred génom ζ). Medzi génmi ζ a α ležia aj nefunkčné kópie: pseudogén ψζ1 (<i>HBZP1</i>) má v exóne 1 predčasný stop kodón, ψα1 (<i>HBAP1</i>) zničený iniciačný kodón a posuny rámca. Z úseku nazývaného ψα2 sa slabo prepisuje gén μ (<i>HBM</i>), asi 0,1 % množstva α-globínu. <b>Rodina β</b> na chromozóme 11 (11p15.4) má päť génov, od 5′ konca: ε – <sup>G</sup>γ – <sup>A</sup>γ – δ – β a medzi γ a δ pseudogén (nefunkčnú kópiu génu) <i>HBBP1</i>. Pred nimi leží <b>oblasť kontroly lokusu</b> (angl. <i>locus control region</i>, LCR), päť miest citlivých na DNázu I; bez nej sa chromatín lokusu nerozvoľní a neporušený gén β mlčí <a class="xref" href="13_chromatin_chromozom.html#sec-13-6">→ 13.6</a>. Gény bližšie k LCR sa zapínajú skôr, poradie na chromozóme zodpovedá času.</p>
+
+  <div class="box k-skr aside keep">
+    <div class="body"><span class="sk"><b>LCR</b> oblasť kontroly lokusu (<i>locus control region</i>) pred génmi β-globínu</span></div>
+  </div>
+
+  <p>Gén <i>HBB</i> má tri exóny a dva intróny <a class="xref" href="04_nukleove_kyseliny_geny.html#sub-4-6-1">→ 4.6.1</a> (<a class="figref" href="#fig-gen-hbb" data-fig="fig-gen-hbb">Obr. 37.2</a>); intróny (131 a 851 bp) tvoria 69 % z 1 423 bp génu. Exón 1 kóduje aminokyseliny 1–30 (hranica leží v kodóne 30), exón 2 31–104, exón 3 105–146; poloha zmeny predpovie jej dôsledok (<a class="xref" href="#sec-37-3">37.3</a>, <a class="xref" href="#sub-37-4-1">37.4.1</a>). Gény α majú tiež tri exóny a dva intróny.</p>
+
+  <div class="box k-skr aside keep">
+    <div class="body"><span class="sk"><b>HBB</b> gén β-globínu</span></div>
+  </div>
+
+  <figure class="chart keep" id="fig-gen-hbb" style="--vb:716">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 716 350" role="img" aria-labelledby="tfiggenhbb">
+<title id="tfiggenhbb">Stavba génu HBB na chromozóme 11 od 5′ ku 3′ koncu; exóny a intróny sú v mierke, promótor a netranslatované konce schematicky. Zľava promótor s boxmi CACCC a TATA, 5′ UTR, exón 1 s kodónmi 1 až 30, intrón 1 dlhý 131 bp, exón 2 s kodónmi 31 až 104, intrón 2 dlhý 851 bp, exón 3 s kodónmi 105 až 146 a 3′ UTR. Nad génom kodón 6 (HbS, HbC) a kodón 26 (HbE) v exóne 1 a kodón 63 (Hb Zürich) v exóne 2. Pod génom pás alel beta plus, pri ktorých sa tvorí zvyšok reťazca beta: promótor, 5′ UTR, intróny a zostrihové miesta, polyadenylačný signál a 3′ UTR. Ďalší pás alel beta nula, pri ktorých sa beta netvorí: iniciačný kodón, predčasný stop kodón a posun čítacieho rámca v exónoch a časť zostrihových zmien na hraniciach exón–intrón. Dole gény alfa (HBA1, HBA2) na chromozóme 16, ktoré majú tiež tri exóny a dva intróny, schematicky bez mierky.</title>
+<defs><marker id="mfiggenhbb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="mk"/></marker></defs>
+<text class="cap" x="12" y="22" text-anchor="start">GÉN HBB · CHROMOZÓM 11 · OD 5′ KU 3′ KONCU</text>
+<path class="stk-n" d="M430,18 H468 M430,14 V22 M468,14 V22"/>
+<text class="sub" x="474" y="22" text-anchor="start">100 bp; exóny a intróny v mierke</text>
+<path class="stk-n" d="M80,110 H84 M159.0,110 H208.7 M293.5,110 H616.9" style="stroke-width:2"/>
+<rect class="bx-m" x="30" y="103" width="50" height="14"/>
+<rect class="bx-k" x="84" y="103" width="40" height="14"/>
+<rect class="bx-k" x="665.9" y="103" width="40" height="14"/>
+<rect class="bx-c" x="124" y="97" width="35" height="26"/>
+<rect class="bx-c" x="208.7" y="97" width="84.7" height="26"/>
+<rect class="bx-c" x="616.9" y="97" width="49" height="26"/>
+<path class="stk-acc" d="M131.4,96 V50" style="stroke-width:1.6"/>
+<text class="t-zv" x="135.4" y="46" text-anchor="end">kodón 6: HbS, HbC</text>
+<path class="stk-acc" d="M154.2,96 V70" style="stroke-width:1.6"/>
+<text class="t-zv" x="150.2" y="66" text-anchor="start">kodón 26: HbE</text>
+<path class="stk-acc" d="M246.2,96 V50" style="stroke-width:1.6"/>
+<text class="t-zv" x="246.2" y="46" text-anchor="middle">kodón 63: Hb Zürich</text>
+<text class="sub" x="55" y="142" text-anchor="middle">promótor</text>
+<text class="sub" x="55" y="155" text-anchor="middle">CACCC, TATA</text>
+<text class="sub" x="104" y="142" text-anchor="middle">5′ UTR</text>
+<text class="sub" x="141.5" y="142" text-anchor="middle">exón 1</text>
+<text class="sub" x="141.5" y="155" text-anchor="middle">1–30</text>
+<text class="sub" x="183.9" y="142" text-anchor="middle">intrón 1</text>
+<text class="sub" x="183.9" y="155" text-anchor="middle">131 bp</text>
+<text class="sub" x="251.1" y="142" text-anchor="middle">exón 2</text>
+<text class="sub" x="251.1" y="155" text-anchor="middle">31–104</text>
+<text class="sub" x="455.2" y="142" text-anchor="middle">intrón 2</text>
+<text class="sub" x="455.2" y="155" text-anchor="middle">851 bp</text>
+<text class="sub" x="641.4" y="142" text-anchor="middle">exón 3</text>
+<text class="sub" x="641.4" y="155" text-anchor="middle">105–146</text>
+<text class="sub" x="685.9" y="142" text-anchor="middle">3′ UTR</text>
+<rect class="bar-m" x="30" y="176" width="50" height="6"/>
+<rect class="bar-m" x="84" y="176" width="40" height="6"/>
+<rect class="bar-m" x="159" y="176" width="49.8" height="6"/>
+<rect class="bar-m" x="293.5" y="176" width="323.4" height="6"/>
+<rect class="bar-m" x="665.9" y="176" width="40" height="6"/>
+<text class="lbl-m" x="12" y="198" text-anchor="start">β⁺ – tvorí sa zvyšok β: promótor · 5′ UTR · intróny a zostrihové miesta · polyadenylačný signál a 3′ UTR</text>
+<rect class="bar-c" x="124" y="218" width="35" height="6"/>
+<rect class="bar-c" x="208.7" y="218" width="84.7" height="6"/>
+<rect class="bar-c" x="616.9" y="218" width="49" height="6"/>
+<rect class="bar-c" x="122.5" y="213" width="3" height="16"/>
+<rect class="bar-c" x="157.5" y="213" width="3" height="16"/>
+<rect class="bar-c" x="207.2" y="213" width="3" height="16"/>
+<rect class="bar-c" x="292" y="213" width="3" height="16"/>
+<rect class="bar-c" x="615.4" y="213" width="3" height="16"/>
+<text class="lbl-c" x="12" y="244" text-anchor="start">β⁰ – β sa netvorí: iniciačný kodón · predčasný stop kodón · posun čítacieho rámca · časť zostrihových zmien</text>
+<rect class="bx-c" x="12" y="261" width="22" height="12"/>
+<text class="sub" x="40" y="270" text-anchor="start">exón (kóduje reťazec)</text>
+<rect class="bx-k" x="172" y="261" width="22" height="12"/>
+<text class="sub" x="200" y="270" text-anchor="start">UTR, netranslatovaný koniec (bez mierky)</text>
+<rect class="bx-m" x="434" y="261" width="22" height="12"/>
+<text class="sub" x="462" y="270" text-anchor="start">promótor (bez mierky)</text>
+<path class="stk-n" d="M592,267 H614" style="stroke-width:2"/>
+<text class="sub" x="620" y="270" text-anchor="start">intrón</text>
+<path class="stk-acc" d="M23,281 V293" style="stroke-width:1.6"/>
+<text class="sub" x="40" y="292" text-anchor="start">kodón štrukturálneho variantu</text>
+<rect class="bar-m" x="212" y="285" width="22" height="6"/>
+<text class="sub" x="240" y="292" text-anchor="start">kde ležia alely β⁺</text>
+<rect class="bar-c" x="352" y="285" width="22" height="6"/>
+<text class="sub" x="380" y="292" text-anchor="start">kde ležia alely β⁰</text>
+<rect class="bar-c" x="21.5" y="303" width="3" height="14"/>
+<text class="sub" x="40" y="314" text-anchor="start">čiarka: iniciačný kodón a hranice exón–intrón (zostrihové miesta)</text>
+<text class="sub" x="430" y="314" text-anchor="start">čísla pod exónmi: kodóny; pod intrónmi: dĺžka</text>
+<path class="stk-n" d="M34,336 H50 M72,336 H88" style="stroke-width:2"/>
+<rect class="bx-c" x="12" y="329" width="22" height="14"/>
+<rect class="bx-c" x="50" y="329" width="22" height="14"/>
+<rect class="bx-c" x="88" y="329" width="22" height="14"/>
+<text class="lbl" x="122" y="340" text-anchor="start">gény α (HBA1, HBA2, chromozóm 16): tiež 3 exóny a 2 intróny, schéma bez mierky</text>
+
+</svg>
+    <figcaption><b>Obr. 37.2 — Stavba génu HBB.</b> Exóny a intróny v mierke; nad génom kodóny štrukturálnych variantov, pod ním úseky, kde ležia alely β⁺ a β⁰. Hľadaj, že väčšinu génu tvorí intrón 2.</figcaption>
+  </figure>
+
+  <p>S obdobím sa mení miesto krvotvorby aj hemoglobín.</p>
+
+  <table class="table keep" id="tab-37-1" style="margin:6px 0">
+    <thead><tr><th style="width:18%">Obdobie</th><th>Miesto krvotvorby</th><th>Hemoglobín (reťazce)</th></tr></thead>
+    <tbody>
+      <tr><td><b>embryo, 3.–10. týždeň</b></td><td>žĺtkový vak, od 7. týždňa pečeň</td><td>Gower 1 (ζ₂ε₂), Gower 2 (α₂ε₂), Portland (ζ₂γ₂)</td></tr>
+      <tr><td><b>plod, od 10. týždňa</b></td><td>pečeň, okolo 20. týždňa aj slezina, v 3. trimestri dreň</td><td>HbF (α₂γ₂), pri narodení prevažuje</td></tr>
+      <tr><td><b>dospelý</b></td><td>kostná dreň</td><td>HbA (α₂β₂) 97–98 %, HbA₂ (α₂δ₂) 2–3 %, stopy HbF</td></tr>
+    </tbody>
+  </table>
+
+  <p><b>HbF</b> viaže kyslík pevnejšie (P<sub>50</sub> 19 oproti 27 mmHg pri HbA): serín na pozícii γ143 preruší fosfátové kontakty 2,3-bisfosfoglycerátu (2,3-BPG), ktorý afinitu znižuje, a plod preberá kyslík od matky.</p>
+
+  <div class="box k-skr aside keep">
+    <div class="body"><span class="sk"><b>2,3-BPG</b> 2,3-bisfosfoglycerát – znižuje afinitu hemoglobínu ku kyslíku</span></div>
+  </div>
+
+  <p>Reťazce sa prepínajú trikrát: pri prechode z embrya na plod ζ → α (α sa potom tvorí trvalo) a súčasne ε → γ; tretie prepnutie z γ na β sa začína okolo 32. týždňa gestácie a po pôrode pokračuje: represor <i>BCL11A</i> (2p16) sa viaže na LCR aj medzi gény γ a δ a tlmí gény γ; s oblasťou <i>HBS1L-MYB</i> (6q23) vysvetľuje 20–30 % rozdielov v HbF medzi zdravými dospelými.</p>
+
+  <div class="box k-skr aside keep">
+    <div class="body"><span class="sk"><b>BCL11A</b> represor génov γ-globínu</span></div>
+  </div>
+
+  <div class="box k-pozor aside keep">
+    <div class="label">Pozor</div>
+    <div class="body">
+      <p>HbF neubúda rozpadom po prvom nádychu: nové erytrocyty tvoria HbA a HbF klesá počas prvého roka. Spojenie s novorodeneckou žltačkou sa v prameňoch nepotvrdilo.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ══ 37.3 ════════════════════════════════════════════════════════════ -->
+<h2 class="sec-h" id="sec-37-3"><span class="n">37.3</span><span>Zmenený reťazec: štrukturálne varianty</span></h2>
+<div class="sec-body">
+  <p>Pri <b>štrukturálnom variante</b> sa reťazca tvorí dosť alebo o niečo menej (HbE), no nesie inú aminokyselinu (missense mutácia, <a class="xref" href="35_genove_mutacie.html#sub-35-3-1">→ 35.3.1</a>); prejav určí, čo zámena urobí s molekulou – zlepí ju, skryštalizuje, uberie jej tvorbu alebo ju rozloží.</p>
+
+  <div class="box k-jadro aside keep">
+    <div class="label">Jadro</div>
+    <div class="body">
+      <p>HbS: Glu6Val → deoxyHbS polymerizuje → tuhý kosáčik → vazooklúzia a hemolýza. HbC kryštalizuje, HbE sa tvorí málo, nestabilné Hb sa zrážajú, Hb Zürich ľahko oxiduje železo.</p>
+    </div>
+  </div>
+
+  <h3 class="sub-h" id="sub-37-3-1"><span class="n">37.3.1</span>HbS: polymér bez kyslíka</h3>
+  <p><b>Kosáčiková anémia</b> (drepanocytóza, angl. <i>sickle cell anemia</i>) vzniká zámenou nukleotidu v 6. kodóne <i>HBB</i> (exón 1): GAG (kyselina glutámová) → GTG (valín), p.Glu6Val bez iniciačného metionínu (HGVS p.Glu7Val). Hydrofóbny valín deoxygenovaného HbS zapadne do hydrofóbnej drážky susedného tetraméru (Ala70, Phe85, Leu88) a molekuly sa radia do tuhých vlákien; okysličený HbS nepolymerizuje. Pri nízkom napätí kyslíka sa preto erytrocyt zdeformuje do kosáčika a stratí pružnosť potrebnú v kapiláre <a class="xref" href="07_osmoza_hemolyza.html#sec-7-5">→ 7.5</a>.</p>
+
+  <p>Kosenie sa samo zosilňuje (⟳, <a class="figref" href="#fig-kruh-kosenie" data-fig="fig-kruh-kosenie">Obr. 37.3</a>): opakované kosenie poškodí membránu, bunka stratí vodu a hustejší HbS polymerizuje ľahšie; kosáčiky upchajú malé cievy, tkanivo za nimi ostane bez kyslíka (ischémia) a deoxygenujú sa ďalšie erytrocyty.</p>
+
+  <figure class="chart keep" id="fig-kruh-kosenie" style="--vb:690">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="10 30 690 326" role="img" aria-labelledby="tfigkruhkosenie">
+<title id="tfigkruhkosenie">Slučka kosenia pri kosáčikovej anémii. Pri nízkom napätí kyslíka stratí hemoglobín S kyslík. Valín na pozícii 6 deoxygenovaného HbS zapadne do hydrofóbnej drážky susedného tetraméru a vznikne polymér. Erytrocyt sa zmení na tuhý kosáčik, jeho membrána sa poškodí a kosáčik upchá malú cievu. Bunka stráca vodu, HbS v nej je hustejší, a tkanivo za upchatou cievou ostane bez kyslíka; obe zmeny polymerizáciu ďalej uľahčia, kruh sa sám zosilňuje. Vpravo hore bod zvratu: polymerizáciu brzdí fetálny hemoglobín v tom istom erytrocyte, ktorý zvyšuje hydroxymočovina alebo exa-cel. Vpravo spúšťače kruhu: dehydratácia, chlad, horúčava, námaha a infekcia. Dole dôsledky: bolestivé krízy, infarkty kostí, pľúc, sleziny a mozgu a chronická hemolytická anémia.</title>
+<defs><marker id="mfigkruhkosenie" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="mk"/></marker></defs>
+<rect class="bx" x="20" y="40" width="180" height="62" rx="3"/>
+<text class="lblb" x="110" y="60" text-anchor="middle">NÍZKE NAPÄTIE O₂</text>
+<text class="sub" x="110" y="75" text-anchor="middle">HbS stratí kyslík</text>
+<text class="sub" x="110" y="90" text-anchor="middle">(deoxyHbS)</text>
+<rect class="bx" x="250" y="40" width="180" height="62" rx="3"/>
+<text class="lblb" x="340" y="60" text-anchor="middle">POLYMÉR</text>
+<text class="sub" x="340" y="75" text-anchor="middle">Val6 zapadne do drážky</text>
+<text class="sub" x="340" y="90" text-anchor="middle">susedného tetraméru</text>
+<rect class="bx" x="250" y="190" width="180" height="62" rx="3"/>
+<text class="lblb" x="340" y="210" text-anchor="middle">TUHÝ KOSÁČIK</text>
+<text class="sub" x="340" y="225" text-anchor="middle">membrána sa poškodí,</text>
+<text class="sub" x="340" y="240" text-anchor="middle">upchá malú cievu</text>
+<rect class="bx" x="20" y="190" width="180" height="62" rx="3"/>
+<text class="lblb" x="110" y="210" text-anchor="middle">ODVODNENIE, ISCHÉMIA</text>
+<text class="sub" x="110" y="225" text-anchor="middle">hustejší HbS v bunke,</text>
+<text class="sub" x="110" y="240" text-anchor="middle">tkanivo bez kyslíka</text>
+<path class="arw" d="M202,71 H248" marker-end="url(#mfigkruhkosenie)"/>
+<path class="arw" d="M340,104 V188" marker-end="url(#mfigkruhkosenie)"/>
+<path class="arw" d="M248,221 H202" marker-end="url(#mfigkruhkosenie)"/>
+<path class="arw" d="M110,188 V104" marker-end="url(#mfigkruhkosenie)"/>
+<text class="t-zv2" x="225" y="140" text-anchor="middle">⟳</text>
+<text class="sub" x="225" y="158" text-anchor="middle">kruh sa</text>
+<text class="sub" x="225" y="171" text-anchor="middle">sám zosilňuje</text>
+<rect class="bx-m" x="480" y="40" width="210" height="62" rx="3"/>
+<text class="lblb" x="585" y="60" text-anchor="middle">BOD ZVRATU: POLYMÉR</text>
+<text class="sub" x="585" y="75" text-anchor="middle">brzdí ho HbF v erytrocyte</text>
+<text class="sub" x="585" y="90" text-anchor="middle">(hydroxymočovina, exa-cel)</text>
+<path class="arwd" d="M478,71 H432"/>
+<text class="t-zv2" x="455" y="64" text-anchor="middle">⊣</text>
+<rect class="bx-k" x="480" y="150" width="210" height="62" rx="3"/>
+<text class="lblb" x="585" y="170" text-anchor="middle">SPÚŠŤAČE</text>
+<text class="sub" x="585" y="185" text-anchor="middle">dehydratácia, chlad, horúčava,</text>
+<text class="sub" x="585" y="200" text-anchor="middle">námaha, infekcia</text>
+<path class="arwd" d="M478,195 L432,210" marker-end="url(#mfigkruhkosenie)"/>
+<rect class="bx-k" x="20" y="296" width="670" height="50" rx="3"/>
+<text class="lblb" x="355" y="317.5" text-anchor="middle">DÔSLEDKY</text>
+<text class="sub" x="355" y="332.5" text-anchor="middle">bolestivé krízy · infarkty kostí, pľúc, sleziny, mozgu · chronická hemolytická anémia</text>
+<path class="arw" d="M340,254 V294" marker-end="url(#mfigkruhkosenie)"/>
+
+</svg>
+    <figcaption><b>Obr. 37.3 — Slučka kosenia.</b> Polymér a tuhý kosáčik vedú k odvodneniu bunky a k ischémii, ktoré polymerizáciu ďalej uľahčia; bod zvratu je polymerizácia, brzdí ju HbF.</figcaption>
+  </figure>
+
+  <p><b>Bod zvratu =</b> polymerizácia deoxyHbS. Brzdí ju HbF v tom istom erytrocyte: reťazec γ do vlákna nezapadne a HbF zriedi HbS pod prah polymerizácie. Ľudia s vyšším HbF majú preto menej komplikácií (liečba, <a class="xref" href="#sec-37-6">37.6</a>), hoci ho erytrocyty nemajú rovnako. Kruh roztáčajú dehydratácia, chlad či horúčava, námaha a infekcia.</p>
+
+  <p>Dedičnosť je autozómovo recesívna. Genotyp HbS/HbS je kosáčiková anémia; <b>kosáčiková choroba</b> (angl. <i>sickle cell disease</i>) zahŕňa aj HbS s inou patogénnou alelou <i>HBB</i> (HbS/HbC, HbS/β-talasémia). Nosič HbAS (<b>kosáčiková črta</b>) chorý nie je, komplikácie mu hrozia len pri určitej záťaži; analýza mu nájde HbA aj HbS <a class="xref" href="26_mendelizmus.html#sec-26-4">→ 26.4</a>. Variant HbS je častý u ľudí s predkami z Afriky (v jej častiach až 25–35 %), Stredomoria, Blízkeho východu a Indie. Drží ho výhoda nosiča pri malárii <i>P. falciparum</i>, <b>balansovaný polymorfizmus</b> <a class="xref" href="32_populacna_genetika.html#sec-32-7">→ 32.7</a>.</p>
+
+  <div class="box k-pozor aside keep">
+    <div class="label">Pozor</div>
+    <div class="body">
+      <p>Nosiča nechráni to, že by ho komár neštípal; ochrana pôsobí v infikovanom erytrocyte (napr. porušený export bielkovín parazita), mechanizmus nie je úplne objasnený.</p>
+    </div>
+  </div>
+
+  <div class="box k-klin aside keep">
+    <div class="label">Klinika</div>
+    <div class="body">
+      <p><b>Od génu k príznaku.</b> Prvým prejavom býva opuch prstov (daktylitída) v 1. roku. Vazooklúzia → bolestivé krízy, infarkty kostí, pľúc (akútny hrudný syndróm), sleziny a mozgu; rozpad tuhých buniek → chronická hemolytická anémia. U 10–30 % detí sa krv náhle zadrží v slezine, neskôr slezina zanikne (autosplenektómia).</p>
+    </div>
+  </div>
+
+  <figure class="fig keep" id="fig-37-4" style="--fw:720px">
+    <img src="../assets/images/kosacik-nater-krvi.jpg" width="1280" height="960" alt="Náter krvi pri kosáčikovej anémii (Giemsa). Hľadaj úzke zahnuté erytrocyty (kosáčiky) vedľa normálnych okrúhlych buniek s centrálnym presvetlením." loading="lazy">
+    <figcaption><b>Obr. 37.4 — Náter krvi pri kosáčikovej anémii (Giemsa).</b> Hľadaj úzke zahnuté erytrocyty (kosáčiky) vedľa normálnych okrúhlych buniek s centrálnym presvetlením. <a class="src-link" href="https://commons.wikimedia.org/wiki/File:Sickle_Cell_Blood_Smear.JPG" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3h7v7"></path><path d="M21 3l-9 9"></path><path d="M19 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h6"></path></svg>Keith Chambers · Wikimedia Commons · CC BY-SA 3.0</a></figcaption>
+  </figure>
+
+  <h3 class="sub-h" id="sub-37-3-2"><span class="n">37.3.2</span>Ďalšie varianty: čo zámena urobí s molekulou</h3>
+  <p>Varianty v tabuľke sa líšia dôsledkom zámeny:</p>
+
+  <table class="table keep" id="tab-37-2" style="margin:6px 0">
+    <thead><tr><th style="width:15%">Variant</th><th>Zámena</th><th>Čo urobí s molekulou</th><th>Prejav</th></tr></thead>
+    <tbody>
+      <tr><td><b>HbC</b></td><td>β6 Glu → Lys (exón 1)</td><td>horšie rozpustný, šesťboké kryštály</td><td>AC bez príznakov; CC mierna hemolýza; SC kosáčiková choroba</td></tr>
+      <tr><td><b>HbE</b></td><td>β26 Glu → Lys (exón 1)</td><td>otvorí skryté zostrihové miesto <a class="xref" href="22_transkripcia.html#sub-22-4-2">→ 22.4.2</a> – mRNA je menej</td><td>nosič má len 25–30 % HbE; ako β⁺-talasémia</td></tr>
+      <tr><td><b>nestabilné Hb</b></td><td>rôzne</td><td>zráža sa (Heinzove telieska)</td><td>hemolýza; extrémne nestabilný β → talasémia aj u heterozygota</td></tr>
+      <tr><td><b>Hb Zürich</b></td><td>β63 His → Arg (exón 2)</td><td>otvorená hemová kapsa, železo ľahko oxiduje</td><td>hemolýza po oxidačných liekoch a horúčke</td></tr>
+      <tr><td><b>Hb Lepore</b></td><td>fúzia 5′ δ + 3′ β</td><td>fúzny reťazec, 5–15 % Hb</td><td>heterozygot ako talasémia minor</td></tr>
+    </tbody>
+  </table>
+
+  <div class="box k-skr aside keep">
+    <div class="body"><span class="sk"><b>mRNA</b> mediátorová RNA – prepis génu, podľa ktorého ribozóm skladá bielkovinu</span></div>
+  </div>
+
+  <p>Gén Lepore vznikne v meióze nerovnakým crossing-overom nerovnako spárovaných homológov <a class="xref" href="18_meioza_gametogeneza.html#sec-18-4">→ 18.4</a>.</p>
+
+  <div class="box k-pocut aside keep">
+    <div class="label">Môžeš počuť</div>
+    <div class="body">
+      <p>Môžeš počuť o hemolýze po sulfónamidoch pri Hb Zürich; doložený je len prístup sulfanilamidu k železu otvorenou kapsou. Hb Zürich-Albisrieden je iný variant (reťazec α).</p>
+    </div>
+  </div>
+</div>
+
+<!-- ══ 37.4 ════════════════════════════════════════════════════════════ -->
+<h2 class="sec-h" id="sec-37-4"><span class="n">37.4</span><span>Málo reťazca: talasémie</span></h2>
+<div class="sec-body">
+  <p>Pri <b>talasémii</b> je reťazec normálny, no jedného typu vzniká málo alebo nič a škodí nadbytok druhého bez partnera. Delí sa podľa chýbajúceho reťazca, lebo od neho závisí, čo z nadbytku vznikne.</p>
+
+  <div class="box k-jadro aside keep">
+    <div class="label">Jadro</div>
+    <div class="body">
+      <p>Chýba β → voľné α sa zrážajú v prekurzoroch → neúčinná erytropoéza. Chýba α → nadbytok tvorí γ₄ (Hb Bart) a β₄ (HbH). Ťažkosť = rozsah nerovnováhy α/β.</p>
+    </div>
+  </div>
+
+  <p>Obe formy sa dedia autozómovo recesívne. Populácie sa líšia: nosičov β-talasémie je na Maldivách 18 %, na Cypre 14 %, na Sardínii 10,3 %, v juhovýchodnej Ázii 3–5 %; α-talasémia je častá v Ázii a v Stredomorí.</p>
+
+  <div class="box k-pocut aside keep">
+    <div class="label">Môžeš počuť</div>
+    <div class="body">
+      <p>Výskyt talasémie v strednej Európe sme v prameňoch nenašli.</p>
+    </div>
+  </div>
+
+  <h3 class="sub-h" id="sub-37-4-1"><span class="n">37.4.1</span>β-talasémia: voľné α sa zrážajú</h3>
+  <p>Alely sa delia podľa zvyšnej tvorby β-globínu, v skupine podľa polohy v géne od 5′ po 3′ koniec (<a class="figref" href="#fig-gen-hbb" data-fig="fig-gen-hbb">Obr. 37.2</a>). <b>β⁰</b> netvorí nič: zničený iniciačný kodón, predčasný stop kodón, posun čítacieho rámca, časť zostrihových zmien. <b>β⁺</b> tvorí zvyšok, často okolo 10 %: promótor (boxy CACCC a TATA <a class="xref" href="22_transkripcia.html#sec-22-6">→ 22.6</a>), 5′ UTR, intróny a ďalšie zostrihové miesta, polyadenylačný signál, 3′ UTR. Väčšinou ide o bodové zmeny, nie delécie.</p>
+
+  <div class="box k-skr aside keep">
+    <div class="body"><span class="sk"><b>UTR</b> nepreložená oblasť mRNA (<i>untranslated region</i>)</span></div>
+  </div>
+
+  <p class="chain">málo β → voľné α bez partnera → <b>zrážajú sa v erytroidných prekurzoroch</b> → oxidačný stres, apoptóza → neúčinná erytropoéza + hemolýza → anémia → dreň sa rozpína, krvotvorba aj mimo drene</p>
+
+  <p>Ťažkosť určí rozsah nerovnováhy α/β. Forma <b>major</b> potrebuje transfúzie od detstva, <b>intermedia</b> je anémia bez pravidelných transfúzií od detstva, <b>minor</b> je nosič (heterozygot) bez príznakov, s mikrocytózou a miernou či žiadnou anémiou. <b>β⁰/β⁰</b> aj β⁰/β⁺ vedú k major, <b>β⁺/β⁺</b> k intermedii (pri veľmi miernych alelách k miernemu priebehu). Priebeh zmierni súčasná α-talasémia (menej voľného α), HPFH a varianty <i>BCL11A</i> (viac γ pre α), zhorší triplikácia génov α – vtedy má intermediu aj heterozygot.</p>
+
+  <div class="box k-skr aside keep">
+    <div class="body"><span class="sk"><b>HPFH</b> dedičné pretrvávanie fetálneho hemoglobínu (<i>hereditary persistence of fetal hemoglobin</i>)</span></div>
+  </div>
+
+  <div class="box k-klin aside keep">
+    <div class="label">Klinika</div>
+    <div class="body">
+      <p><b>Talasémia major.</b> Nástup v 6.–24. mesiaci, keď ubúda HbF: bledosť, slabý prírastok, hepatosplenomegália. Rozpínajúca sa dreň mení kosti (vyklenuté čelo, zväčšená maxila, tenká kôra, zlomeniny dlhých kostí), krvotvorba mimo drene tvorí masy pri chrbtici. Bez transfúzií dieťa neprežije; s nimi pri hemoglobíne 9,5–10,5 g/dl rastie normálne aspoň do 10–11 rokov, potom rozhoduje preťaženie železom.</p>
+    </div>
+  </div>
+
+  <div class="rev keep">
+    <div class="label"><span class="r">R</span>Revízia — major, intermedia, minor</div>
+    <div class="body">
+      <p>Dnes rozhoduje potreba transfúzií: <b>TDT</b> (závislá od transfúzií) a <b>NTDT</b> (nezávislá); typ alel ťažkosť len naznačí.</p>
+    </div>
+  </div>
+
+  <div class="box k-skr aside keep">
+    <div class="body"><span class="sk"><b>TDT</b> talasémia závislá od transfúzií (<i>transfusion-dependent thalassaemia</i>)</span> <span class="sk"><b>NTDT</b> talasémia nezávislá od transfúzií (<i>non-transfusion-dependent thalassaemia</i>)</span></div>
+  </div>
+
+  <h3 class="sub-h" id="sub-37-4-2"><span class="n">37.4.2</span>α-talasémia: nadbytok tvorí tetraméry</h3>
+  <p>Štyri gény α (dva na každom chromozóme 16) sa strácajú najmä deléciou, fenotyp sa preto číta z počtu chýbajúcich (<a class="figref" href="#fig-alfa-talasemia" data-fig="fig-alfa-talasemia">Obr. 37.5</a>): alela <b>α⁺</b> (-α) stratila jeden gén, <b>α⁰</b> (--) oba na jednom chromozóme.</p>
+
+  <ul>
+    <li>chýba <b>jeden</b> gén (-α/αα): tichý nosič;</li>
+    <li>chýbajú <b>dva</b> (--/αα v cis, -α/-α v trans): α-talasémia, nosičstvo (trait) – bez príznakov, mikrocytóza;</li>
+    <li>chýbajú <b>tri</b> (--/-α): <b>choroba HbH</b> – nadbytok β tvorí β₄; mikrocytová hemolytická anémia, splenomegália; transfúzie väčšinou len pri krízach, asi tretina chorých je od nich závislá (častejšie nedelečná forma); železo sa hromadí aj bez transfúzií;</li>
+    <li>chýbajú <b>štyri</b> (--/--): <b>Hb Bart</b> – γ₄ drží kyslík tak pevne, že ho tkanivám neodovzdá; plod má hydrops (opuchy, výpotky, srdcové zlyhanie) a bez vnútromaternicových transfúzií zomrie; po nich ich potrebuje stále.</li>
+  </ul>
+
+  <figure class="chart keep" id="fig-alfa-talasemia" style="--vb:700">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 408" role="img" aria-labelledby="tfigalfatalasemia">
+<title id="tfigalfatalasemia">Mriežka gamét pre alfa-talasémiu. Riadky sú gaméty matky, stĺpce gaméty otca; každá gaméta nesie jeden chromozóm 16 s dvoma, jedným alebo žiadnym génom alfa: alfa alfa (normálna), mínus alfa (alela alfa plus) a dve pomlčky (alela alfa nula). V každom poli je genotyp dieťaťa, počet funkčných génov alfa a fenotyp. Alfa alfa s alfa alfa: 4 gény, zdravý. Alfa alfa s mínus alfa: 3 gény, tichý nosič. Alfa alfa s dvoma pomlčkami: 2 gény v polohe cis, nosič (trait). Mínus alfa s mínus alfa: 2 gény v polohe trans, nosič (trait). Mínus alfa s dvoma pomlčkami: 1 gén, choroba HbH. Dve pomlčky s dvoma pomlčkami: 0 génov, Hb Bart a hydrops plodu. Hrubým rámikom sú vyznačené deti z príkladu (matka dve pomlčky lomeno alfa alfa, otec mínus alfa lomeno mínus alfa): tichý nosič alebo choroba HbH. Legenda: plný obdĺžnik je funkčný gén alfa, prerušovaný chýbajúci gén; cis a trans majú rovnaký krvný obraz, ale iné riziko pre deti.</title>
+<defs><marker id="mfigalfatalasemia" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="mk"/></marker></defs>
+<text class="cap" x="420" y="24" text-anchor="middle">GAMÉTA OTCA</text>
+<text class="cap" x="16" y="66" text-anchor="start">GAMÉTA MATKY</text>
+<rect class="bar-m" x="212" y="36" width="12" height="10"/>
+<rect class="bar-m" x="227" y="36" width="12" height="10"/>
+<text class="lblb" x="246" y="45" text-anchor="start">αα</text>
+<text class="sub" x="240" y="64" text-anchor="middle">normálna</text>
+<rect class="s-d" x="392" y="36" width="12" height="10" style="fill:none"/>
+<rect class="bar-m" x="407" y="36" width="12" height="10"/>
+<text class="lblb" x="426" y="45" text-anchor="start">-α</text>
+<text class="sub" x="420" y="64" text-anchor="middle">alela α⁺</text>
+<rect class="s-d" x="572" y="36" width="12" height="10" style="fill:none"/>
+<rect class="s-d" x="587" y="36" width="12" height="10" style="fill:none"/>
+<text class="lblb" x="606" y="45" text-anchor="start">--</text>
+<text class="sub" x="600" y="64" text-anchor="middle">alela α⁰</text>
+<rect class="bar-m" x="16" y="106" width="12" height="10"/>
+<rect class="bar-m" x="31" y="106" width="12" height="10"/>
+<text class="lblb" x="50" y="115" text-anchor="start">αα</text>
+<text class="sub" x="16" y="134" text-anchor="start">normálna</text>
+<rect class="s-d" x="16" y="190" width="12" height="10" style="fill:none"/>
+<rect class="bar-m" x="31" y="190" width="12" height="10"/>
+<text class="lblb" x="50" y="199" text-anchor="start">-α</text>
+<text class="sub" x="16" y="218" text-anchor="start">alela α⁺</text>
+<rect class="s-d" x="16" y="274" width="12" height="10" style="fill:none"/>
+<rect class="s-d" x="31" y="274" width="12" height="10" style="fill:none"/>
+<text class="lblb" x="50" y="283" text-anchor="start">--</text>
+<text class="sub" x="16" y="302" text-anchor="start">alela α⁰</text>
+<rect class="bx-k" x="152" y="80" width="176" height="80"/>
+<text class="lblb" x="240" y="98" text-anchor="middle">αα/αα</text>
+<rect class="bar-m" x="209" y="106" width="12" height="10"/>
+<rect class="bar-m" x="224" y="106" width="12" height="10"/>
+<rect class="bar-m" x="244" y="106" width="12" height="10"/>
+<rect class="bar-m" x="259" y="106" width="12" height="10"/>
+<text class="sub" x="240" y="132" text-anchor="middle">4 funkčné gény</text>
+<text class="lblb" x="240" y="148" text-anchor="middle">zdravý</text>
+<rect class="bx" x="332" y="80" width="176" height="80"/>
+<text class="lblb" x="420" y="98" text-anchor="middle">αα/-α</text>
+<rect class="bar-m" x="389" y="106" width="12" height="10"/>
+<rect class="bar-m" x="404" y="106" width="12" height="10"/>
+<rect class="s-d" x="424" y="106" width="12" height="10" style="fill:none"/>
+<rect class="bar-m" x="439" y="106" width="12" height="10"/>
+<text class="sub" x="420" y="132" text-anchor="middle">3 funkčné gény</text>
+<text class="lblb" x="420" y="148" text-anchor="middle">tichý nosič</text>
+<rect class="bx-m" x="512" y="80" width="176" height="80"/>
+<text class="lblb" x="600" y="98" text-anchor="middle">αα/--</text>
+<rect class="bar-m" x="569" y="106" width="12" height="10"/>
+<rect class="bar-m" x="584" y="106" width="12" height="10"/>
+<rect class="s-d" x="604" y="106" width="12" height="10" style="fill:none"/>
+<rect class="s-d" x="619" y="106" width="12" height="10" style="fill:none"/>
+<text class="sub" x="600" y="132" text-anchor="middle">2 funkčné gény</text>
+<text class="lblb" x="600" y="148" text-anchor="middle">nosič (trait), cis</text>
+<rect class="bx" x="152" y="164" width="176" height="80"/>
+<text class="lblb" x="240" y="182" text-anchor="middle">-α/αα</text>
+<rect class="s-d" x="209" y="190" width="12" height="10" style="fill:none"/>
+<rect class="bar-m" x="224" y="190" width="12" height="10"/>
+<rect class="bar-m" x="244" y="190" width="12" height="10"/>
+<rect class="bar-m" x="259" y="190" width="12" height="10"/>
+<text class="sub" x="240" y="216" text-anchor="middle">3 funkčné gény</text>
+<text class="lblb" x="240" y="232" text-anchor="middle">tichý nosič</text>
+<rect class="bx-m" x="332" y="164" width="176" height="80"/>
+<text class="lblb" x="420" y="182" text-anchor="middle">-α/-α</text>
+<rect class="s-d" x="389" y="190" width="12" height="10" style="fill:none"/>
+<rect class="bar-m" x="404" y="190" width="12" height="10"/>
+<rect class="s-d" x="424" y="190" width="12" height="10" style="fill:none"/>
+<rect class="bar-m" x="439" y="190" width="12" height="10"/>
+<text class="sub" x="420" y="216" text-anchor="middle">2 funkčné gény</text>
+<text class="lblb" x="420" y="232" text-anchor="middle">nosič (trait), trans</text>
+<rect class="cell" x="512" y="164" width="176" height="80"/>
+<text class="lblb" x="600" y="182" text-anchor="middle">-α/--</text>
+<rect class="s-d" x="569" y="190" width="12" height="10" style="fill:none"/>
+<rect class="bar-m" x="584" y="190" width="12" height="10"/>
+<rect class="s-d" x="604" y="190" width="12" height="10" style="fill:none"/>
+<rect class="s-d" x="619" y="190" width="12" height="10" style="fill:none"/>
+<text class="sub" x="600" y="216" text-anchor="middle">1 funkčný gén</text>
+<text class="lblb" x="600" y="232" text-anchor="middle">choroba HbH</text>
+<rect class="bx-m" x="152" y="248" width="176" height="80"/>
+<text class="lblb" x="240" y="266" text-anchor="middle">--/αα</text>
+<rect class="s-d" x="209" y="274" width="12" height="10" style="fill:none"/>
+<rect class="s-d" x="224" y="274" width="12" height="10" style="fill:none"/>
+<rect class="bar-m" x="244" y="274" width="12" height="10"/>
+<rect class="bar-m" x="259" y="274" width="12" height="10"/>
+<text class="sub" x="240" y="300" text-anchor="middle">2 funkčné gény</text>
+<text class="lblb" x="240" y="316" text-anchor="middle">nosič (trait), cis</text>
+<rect class="cell" x="332" y="248" width="176" height="80"/>
+<text class="lblb" x="420" y="266" text-anchor="middle">--/-α</text>
+<rect class="s-d" x="389" y="274" width="12" height="10" style="fill:none"/>
+<rect class="s-d" x="404" y="274" width="12" height="10" style="fill:none"/>
+<rect class="s-d" x="424" y="274" width="12" height="10" style="fill:none"/>
+<rect class="bar-m" x="439" y="274" width="12" height="10"/>
+<text class="sub" x="420" y="300" text-anchor="middle">1 funkčný gén</text>
+<text class="lblb" x="420" y="316" text-anchor="middle">choroba HbH</text>
+<rect class="bx-c" x="512" y="248" width="176" height="80"/>
+<rect class="stk-acc" x="512" y="248" width="176" height="80" style="stroke-width:2.5"/>
+<text class="lblb" x="600" y="266" text-anchor="middle">--/--</text>
+<rect class="s-d" x="569" y="274" width="12" height="10" style="fill:none"/>
+<rect class="s-d" x="584" y="274" width="12" height="10" style="fill:none"/>
+<rect class="s-d" x="604" y="274" width="12" height="10" style="fill:none"/>
+<rect class="s-d" x="619" y="274" width="12" height="10" style="fill:none"/>
+<text class="sub" x="600" y="300" text-anchor="middle">0 funkčných génov</text>
+<text class="lblb" x="600" y="316" text-anchor="middle">Hb Bart, hydrops</text>
+<rect class="stk-acc2" x="336" y="84" width="168" height="72" style="stroke-width:3"/>
+<rect class="stk-acc2" x="336" y="252" width="168" height="72" style="stroke-width:3"/>
+<rect class="bx-k" x="16" y="344" width="22" height="13"/>
+<text class="sub" x="44" y="354" text-anchor="start">zdravý</text>
+<rect class="bx" x="96" y="344" width="22" height="13"/>
+<text class="sub" x="124" y="354" text-anchor="start">tichý nosič</text>
+<rect class="bx-m" x="205" y="344" width="22" height="13"/>
+<text class="sub" x="233" y="354" text-anchor="start">nosič (trait)</text>
+<rect class="cell" x="325" y="344" width="22" height="13"/>
+<text class="sub" x="353" y="354" text-anchor="start">choroba HbH</text>
+<rect class="bx-c" x="434" y="344" width="22" height="13"/>
+<rect class="stk-acc" x="434" y="344" width="22" height="13" style="stroke-width:2.5"/>
+<text class="sub" x="462" y="354" text-anchor="start">Hb Bart – hydrops plodu</text>
+<rect class="bar-m" x="16" y="367" width="12" height="10"/>
+<text class="sub" x="34" y="376" text-anchor="start">funkčný gén α</text>
+<rect class="s-d" x="130" y="367" width="12" height="10" style="fill:none"/>
+<text class="sub" x="148" y="376" text-anchor="start">chýbajúci gén α (delécia)</text>
+<rect class="stk-acc2" x="310" y="366" width="22" height="13" style="stroke-width:3"/>
+<text class="sub" x="338" y="376" text-anchor="start">deti z príkladu: matka --/αα, otec -α/-α</text>
+<text class="sub" x="16" y="398" text-anchor="start">cis (--/αα) a trans (-α/-α): rovnaký krvný obraz, iné riziko pre deti</text>
+
+</svg>
+    <figcaption><b>Obr. 37.5 — Mriežka gamét a fenotyp α-talasémie.</b> Riadky sú gaméty matky, stĺpce gaméty otca; pole ukazuje genotyp dieťaťa, počet funkčných génov α a fenotyp. Hrubý rámik: deti z príkladu nižšie.</figcaption>
+  </figure>
+
+  <div class="box k-kvant keep">
+    <div class="label">Príklad</div>
+    <div class="body">
+      <p><b>Zadanie:</b> Matka --/αα, otec -α/-α, obaja nosiči α-talasémie (trait). Hrozí dieťaťu Hb Bart? <b>Postup:</b> matka odovzdá -- alebo αα (po 1/2), otec vždy -α. <b>Výsledok:</b> 1/2 --/-α (HbH), 1/2 αα/-α (tichý nosič), Hb Bart 0. <b>Prečo:</b> Hb Bart potrebuje -- od oboch rodičov; rozhodne DNA, nie krvný obraz.</p>
+    </div>
+  </div>
+
+  <div class="box k-skr aside keep">
+    <div class="body"><span class="sk"><b>DNA</b> deoxyribonukleová kyselina</span></div>
+  </div>
+
+  <div class="box k-klin aside keep">
+    <div class="label">Klinika</div>
+    <div class="body">
+      <p><b>Od nálezu k príčine.</b> Mikrocytóza pri normálnom železe nie je sideropenická anémia. Kde je alela -- častá, vyšetrujú sa páry pred tehotenstvom: nízke MCV či MCH u oboch a vylúčené nosičstvo β → DNA.</p>
+    </div>
+  </div>
+
+  <div class="box k-skr aside keep">
+    <div class="body"><span class="sk"><b>MCV</b> priemerný objem erytrocytu (<i>mean corpuscular volume</i>)</span> <span class="sk"><b>MCH</b> priemerné množstvo hemoglobínu v erytrocyte (<i>mean corpuscular hemoglobin</i>)</span></div>
+  </div>
+</div>
+
+<!-- ══ 37.5 ════════════════════════════════════════════════════════════ -->
+<h2 class="sec-h" id="sec-37-5"><span class="n">37.5</span><span>Pretrvávajúci HbF: gén γ sa nevypne</span></h2>
+<div class="sec-body">
+  <p>Tretia skupina mutácií mení čas prepisu: gény γ ostanú zapnuté aj v dospelosti. <b>Dedičné pretrvávanie HbF</b> (angl. <i>hereditary persistence of fetal hemoglobin</i>, HPFH) je samo neškodné.</p>
+
+  <div class="box k-jadro aside keep">
+    <div class="label">Jadro</div>
+    <div class="body">
+      <p>HPFH: delécia za <i>HBG2</i> alebo zámena v promótore γ → gén γ bez represorov → HbF aj v dospelosti → zmierni β-talasémiu aj kosáčikovú chorobu. Prírodný vzor liečby.</p>
+    </div>
+  </div>
+
+  <p>Vzniká deléciou v lokuse β za génom <i>HBG2</i> alebo zámenou v promótore génu γ (napr. <i>HBG2</i> c.-211C&gt;T, polymorfizmus XmnI; <i>HBG1</i> c.-170G&gt;A). Delécia odstráni tlmiče alebo priblíži zosilňovače k promótorom γ, zámeny v promótore rušia väzbu represorov BCL11A a ZBTB7A. S ťažkou alelou β zmení major na miernu intermediu (γ nahradí β), pri kosáčikovej chorobe brzdí polymerizáciu HbS; liečba ho napodobňuje.</p>
+</div>
+
+<!-- ══ 37.6 ════════════════════════════════════════════════════════════ -->
+<h2 class="sec-h" id="sec-37-6"><span class="n">37.6</span><span>Dôkaz a zásah</span></h2>
+<div class="sec-body">
+  <p>Diagnostika ide od lacného k presnému: krvný obraz upozorní, analýza hemoglobínov zaradí, DNA určí alelu.</p>
+
+  <div class="box k-jadro aside keep">
+    <div class="label">Jadro</div>
+    <div class="body">
+      <p>Mikrocytóza pri normálnom železe → analýza Hb (HbA₂ &gt; 3,5 %, HbS, Hb Bart) → DNA. Liečba: transfúzie a chelácia · znovu zapnúť HbF · transplantácia · génová terapia.</p>
+    </div>
+  </div>
+
+  <p><b>Krvný obraz</b> nosiča β-talasémie ukáže malé erytrocyty s málo hemoglobínom (↓ MCV, ↓ MCH) pri normálnom železe; bez mikrocytózy β-talasémia nie je, tiché štrukturálne varianty indexy nemenia. <b>Analýza hemoglobínov</b> (elektroforéza, izoelektrická fokusácia, HPLC, aj zo suchej kvapky novorodenca) ich oddelí: nosič β má HbA₂ nad 3,5 %, β⁰/β⁰ nemá HbA; Hb Bart nad 15 % pri narodení vzbudí podozrenie na chorobu HbH, 1–8 % svedčí pre nosiča α. Ostatné formy β-talasémie sa ukážu až v 6.–12. mesiaci, po prepnutí γ → β.</p>
+
+  <div class="box k-morf keep">
+    <div class="label">Čo uvidíš</div>
+    <div class="body">
+      <p>V nátere ukáže β-talasémia anizopoikilocytózu a erytroblasty, HbC šesťboké kryštály a zánik sleziny Howellove–Jollyho telieska. Supravitálne farbenie odhalí pri chorobe HbH zrazeniny β₄ v 5–80 % erytrocytov.</p>
+    </div>
+  </div>
+
+  <figure class="fig keep" id="fig-37-6" style="--fw:720px">
+    <img src="../assets/images/beta-talasemia-nater.jpg" width="1280" height="720" alt="Náter krvi pri β-talasémii (Giemsa). Hľadaj erytrocyty s veľkým svetlým stredom a tenkým okrajom, rôzne veľké a tvarované (hypochrómia, anizopoikilocytóza)." loading="lazy">
+    <figcaption><b>Obr. 37.6 — Náter krvi pri β-talasémii (Giemsa).</b> Hľadaj erytrocyty s veľkým svetlým stredom a tenkým okrajom, rôzne veľké a tvarované (hypochrómia, anizopoikilocytóza). <a class="src-link" href="https://commons.wikimedia.org/wiki/File:B-Thal.jpg" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3h7v7"></path><path d="M21 3l-9 9"></path><path d="M19 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h6"></path></svg>Dr Graham Beards · Wikimedia Commons · CC BY-SA 4.0</a></figcaption>
+  </figure>
+
+  <div class="box k-lab aside keep">
+    <div class="label">V laboratóriu</div>
+    <div class="body">
+      <p><b>Kosáčik v skúmavke.</b> Redukčné činidlo (disiričitan sodný) zbaví HbS kyslíka a vyvolá kosenie aj u nosiča. Test rozpustnosti je skríning, nosiča od choroby neodlíši; potvrdí sa HPLC.</p>
+    </div>
+  </div>
+
+  <p><b>DNA</b> (PCR, MLPA, sekvenovanie, <a class="xref" href="51_pcr_klonovanie_sekvenovanie.html#sec-51-2">→ 51.2</a>) určí alelu; so známymi variantmi rodiny sa vyšetrí aj plod (choriové klky, plodová voda, pupočníková krv) alebo embryo pred prenosom <a class="xref" href="53_metody_prenatalna_dg.html#sec-53-5">→ 53.5</a>. Dvaja nosiči majú v každom tehotenstve 25 % riziko chorého dieťaťa.</p>
+
+  <div class="box k-skr aside keep">
+    <div class="body"><span class="sk"><b>PCR</b> polymerázová reťazová reakcia – namnoženie vybraného úseku DNA</span> <span class="sk"><b>MLPA</b> multiplexová amplifikácia sond závislá od ligácie – zistí počet kópií úsekov DNA</span></div>
+  </div>
+
+  <p><b>Liečba</b> sa delí podľa toho, kam zasahuje:</p>
+
+  <ul>
+    <li><b>tlmiť následky kosenia</b> (podporná liečba): pri bolestivej kríze analgetiká (NSAID, opioidy) a úprava dehydratácie bez preťaženia tekutinami; náhla sekvestrácia v slezine hrozí šokom, preto urgentná transfúzia a po opakovaných ťažkých epizódach splenektómia. Deti bez funkčnej sleziny dostávajú penicilín a očkovanie proti opuzdreným baktériám.</li>
+    <li><b>dodať erytrocyty:</b> transfúzie s cheláciou železa (deferoxamín, deferiprón, deferasirox); luspatercept a mitapivat zlepšia hemoglobín a znížia záťaž transfúziami. Pri intermedii kyselina listová, niekedy splenektómia.</li>
+    <li><b>znovu zapnúť HbF:</b> <b>hydroxymočovina</b> (hydroxyurea) zvýši HbF a uberie polymerizácii aj krízam; pri kosáčikovej chorobe je základom liečby, v gravidite sa vysadí <a class="xref" href="21_replikacia.html#sec-21-6">→ 21.6</a>; pri β-talasémii pomôže len niektorým. Doplnky L-glutamín a crizanlizumab majú obmedzený dôkaz: crizanlizumab stiahli z trhu EÚ (2023), štúdia STAND jeho účinok nepotvrdila.</li>
+    <li><b>nové krvotvorné bunky:</b> transplantácia krvotvorných kmeňových buniek (HSCT) je jediná zavedená kuratívna liečba; deti bez preťaženia železom a hepatomegálie prežívajú bez choroby vo viac než 90 %.</li>
+    <li><b>upraviť vlastné bunky</b> (génová terapia) <a class="xref" href="54_genova_terapia.html#sub-54-4-1">→ 54.4.1</a>: <b>beti-cel</b> pridá gén β lentivírusovým vektorom (FDA 2022; bez transfúzií 91 % liečených bez β⁰/β⁰). <b>Exa-cel</b> upraví CRISPR/Cas9 erytroidný zosilňovač <i>BCL11A</i> a γ sa znovu zapne (FDA: kosáčiková choroba 2023, TDT 2024; bez transfúzií 55 liečených s TDT, 98 %) <a class="xref" href="55_crispr.html#sec-55-3">→ 55.3 Zlom oboch vlákien</a>. Pred vrátením buniek dreň vyprázdni busulfán (riziko nádorov); dlhodobé výsledky chýbajú.</li>
+  </ul>
+
+  <div class="box k-skr aside keep">
+    <div class="body"><span class="sk"><b>NSAID</b> nesteroidové protizápalové lieky (<i>non-steroidal anti-inflammatory drugs</i>)</span> <span class="sk"><b>HSCT</b> transplantácia krvotvorných kmeňových buniek (<i>hematopoietic stem cell transplantation</i>)</span> <span class="sk"><b>FDA</b> americký úrad pre potraviny a liečivá (<i>Food and Drug Administration</i>)</span> <span class="sk"><b>CRISPR</b> systém na cielené strihanie DNA (<i>clustered regularly interspaced short palindromic repeats</i>)</span></div>
+  </div>
+</div>
+
+<!-- ══ 37.7 ════════════════════════════════════════════════════════════ -->
+<h2 class="sec-h" id="sec-37-7"><span class="n">37.7</span><span>Súhrn a rýchle rozlíšenie</span></h2>
+<div class="sec-body">
+  <p>Súhrn sleduje mapu z <a class="xref" href="#sec-37-1">37.1</a>: čo mutácia zmení, čo z toho vznikne a ako sa to dokáže.</p>
+
+  <table class="table keep" id="tab-37-3" style="margin:6px 0">
+    <thead><tr><th>Porucha</th><th>Čo mutácia zmení</th><th>Čo vznikne</th><th>Ako sa dokáže</th><th>Dedičnosť a fenotyp</th></tr></thead>
+    <tbody>
+      <tr><td><b>HbS</b></td><td>zloženie β (Glu6Val)</td><td>polymér, kosáčik</td><td>test kosenia, HPLC</td><td>AR; SS, SC, S/β</td></tr>
+      <tr><td><b>HbC, HbE</b></td><td>zloženie β</td><td>kryštály (HbC); málo mRNA (HbE)</td><td>HPLC, elektroforéza</td><td>AR; mierne</td></tr>
+      <tr><td><b>β-talasémia</b></td><td>množstvo β</td><td>zrazené α, neúčinná erytropoéza</td><td>↑ HbA₂, DNA</td><td>AR; β⁰/β⁰ major</td></tr>
+      <tr><td><b>α-talasémia</b></td><td>množstvo α (delécie)</td><td>β₄ (HbH), γ₄ (Hb Bart)</td><td>Hb Bart pri narodení, zrazeniny HbH, DNA</td><td>AR; --/-- hydrops</td></tr>
+      <tr><td><b>HPFH</b></td><td>čas prepisu γ</td><td>HbF v dospelosti</td><td>↑ HbF, DNA</td><td>neškodné; zmierni β-talasémiu a HbS</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ══ 37.8 ════════════════════════════════════════════════════════════ -->
+<h2 class="sec-h" id="sec-37-8"><span class="n">37.8</span><span>Otázky na zopakovanie</span></h2>
+<div class="sec-body">
+  <ol class="quiz">
+    <li><details><summary>Prečo sa kosáčiková choroba prejaví až v dojčenskom veku, hoci mutácia je prítomná od počatia?</summary><div class="ans">Novorodenec má prevažne HbF (α₂γ₂), ktorý reťazec β nemá a polymerizáciu HbS brzdí. HbF ubúda počas prvého roka, keď tvorbu γ nahradí tvorba β; až potom prevládne HbS. <a class="xref" href="#sec-37-2">→ 37.2</a> · <a class="xref" href="#sub-37-3-1">→ 37.3.1</a></div></details></li>
+    <li><details><summary>Prečo kosenie v cievach samo pribúda a čo ten kruh preruší?</summary><div class="ans">Deoxygenovaný HbS polymerizuje, kosáčiky upchajú malé cievy, tkanivo za nimi stratí kyslík a deoxygenujú sa ďalšie erytrocyty; opakované kosenie bunky navyše odvodní a hustejší HbS polymerizuje ľahšie. Kruh preruší HbF (hydroxymočovina, exa-cel) alebo vyhnutie sa spúšťačom – dehydratácii, chladu, námahe, infekcii. <a class="xref" href="#sub-37-3-1">→ 37.3.1</a><figure class="quiz-fig"><img src="fig/fig-kruh-kosenie.svg" alt="Slučka kosenia" loading="lazy"><figcaption><a class="figref" href="#fig-kruh-kosenie">Obr. 37.3</a> — Slučka kosenia</figcaption></figure></div></details></li>
+    <li><details><summary>Prečo pri β-talasémii škodí najmä reťazec, ktorého je dosť?</summary><div class="ans">Voľné reťazce α bez partnera β sa zrážajú v erytroidných prekurzoroch, oxidačne ich poškodia a vyvolajú apoptózu; erytropoéza je neúčinná. Preto súčasná α-talasémia priebeh zmierni a nadbytok génov α zhorší. <a class="xref" href="#sub-37-4-1">→ 37.4.1</a></div></details></li>
+    <li><details><summary>Prečo HbE spôsobí talasemický obraz, hoci ide o zámenu aminokyseliny?</summary><div class="ans">Zámena v kodóne 26 otvorí skryté zostrihové miesto; časť pre-mRNA sa zostrihne nesprávne, správnej mRNA je menej a nosič má len 25–30 % HbE. Ide o poruchu zostrihu ako pri časti alel β⁺. <a class="xref" href="#sub-37-3-2">→ 37.3.2</a> · <a class="xref" href="22_transkripcia.html#sub-22-4-2">→ 22.4.2</a></div></details></li>
+    <li><details><summary>Prípad: Obaja rodičia majú mikrocytózu pri normálnom železe a HbA₂ nie je zvýšený. Plod má v 20. týždni rozsiahle opuchy a výpotky. Čo sa pravdepodobne stalo a čo mohlo riziko odhaliť vopred?</summary><div class="ans">Bez zvýšeného HbA₂ nejde o nosičstvo β; mikrocytóza ukazuje na α-talasémiu. Ak sú obaja nosiči α⁰ (--/αα), plod mohol zdediť -- od oboch (--/--): tvorí len Hb Bart, ktorý kyslík neodovzdá, a vznikne hydrops. Riziko odhalí DNA rodičov pred tehotenstvom; pri -α/-α u jedného z nich by Hb Bart vzniknúť nemohol. <a class="xref" href="#sub-37-4-2">→ 37.4.2</a></div></details></li>
+    <li><details><summary>Prečo sa alela HbS udrží v oblastiach malárie, hoci homozygotov poškodzuje?</summary><div class="ans">Heterozygot HbAS je chránený pred ťažkou maláriou a sám neochorie. Selekcia odstraňuje alelu A v obetiach malárie a alelu S v chorých HbSS; frekvencia sa ustáli tam, kde sa obe straty vyrovnajú. <a class="xref" href="32_populacna_genetika.html#sec-32-7">→ 32.7</a></div></details></li>
+    <li><details><summary>Prečo zámena v kodóne 6 génu <i>HBB</i> zmení bielkovinu, kým zámena uprostred intrónu 2 často nie? V ktorom exóne kodón 6 leží?</summary><div class="ans">Gén <i>HBB</i> má tri exóny a dva intróny. Intróny sa pri zostrihu vystrihnú a do mRNA prejdú len exóny; kodón 6 leží v exóne 1, preto zámena GAG → GTG zmení reťazec (HbS). Zmena v intróne škodí, len keď pokazí zostrihové miesto alebo vytvorí nové – tak vzniká časť alel β⁺. <a class="xref" href="#sec-37-2">→ 37.2</a> · <a class="xref" href="#sub-37-4-1">→ 37.4.1</a><figure class="quiz-fig"><img src="fig/fig-gen-hbb.svg" alt="Stavba génu HBB" loading="lazy"><figcaption><a class="figref" href="#fig-gen-hbb">Obr. 37.2</a> — Stavba génu HBB</figcaption></figure></div></details></li>
+  </ol>
+</div>
+
+<!-- ══ 37.9 ════════════════════════════════════════════════════════════ -->
+<h2 class="sec-h" id="sec-37-9"><span class="n">37.9</span><span>Zdroje</span></h2>
+<div class="sec-body src">
+  <div class="micro" style="margin-top:8px">Učebnice (kontrola faktov)</div>
+
+  <ul>
+    <li>Alberts B. a kol.: <i>Molecular Biology of the Cell</i>, 4. vyd. New York: Garland Science, 2002 – oblasť kontroly lokusu β-globínu. <a href="https://www.ncbi.nlm.nih.gov/books/NBK26872/" target="_blank" rel="noopener noreferrer">NBK26872</a></li>
+    <li>Brown T. A.: <i>Genomes</i>, 2. vyd. Oxford: Wiley-Liss, 2002 – globínové lokusy a stavba génu <i>HBB</i>. <a href="https://www.ncbi.nlm.nih.gov/books/NBK21120/" target="_blank" rel="noopener noreferrer">NBK21120</a> · <a href="https://www.ncbi.nlm.nih.gov/books/NBK21132/" target="_blank" rel="noopener noreferrer">NBK21132</a></li>
+    <li>Morrison P. J., Spence R. A. J.: <i>Genetics for Surgeons</i>, 2005 – slovník (kodón 6 <i>HBB</i>). <a href="https://www.ncbi.nlm.nih.gov/books/NBK7553/" target="_blank" rel="noopener noreferrer">NBK7553</a></li>
+    <li>Institute of Medicine: <i>Genes, Behavior, and the Social Environment</i>, 2006 – kosáčiková choroba. <a href="https://www.ncbi.nlm.nih.gov/books/NBK19938/" target="_blank" rel="noopener noreferrer">NBK19938</a></li>
+  </ul>
+
+  <div class="micro" style="margin-top:8px">Databázy, odporúčania a prehľady</div>
+
+  <ul>
+    <li>Taher A. a kol.: TIF Guidelines for the Management of Transfusion-Dependent β-Thalassaemia, 5. vyd. 2025, kap. 1. <a href="https://www.ncbi.nlm.nih.gov/books/NBK614253/" target="_blank" rel="noopener noreferrer">NBK614253</a></li>
+    <li>TIF Guidelines for the Management of Non-Transfusion-Dependent β-Thalassaemia, 2023. <a href="https://www.ncbi.nlm.nih.gov/books/NBK599490/" target="_blank" rel="noopener noreferrer">NBK599490</a></li>
+    <li>Amid A. a kol.: TIF Guidelines for the Management of α-Thalassaemia, 2023. <a href="https://www.ncbi.nlm.nih.gov/books/NBK602226/" target="_blank" rel="noopener noreferrer">NBK602226</a></li>
+    <li>GeneReviews: <a href="https://www.ncbi.nlm.nih.gov/books/NBK1435/" target="_blank" rel="noopener noreferrer">Alpha-Thalassemia</a> · <a href="https://www.ncbi.nlm.nih.gov/books/NBK1426/" target="_blank" rel="noopener noreferrer">Beta-Thalassemia</a> · <a href="https://www.ncbi.nlm.nih.gov/books/NBK1377/" target="_blank" rel="noopener noreferrer">Sickle Cell Disease</a></li>
+    <li>StatPearls: <a href="https://www.ncbi.nlm.nih.gov/books/NBK482164/" target="_blank" rel="noopener noreferrer">Sickle Cell Disease</a> · <a href="https://www.ncbi.nlm.nih.gov/books/NBK559043/" target="_blank" rel="noopener noreferrer">Hemoglobin C Disease</a> · <a href="https://www.ncbi.nlm.nih.gov/books/NBK539815/" target="_blank" rel="noopener noreferrer">Oxyhemoglobin Dissociation Curve</a> · <a href="https://www.ncbi.nlm.nih.gov/books/NBK526028/" target="_blank" rel="noopener noreferrer">afinita HbF, formy T a R</a> · <a href="https://www.ncbi.nlm.nih.gov/books/NBK544245/" target="_blank" rel="noopener noreferrer">Embryology, Hematopoiesis</a></li>
+    <li>MedlinePlus Genetics: <a href="https://medlineplus.gov/genetics/gene/hbb/" target="_blank" rel="noopener noreferrer">HBB gene</a></li>
+    <li>HGNC: <a href="https://www.genenames.org/data/gene-symbol-report/#!/symbol/HBZP1" target="_blank" rel="noopener noreferrer">HBZP1</a> · <a href="https://www.genenames.org/data/gene-symbol-report/#!/symbol/HBAP1" target="_blank" rel="noopener noreferrer">HBAP1</a> · <a href="https://www.genenames.org/data/gene-symbol-report/#!/symbol/HBM" target="_blank" rel="noopener noreferrer">HBM</a> (predošlý symbol HBAP2)</li>
+    <li>CDA-AMC: Exagamglogene Autotemcel (Casgevy), Clinical Review, 2025. <a href="https://www.ncbi.nlm.nih.gov/books/NBK614940/" target="_blank" rel="noopener noreferrer">NBK614940</a></li>
+    <li>Články, čítané len abstrakty: Proudfoot a Maniatis 1980 (PMID 7407925) · Proudfoot 1982 (PMID 6297773) · Gonzalez-Redondo 1988 (PMID 3219296) · Goh 2005 (PMID 15855277) · Moleirinho 2013 (PMID 23431002) · Shimotsuma 2010 (PMID 20231293) · Okamura 2009 (PMID 19690216) · Wen 2000 (PMID 10688646) · Zhang 1993 (PMID 8455611) · Moore 2020 (PMID 32722952) · Garapati 2026 (PMID 42004318) · Chen 2019 (PMID 31072835) · Braunitzer 1980 (PMID 7453084) · Xu 2010 (PMID 20395365) · Mandal 2020 (PMID 32189305) · Renaudier 2014 (PMID 25282490) · Kamel 2026 (PMID 42247988) · Kilian 2015 (PMID 25701664) · Lessin 1969 (PMID 5807277) · Jamsai 2006 (PMID 16631345) · Arif 2020 (PMID 31930879) · Aziz 2021 (PMID 34605493) · Poulaki 2026 (PMID 42178748) · Tucker 1978 (PMID 274697) · Giacometti 1980 (PMID 7391013) · Di Iorio 1984 (PMID 6096143) · Cokic 2003 (PMID 12531879) · Poppenborg 2026 (PMID 43077080) · Topfer 2022 (PMID 35090172) · Wang 2026 (PMID 41191525) · Usmani 2026 (PMID 42859304) · Inam 2025 (PMID 41223813) · Kapoor a Bhatia 2026 (PMID 42897010) · Musallam 2026 (PMID 42584024) · Mendez-Marti 2024 (PMID 38993742) · Essel 2026 (PMID 42422163) · Razafindrakoto 2026 (<i>S Afr J Bot</i> 190:11–20) · Luo 2026 (PMID 43115994) · Ning 2026 (PMID 42434345) · Liang 2026 (PMID 43191549) · Aykut 2026 (PMID 42483976) · Craik 1980 (PMID 6929492) · Vidaud 1989 (PMID 2915972) · Iida 1997 (PMID 9586060) · Yagi 1986 (PMID 3785159) · Russell 1998 (PMID 9528789) · Liebhaber 1996 (PMID 8649371) · Pace 2006 (PMID 16607652) · Marks 1989 (PMID 28514071) · Chauhan 2023 (PMID 36978988) · Srinivasulu 2006 (PMID 17131194) · Virshup 1983 (PMID 6859031) · Zinkham 1979 (PMID 439565) · Zinkham 1989 (PMID 2677598) · Moassas 2019 (PMID 30777047) · Karkoska 2025 (PMID 40085957) · Abboud 2025, štúdia STAND (PMID 40088922) · Locatelli 2026 (PMID 43187780)</li>
+  </ul>
+
+  <div class="micro" style="margin-top:8px">Obrázky</div>
+
+  <p>Schémy 37.1, 37.2, 37.3 a 37.5 sú vlastné (CC BY-NC-SA 4.0). Fotografie: <a class="figref" href="#fig-37-4" data-fig="fig-37-4">Obr. 37.4</a> – Keith Chambers, Wikimedia Commons, CC BY-SA 3.0; <a class="figref" href="#fig-37-6" data-fig="fig-37-6">Obr. 37.6</a> – Dr Graham Beards, Wikimedia Commons, CC BY-SA 4.0. Súhrn je v registri <code>ZDROJE-OBRAZKOV.md</code>.</p>
+</div>
+
+<p class="next"><b>Pokračuje v:</b>
+  <a class="xref" href="38_enzymopatie_farmakogenetika.html">→ 38 Enzymopatie a farmakogenetika</a>
+</p>
+
+<div class="running-foot">
+  <span>BIOLA — poznámky z lekárskej biológie a genetiky · Kapitola 37</span>
+  <span class="tnum">§ 37.1–37.9</span>
+</div>
+
+</main>
+  </div>
+  <div class="site-spacer" aria-hidden="true"></div>
+</div>
+
+<script src="../assets/js/site.js" defer></script>
+<script src="../assets/js/peek.js" defer></script>
+<script src="../assets/js/toc-collapse.js" defer></script>
+<script>
+/* tlač kapitoly otvorenej v ráme hlavnej stránky (index.html).
+   Rodič pošle "pf:print"; Ctrl/Cmd+P vo vnútri rámu tlačí rám, nie obsah knihy. */
+(function(){
+  var imgs = function(){ return Array.prototype.slice.call(document.querySelectorAll('img[loading="lazy"]')); };
+  // lenivé obrázky sa po načítaní stránky dotiahnu na pozadí, aby v tlači neboli prázdne
+  window.addEventListener("load", function(){ setTimeout(function(){ imgs().forEach(function(i){ i.loading = "eager"; }); }, 800); });
+  // v tlači sú odpovede na otázky vidieť (zatvorený <details> by sa vytlačil bez nich)
+  var shut = [];
+  // predvolený názov súboru pri tlači = kapitola („Kapitola 3 – Zápal …“); title sa po tlači vráti
+  // (po maximalizovanom náhľade je v document.title už iná kapitola, preto sa číta až teraz)
+  var keep = null;
+  // číslo kapitoly môže mať písmeno (1a, 28b) – 9. 12. 2026 to zastavilo ukladanie MIKRY (rozlozenie.js „tlač na iPade“)
+  function printTitle(){ return document.title.replace(/^(\d+[a-z]?) · /, "Kapitola $1 – "); }
+  function titleOn(){ if (keep === null) { keep = document.title; document.title = printTitle(); } }
+  function titleOff(){ if (keep !== null) { document.title = keep; keep = null; } }
+  window.addEventListener("beforeprint", function(){ titleOn(); shut = Array.prototype.filter.call(document.querySelectorAll("ol.quiz details"), function(d){ return !d.open; }); shut.forEach(function(d){ d.open = true; }); });
+  window.addEventListener("afterprint", function(){ titleOff(); shut.forEach(function(d){ d.open = false; }); shut = []; });
+  /* iPad a iPhone (26. 11. 2026, autor: „na iPade aj iPhone nejde sťahovať PDF, nič nespraví, alebo to zle rozhodí“):
+     Safari na iOS rám nevytlačí – print() v ráme vytlačí hlavnú stránku (len pokyn „Takto sa kapitola nevytlačí“)
+     alebo ho bez priameho ťuknutia ignoruje. Hlavná stránka preto kapitolu otvorí samostatne s ?tlac=1 a tlač tu
+     spustí ťuknutie na tlačidlo (print() priamo v obsluhe ťuknutia, nie po čakaní – inak ho iOS zahodí).
+     Stráži tools/rozlozenie.js („tlač na iPade“). */
+  if (window.top === window.self && /[?&]tlac=1(&|$)/.test(location.search)) (function(){
+    var q = location.search.replace(/[?&]tlac=1(?=&|$)/, "").replace(/^&/, "?");
+    try { history.replaceState(history.state, "", location.pathname + q + location.hash); } catch (e) {}
+    var all = Array.prototype.slice.call(document.images);
+    all.forEach(function(i){ i.loading = "eager"; });
+    var t0 = Date.now(), zobral = false, el = document.createElement("div");
+    el.className = "pf-tlac";
+    el.setAttribute("role", "region");
+    el.setAttribute("aria-label", "Tlač kapitoly");
+    el.innerHTML = '<b>Tlač kapitoly</b><span class="pf-tlac-st"></span>' +
+      '<button type="button" class="pf-tlac-go" disabled>Tlačiť / uložiť PDF</button><button type="button" class="pf-tlac-x">← Späť</button>' +
+      '<p>PDF: v okne tlače ťukni na ikonu <b>Zdieľať</b> a vyber <b>Uložiť do Súborov</b>.</p><p class="pf-tlac-help" hidden></p>';
+    document.body.appendChild(el);
+    var go = el.querySelector(".pf-tlac-go"), st = el.querySelector(".pf-tlac-st"), help = el.querySelector(".pf-tlac-help");
+    (function wait(){
+      var n = all.filter(function(i){ return i.complete; }).length;
+      if (n >= all.length || Date.now() - t0 > 8000) { go.disabled = false; st.textContent = ""; }
+      else { st.textContent = "Načítavam obrázky " + n + "/" + all.length + "…"; setTimeout(wait, 200); }
+    })();
+    window.addEventListener("beforeprint", function(){ zobral = true; });
+    go.addEventListener("click", function(){
+      zobral = false;
+      help.hidden = true;
+      titleOn();
+      Array.prototype.forEach.call(document.querySelectorAll("ol.quiz details"), function(d){ d.open = true; });
+      keep = null;   // názov a otvorené odpovede ostávajú – iOS tlačí aj po návrate z print()
+      try { window.print(); } catch (e) {}
+      setTimeout(function(){
+        if (zobral || document.visibilityState !== "visible") return;
+        help.innerHTML = "Ak sa okno tlače neotvorilo: v Safari ťukni na <b>Zdieľať</b> → <b>Tlačiť</b>. V appke z plochy to iOS niekedy nedovolí – otvor knihu v Safari.";
+        help.hidden = false;
+      }, 2500);
+    });
+    el.querySelector(".pf-tlac-x").addEventListener("click", function(){
+      location.replace("../index.html#" + location.pathname.split("/").pop().replace(/\.html$/, ""));
+    });
+  })();
+  if (window.top === window.self) return;
+  // v ráme berie prehliadač názov súboru z hlavnej stránky → pošli jej názov kapitoly
+  window.addEventListener("afterprint", function(){ try { window.parent.postMessage({ pf: "title", title: null }, "*"); } catch (e) {} });
+  function printMe(){
+    var all = Array.prototype.slice.call(document.images);
+    all.forEach(function(i){ i.loading = "eager"; });
+    try { window.parent.postMessage({ pf: "title", title: printTitle() }, "*"); } catch (e) {}
+    var t0 = Date.now();
+    (function wait(){
+      if (Date.now() - t0 > 150 && (all.every(function(i){ return i.complete; }) || Date.now() - t0 > 4000)) { try { window.focus(); window.print(); } catch (e) {} }
+      else setTimeout(wait, 100);
+    })();
+  }
+  window.addEventListener("message", function(e){ if (e.data === "pf:print") printMe(); });
+  document.addEventListener("keydown", function(e){
+    if ((e.ctrlKey || e.metaKey) && !e.altKey && (e.key === "p" || e.key === "P")) { e.preventDefault(); printMe(); }
+  });
+})();
+</script>
+<script src="../assets/glossary/01-bunka.js" defer></script>
+<script src="../assets/glossary/02-mikroskopia.js" defer></script>
+<script src="../assets/glossary/03-bielkoviny-glycidy.js" defer></script>
+<script src="../assets/glossary/04-nukleove-kyseliny.js" defer></script>
+<script src="../assets/glossary/05-biomembrany.js" defer></script>
+<script src="../assets/glossary/06-membranovy-transport.js" defer></script>
+<script src="../assets/glossary/07-osmoza-hemolyza.js" defer></script>
+<script src="../assets/glossary/08-er-ribozomy.js" defer></script>
+<script src="../assets/glossary/09-golgi-exocytoza.js" defer></script>
+<script src="../assets/glossary/10-endocytoza-lyzozomy.js" defer></script>
+<script src="../assets/glossary/11-mitochondrie.js" defer></script>
+<script src="../assets/glossary/12-jadro-jadierko.js" defer></script>
+<script src="../assets/glossary/13-chromatin-chromozom.js" defer></script>
+<script src="../assets/glossary/14-signalizacia.js" defer></script>
+<script src="../assets/glossary/15-cytoskelet.js" defer></script>
+<script src="../assets/glossary/16-bunkovy-cyklus-mitoza.js" defer></script>
+<script src="../assets/glossary/17-regulacia-cyklu.js" defer></script>
+<script src="../assets/glossary/18-meioza-gametogeneza.js" defer></script>
+<script src="../assets/glossary/19-vonkajsie-prostredie.js" defer></script>
+<script src="../assets/glossary/20-variabilita-statistika.js" defer></script>
+<script src="../assets/glossary/21-replikacia.js" defer></script>
+<script src="../assets/glossary/22-transkripcia.js" defer></script>
+<script src="../assets/glossary/23-translacia.js" defer></script>
+<script src="../assets/glossary/24-epigenetika.js" defer></script>
+<script src="../assets/glossary/25-nekodujuce-rna.js" defer></script>
+<script src="../assets/glossary/26-mendelizmus.js" defer></script>
+<script src="../assets/glossary/27-krvne-skupiny.js" defer></script>
+<script src="../assets/glossary/28-interakcie-genov.js" defer></script>
+<script src="../assets/glossary/29-vazba-genov.js" defer></script>
+<script src="../assets/glossary/30-dedicnost-pohlavie.js" defer></script>
+<script src="../assets/glossary/31-rodokmene.js" defer></script>
+<script src="../assets/glossary/32-populacna-genetika.js" defer></script>
+<script src="../assets/glossary/33-polygenna-dermatoglyfika.js" defer></script>
+<script src="../assets/glossary/34-mutacie-mutageny.js" defer></script>
+<script src="../assets/glossary/35-genove-mutacie.js" defer></script>
+<script src="../assets/glossary/36-reparacia.js" defer></script>
+<script src="../assets/glossary/37-hemoglobinopatie.js" defer></script>
+<script src="../assets/glossary/38-enzymopatie-farmakogenetika.js" defer></script>
+<script src="../assets/glossary/39-karyotyp.js" defer></script>
+<script src="../assets/glossary/40-chromozomove-aberacie.js" defer></script>
+<script src="../assets/glossary/41-aneuploidie.js" defer></script>
+<script src="../assets/glossary/42-genetika-virusov.js" defer></script>
+<script src="../assets/glossary/43-mobilna-dna.js" defer></script>
+<script src="../assets/glossary/44-onkogeny-supresory.js" defer></script>
+<script src="../assets/glossary/45-onkogenne-virusy.js" defer></script>
+<script src="../assets/glossary/46-apoptoza-nekroza.js" defer></script>
+<script src="../assets/glossary/47-ontogeneza-teratologia.js" defer></script>
+<script src="../assets/glossary/48-kmenove-bunky-regeneracia.js" defer></script>
+<script src="../assets/glossary/49-imunogenetika.js" defer></script>
+<script src="../assets/glossary/50-hybridizacia-restrikcia.js" defer></script>
+<script src="../assets/glossary/51-pcr-klonovanie-sekvenovanie.js" defer></script>
+<script src="../assets/glossary/52-fuzia-monoklonalne.js" defer></script>
+<script src="../assets/glossary/53-metody-prenatalna-dg.js" defer></script>
+<script src="../assets/glossary/54-genova-terapia.js" defer></script>
+<script src="../assets/glossary/55-crispr.js" defer></script>
+<script src="../assets/glossary/96-obrazky.js" defer></script>
+<script src="../assets/glossary/98-kde.js" defer></script>
+<script src="../assets/js/pf-match.js" defer></script>
+<script src="../assets/js/glossary.js" defer></script>
+<script src="../assets/js/view-toggle.js" defer></script>
+</body>
+</html>

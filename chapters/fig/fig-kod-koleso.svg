@@ -1,0 +1,340 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="14.8 18.6 655.4 452.2" role="img" aria-labelledby="tfigkodkoleso">
+<style data-standalone="1">
+svg{--paper:#fff;--raised:#fff;--on-accent:#fff;--color-bg:#f3f2f2;--color-surface:#eae9e9;--color-text:#201e1d;--color-accent:#0088b0;--color-accent-2:#d6006c;--color-divider:color-mix(in srgb,var(--color-text) 16%,transparent);--color-neutral-100:#f8f4f4;--color-neutral-200:#eae7e7;--color-neutral-300:#d7d3d3;--color-neutral-400:#bab6b6;--color-neutral-500:#9b9797;--color-neutral-600:#7d7979;--color-neutral-700:#605d5d;--color-neutral-800:#444141;--color-neutral-900:#2d2b2b;--color-accent-100:#e9f8ff;--color-accent-200:#cbeeff;--color-accent-300:#99e0ff;--color-accent-400:#62c5ee;--color-accent-500:#38a6cf;--color-accent-600:#1186ac;--color-accent-700:#006786;--color-accent-800:#004961;--color-accent-900:#0a303e;--color-accent-2-100:#fff1f4;--color-accent-2-200:#ffdee6;--color-accent-2-300:#ffc0d0;--color-accent-2-400:#ff90b1;--color-accent-2-500:#ff458e;--color-accent-2-600:#d82071;--color-accent-2-700:#aa0b56;--color-accent-2-800:#790e3d;--color-accent-2-900:#4b1528;--color-process-yellow:#edbb00;--font-heading:"Source Serif 4",system-ui,serif;--font-heading-weight:600;--font-body:"Source Serif 4",system-ui,serif;--font-mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;--space-1:5px;--space-2:10px;--space-3:15px;--space-4:20px;--space-6:30px;--space-8:40px;--radius-sm:1px;--radius-md:2px;--radius-lg:4px;--shadow-sm:0 1px 2px color-mix(in srgb,rgb(45,43,43) 14%,transparent);--shadow-md:0 3px 10px color-mix(in srgb,rgb(45,43,43) 16%,transparent);--shadow-lg:0 12px 32px color-mix(in srgb,rgb(45,43,43) 22%,transparent);--color-accent:#a1306e;--color-accent-2:#4f46a8;--color-accent-100:#f7eef3;--color-accent-200:#efdce6;--color-accent-300:#deb7cc;--color-accent-400:#cb8daf;--color-accent-500:#b65e8e;--color-accent-600:#a1306e;--color-accent-700:#84275a;--color-accent-800:#641e44;--color-accent-900:#40132c;--color-accent-2-100:#f1f0f8;--color-accent-2-200:#e1e0f0;--color-accent-2-300:#c1bee1;--color-accent-2-400:#9e99cf;--color-accent-2-500:#766fbb;--color-accent-2-600:#4f46a8;--color-accent-2-700:#41398a;--color-accent-2-800:#312b68;--color-accent-2-900:#201c43;--site-accent:#a1306e;--site-accent-2:#4f46a8;font-family:"Source Serif 4",Georgia,serif}
+svg{margin:12px 0;break-inside:avoid;max-width:700px}
+svg{width:100%;height:auto;display:block;font-family:var(--font-body)}
+.ax{stroke:var(--color-neutral-400);stroke-width:1}
+.grid{stroke:var(--color-neutral-300);stroke-width:1;stroke-dasharray:2 3}
+.ser{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.s-c{stroke:var(--color-accent)}
+.s-m{stroke:var(--color-accent-2)}
+.s-k{stroke:var(--color-neutral-700)}
+.f-c{fill:var(--color-accent);opacity:.13}
+.f-m{fill:var(--color-accent-2);opacity:.13}
+.band-c{fill:var(--color-accent-100)}
+.band-m{fill:var(--color-accent-2-100)}
+.tick{font-size:9.5px;fill:var(--color-neutral-600);font-variant-numeric:tabular-nums}
+.lbl{font-size:10.5px;fill:var(--color-neutral-800)}
+.lbl-c{font-size:10.5px;fill:var(--color-accent-700)}
+.lbl-m{font-size:10.5px;fill:var(--color-accent-2-700)}
+.cap{font-size:9.5px;fill:var(--color-neutral-600);letter-spacing:.08em;text-transform:uppercase}
+.mark{stroke:var(--color-neutral-800);stroke-width:1;stroke-dasharray:3 3}
+.bar-c{fill:var(--color-accent-500)}
+.bar-m{fill:var(--color-accent-2-500)}
+.bx{fill:var(--color-neutral-200)}
+.bx-c{fill:var(--color-accent-200)}
+.bx-m{fill:var(--color-accent-2-200)}
+.bx-k{fill:var(--color-neutral-100);stroke:var(--color-neutral-400)}
+.mk{fill:var(--color-neutral-700)}
+.arw{fill:none;stroke:var(--color-neutral-700);stroke-width:1.5}
+.arwd{fill:none;stroke:var(--color-neutral-600);stroke-width:1.3;stroke-dasharray:5 4}
+.cell{fill:var(--color-accent-100);stroke:var(--color-accent-600);stroke-width:1.5}
+.nuc{fill:var(--color-accent-400);stroke:var(--color-accent-800);stroke-width:1}
+.cellm{fill:var(--color-accent-2-100);stroke:var(--color-accent-2-600);stroke-width:1.5}
+.nucm{fill:var(--color-accent-2-500);stroke:var(--color-accent-2-800);stroke-width:1}
+.dot{fill:var(--color-neutral-700)}
+.dotm{fill:var(--color-accent-2-600)}
+.lblb{font-size:11px;font-weight:600;fill:var(--color-neutral-900)}
+.sub{font-size:9.5px;fill:var(--color-neutral-700)}
+.zone-r{fill:var(--color-accent-2-100)}
+.zone-i{fill:var(--color-accent-100)}
+.s-d{stroke:var(--color-neutral-700);stroke-dasharray:6 4}
+.s-t{stroke:var(--color-neutral-700);stroke-dasharray:2 4}
+.fill-acc{fill:var(--color-accent-500)}
+.fill-acc2{fill:var(--color-accent-2-500)}
+.stk-acc{fill:none;stroke:var(--color-accent-600);stroke-width:2}
+.stk-acc2{fill:none;stroke:var(--color-accent-2-600);stroke-width:2}
+.stk-n{fill:none;stroke:var(--color-neutral-600);stroke-width:1.3}
+svg{--sch-koe:#fae28c;--sch-koe-s:#c2940a;--sch-koe-t:#3a2d00;--sch-akt:#1f7d38;--sch-inh:#cd2b26}
+.bd{fill:none;stroke:var(--color-neutral-900);stroke-width:1.25;stroke-linecap:round}
+.bd.bb{stroke-width:3.6;stroke-linecap:butt}
+.wg{fill:var(--color-neutral-900);stroke:var(--color-neutral-900);stroke-width:.5;stroke-linejoin:round}
+.at{font-size:10.5px;fill:var(--color-neutral-900)}
+.at .ix{font-size:7.4px}
+.pc{fill:var(--paper);stroke:var(--color-neutral-900);stroke-width:1.1}
+.at.pt{font-size:9px;font-weight:600}
+.nm{font-size:7px;fill:var(--color-neutral-600)}
+.bd.hl{stroke:var(--color-accent-600);stroke-width:1.7}
+.bd.bb.hl{stroke-width:3.6}
+.wg.hl{fill:var(--color-accent-600);stroke:var(--color-accent-600)}
+.at.hl{fill:var(--color-accent-700);font-weight:600}
+.pc.hl{fill:var(--color-accent-100);stroke:var(--color-accent-600);stroke-width:1.5}
+.bd.hl2{stroke:var(--color-accent-2-600);stroke-width:1.7}
+.bd.bb.hl2{stroke-width:3.6}
+.wg.hl2{fill:var(--color-accent-2-600);stroke:var(--color-accent-2-600)}
+.at.hl2{fill:var(--color-accent-2-700);font-weight:600}
+.pc.hl2{fill:var(--color-accent-2-100);stroke:var(--color-accent-2-600);stroke-width:1.5}
+.t-zv{font-size:10.5px;font-weight:700;fill:var(--color-accent-700)}
+.t-zv2{font-size:10.5px;font-weight:700;fill:var(--color-accent-2-700)}
+.mk-zv{fill:var(--color-accent-500)}
+.zv-s{fill:none;stroke:var(--color-accent-500);stroke-width:1.2}
+.zv2-s{fill:none;stroke:var(--color-accent-2-500);stroke-width:1.2}
+.halo{fill:none;stroke:var(--paper);stroke-width:5.5;stroke-linecap:butt}
+text.lem,.lem text{paint-order:stroke;stroke:var(--paper);stroke-width:4px;stroke-linejoin:round}
+.br-zv{fill:none;stroke:var(--color-accent-600);stroke-width:1.3}
+.br-zv2{fill:none;stroke:var(--color-accent-2-600);stroke-width:1.3}
+.mk-zv2{fill:var(--color-accent-2-500)}
+.mn{font-size:10.5px;font-weight:600;fill:var(--color-neutral-900)}
+.ms{font-size:9px;fill:var(--color-neutral-700)}
+.rx{fill:none;stroke:var(--color-neutral-800);stroke-width:1.5}
+.rx.nv{stroke:var(--color-neutral-900);stroke-width:2.8}
+.enz{font-size:10px;font-style:italic;fill:var(--color-accent-700)}
+.enz .kr{font-style:normal;font-weight:600;fill:var(--color-neutral-900)}
+.koe{fill:var(--sch-koe);stroke:var(--sch-koe-s);stroke-width:.8}
+.koet{font-size:9.5px;font-weight:600;fill:var(--sch-koe-t)}
+.koa{fill:none;stroke:var(--sch-koe-s);stroke-width:1.3}
+.akt{fill:none;stroke:var(--sch-akt);stroke-width:1.4;stroke-dasharray:5 3.5}
+.inh{fill:none;stroke:var(--sch-inh);stroke-width:1.4;stroke-dasharray:5 3.5}
+.vz{fill:none;stroke:var(--color-neutral-600);stroke-width:1.3;stroke-dasharray:5 3.5}
+.akt.plna,.inh.plna,.vz.plna{stroke-dasharray:none}
+.t-akt{font-size:10px;font-weight:600;fill:var(--sch-akt)}
+.t-inh{font-size:10px;font-weight:600;fill:var(--sch-inh)}
+.mk-nv{fill:var(--color-neutral-900)}
+.mk-n{fill:var(--color-neutral-600)}
+.mk-akt{fill:var(--sch-akt)}
+.mk-koe{fill:var(--sch-koe-s)}
+.mk-inh{fill:none;stroke:var(--sch-inh);stroke-width:2.2}
+.komp{fill:var(--color-neutral-100);stroke:var(--color-neutral-400);stroke-width:1;stroke-dasharray:2 3}
+.komp-m{fill:var(--color-accent-100);stroke:var(--color-accent-400);stroke-width:1.2}
+.rk,.rk-a{cursor:pointer;outline:none}
+.rk-hit{fill:transparent;stroke:transparent;stroke-width:14;pointer-events:all}
+.rk-b circle{fill:var(--color-accent-600);stroke:var(--paper);stroke-width:1.3}
+.rk-b path{fill:none;stroke:var(--on-accent);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.rk-b.rk-l circle{fill:var(--color-neutral-700)}
+.rk.is-open>.rk-b .rk-v{display:none}
+.rk.is-open>.rk-b circle{fill:var(--color-accent-800)}
+.rk:hover>.rk-b circle,.rk:focus-visible>.rk-b circle{fill:var(--color-accent-800)}
+.rk-a:hover>.rk-b circle,.rk-a:focus-visible>.rk-b circle{fill:var(--color-neutral-900)}
+.rk:hover>rect:not(.rk-hit),.rk-a:hover>rect:not(.rk-hit),.rk:focus-visible>rect:not(.rk-hit),.rk-a:focus-visible>rect:not(.rk-hit),.rk.is-open>rect:not(.rk-hit){stroke:var(--color-accent-600);stroke-width:1.4}
+.rk:hover>.rk-hit,.rk-a:hover>.rk-hit,.rk:focus-visible>.rk-hit,.rk-a:focus-visible>.rk-hit{fill:var(--color-accent-100)}
+.rk-panel{display:none}
+.rk-panel.is-open{display:inline}
+.rk-bg{fill:var(--color-neutral-100)}
+.rk-line{fill:none;stroke:var(--color-accent-600);stroke-width:1.5}
+.rk-t{font-size:10.5px;font-weight:600;letter-spacing:.02em;fill:var(--color-accent-800)}
+.rk-x circle{fill:var(--paper);stroke:var(--color-neutral-400);stroke-width:1}
+.rk-x path{fill:none;stroke:var(--color-neutral-700);stroke-width:1.5;stroke-linecap:round}
+.rk-x:hover circle,.rk-x:focus-visible circle{stroke:var(--color-accent-600);fill:var(--color-accent-100)}
+.rk-n{font-size:9.5px;fill:var(--color-neutral-800)}
+.rk-n b,.rk-n .b{font-weight:600}
+a[href]{cursor:pointer}
+a[href] rect{transition:stroke-width .15s, filter .15s}
+a[href]:hover rect,a[href]:focus-visible rect{stroke-width:2.2;filter:brightness(.96)}
+a[href]:focus-visible{outline:none}
+</style>
+<title id="tfigkodkoleso">Genetický kód ako koleso. Kodón sa číta od stredu von: vnútorný kruh je prvá báza od 5′ konca, stredný druhá, vonkajší tretia, na okraji aminokyselina. AUG je zvýraznený ako metionín a štart, UAA, UAG a UGA ako stop kodóny. Kodóny jednej aminokyseliny ležia vedľa seba; napríklad GCU, GCC, GCA a GCG znamenajú alanín a líšia sa len treťou bázou. Metionín a tryptofán majú po jednom kodóne, leucín, serín a arginín po šiestich.</title>
+<defs><marker id="mfigkodkoleso" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="mk"/></marker></defs>
+<path class="bx" d="M250.0,172.0 A78,78 0 0 1 328.0,250.0 L280.0,250.0 A30,30 0 0 0 250.0,220.0 Z"/>
+<text class="lblb" x="288.184" y="215.816" text-anchor="middle">U</text>
+<path class="bx" d="M328.0,250.0 A78,78 0 0 1 250.0,328.0 L250.0,280.0 A30,30 0 0 0 280.0,250.0 Z"/>
+<text class="lblb" x="288.184" y="292.184" text-anchor="middle">C</text>
+<path class="bx" d="M250.0,328.0 A78,78 0 0 1 172.0,250.0 L220.0,250.0 A30,30 0 0 0 250.0,280.0 Z"/>
+<text class="lblb" x="211.816" y="292.184" text-anchor="middle">A</text>
+<path class="bx" d="M172.0,250.0 A78,78 0 0 1 250.0,172.0 L250.0,220.0 A30,30 0 0 0 220.0,250.0 Z"/>
+<text class="lblb" x="211.816" y="215.816" text-anchor="middle">G</text>
+<path class="bx-k" d="M250.0,116.0 A134,134 0 0 1 301.3,126.2 L279.8,177.9 A78,78 0 0 0 250.0,172.0 Z"/>
+<text class="lblb" x="270.68" y="150.037" text-anchor="middle">U</text>
+<path class="bx-k" d="M301.3,126.2 A134,134 0 0 1 344.8,155.2 L305.2,194.8 A78,78 0 0 0 279.8,177.9 Z"/>
+<text class="lblb" x="308.89" y="165.864" text-anchor="middle">C</text>
+<path class="bx-k" d="M344.8,155.2 A134,134 0 0 1 373.8,198.7 L322.1,220.2 A78,78 0 0 0 305.2,194.8 Z"/>
+<text class="lblb" x="338.136" y="195.11" text-anchor="middle">A</text>
+<path class="bx-k" d="M373.8,198.7 A134,134 0 0 1 384.0,250.0 L328.0,250.0 A78,78 0 0 0 322.1,220.2 Z"/>
+<text class="lblb" x="353.963" y="233.32" text-anchor="middle">G</text>
+<path class="bx-k" d="M384.0,250.0 A134,134 0 0 1 373.8,301.3 L322.1,279.8 A78,78 0 0 0 328.0,250.0 Z"/>
+<text class="lblb" x="353.963" y="274.68" text-anchor="middle">U</text>
+<path class="bx-k" d="M373.8,301.3 A134,134 0 0 1 344.8,344.8 L305.2,305.2 A78,78 0 0 0 322.1,279.8 Z"/>
+<text class="lblb" x="338.136" y="312.89" text-anchor="middle">C</text>
+<path class="bx-k" d="M344.8,344.8 A134,134 0 0 1 301.3,373.8 L279.8,322.1 A78,78 0 0 0 305.2,305.2 Z"/>
+<text class="lblb" x="308.89" y="342.136" text-anchor="middle">A</text>
+<path class="bx-k" d="M301.3,373.8 A134,134 0 0 1 250.0,384.0 L250.0,328.0 A78,78 0 0 0 279.8,322.1 Z"/>
+<text class="lblb" x="270.68" y="357.963" text-anchor="middle">G</text>
+<path class="bx-k" d="M250.0,384.0 A134,134 0 0 1 198.7,373.8 L220.2,322.1 A78,78 0 0 0 250.0,328.0 Z"/>
+<text class="lblb" x="229.32" y="357.963" text-anchor="middle">U</text>
+<path class="bx-k" d="M198.7,373.8 A134,134 0 0 1 155.2,344.8 L194.8,305.2 A78,78 0 0 0 220.2,322.1 Z"/>
+<text class="lblb" x="191.11" y="342.136" text-anchor="middle">C</text>
+<path class="bx-k" d="M155.2,344.8 A134,134 0 0 1 126.2,301.3 L177.9,279.8 A78,78 0 0 0 194.8,305.2 Z"/>
+<text class="lblb" x="161.864" y="312.89" text-anchor="middle">A</text>
+<path class="bx-k" d="M126.2,301.3 A134,134 0 0 1 116.0,250.0 L172.0,250.0 A78,78 0 0 0 177.9,279.8 Z"/>
+<text class="lblb" x="146.037" y="274.68" text-anchor="middle">G</text>
+<path class="bx-k" d="M116.0,250.0 A134,134 0 0 1 126.2,198.7 L177.9,220.2 A78,78 0 0 0 172.0,250.0 Z"/>
+<text class="lblb" x="146.037" y="233.32" text-anchor="middle">U</text>
+<path class="bx-k" d="M126.2,198.7 A134,134 0 0 1 155.2,155.2 L194.8,194.8 A78,78 0 0 0 177.9,220.2 Z"/>
+<text class="lblb" x="161.864" y="195.11" text-anchor="middle">C</text>
+<path class="bx-k" d="M155.2,155.2 A134,134 0 0 1 198.7,126.2 L220.2,177.9 A78,78 0 0 0 194.8,194.8 Z"/>
+<text class="lblb" x="191.11" y="165.864" text-anchor="middle">A</text>
+<path class="bx-k" d="M198.7,126.2 A134,134 0 0 1 250.0,116.0 L250.0,172.0 A78,78 0 0 0 220.2,177.9 Z"/>
+<text class="lblb" x="229.32" y="150.037" text-anchor="middle">G</text>
+<path class="bx-k" d="M250.0,60.0 A190,190 0 0 1 268.6,60.9 L263.1,116.6 A134,134 0 0 0 250.0,116.0 Z"/>
+<text class="sub" x="257.949" y="91.6951" text-anchor="middle">U</text>
+<path class="bx-k" d="M268.6,60.9 A190,190 0 0 1 287.1,63.7 L276.1,118.6 A134,134 0 0 0 263.1,116.6 Z"/>
+<text class="sub" x="273.77" y="93.2534" text-anchor="middle">C</text>
+<path class="bx-k" d="M287.1,63.7 A190,190 0 0 1 305.2,68.2 L288.9,121.8 A134,134 0 0 0 276.1,118.6 Z"/>
+<text class="sub" x="289.363" y="96.3549" text-anchor="middle">A</text>
+<path class="bx-k" d="M305.2,68.2 A190,190 0 0 1 322.7,74.5 L301.3,126.2 A134,134 0 0 0 288.9,121.8 Z"/>
+<text class="sub" x="304.576" y="100.97" text-anchor="middle">G</text>
+<path class="bx-k" d="M322.7,74.5 A190,190 0 0 1 339.6,82.4 L313.2,131.8 A134,134 0 0 0 301.3,126.2 Z"/>
+<text class="sub" x="319.264" y="107.054" text-anchor="middle">U</text>
+<path class="bx-k" d="M339.6,82.4 A190,190 0 0 1 355.6,92.0 L324.4,138.6 A134,134 0 0 0 313.2,131.8 Z"/>
+<text class="sub" x="333.285" y="114.548" text-anchor="middle">C</text>
+<path class="bx-k" d="M355.6,92.0 A190,190 0 0 1 370.5,103.1 L335.0,146.4 A134,134 0 0 0 324.4,138.6 Z"/>
+<text class="sub" x="346.503" y="123.38" text-anchor="middle">A</text>
+<path class="bx-k" d="M370.5,103.1 A190,190 0 0 1 384.4,115.6 L344.8,155.2 A134,134 0 0 0 335.0,146.4 Z"/>
+<text class="sub" x="358.793" y="133.466" text-anchor="middle">G</text>
+<path class="bx-k" d="M384.4,115.6 A190,190 0 0 1 396.9,129.5 L353.6,165.0 A134,134 0 0 0 344.8,155.2 Z"/>
+<text class="sub" x="370.034" y="144.707" text-anchor="middle">U</text>
+<path class="bx-k" d="M396.9,129.5 A190,190 0 0 1 408.0,144.4 L361.4,175.6 A134,134 0 0 0 353.6,165.0 Z"/>
+<text class="sub" x="380.12" y="156.997" text-anchor="middle">C</text>
+<path class="cell" d="M408.0,144.4 A190,190 0 0 1 417.6,160.4 L368.2,186.8 A134,134 0 0 0 361.4,175.6 Z"/>
+<text class="sub" x="388.952" y="170.215" text-anchor="middle">A</text>
+<path class="cell" d="M417.6,160.4 A190,190 0 0 1 425.5,177.3 L373.8,198.7 A134,134 0 0 0 368.2,186.8 Z"/>
+<text class="sub" x="396.446" y="184.236" text-anchor="middle">G</text>
+<path class="bx-k" d="M425.5,177.3 A190,190 0 0 1 431.8,194.8 L378.2,211.1 A134,134 0 0 0 373.8,198.7 Z"/>
+<text class="sub" x="402.53" y="198.924" text-anchor="middle">U</text>
+<path class="bx-k" d="M431.8,194.8 A190,190 0 0 1 436.3,212.9 L381.4,223.9 A134,134 0 0 0 378.2,211.1 Z"/>
+<text class="sub" x="407.145" y="214.137" text-anchor="middle">C</text>
+<path class="cell" d="M436.3,212.9 A190,190 0 0 1 439.1,231.4 L383.4,236.9 A134,134 0 0 0 381.4,223.9 Z"/>
+<text class="sub" x="410.247" y="229.73" text-anchor="middle">A</text>
+<path class="bx-k" d="M439.1,231.4 A190,190 0 0 1 440.0,250.0 L384.0,250.0 A134,134 0 0 0 383.4,236.9 Z"/>
+<text class="sub" x="411.805" y="245.551" text-anchor="middle">G</text>
+<path class="bx-k" d="M440.0,250.0 A190,190 0 0 1 439.1,268.6 L383.4,263.1 A134,134 0 0 0 384.0,250.0 Z"/>
+<text class="sub" x="411.805" y="261.449" text-anchor="middle">U</text>
+<path class="bx-k" d="M439.1,268.6 A190,190 0 0 1 436.3,287.1 L381.4,276.1 A134,134 0 0 0 383.4,263.1 Z"/>
+<text class="sub" x="410.247" y="277.27" text-anchor="middle">C</text>
+<path class="bx-k" d="M436.3,287.1 A190,190 0 0 1 431.8,305.2 L378.2,288.9 A134,134 0 0 0 381.4,276.1 Z"/>
+<text class="sub" x="407.145" y="292.863" text-anchor="middle">A</text>
+<path class="bx-k" d="M431.8,305.2 A190,190 0 0 1 425.5,322.7 L373.8,301.3 A134,134 0 0 0 378.2,288.9 Z"/>
+<text class="sub" x="402.53" y="308.076" text-anchor="middle">G</text>
+<path class="bx-k" d="M425.5,322.7 A190,190 0 0 1 417.6,339.6 L368.2,313.2 A134,134 0 0 0 373.8,301.3 Z"/>
+<text class="sub" x="396.446" y="322.764" text-anchor="middle">U</text>
+<path class="bx-k" d="M417.6,339.6 A190,190 0 0 1 408.0,355.6 L361.4,324.4 A134,134 0 0 0 368.2,313.2 Z"/>
+<text class="sub" x="388.952" y="336.785" text-anchor="middle">C</text>
+<path class="bx-k" d="M408.0,355.6 A190,190 0 0 1 396.9,370.5 L353.6,335.0 A134,134 0 0 0 361.4,324.4 Z"/>
+<text class="sub" x="380.12" y="350.003" text-anchor="middle">A</text>
+<path class="bx-k" d="M396.9,370.5 A190,190 0 0 1 384.4,384.4 L344.8,344.8 A134,134 0 0 0 353.6,335.0 Z"/>
+<text class="sub" x="370.034" y="362.293" text-anchor="middle">G</text>
+<path class="bx-k" d="M384.4,384.4 A190,190 0 0 1 370.5,396.9 L335.0,353.6 A134,134 0 0 0 344.8,344.8 Z"/>
+<text class="sub" x="358.793" y="373.534" text-anchor="middle">U</text>
+<path class="bx-k" d="M370.5,396.9 A190,190 0 0 1 355.6,408.0 L324.4,361.4 A134,134 0 0 0 335.0,353.6 Z"/>
+<text class="sub" x="346.503" y="383.62" text-anchor="middle">C</text>
+<path class="bx-k" d="M355.6,408.0 A190,190 0 0 1 339.6,417.6 L313.2,368.2 A134,134 0 0 0 324.4,361.4 Z"/>
+<text class="sub" x="333.285" y="392.452" text-anchor="middle">A</text>
+<path class="bx-k" d="M339.6,417.6 A190,190 0 0 1 322.7,425.5 L301.3,373.8 A134,134 0 0 0 313.2,368.2 Z"/>
+<text class="sub" x="319.264" y="399.946" text-anchor="middle">G</text>
+<path class="bx-k" d="M322.7,425.5 A190,190 0 0 1 305.2,431.8 L288.9,378.2 A134,134 0 0 0 301.3,373.8 Z"/>
+<text class="sub" x="304.576" y="406.03" text-anchor="middle">U</text>
+<path class="bx-k" d="M305.2,431.8 A190,190 0 0 1 287.1,436.3 L276.1,381.4 A134,134 0 0 0 288.9,378.2 Z"/>
+<text class="sub" x="289.363" y="410.645" text-anchor="middle">C</text>
+<path class="bx-k" d="M287.1,436.3 A190,190 0 0 1 268.6,439.1 L263.1,383.4 A134,134 0 0 0 276.1,381.4 Z"/>
+<text class="sub" x="273.77" y="413.747" text-anchor="middle">A</text>
+<path class="bx-k" d="M268.6,439.1 A190,190 0 0 1 250.0,440.0 L250.0,384.0 A134,134 0 0 0 263.1,383.4 Z"/>
+<text class="sub" x="257.949" y="415.305" text-anchor="middle">G</text>
+<path class="bx-k" d="M250.0,440.0 A190,190 0 0 1 231.4,439.1 L236.9,383.4 A134,134 0 0 0 250.0,384.0 Z"/>
+<text class="sub" x="242.051" y="415.305" text-anchor="middle">U</text>
+<path class="bx-k" d="M231.4,439.1 A190,190 0 0 1 212.9,436.3 L223.9,381.4 A134,134 0 0 0 236.9,383.4 Z"/>
+<text class="sub" x="226.23" y="413.747" text-anchor="middle">C</text>
+<path class="bx-k" d="M212.9,436.3 A190,190 0 0 1 194.8,431.8 L211.1,378.2 A134,134 0 0 0 223.9,381.4 Z"/>
+<text class="sub" x="210.637" y="410.645" text-anchor="middle">A</text>
+<path class="cellm" d="M194.8,431.8 A190,190 0 0 1 177.3,425.5 L198.7,373.8 A134,134 0 0 0 211.1,378.2 Z"/>
+<text class="sub" x="195.424" y="406.03" text-anchor="middle">G</text>
+<path class="bx-k" d="M177.3,425.5 A190,190 0 0 1 160.4,417.6 L186.8,368.2 A134,134 0 0 0 198.7,373.8 Z"/>
+<text class="sub" x="180.736" y="399.946" text-anchor="middle">U</text>
+<path class="bx-k" d="M160.4,417.6 A190,190 0 0 1 144.4,408.0 L175.6,361.4 A134,134 0 0 0 186.8,368.2 Z"/>
+<text class="sub" x="166.715" y="392.452" text-anchor="middle">C</text>
+<path class="bx-k" d="M144.4,408.0 A190,190 0 0 1 129.5,396.9 L165.0,353.6 A134,134 0 0 0 175.6,361.4 Z"/>
+<text class="sub" x="153.497" y="383.62" text-anchor="middle">A</text>
+<path class="bx-k" d="M129.5,396.9 A190,190 0 0 1 115.6,384.4 L155.2,344.8 A134,134 0 0 0 165.0,353.6 Z"/>
+<text class="sub" x="141.207" y="373.534" text-anchor="middle">G</text>
+<path class="bx-k" d="M115.6,384.4 A190,190 0 0 1 103.1,370.5 L146.4,335.0 A134,134 0 0 0 155.2,344.8 Z"/>
+<text class="sub" x="129.966" y="362.293" text-anchor="middle">U</text>
+<path class="bx-k" d="M103.1,370.5 A190,190 0 0 1 92.0,355.6 L138.6,324.4 A134,134 0 0 0 146.4,335.0 Z"/>
+<text class="sub" x="119.88" y="350.003" text-anchor="middle">C</text>
+<path class="bx-k" d="M92.0,355.6 A190,190 0 0 1 82.4,339.6 L131.8,313.2 A134,134 0 0 0 138.6,324.4 Z"/>
+<text class="sub" x="111.048" y="336.785" text-anchor="middle">A</text>
+<path class="bx-k" d="M82.4,339.6 A190,190 0 0 1 74.5,322.7 L126.2,301.3 A134,134 0 0 0 131.8,313.2 Z"/>
+<text class="sub" x="103.554" y="322.764" text-anchor="middle">G</text>
+<path class="bx-k" d="M74.5,322.7 A190,190 0 0 1 68.2,305.2 L121.8,288.9 A134,134 0 0 0 126.2,301.3 Z"/>
+<text class="sub" x="97.4699" y="308.076" text-anchor="middle">U</text>
+<path class="bx-k" d="M68.2,305.2 A190,190 0 0 1 63.7,287.1 L118.6,276.1 A134,134 0 0 0 121.8,288.9 Z"/>
+<text class="sub" x="92.8549" y="292.863" text-anchor="middle">C</text>
+<path class="bx-k" d="M63.7,287.1 A190,190 0 0 1 60.9,268.6 L116.6,263.1 A134,134 0 0 0 118.6,276.1 Z"/>
+<text class="sub" x="89.7534" y="277.27" text-anchor="middle">A</text>
+<path class="bx-k" d="M60.9,268.6 A190,190 0 0 1 60.0,250.0 L116.0,250.0 A134,134 0 0 0 116.6,263.1 Z"/>
+<text class="sub" x="88.1951" y="261.449" text-anchor="middle">G</text>
+<path class="bx-k" d="M60.0,250.0 A190,190 0 0 1 60.9,231.4 L116.6,236.9 A134,134 0 0 0 116.0,250.0 Z"/>
+<text class="sub" x="88.1951" y="245.551" text-anchor="middle">U</text>
+<path class="bx-k" d="M60.9,231.4 A190,190 0 0 1 63.7,212.9 L118.6,223.9 A134,134 0 0 0 116.6,236.9 Z"/>
+<text class="sub" x="89.7534" y="229.73" text-anchor="middle">C</text>
+<path class="bx-k" d="M63.7,212.9 A190,190 0 0 1 68.2,194.8 L121.8,211.1 A134,134 0 0 0 118.6,223.9 Z"/>
+<text class="sub" x="92.8549" y="214.137" text-anchor="middle">A</text>
+<path class="bx-k" d="M68.2,194.8 A190,190 0 0 1 74.5,177.3 L126.2,198.7 A134,134 0 0 0 121.8,211.1 Z"/>
+<text class="sub" x="97.4699" y="198.924" text-anchor="middle">G</text>
+<path class="bx-k" d="M74.5,177.3 A190,190 0 0 1 82.4,160.4 L131.8,186.8 A134,134 0 0 0 126.2,198.7 Z"/>
+<text class="sub" x="103.554" y="184.236" text-anchor="middle">U</text>
+<path class="bx-k" d="M82.4,160.4 A190,190 0 0 1 92.0,144.4 L138.6,175.6 A134,134 0 0 0 131.8,186.8 Z"/>
+<text class="sub" x="111.048" y="170.215" text-anchor="middle">C</text>
+<path class="bx-k" d="M92.0,144.4 A190,190 0 0 1 103.1,129.5 L146.4,165.0 A134,134 0 0 0 138.6,175.6 Z"/>
+<text class="sub" x="119.88" y="156.997" text-anchor="middle">A</text>
+<path class="bx-k" d="M103.1,129.5 A190,190 0 0 1 115.6,115.6 L155.2,155.2 A134,134 0 0 0 146.4,165.0 Z"/>
+<text class="sub" x="129.966" y="144.707" text-anchor="middle">G</text>
+<path class="bx-k" d="M115.6,115.6 A190,190 0 0 1 129.5,103.1 L165.0,146.4 A134,134 0 0 0 155.2,155.2 Z"/>
+<text class="sub" x="141.207" y="133.466" text-anchor="middle">U</text>
+<path class="bx-k" d="M129.5,103.1 A190,190 0 0 1 144.4,92.0 L175.6,138.6 A134,134 0 0 0 165.0,146.4 Z"/>
+<text class="sub" x="153.497" y="123.38" text-anchor="middle">C</text>
+<path class="bx-k" d="M144.4,92.0 A190,190 0 0 1 160.4,82.4 L186.8,131.8 A134,134 0 0 0 175.6,138.6 Z"/>
+<text class="sub" x="166.715" y="114.548" text-anchor="middle">A</text>
+<path class="bx-k" d="M160.4,82.4 A190,190 0 0 1 177.3,74.5 L198.7,126.2 A134,134 0 0 0 186.8,131.8 Z"/>
+<text class="sub" x="180.736" y="107.054" text-anchor="middle">G</text>
+<path class="bx-k" d="M177.3,74.5 A190,190 0 0 1 194.8,68.2 L211.1,121.8 A134,134 0 0 0 198.7,126.2 Z"/>
+<text class="sub" x="195.424" y="100.97" text-anchor="middle">U</text>
+<path class="bx-k" d="M194.8,68.2 A190,190 0 0 1 212.9,63.7 L223.9,118.6 A134,134 0 0 0 211.1,121.8 Z"/>
+<text class="sub" x="210.637" y="96.3549" text-anchor="middle">C</text>
+<path class="bx-k" d="M212.9,63.7 A190,190 0 0 1 231.4,60.9 L236.9,116.6 A134,134 0 0 0 223.9,118.6 Z"/>
+<text class="sub" x="226.23" y="93.2534" text-anchor="middle">A</text>
+<path class="bx-k" d="M231.4,60.9 A190,190 0 0 1 250.0,60.0 L250.0,116.0 A134,134 0 0 0 236.9,116.6 Z"/>
+<text class="sub" x="242.051" y="91.6951" text-anchor="middle">G</text>
+<circle class="bx" cx="250" cy="250" r="30"/>
+<text class="lblb" x="250" y="248" text-anchor="middle">5′</text>
+<text class="sub" x="250" y="260" text-anchor="middle">od stredu</text>
+<text class="sub" x="270.192" y="48.4919" text-anchor="start">Phe</text>
+<text class="sub" x="309.799" y="56.3703" text-anchor="start">Leu</text>
+<text class="sub" x="364.447" y="82.2173" text-anchor="start">Ser</text>
+<text class="sub" x="409.24" y="122.815" text-anchor="start">Tyr</text>
+<text class="t-zv" x="431.676" y="156.392" text-anchor="start">stop</text>
+<text class="sub" x="447.13" y="193.701" text-anchor="start">Cys</text>
+<text class="t-zv" x="453.77" y="223.274" text-anchor="start">stop</text>
+<text class="sub" x="455.752" y="243.392" text-anchor="start">Trp</text>
+<text class="sub" x="452.042" y="293.689" text-anchor="start">Leu</text>
+<text class="sub" x="421.283" y="367.947" text-anchor="start">Pro</text>
+<text class="sub" x="380.685" y="412.74" text-anchor="start">His</text>
+<text class="sub" x="347.108" y="435.176" text-anchor="start">Gln</text>
+<text class="sub" x="290.189" y="455.542" text-anchor="start">Arg</text>
+<text class="sub" x="219.774" y="457.27" text-anchor="end">Ile</text>
+<text class="t-zv2" x="180.601" y="447.458" text-anchor="end">Met</text>
+<text class="sub" x="135.553" y="424.783" text-anchor="end">Thr</text>
+<text class="sub" x="90.7598" y="384.185" text-anchor="end">Asn</text>
+<text class="sub" x="68.3242" y="350.608" text-anchor="end">Lys</text>
+<text class="sub" x="52.8703" y="313.299" text-anchor="end">Ser</text>
+<text class="sub" x="44.9919" y="273.692" text-anchor="end">Arg</text>
+<text class="sub" x="47.9582" y="213.311" text-anchor="end">Val</text>
+<text class="sub" x="78.7173" y="139.053" text-anchor="end">Ala</text>
+<text class="sub" x="119.315" y="94.2598" text-anchor="end">Asp</text>
+<text class="sub" x="152.892" y="71.8242" text-anchor="end">Glu</text>
+<text class="sub" x="209.811" y="51.4582" text-anchor="end">Gly</text>
+<text class="lblb" x="500" y="40" text-anchor="start">AKO ČÍTAŤ KODÓN</text>
+<text class="sub" x="500" y="60" text-anchor="start">vnútorný kruh: 1. báza (5′ koniec)</text>
+<text class="sub" x="500" y="76" text-anchor="start">stredný kruh: 2. báza</text>
+<text class="sub" x="500" y="92" text-anchor="start">vonkajší kruh: 3. báza (3′ koniec)</text>
+<text class="sub" x="500" y="108" text-anchor="start">okraj: aminokyselina</text>
+<rect class="cellm" x="500" y="128" width="16" height="12"/>
+<text class="sub" x="524" y="138" text-anchor="start">AUG = metionín a štart</text>
+<rect class="cell" x="500" y="150" width="16" height="12"/>
+<text class="sub" x="524" y="160" text-anchor="start">UAA, UAG, UGA = stop</text>
+<text class="lblb" x="500" y="192" text-anchor="start">PRÍKLAD</text>
+<text class="sub" x="500" y="210" text-anchor="start">G → C → U = Ala (alanín);</text>
+<text class="sub" x="500" y="226" text-anchor="start">GCC, GCA, GCG tiež Ala:</text>
+<text class="sub" x="500" y="242" text-anchor="start">líšia sa len 3. bázou</text>
+<text class="lblb" x="500" y="274" text-anchor="start">POČET KODÓNOV</text>
+<text class="sub" x="500" y="292" text-anchor="start">Met a Trp: po jednom</text>
+<text class="sub" x="500" y="308" text-anchor="start">Leu, Ser a Arg: po šiestich</text>
+
+</svg>

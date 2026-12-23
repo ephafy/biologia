@@ -1,0 +1,21 @@
+{
+  "titul": "Mapa kapitoly 4. Vľavo, čo plynie z párovania báz: dvojzávitnica DNA, hybridizácia (hľadanie úseku) a RNA zložená sama na seba. Vpravo, čo je v DNA zapísané, od celku k časti: genóm (kódujúca časť a opakovania) a gén (stavba a produkt).",
+  "sirka": 720,
+  "nadpis": "BÁZY SA PÁRUJÚ: JEDNO VLÁKNO URČUJE DRUHÉ",
+  "rady": [
+    [ { "id": "zaklad", "nazov": "DNA A RNA · 4.1", "text": ["poradie báz = správa"], "trieda": "bx-k", "odkaz": "#sec-4-1" } ],
+    [ { "id": "dna", "nazov": "DVOJZÁVITNICA · 4.2", "text": ["A–T, G–C, protibežné vlákna"], "trieda": "bx-c", "odkaz": "#sec-4-2" },
+      { "id": "genom", "nazov": "GENÓM · 4.5", "text": ["kóduje ≈ 1 % DNA", "opakovania: tandemové × rozptýlené"], "trieda": "bx-m", "odkaz": "#sec-4-5" } ],
+    [ { "id": "hyb", "nazov": "HYBRIDIZÁCIA · 4.3", "text": ["teplo rozdelí, sonda nájde"], "trieda": "bx-c", "odkaz": "#sec-4-3" },
+      { "id": "gen", "nazov": "GÉN · 4.6", "text": ["regulačná + prepisovaná oblasť", "produkt: bielkovina alebo RNA"], "trieda": "bx-m", "odkaz": "#sec-4-6" } ],
+    [ { "id": "rna", "nazov": "RNA · 4.4", "text": ["jedno vlákno zložené na seba"], "trieda": "bx-c", "odkaz": "#sec-4-4" } ]
+  ],
+  "sipky": [
+    { "od": "zaklad", "do": "dna", "popis": "párovanie" },
+    { "od": "zaklad", "do": "genom", "popis": "zápis" },
+    { "od": "dna", "do": "hyb", "popis": "vratné" },
+    { "od": "genom", "do": "gen", "popis": "celok → časť" },
+    { "od": "hyb", "do": "rna", "popis": "v jednom vlákne" }
+  ],
+  "pata": "Vľavo vlastnosti molekuly, vpravo jej obsah."
+}

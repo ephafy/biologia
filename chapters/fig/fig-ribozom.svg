@@ -1,0 +1,240 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" viewBox="0 0 700 355" role="img" aria-labelledby="tfigribozom">
+<style data-standalone="1">
+svg{--paper:#fff;--raised:#fff;--on-accent:#fff;--color-bg:#f3f2f2;--color-surface:#eae9e9;--color-text:#201e1d;--color-accent:#0088b0;--color-accent-2:#d6006c;--color-divider:color-mix(in srgb,var(--color-text) 16%,transparent);--color-neutral-100:#f8f4f4;--color-neutral-200:#eae7e7;--color-neutral-300:#d7d3d3;--color-neutral-400:#bab6b6;--color-neutral-500:#9b9797;--color-neutral-600:#7d7979;--color-neutral-700:#605d5d;--color-neutral-800:#444141;--color-neutral-900:#2d2b2b;--color-accent-100:#e9f8ff;--color-accent-200:#cbeeff;--color-accent-300:#99e0ff;--color-accent-400:#62c5ee;--color-accent-500:#38a6cf;--color-accent-600:#1186ac;--color-accent-700:#006786;--color-accent-800:#004961;--color-accent-900:#0a303e;--color-accent-2-100:#fff1f4;--color-accent-2-200:#ffdee6;--color-accent-2-300:#ffc0d0;--color-accent-2-400:#ff90b1;--color-accent-2-500:#ff458e;--color-accent-2-600:#d82071;--color-accent-2-700:#aa0b56;--color-accent-2-800:#790e3d;--color-accent-2-900:#4b1528;--color-process-yellow:#edbb00;--font-heading:"Source Serif 4",system-ui,serif;--font-heading-weight:600;--font-body:"Source Serif 4",system-ui,serif;--font-mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;--space-1:5px;--space-2:10px;--space-3:15px;--space-4:20px;--space-6:30px;--space-8:40px;--radius-sm:1px;--radius-md:2px;--radius-lg:4px;--shadow-sm:0 1px 2px color-mix(in srgb,rgb(45,43,43) 14%,transparent);--shadow-md:0 3px 10px color-mix(in srgb,rgb(45,43,43) 16%,transparent);--shadow-lg:0 12px 32px color-mix(in srgb,rgb(45,43,43) 22%,transparent);--color-accent:#a1306e;--color-accent-2:#4f46a8;--color-accent-100:#f7eef3;--color-accent-200:#efdce6;--color-accent-300:#deb7cc;--color-accent-400:#cb8daf;--color-accent-500:#b65e8e;--color-accent-600:#a1306e;--color-accent-700:#84275a;--color-accent-800:#641e44;--color-accent-900:#40132c;--color-accent-2-100:#f1f0f8;--color-accent-2-200:#e1e0f0;--color-accent-2-300:#c1bee1;--color-accent-2-400:#9e99cf;--color-accent-2-500:#766fbb;--color-accent-2-600:#4f46a8;--color-accent-2-700:#41398a;--color-accent-2-800:#312b68;--color-accent-2-900:#201c43;--site-accent:#a1306e;--site-accent-2:#4f46a8;font-family:"Source Serif 4",Georgia,serif}
+svg{margin:12px 0;break-inside:avoid;max-width:700px}
+svg{width:100%;height:auto;display:block;font-family:var(--font-body)}
+.ax{stroke:var(--color-neutral-400);stroke-width:1}
+.grid{stroke:var(--color-neutral-300);stroke-width:1;stroke-dasharray:2 3}
+.ser{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.s-c{stroke:var(--color-accent)}
+.s-m{stroke:var(--color-accent-2)}
+.s-k{stroke:var(--color-neutral-700)}
+.f-c{fill:var(--color-accent);opacity:.13}
+.f-m{fill:var(--color-accent-2);opacity:.13}
+.band-c{fill:var(--color-accent-100)}
+.band-m{fill:var(--color-accent-2-100)}
+.tick{font-size:9.5px;fill:var(--color-neutral-600);font-variant-numeric:tabular-nums}
+.lbl{font-size:10.5px;fill:var(--color-neutral-800)}
+.lbl-c{font-size:10.5px;fill:var(--color-accent-700)}
+.lbl-m{font-size:10.5px;fill:var(--color-accent-2-700)}
+.cap{font-size:9.5px;fill:var(--color-neutral-600);letter-spacing:.08em;text-transform:uppercase}
+.mark{stroke:var(--color-neutral-800);stroke-width:1;stroke-dasharray:3 3}
+.bar-c{fill:var(--color-accent-500)}
+.bar-m{fill:var(--color-accent-2-500)}
+.bx{fill:var(--color-neutral-200)}
+.bx-c{fill:var(--color-accent-200)}
+.bx-m{fill:var(--color-accent-2-200)}
+.bx-k{fill:var(--color-neutral-100);stroke:var(--color-neutral-400)}
+.mk{fill:var(--color-neutral-700)}
+.arw{fill:none;stroke:var(--color-neutral-700);stroke-width:1.5}
+.arwd{fill:none;stroke:var(--color-neutral-600);stroke-width:1.3;stroke-dasharray:5 4}
+.cell{fill:var(--color-accent-100);stroke:var(--color-accent-600);stroke-width:1.5}
+.nuc{fill:var(--color-accent-400);stroke:var(--color-accent-800);stroke-width:1}
+.cellm{fill:var(--color-accent-2-100);stroke:var(--color-accent-2-600);stroke-width:1.5}
+.nucm{fill:var(--color-accent-2-500);stroke:var(--color-accent-2-800);stroke-width:1}
+.dot{fill:var(--color-neutral-700)}
+.dotm{fill:var(--color-accent-2-600)}
+.lblb{font-size:11px;font-weight:600;fill:var(--color-neutral-900)}
+.sub{font-size:9.5px;fill:var(--color-neutral-700)}
+.zone-r{fill:var(--color-accent-2-100)}
+.zone-i{fill:var(--color-accent-100)}
+.s-d{stroke:var(--color-neutral-700);stroke-dasharray:6 4}
+.s-t{stroke:var(--color-neutral-700);stroke-dasharray:2 4}
+.fill-acc{fill:var(--color-accent-500)}
+.fill-acc2{fill:var(--color-accent-2-500)}
+.stk-acc{fill:none;stroke:var(--color-accent-600);stroke-width:2}
+.stk-acc2{fill:none;stroke:var(--color-accent-2-600);stroke-width:2}
+.stk-n{fill:none;stroke:var(--color-neutral-600);stroke-width:1.3}
+svg{--sch-koe:#fae28c;--sch-koe-s:#c2940a;--sch-koe-t:#3a2d00;--sch-akt:#1f7d38;--sch-inh:#cd2b26}
+.bd{fill:none;stroke:var(--color-neutral-900);stroke-width:1.25;stroke-linecap:round}
+.bd.bb{stroke-width:3.6;stroke-linecap:butt}
+.wg{fill:var(--color-neutral-900);stroke:var(--color-neutral-900);stroke-width:.5;stroke-linejoin:round}
+.at{font-size:10.5px;fill:var(--color-neutral-900)}
+.at .ix{font-size:7.4px}
+.pc{fill:var(--paper);stroke:var(--color-neutral-900);stroke-width:1.1}
+.at.pt{font-size:9px;font-weight:600}
+.nm{font-size:7px;fill:var(--color-neutral-600)}
+.bd.hl{stroke:var(--color-accent-600);stroke-width:1.7}
+.bd.bb.hl{stroke-width:3.6}
+.wg.hl{fill:var(--color-accent-600);stroke:var(--color-accent-600)}
+.at.hl{fill:var(--color-accent-700);font-weight:600}
+.pc.hl{fill:var(--color-accent-100);stroke:var(--color-accent-600);stroke-width:1.5}
+.bd.hl2{stroke:var(--color-accent-2-600);stroke-width:1.7}
+.bd.bb.hl2{stroke-width:3.6}
+.wg.hl2{fill:var(--color-accent-2-600);stroke:var(--color-accent-2-600)}
+.at.hl2{fill:var(--color-accent-2-700);font-weight:600}
+.pc.hl2{fill:var(--color-accent-2-100);stroke:var(--color-accent-2-600);stroke-width:1.5}
+.t-zv{font-size:10.5px;font-weight:700;fill:var(--color-accent-700)}
+.t-zv2{font-size:10.5px;font-weight:700;fill:var(--color-accent-2-700)}
+.mk-zv{fill:var(--color-accent-500)}
+.zv-s{fill:none;stroke:var(--color-accent-500);stroke-width:1.2}
+.zv2-s{fill:none;stroke:var(--color-accent-2-500);stroke-width:1.2}
+.halo{fill:none;stroke:var(--paper);stroke-width:5.5;stroke-linecap:butt}
+text.lem,.lem text{paint-order:stroke;stroke:var(--paper);stroke-width:4px;stroke-linejoin:round}
+.br-zv{fill:none;stroke:var(--color-accent-600);stroke-width:1.3}
+.br-zv2{fill:none;stroke:var(--color-accent-2-600);stroke-width:1.3}
+.mk-zv2{fill:var(--color-accent-2-500)}
+.mn{font-size:10.5px;font-weight:600;fill:var(--color-neutral-900)}
+.ms{font-size:9px;fill:var(--color-neutral-700)}
+.rx{fill:none;stroke:var(--color-neutral-800);stroke-width:1.5}
+.rx.nv{stroke:var(--color-neutral-900);stroke-width:2.8}
+.enz{font-size:10px;font-style:italic;fill:var(--color-accent-700)}
+.enz .kr{font-style:normal;font-weight:600;fill:var(--color-neutral-900)}
+.koe{fill:var(--sch-koe);stroke:var(--sch-koe-s);stroke-width:.8}
+.koet{font-size:9.5px;font-weight:600;fill:var(--sch-koe-t)}
+.koa{fill:none;stroke:var(--sch-koe-s);stroke-width:1.3}
+.akt{fill:none;stroke:var(--sch-akt);stroke-width:1.4;stroke-dasharray:5 3.5}
+.inh{fill:none;stroke:var(--sch-inh);stroke-width:1.4;stroke-dasharray:5 3.5}
+.vz{fill:none;stroke:var(--color-neutral-600);stroke-width:1.3;stroke-dasharray:5 3.5}
+.akt.plna,.inh.plna,.vz.plna{stroke-dasharray:none}
+.t-akt{font-size:10px;font-weight:600;fill:var(--sch-akt)}
+.t-inh{font-size:10px;font-weight:600;fill:var(--sch-inh)}
+.mk-nv{fill:var(--color-neutral-900)}
+.mk-n{fill:var(--color-neutral-600)}
+.mk-akt{fill:var(--sch-akt)}
+.mk-koe{fill:var(--sch-koe-s)}
+.mk-inh{fill:none;stroke:var(--sch-inh);stroke-width:2.2}
+.komp{fill:var(--color-neutral-100);stroke:var(--color-neutral-400);stroke-width:1;stroke-dasharray:2 3}
+.komp-m{fill:var(--color-accent-100);stroke:var(--color-accent-400);stroke-width:1.2}
+.rk,.rk-a{cursor:pointer;outline:none}
+.rk-hit{fill:transparent;stroke:transparent;stroke-width:14;pointer-events:all}
+.rk-b circle{fill:var(--color-accent-600);stroke:var(--paper);stroke-width:1.3}
+.rk-b path{fill:none;stroke:var(--on-accent);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.rk-b.rk-l circle{fill:var(--color-neutral-700)}
+.rk.is-open>.rk-b .rk-v{display:none}
+.rk.is-open>.rk-b circle{fill:var(--color-accent-800)}
+.rk:hover>.rk-b circle,.rk:focus-visible>.rk-b circle{fill:var(--color-accent-800)}
+.rk-a:hover>.rk-b circle,.rk-a:focus-visible>.rk-b circle{fill:var(--color-neutral-900)}
+.rk:hover>rect:not(.rk-hit),.rk-a:hover>rect:not(.rk-hit),.rk:focus-visible>rect:not(.rk-hit),.rk-a:focus-visible>rect:not(.rk-hit),.rk.is-open>rect:not(.rk-hit){stroke:var(--color-accent-600);stroke-width:1.4}
+.rk:hover>.rk-hit,.rk-a:hover>.rk-hit,.rk:focus-visible>.rk-hit,.rk-a:focus-visible>.rk-hit{fill:var(--color-accent-100)}
+.rk-panel{display:none}
+.rk-panel.is-open{display:inline}
+.rk-bg{fill:var(--color-neutral-100)}
+.rk-line{fill:none;stroke:var(--color-accent-600);stroke-width:1.5}
+.rk-t{font-size:10.5px;font-weight:600;letter-spacing:.02em;fill:var(--color-accent-800)}
+.rk-x circle{fill:var(--paper);stroke:var(--color-neutral-400);stroke-width:1}
+.rk-x path{fill:none;stroke:var(--color-neutral-700);stroke-width:1.5;stroke-linecap:round}
+.rk-x:hover circle,.rk-x:focus-visible circle{stroke:var(--color-accent-600);fill:var(--color-accent-100)}
+.rk-n{font-size:9.5px;fill:var(--color-neutral-800)}
+.rk-n b,.rk-n .b{font-weight:600}
+a[href]{cursor:pointer}
+a[href] rect{transition:stroke-width .15s, filter .15s}
+a[href]:hover rect,a[href]:focus-visible rect{stroke-width:2.2;filter:brightness(.96)}
+a[href]:focus-visible{outline:none}
+</style>
+<title id="tfigribozom">Ribozóm v reze. Malou podjednotkou prechádza mRNA od konca 5 s čiarou ku koncu 3 s čiarou. Miesta pre tRNA ležia medzi podjednotkami: dolný koniec tRNA číta kodón v malej, horný siaha do veľkej. Na miesto A prichádza nová tRNA s aminokyselinou, na mieste P je tRNA s rastúcim reťazcom, z miesta E odchádza prázdna tRNA. Reťazec vychádza tunelom vo veľkej podjednotke.</title>
+<defs><marker id="mfigribozom" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="mk"/></marker><radialGradient id="ribbig" cx="42%" cy="35%" r="67%"><stop offset="0" stop-color="#faf9ff"/><stop offset="0.25" stop-color="#e3e1f4"/><stop offset="0.5" stop-color="#c2beec"/><stop offset="0.75" stop-color="#938bd6"/><stop offset="1" stop-color="#675eb0"/></radialGradient>
+<radialGradient id="ribsmall" cx="48%" cy="55%" r="57%"><stop offset="0" stop-color="#fffafd"/><stop offset="0.25" stop-color="#fae6f0"/><stop offset="0.5" stop-color="#efc3dc"/><stop offset="0.75" stop-color="#d88ab5"/><stop offset="1" stop-color="#ac477f"/></radialGradient>
+<radialGradient id="ribaa" cx="32%" cy="24%" r="76%"><stop offset="0" stop-color="#effffc"/><stop offset="0.3333333333333333" stop-color="#a7ede6"/><stop offset="0.6666666666666666" stop-color="#43aeaf"/><stop offset="1" stop-color="#177681"/></radialGradient>
+<radialGradient id="ribrna" cx="44%" cy="50%" r="62%"><stop offset="0" stop-color="#fff2fa"/><stop offset="0.3333333333333333" stop-color="#f5bdda"/><stop offset="0.6666666666666666" stop-color="#d973aa"/><stop offset="1" stop-color="#b13a79"/></radialGradient>
+<linearGradient id="ribTube"><stop stop-color="#736bb5"/><stop offset=".23" stop-color="#c5c1e6"/><stop offset=".7" stop-color="#f8f7ff"/><stop offset="1" stop-color="#b1abdf"/></linearGradient>
+</defs>
+<g id="illustration" inkscape:groupmode="layer" inkscape:label="Ilustrácia" data-kontrola="nie">
+<path fill="url(#ribsmall)" stroke="#922c65" stroke-width="1.5" d="M215 260C200 233 218 197 254 201Q290 211 320 204T388 205C431 213 470 181 488 226C497 250 481 263 483 281C486 311 454 334 414 331C381 328 373 347 323 343C296 342 289 325 261 323C221 320 224 279 215 260Z"/>
+<path fill="url(#ribbig)" stroke="#41398a" stroke-width="1.6" d="M199 159C194 131 212 105 239 99C253 73 286 61 315 67C344 45 392 50 411 71C454 64 476 94 479 114C513 126 528 179 502 205C475 232 455 196 438 185C417 170 393 187 362 182C330 177 306 194 283 186C250 175 253 216 220 215C190 214 179 179 199 159Z"/>
+<path fill="none" stroke="#fff" opacity=".55" stroke-width="4" stroke-linecap="round" d="M207 142Q212 114 244 106Q263 70 305 74M408 79Q450 70 467 109M227 270Q231 306 257 313"/>
+<path fill="url(#ribTube)" stroke="#6860a6" stroke-width="1.2" d="M331 59Q349 48 370 54C354 98 396 111 389 148Q372 160 354 149C360 121 315 104 331 59Z"/>
+<ellipse cx="350" cy="57" rx="20" ry="6" transform="rotate(-8 350 57)" fill="#62599f" stroke="#dcd9fa" stroke-width="2"/>
+<path d="M50 255v-9" stroke="#766fbb" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M70 255v-9" stroke="#766fbb" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M90 255v-9" stroke="#766fbb" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M110 255v-9" stroke="#766fbb" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M130 255v-9" stroke="#766fbb" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M150 255v-9" stroke="#766fbb" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M170 255v-9" stroke="#766fbb" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M190 255v-9" stroke="#766fbb" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M210 255v-9" stroke="#766fbb" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M230 255v-9" stroke="#766fbb" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M250 255v-9" stroke="#766fbb" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M270 255v-9" stroke="#766fbb" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M290 255v-9" stroke="#766fbb" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M310 255v-9" stroke="#766fbb" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M330 255v-9" stroke="#766fbb" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M350 255v-9" stroke="#766fbb" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M370 255v-9" stroke="#766fbb" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M390 255v-9" stroke="#766fbb" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M410 255v-9" stroke="#766fbb" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M430 255v-9" stroke="#766fbb" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M450 255v-9" stroke="#766fbb" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M470 255v-9" stroke="#766fbb" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M490 255v-9" stroke="#766fbb" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M510 255v-9" stroke="#766fbb" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M530 255v-9" stroke="#766fbb" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M550 255v-9" stroke="#766fbb" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M570 255v-9" stroke="#766fbb" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M590 255v-9" stroke="#766fbb" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M610 255v-9" stroke="#766fbb" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M630 255v-9" stroke="#766fbb" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M650 255v-9" stroke="#766fbb" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M31 256H669" stroke="#41398a" stroke-width="6" fill="none" stroke-linecap="round"/>
+<path d="M31 255H669" stroke="#938bd6" stroke-width="2" fill="none" stroke-linecap="round"/>
+<g transform="translate(290 0)" opacity="0.56">
+<path d="M-20 234v9" stroke="#a1306e" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M0 234v9" stroke="#a1306e" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M20 234v9" stroke="#a1306e" stroke-width="4" fill="none" stroke-linecap="round"/>
+<g transform="scale(1 1)">
+<path d="M22 154L22 171" stroke="#84275a" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path fill="url(#ribrna)" stroke="#84275a" stroke-width="1.4" d="M-23 224Q-22 218 -14 215L-21 182Q-26 166 -12 163L21 161Q29 161 29 170Q29 179 20 180L2 182L11 214Q23 216 24 226Q25 235 17 235H-17Q-26 234 -23 224Z"/>
+<path fill="none" stroke="#ffe8f5" stroke-width="3" stroke-linecap="round" d="M-16 178Q-20 168 -9 168L18 166M-18 226Q-16 220 -9 220"/>
+</g></g>
+<g transform="translate(350 0)" opacity="1">
+<path d="M-20 234v9" stroke="#a1306e" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M0 234v9" stroke="#a1306e" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M20 234v9" stroke="#a1306e" stroke-width="4" fill="none" stroke-linecap="round"/>
+<g transform="scale(1 1)">
+<path d="M22 154L22 171" stroke="#84275a" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path fill="url(#ribrna)" stroke="#84275a" stroke-width="1.4" d="M-23 224Q-22 218 -14 215L-21 182Q-26 166 -12 163L21 161Q29 161 29 170Q29 179 20 180L2 182L11 214Q23 216 24 226Q25 235 17 235H-17Q-26 234 -23 224Z"/>
+<path fill="none" stroke="#ffe8f5" stroke-width="3" stroke-linecap="round" d="M-16 178Q-20 168 -9 168L18 166M-18 226Q-16 220 -9 220"/>
+</g></g>
+<g transform="translate(410 0)" opacity="1">
+<path d="M-20 234v9" stroke="#a1306e" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M0 234v9" stroke="#a1306e" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M20 234v9" stroke="#a1306e" stroke-width="4" fill="none" stroke-linecap="round"/>
+<g transform="scale(-1 1)">
+<path d="M22 154L22 171" stroke="#84275a" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path fill="url(#ribrna)" stroke="#84275a" stroke-width="1.4" d="M-23 224Q-22 218 -14 215L-21 182Q-26 166 -12 163L21 161Q29 161 29 170Q29 179 20 180L2 182L11 214Q23 216 24 226Q25 235 17 235H-17Q-26 234 -23 224Z"/>
+<path fill="none" stroke="#ffe8f5" stroke-width="3" stroke-linecap="round" d="M-16 178Q-20 168 -9 168L18 166M-18 226Q-16 220 -9 220"/>
+</g></g>
+<path d="M372,149L371,136L366,124L358,114L350,104L345,92L344,79L346,66L350,54L351,41L358,30L369,23L382,22L394,17" stroke="#177681" stroke-width="4" fill="none" stroke-linecap="round"/>
+<circle cx="372" cy="149" r="6.7" fill="url(#ribaa)" stroke="#146973"/>
+<circle cx="371" cy="136" r="6.7" fill="url(#ribaa)" stroke="#146973"/>
+<circle cx="366" cy="124" r="6.7" fill="url(#ribaa)" stroke="#146973"/>
+<circle cx="358" cy="114" r="6.7" fill="url(#ribaa)" stroke="#146973"/>
+<circle cx="350" cy="104" r="6.7" fill="url(#ribaa)" stroke="#146973"/>
+<circle cx="345" cy="92" r="6.7" fill="url(#ribaa)" stroke="#146973"/>
+<circle cx="344" cy="79" r="6.7" fill="url(#ribaa)" stroke="#146973"/>
+<circle cx="346" cy="66" r="6.7" fill="url(#ribaa)" stroke="#146973"/>
+<circle cx="350" cy="54" r="6.7" fill="url(#ribaa)" stroke="#146973"/>
+<circle cx="351" cy="41" r="6.7" fill="url(#ribaa)" stroke="#146973"/>
+<circle cx="358" cy="30" r="6.7" fill="url(#ribaa)" stroke="#146973"/>
+<circle cx="369" cy="23" r="6.7" fill="url(#ribaa)" stroke="#146973"/>
+<circle cx="382" cy="22" r="6.7" fill="url(#ribaa)" stroke="#146973"/>
+<circle cx="394" cy="17" r="6.7" fill="url(#ribaa)" stroke="#146973"/>
+<circle cx="388" cy="149" r="6.7" fill="url(#ribaa)" stroke="#146973"/>
+<path class="arw" d="M594 193H451" marker-end="url(#mfigribozom)"/>
+<path class="arw" d="M249 193H132" marker-end="url(#mfigribozom)"/>
+<path class="arw" d="M510 286H635" marker-end="url(#mfigribozom)"/>
+</g>
+<g id="labels" inkscape:groupmode="layer" inkscape:label="Popisy">
+<path d="M373 105L534 79" style="stroke:var(--color-neutral-600);stroke-width:.8;fill:none"/>
+<text class="lblb" x="16" y="260" text-anchor="middle">5′</text>
+<text class="lblb" x="684" y="260" text-anchor="middle">3′</text>
+<text class="lbl-m" x="104" y="235" text-anchor="middle">mRNA</text>
+<circle cx="307" cy="200" r="10" fill="var(--paper)"/>
+<text class="lblb" x="307" y="204" text-anchor="middle">E</text>
+<circle cx="367" cy="200" r="10" fill="var(--paper)"/>
+<text class="lblb" x="367" y="204" text-anchor="middle">P</text>
+<circle cx="393" cy="200" r="10" fill="var(--paper)"/>
+<text class="lblb" x="393" y="204" text-anchor="middle">A</text>
+<text class="lbl-c" x="411" y="21" text-anchor="start">rastúci reťazec vychádza tunelom</text>
+<text class="lblb" x="251" y="120" text-anchor="start">VEĽKÁ</text>
+<text class="sub" x="251" y="135" text-anchor="start">spája</text>
+<text class="lblb" x="350" y="294" text-anchor="middle">MALÁ PODJEDNOTKA</text>
+<text class="sub" x="350" y="310" text-anchor="middle">páruje kodón s antikodónom</text>
+<text class="lbl-c" x="603" y="189" text-anchor="start">nová tRNA</text>
+<text class="sub" x="603" y="204" text-anchor="start">s aminokyselinou</text>
+<text class="lbl-m" x="106" y="189" text-anchor="end">prázdna tRNA</text>
+<text class="sub" x="106" y="204" text-anchor="end">odchádza</text>
+<text class="sub" x="540" y="81" text-anchor="start">tunel veľkej podjednotky</text>
+<text class="sub" x="573" y="304" text-anchor="middle">ribozóm sa posúva</text>
+</g></svg>

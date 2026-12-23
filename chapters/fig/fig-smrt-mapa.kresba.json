@@ -1,0 +1,23 @@
+{
+  "titul": "Mapa kapitoly: tri osudy poškodenej alebo nadbytočnej bunky podľa toho, kto o nich rozhodne. Regulovanú smrť vykoná vlastný aparát bunky (kaspázy, rodina Bcl-2); jej hlavná forma, apoptóza, končí apoptotickými telieskami, ktoré fagocyt pohltí bez zápalu, kým nekroptóza a pyroptóza prederavia membránu a zápal vyvolajú. Náhodnú smrť, nekrózu, spôsobí prudký zásah: ATP klesne, bunka napučí a praskne a jej obsah vyvolá zápal, ktorý poškodí susedov. Pri senescencii bunka žije, ale nedelí sa, lebo má krátke teloméry alebo nahromadené škody; v tkanive vylučuje zápalové cytokíny (SASP) a v detstve sa predčasné starnutie prejaví ako progéria.",
+  "sirka": 720,
+  "rady": [
+    [ { "id": "b", "nazov": "POŠKODENÁ ALEBO NADBYTOČNÁ BUNKA", "text": ["opotrebovaná, s poškodenou DNA,", "infikovaná, prebytočná vo vývine"], "trieda": "bx-k" } ],
+    [ { "id": "r", "nazov": "REGULOVANÁ SMRŤ · 46.2", "text": ["rozhodne vlastný aparát:", "kaspázy, rodina Bcl-2"], "trieda": "bx-c", "odkaz": "#sec-46-2" },
+      { "id": "n", "nazov": "NÁHODNÁ SMRŤ · 46.4", "text": ["rozhodne prudký zásah:", "ATP ↓, opuch, prasknutie"], "trieda": "bx-k", "odkaz": "#sec-46-4" },
+      { "id": "s", "nazov": "SENESCENCIA · 46.6", "text": ["bunka žije, nedelí sa:", "krátke teloméry, škody"], "trieda": "bx-m", "odkaz": "#sec-46-6" } ],
+    [ { "id": "ra", "nazov": "APOPTÓZA · 46.2–46.3", "text": ["telieska, fagocyt", "bez zápalu"], "trieda": "bx-c", "odkaz": "#sec-46-3" },
+      { "id": "rp", "nazov": "PÓR · 46.5", "text": ["nekroptóza,", "pyroptóza: zápal"], "trieda": "bx-c", "odkaz": "#sec-46-5" },
+      { "id": "nz", "nazov": "ZÁPAL", "text": ["obsah vytečie,", "poškodí susedov"], "trieda": "bx-k" },
+      { "id": "sp", "nazov": "STARNUTIE · 46.6–46.7", "text": ["SASP v tkanive;", "v detstve progéria"], "trieda": "bx-m", "odkaz": "#sec-46-7" } ]
+  ],
+  "sipky": [
+    { "od": "b", "do": "r" },
+    { "od": "b", "do": "n" },
+    { "od": "b", "do": "s" },
+    { "od": "r", "do": "ra" },
+    { "od": "r", "do": "rp" },
+    { "od": "n", "do": "nz" },
+    { "od": "s", "do": "sp" }
+  ]
+}

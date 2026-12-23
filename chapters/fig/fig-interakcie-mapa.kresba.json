@@ -1,0 +1,24 @@
+{
+  "titul": "Mapa kapitoly 28. Hore dva nealelické gény: genotypové skupiny F2 sa štiepia stále 9 A_B_, 3 A_bb, 3 aaB_ a 1 aabb, splývajú len fenotypové triedy. Pod tým spôsoby zapojenia produktov oboch génov. Za sebou ako dva kroky jednej dráhy: komplementarita 9 : 7 a recesívna epistáza 9 : 3 : 4. Nad sebou, keď dominantná alela vypne druhý gén: dominantná epistáza 12 : 3 : 1 a inhibícia 13 : 3. Vedľa seba s rovnakým účinkom: 15 : 1, 9 : 6 : 1 a aditívne 1 : 4 : 6 : 4 : 1. Proti sebe: kompenzácia, len ako Môžeš počuť. Z troch overených vetiev vedú šípky k dôkazu pomeru testom chí kvadrát; od dôkazu k človeku, u ktorého sa kríženie robiť nedá: H lokus, hemoglobín a modifikátory.",
+  "sirka": 720,
+  "rady": [
+    [ { "id": "top", "nazov": "DVA NEALELICKÉ GÉNY · 28.1", "text": ["genotypy F2: 9 A_B_ · 3 A_bb · 3 aaB_ · 1 aabb", "splývajú len fenotypové triedy"], "trieda": "bx-m", "odkaz": "#sec-28-1" } ],
+    [ { "id": "za", "nazov": "ZA SEBOU · 28.2", "text": ["dva kroky jednej dráhy", "9 : 7 · 9 : 3 : 4"], "trieda": "bx-c", "odkaz": "#sec-28-2" },
+      { "id": "nad", "nazov": "NAD SEBOU · 28.3", "text": ["dominantná alela vypne druhý gén", "12 : 3 : 1 · 13 : 3"], "trieda": "bx-c", "odkaz": "#sec-28-3" },
+      { "id": "vedla", "nazov": "VEDĽA SEBA · 28.4", "text": ["rovnaký účinok", "15 : 1 · 9 : 6 : 1", "1 : 4 : 6 : 4 : 1"], "trieda": "bx-c", "odkaz": "#sec-28-4" },
+      { "id": "proti", "nazov": "PROTI SEBE · 28.4", "text": ["kompenzácia", "len Môžeš počuť"], "trieda": "bx-k", "odkaz": "#sec-28-4" } ],
+    [ { "id": "dokaz", "nazov": "DÔKAZ · 28.5", "text": ["počet tried → pomer → test χ²"], "trieda": "bx-m", "odkaz": "#sec-28-5" } ],
+    [ { "id": "clovek", "nazov": "ČLOVEK · 28.6", "text": ["kríženie nejde: H lokus,", "hemoglobín, modifikátory"], "trieda": "bx-m", "odkaz": "#sec-28-6" } ]
+  ],
+  "sipky": [
+    { "od": "top", "do": "za" },
+    { "od": "top", "do": "nad" },
+    { "od": "top", "do": "vedla" },
+    { "od": "top", "do": "proti", "styl": "arwd" },
+    { "od": "za", "do": "dokaz" },
+    { "od": "nad", "do": "dokaz" },
+    { "od": "vedla", "do": "dokaz" },
+    { "od": "dokaz", "do": "clovek", "styl": "arwd" }
+  ],
+  "pata": "Plná šípka = overený typ interakcie, prerušovaná = sporný typ alebo prenos na človeka."
+}

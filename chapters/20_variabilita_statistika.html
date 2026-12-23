@@ -1,0 +1,1906 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>20 · Biologická variabilita a štatistika</title>
+<script>/* stránka v náhľade (assets/js/peek.js) — skryť hlavičku skôr, než sa vykreslí */if(/[?&]embed=/.test(location.search))document.documentElement.classList.add("pk-embed")</script>
+<script>/* pri F5/Späť ukázať stránku až na obnovenej pozícii (peek.js odkryje; poistka 2 s) */(function(){try{var h=document.documentElement,n=performance.getEntriesByType("navigation")[0],t=n&&n.type,s=location.search;if(/[?&]y=[1-9]/.test(s)||(!/[?&]embed=/.test(s)&&(t==="reload"||t==="back_forward")&&parseInt(sessionStorage.getItem("pk-y:"+location.pathname),10)>0)){h.classList.add("pk-restoring");setTimeout(function f(){if(/(^|\s)pf-wait-/.test(h.className)&&performance.now()<6000)return setTimeout(f,100);h.classList.remove("pk-restoring")},2000)}}catch(e){}})()</script>
+<script>/* úvodné načítanie (assets/js/peek.js): pf-intro vždy (okrem náhľadu, maximalizácie z náhľadu ?ni=1 a zníženého pohybu); pf-mid, keď sa kapitola otvára uprostred (F5/Späť na uloženej pozícii, ?y=, odkaz na sekciu) */(function(){try{var h=document.documentElement,s=location.search,n=performance.getEntriesByType("navigation")[0],t=n&&n.type;if(/[?&](embed|ni)=/.test(s)||(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches))return;h.classList.add("pf-intro");if(/[?&]y=[1-9]/.test(s)||location.hash.length>1||((t==="reload"||t==="back_forward")&&parseInt(sessionStorage.getItem("pk-y:"+location.pathname),10)>0))h.classList.add("pf-mid");setTimeout(function(){h.classList.remove("pf-intro","pf-hero","pf-go","pf-mid")},8000)}catch(e){}})()</script>
+<script>/* skrytý bočný obsah (assets/js/toc-collapse.js) — zapnúť pred vykreslením, nech stránka neblikne */try{if(localStorage.getItem("pf-toc-collapsed")==="1")document.documentElement.classList.add("toc-collapsed")}catch(e){}</script>
+
+<script src="../assets/js/view-early.js"></script>
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/SourceSerif4Variable-Roman.ttf.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/SourceSerif4Variable-Italic.ttf.woff2">
+<link rel="stylesheet" href="../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../assets/styles/site.css">
+<link rel="stylesheet" href="../assets/styles/glossary.css">
+<link rel="stylesheet" href="../assets/styles/view-toggle.css">
+<style>
+/* ══ Broadsheet — design-system tokens ══════════════════════════════════ */
+:root{
+  /* plocha stránky · okno nad stránkou · písmo na akcentovej ploche (tmavé hodnoty: tools/tmavy.js) */
+  --paper:#fff; --raised:#fff; --on-accent:#fff;
+  --color-bg:#f3f2f2;
+  --color-surface:#eae9e9;
+  --color-text:#201e1d;
+  --color-accent:#0088b0;
+  --color-accent-2:#d6006c;
+  --color-divider:color-mix(in srgb,var(--color-text) 16%,transparent);
+
+  --color-neutral-100:#f8f4f4; --color-neutral-200:#eae7e7; --color-neutral-300:#d7d3d3;
+  --color-neutral-400:#bab6b6; --color-neutral-500:#9b9797; --color-neutral-600:#7d7979;
+  --color-neutral-700:#605d5d; --color-neutral-800:#444141; --color-neutral-900:#2d2b2b;
+
+  --color-accent-100:#e9f8ff; --color-accent-200:#cbeeff; --color-accent-300:#99e0ff;
+  --color-accent-400:#62c5ee; --color-accent-500:#38a6cf; --color-accent-600:#1186ac;
+  --color-accent-700:#006786; --color-accent-800:#004961; --color-accent-900:#0a303e;
+
+  --color-accent-2-100:#fff1f4; --color-accent-2-200:#ffdee6; --color-accent-2-300:#ffc0d0;
+  --color-accent-2-400:#ff90b1; --color-accent-2-500:#ff458e; --color-accent-2-600:#d82071;
+  --color-accent-2-700:#aa0b56; --color-accent-2-800:#790e3d; --color-accent-2-900:#4b1528;
+
+  --color-process-yellow:#edbb00;
+
+  --font-heading:"Source Serif 4",system-ui,serif;
+  --font-heading-weight:600;
+  --font-body:"Source Serif 4",system-ui,serif;
+  --font-mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+
+  --space-1:5px; --space-2:10px; --space-3:15px; --space-4:20px; --space-6:30px; --space-8:40px;
+  --radius-sm:1px; --radius-md:2px; --radius-lg:4px;
+
+  --shadow-sm:0 1px 2px color-mix(in srgb,rgb(45,43,43) 14%,transparent);
+  --shadow-md:0 3px 10px color-mix(in srgb,rgb(45,43,43) 16%,transparent);
+  --shadow-lg:0 12px 32px color-mix(in srgb,rgb(45,43,43) 22%,transparent);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--color-text);font-family:var(--font-body);
+  font-size:calc(15px*var(--z,1));line-height:1.55;font-weight:400;padding:0}
+h1,h2,h3,h4,h5,h6{font-family:var(--font-heading);font-weight:var(--font-heading-weight);
+  line-height:1.12;letter-spacing:-0.015em;margin:0 0 var(--space-2)}
+p{margin:0 0 var(--space-3)}
+a{color:var(--color-accent);text-underline-offset:3px}
+img{display:block;max-width:100%}
+figure{margin:0}
+figcaption{font-size:calc(11px*var(--z,1));margin-top:var(--space-1);
+  color:color-mix(in srgb,var(--color-text) 55%,transparent)}
+.text-muted{color:color-mix(in srgb,var(--color-text) 55%,transparent)}
+:focus{outline:none}
+:focus-visible{outline:2px solid var(--color-accent);outline-offset:2px}
+::selection{background:color-mix(in srgb,var(--color-accent) 30%,transparent)}
+.hr{height:1px;border:0;margin:var(--space-4) 0;background:var(--color-divider)}
+
+/* — tables — */
+.table{width:100%;border-collapse:collapse;font-size:calc(14px*var(--z,1))}
+.table th{text-align:left;font-size:calc(11px*var(--z,1));letter-spacing:0.08em;text-transform:uppercase;
+  color:color-mix(in srgb,var(--color-text) 60%,transparent);
+  padding:var(--space-2);border-bottom:1px solid var(--color-divider)}
+.table td{padding:var(--space-2);
+  border-bottom:1px solid color-mix(in srgb,var(--color-text) 8%,transparent)}
+.table tbody tr:hover{background:color-mix(in srgb,var(--color-text) 4%,transparent)}
+
+/* — tags — */
+.tag{display:inline-flex;align-items:center;font-size:calc(11px*var(--z,1));letter-spacing:0.02em;
+  padding:3px 10px;border-radius:calc(var(--radius-md)*0.75)}
+.tag-accent{background:var(--color-accent-100);color:var(--color-accent-800)}
+.tag-accent-2{background:var(--color-accent-2-100);color:var(--color-accent-2-800)}
+.tag-neutral{background:var(--color-neutral-100);color:var(--color-neutral-800)}
+
+/* — the plate numeral: three process inks, no black plate — */
+.cmyk-num{--cmyk-num-ground:var(--color-bg);position:relative;width:fit-content;
+  line-height:0.9;font-feature-settings:"pnum" 1;
+  padding:0.12em;margin:-0.12em}
+.cmyk-num .paper{color:var(--color-bg);
+  text-shadow:0.036em 0.025em 0 var(--color-bg),-0.031em -0.023em 0 var(--color-bg)}
+.cmyk-num .plate{position:absolute;inset:0.12em;mix-blend-mode:multiply}
+.cmyk-num .plate-c{color:var(--color-accent)}
+.cmyk-num .plate-m{color:var(--color-accent-2);translate:0.036em 0.025em}
+.cmyk-num .plate-y{color:var(--color-process-yellow);translate:-0.031em -0.023em}
+
+/* ══ doc-page — the printed sheet ═══════════════════════════════════════ */
+.page{--color-bg:var(--paper);margin:0 auto;background:var(--paper);
+  padding:50px;box-shadow:none;border:0;
+  font-size:calc(13.5px*var(--z,1));line-height:1.42;text-wrap:pretty}
+.page p{margin:0 0 6px;orphans:3;widows:3}
+.page ul,.page ol{margin:0 0 6px;padding-left:15px}
+.page li{margin:0 0 2px;orphans:3;widows:3}
+.page table.table{font-size:calc(12px*var(--z,1));line-height:1.3}
+.page table.table th,.page table.table td{padding:3px 8px 3px 0;vertical-align:top}
+.keep{break-inside:avoid}
+.page sup{font-size:calc(9px*var(--z,1));line-height:0}
+
+.running-head{display:flex;justify-content:space-between;align-items:baseline;
+  font-size:calc(10px*var(--z,1));letter-spacing:0.1em;text-transform:uppercase;color:var(--color-neutral-600);
+  padding-bottom:4px;border-bottom:1px solid var(--color-neutral-300);margin-bottom:14px}
+.running-foot{display:flex;justify-content:space-between;align-items:baseline;
+  font-size:calc(10px*var(--z,1));color:var(--color-neutral-600);
+  padding-top:4px;border-top:1px solid var(--color-neutral-300);margin-top:22px}
+
+/* — chapter opener — */
+.opener{display:flex;align-items:flex-start;gap:18px;margin-bottom:10px}
+.opener .num{font-family:var(--font-heading);font-size:calc(64px*var(--z,1));font-weight:600;
+  letter-spacing:-0.03em;--cmyk-num-ground:var(--paper)}
+.eyebrow{font-size:calc(10px*var(--z,1));letter-spacing:0.14em;text-transform:uppercase;
+  color:var(--color-accent-2);margin-bottom:4px}
+.opener h1{font-size:calc(29px*var(--z,1));line-height:1.05;font-weight:600;letter-spacing:-0.015em}
+.standfirst{margin:6px 0 0;font-size:calc(13px*var(--z,1));font-style:italic;
+  color:var(--color-neutral-700);max-width:46em}
+
+/* — contents block — */
+.contents{column-count:3;column-gap:22px;font-size:calc(11.5px*var(--z,1));line-height:1.35;padding:8px 0;
+  border-top:2px solid var(--color-text);border-bottom:1px solid var(--color-neutral-300);
+  margin-bottom:16px}
+.contents .label{column-span:all;font-size:calc(10px*var(--z,1));letter-spacing:0.12em;text-transform:uppercase;
+  color:var(--color-neutral-600);margin-bottom:5px}
+.contents .row{display:flex;gap:6px;break-inside:avoid}
+.contents .row span:first-child{color:var(--color-accent);font-variant-numeric:tabular-nums}
+
+/* — numbered sections — */
+.sec-h{display:flex;gap:10px;font-size:calc(16px*var(--z,1));font-weight:600;margin:0 0 5px}
+.sec-h .n{color:var(--color-accent);font-variant-numeric:tabular-nums}
+.sec-body{padding-left:calc(2.6em + 10px);margin-bottom:14px}
+.sub-h{font-size:calc(15.5px*var(--z,1));font-weight:600;margin:16px 0 5px -1.7em}
+.sub-h .n{color:var(--color-accent-700);font-variant-numeric:tabular-nums;margin-right:8px}
+.micro{font-size:calc(11px*var(--z,1));letter-spacing:0.1em;text-transform:uppercase;
+  color:var(--color-neutral-600);margin-bottom:4px}
+
+/* — callouts — */
+.flag{margin:10px 0;padding:8px 10px;background:var(--color-accent-2-100);
+  border-left:3px solid var(--color-accent-2)}
+.flag .label{font-size:calc(10px*var(--z,1));letter-spacing:0.12em;text-transform:uppercase;
+  color:var(--color-accent-2-800);margin-bottom:3px}
+.flag .body{font-size:calc(12px*var(--z,1));line-height:1.38;color:var(--color-accent-2-900)}
+.flag .body p{margin:0 0 5px}.flag .body p:last-child{margin:0}
+
+.note{margin:10px 0;padding:8px 10px;background:var(--color-accent-100);
+  border-left:3px solid var(--color-accent)}
+.note .label{font-size:calc(10px*var(--z,1));letter-spacing:0.12em;text-transform:uppercase;
+  color:var(--color-accent-800);margin-bottom:3px}
+.note .body{font-size:calc(12px*var(--z,1));line-height:1.38;color:var(--color-accent-900)}
+.note .body p{margin:0 0 5px}.note .body p:last-child{margin:0}
+
+.plain{margin:10px 0;padding:8px 10px;background:var(--color-neutral-100);
+  border-left:3px solid var(--color-neutral-400)}
+.plain .label{font-size:calc(10px*var(--z,1));letter-spacing:0.12em;text-transform:uppercase;
+  color:var(--color-neutral-700);margin-bottom:3px}
+.plain .body{font-size:calc(12px*var(--z,1));line-height:1.38;color:var(--color-neutral-900)}
+.plain .body p{margin:0 0 5px}.plain .body p:last-child{margin:0}
+
+/* — REVÍZIA block (CLAUDE.md §1.3, značka [R]) ————————————————————————
+   Zámerne NIE .note/.flag/.plain: site.js tie tri triedy vyplaví do
+   bočného stĺpca ako poznámky na okraji, a revízia patrí do hlavného
+   toku textu — je to obsah, nie komentár. Preto vlastná trieda.        */
+.rev{margin:11px 0;padding:9px 12px;break-inside:avoid;
+  background:linear-gradient(180deg,var(--rev-bg,#fffaf0),var(--paper));
+  border:1px solid color-mix(in srgb,var(--color-process-yellow) 55%,transparent);
+  border-left:4px solid var(--color-process-yellow)}
+/* štítok je blok, nie flex: v flexe by bol každý pojem glosára samostatná položka bez zalomenia (bočný posuv na mobile) */
+.rev .label{display:block;
+  font-size:calc(9.5px*var(--z,1));letter-spacing:0.12em;text-transform:uppercase;
+  color:var(--rev-lab,#7a5c00);margin-bottom:4px;font-weight:600}
+.rev .label .r{display:inline-flex;align-items:center;justify-content:center;vertical-align:-3px;margin-right:6px;
+  width:15px;height:15px;border-radius:50%;background:var(--color-process-yellow);
+  color:#3d2e00/* aj v tmavom: na žltom krúžku */;font-size:calc(9px*var(--z,1));font-weight:700;letter-spacing:0}
+.rev .body{font-size:calc(12px*var(--z,1));line-height:1.4}
+.rev .body p{margin:0 0 5px}.rev .body p:last-child{margin:0}
+.rev table.table{margin:6px 0 5px}
+
+/* — mechanism diagram in the press's own monospace — */
+.diagram{font-family:var(--font-mono);font-size:calc(10px*var(--z,1));line-height:1.35;
+  background:var(--color-surface);border-left:2px solid var(--color-neutral-400);
+  padding:9px 11px;margin:9px 0;overflow-x:auto;white-space:pre;
+  color:var(--color-neutral-900);border-radius:var(--radius-sm)}
+
+/* — kaskáda v riadku a rozvetvenie (CLAUDE.md §2.5) — */
+.chain{font-size:calc(12.5px*var(--z,1));line-height:1.5;margin:8px 0;padding:7px 10px;
+  background:var(--color-accent-100);border-left:3px solid var(--color-accent-400)}
+.chain b{color:var(--color-accent-800)}
+.fork{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;
+  margin:9px 0;font-size:calc(12px*var(--z,1));line-height:1.38}
+.fork>div{padding:7px 9px;background:var(--color-neutral-100);
+  border-top:2px solid var(--color-neutral-400)}
+.fork>div b{display:block;margin-bottom:2px;color:var(--color-neutral-900)}
+
+/* — charts — */
+.chart{margin:12px 0;break-inside:avoid;max-width:700px}
+.chart svg{width:100%;height:auto;display:block;font-family:var(--font-body)}
+.chart figcaption{font-size:calc(10.5px*var(--z,1));line-height:1.35;margin-top:4px;color:var(--color-neutral-700)}
+.chart figcaption b{color:var(--color-text)}
+.chart .ax{stroke:var(--color-neutral-400);stroke-width:1}
+.chart .grid{stroke:var(--color-neutral-300);stroke-width:1;stroke-dasharray:2 3}
+.chart .ser{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.chart .s-c{stroke:var(--color-accent)}
+.chart .s-m{stroke:var(--color-accent-2)}
+.chart .s-k{stroke:var(--color-neutral-700)}
+.chart .f-c{fill:var(--color-accent);opacity:.13}
+.chart .f-m{fill:var(--color-accent-2);opacity:.13}
+.chart .band-c{fill:var(--color-accent-100)}
+.chart .band-m{fill:var(--color-accent-2-100)}
+.chart .tick{font-size:9.5px;fill:var(--color-neutral-600);font-variant-numeric:tabular-nums}
+.chart .lbl{font-size:10.5px;fill:var(--color-neutral-800)}
+.chart .lbl-c{font-size:10.5px;fill:var(--color-accent-700)}
+.chart .lbl-m{font-size:10.5px;fill:var(--color-accent-2-700)}
+.chart .cap{font-size:9.5px;fill:var(--color-neutral-600);letter-spacing:.08em;text-transform:uppercase}
+.chart .mark{stroke:var(--color-neutral-800);stroke-width:1;stroke-dasharray:3 3}
+.chart .bar-c{fill:var(--color-accent-500)}
+.chart .bar-m{fill:var(--color-accent-2-500)}
+
+/* — krížové odkazy (CLAUDE.md §3.1) ————————————————————————————————————
+   a.xref  = odkaz na kapitolu, ktorá už existuje. Ostáva skutočným
+             <a href>, takže funguje aj bez JS a bez shellu; keď pribudne
+             split.js, otvorí sa vedľa v druhom paneli.
+   .xref-soon = tá istá informácia pre kapitolu, ktorá ešte nie je
+             napísaná. Zámerne NIE <a>: mŕtvy odkaz je horší než žiadny.
+             Text nesie číslo aj názov, takže dáva zmysel aj v tlači.   */
+.xref{color:var(--color-accent-700);text-decoration:none;
+  border-bottom:1px solid color-mix(in srgb,var(--color-accent) 45%,transparent);
+  white-space:nowrap}
+.xref:hover{background:var(--color-accent-100);border-bottom-color:var(--color-accent)}
+.xref-soon{color:var(--color-neutral-600);
+  border-bottom:1px dotted var(--color-neutral-400);white-space:nowrap;cursor:help}
+
+.deps,.next{font-size:calc(11.5px*var(--z,1));line-height:1.5;margin:0 0 10px;padding:7px 10px;
+  background:var(--color-neutral-100);border-top:2px solid var(--color-neutral-400)}
+.deps b,.next b{font-size:calc(10px*var(--z,1));letter-spacing:.1em;text-transform:uppercase;
+  color:var(--color-neutral-700);margin-right:6px}
+.next{border-top-color:var(--color-accent);background:var(--color-accent-100);margin:16px 0 0}
+.next b{color:var(--color-accent-800)}
+
+/* — two/three column content blocks — */
+.cols-2{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;
+  font-size:calc(12.5px*var(--z,1));line-height:1.35}
+.cols-3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;
+  font-size:calc(12.5px*var(--z,1));line-height:1.35}
+.flow-2{column-count:2;column-gap:22px;font-size:calc(12.5px*var(--z,1));line-height:1.38}
+
+.lede{font-size:calc(12.5px*var(--z,1));color:var(--color-neutral-700)}
+b,strong{font-weight:600}
+.tnum{font-variant-numeric:tabular-nums}
+
+@media screen and (min-width:981px){
+  .sec-h,.sub-h,.micro,.hr,.diagram,.chart,.table,.running-foot,
+  .cols-2,.cols-3,.flow-2,.note,.flag,.plain,.rev,.fork,.chain{clear:both}
+  .sec-body::after{content:"";display:block;clear:both}
+}
+
+@media (max-width:820px){
+  body{padding:0}
+  .page{padding:20px 16px}
+  .contents{column-count:2}
+  .cols-3,.cols-2,.flow-2{grid-template-columns:1fr;column-count:1;display:block}
+  .cols-3>div,.cols-2>div{margin-bottom:12px}
+  .sec-body{padding-left:0}
+  .sub-h{margin-left:0}
+  .opener{gap:12px}
+  .opener .num{font-size:calc(46px*var(--z,1))}
+  .table{display:block;overflow-x:auto}
+  .chart{overflow-x:auto}
+  .chart svg{max-width:none;min-width:100%}
+  .xref,.xref-soon{white-space:normal}
+}
+@media print{
+  body{background:#fff;padding:0}
+  .page{max-width:none;padding:0.7in}
+  .diagram{overflow:visible}
+  .cols-2,.cols-3{display:block}
+  .cols-2>div,.cols-3>div{margin-bottom:8px}
+  .flow-2{column-count:1}
+  .contents{column-count:1}
+  .xref{color:#000;border-bottom:0}
+  .xref-soon{color:#444;border-bottom:0}
+  .rev{background:#fff;border:1px solid #999;border-left:4px solid #999}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+/* — doplnky pre generované kapitoly (tools/build.js) — */
+.src p,.src li{font-size:calc(11.5px*var(--z,1));line-height:1.4}
+.src ul{padding-left:16px}
+.src .micro{font-size:calc(10px*var(--z,1))}
+figure.keep>.diagram{margin:9px 0 3px}
+figure.keep>figcaption{font-size:calc(10.5px*var(--z,1));line-height:1.35;color:var(--color-neutral-700);margin:0 0 9px}
+figure.keep>figcaption b{color:var(--color-text)}
+.page code{font-family:var(--font-mono);font-size:.92em}
+.chart .bx{fill:var(--color-neutral-200)}
+.chart .bx-c{fill:var(--color-accent-200)}
+.chart .bx-m{fill:var(--color-accent-2-200)}
+.chart .bx-k{fill:var(--color-neutral-100);stroke:var(--color-neutral-400)}
+
+/* ══ farebné boxy = vrstvy výkladu (CLAUDE.md §1.1, §5.1); každá kniha používa svoju podmnožinu (book.json → boxes) ══
+   Vlastné triedy (.box), NIE .note/.flag/.plain — tie site.js vyplavuje do
+   okraja ako poznámky, kým boxy sú jadro textu.  --c = farba pásika,
+   --cl = tmavší odtieň pre štítok (kontrast na tónovanom pozadí).        */
+.box{--c:var(--color-neutral-500);--cl:var(--color-neutral-800);
+  margin:10px 0;padding:8px 10px;break-inside:avoid;
+  background:color-mix(in srgb,var(--c) var(--bx,8%),var(--paper));border-left:3px solid var(--c)}
+.box .label{font-size:calc(10px*var(--z,1));letter-spacing:.12em;text-transform:uppercase;font-weight:600;
+  color:var(--cl);margin-bottom:3px}
+/* jednotka v nadpise veľkými písmenami (build.js → jednotky()): µm nesmie byť MM */
+.jedn{text-transform:none}
+.box .body{font-size:calc(12px*var(--z,1));line-height:1.38}
+.box .body>*:last-child{margin-bottom:0}
+.box .body p{margin:0 0 5px}
+.box .body ul,.box .body ol{margin:0 0 5px}
+.box .body table.table{margin:5px 0}
+/* reťaz vnútri boxu alebo revízie: ľavú čiaru už má box – druhá by bola „dvojitá ľavá čiara“ (pripomienka autora 31. 10. 2026) */
+.box .chain,.rev .chain,.box .fork,.rev .fork{border-left:0}
+.box .chain,.rev .chain{padding-left:9px}
+.k-mech{--c:var(--color-accent);--cl:var(--color-accent-800)}
+.k-morf,.k-reg{--c:var(--color-accent-2);--cl:var(--color-accent-2-800)}
+.k-detek,.k-lab,.k-kvant{--c:var(--color-neutral-500);--cl:var(--color-neutral-800)}
+.k-klin{--c:var(--color-accent-800);--cl:var(--color-accent-900)}
+.k-pozor{--c:#d9601a;--cl:#8a3b08}
+.k-zap{--c:#1f8a8a;--cl:#0f5555}
+.k-fyz,.k-chem{--c:#3f8a55;--cl:#24582f}
+/* „Môžeš počuť“ – pojem alebo údaj z osnovy, ktorý sa nepodarilo doložiť: bez farebnej plochy, prerušovaný pásik */
+.k-pocut{--c:var(--color-neutral-500);--cl:var(--color-neutral-700);background:none;border-left:2px dashed var(--color-neutral-500)}
+.box.k-pocut .body{color:var(--color-neutral-800)}
+
+/* ══ okraj stránky (CLAUDE.md §5.3) ═══════════════════════════════
+   Jadro (hlavná myšlienka sekcie) a Skratky nie sú vrstva výkladu → bez farebnej
+   plochy a bez ľavého pásika. Šírka pásika 0 zároveň znamená, že site.js k nim
+   nekreslí čiaru cez text (čiara má hrúbku ľavého okraja poznámky).           */
+.k-jadro{--cl:var(--color-neutral-900);background:none;border-left:0;
+  border-top:2px solid var(--color-neutral-900);padding:5px 0 1px}
+.k-jadro .body{line-height:1.42}
+.k-skr{background:var(--color-neutral-100);border-left:0;padding:4px 8px;margin:3px 0 9px}
+.box.k-skr .body{font-size:calc(10.5px*var(--z,1));line-height:1.4;color:var(--color-neutral-700)}
+.k-skr .sk b{font-weight:600;color:var(--color-text)}
+.k-skr .sk+.sk::before{content:"· "}
+@media screen and (min-width:981px){
+  /* na okraji jedna skratka na riadok; v texte (mobil, tlač) idú za sebou */
+  .k-skr.side-note .sk{display:block;margin:0 0 2px}
+  .k-skr.side-note .sk+.sk::before{content:none}
+}
+/* mobil: skratky rastú s ostatným písmom (blok na konci súboru ich pre vyššiu špecifickosť nezachytí) */
+@media screen and (max-width:820px){.box.k-skr .body{font-size:calc(11.5px*var(--z,1))}}
+
+/* ══ obrázky (rovnaké pravidlá vo všetkých knihách) ═
+   --fw = najväčšia rozumná šírka zobrazenia; malý obrázok sa nerozmaže.   */
+.fig{margin:11px auto;break-inside:avoid;max-width:min(100%,var(--fw,100%))}
+.fig img{display:block;width:100%;height:auto;background:transparent;border:0;cursor:zoom-in}
+.fig figcaption{font-size:calc(10.5px*var(--z,1));line-height:1.35;margin-top:4px;color:var(--color-neutral-700)}
+.fig figcaption b{color:var(--color-text)}
+.fig figcaption .src-link{display:inline-flex;align-items:center;gap:3px;
+  color:var(--color-neutral-500);text-decoration:none}
+.fig figcaption .src-link:hover{color:var(--color-accent);text-decoration:underline}
+.fig figcaption .src-link svg{width:10px;height:10px;flex:none;
+  fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.fig-row{display:flex;flex-wrap:wrap;align-items:flex-start;gap:14px;margin:11px 0}
+.fig-row .fig{flex:var(--ar,1) 1 0;min-width:0;margin:0;max-width:none}
+/* stĺpce z editora (md: :::stlpce 60 40 … :::stlpec … :::, smú sa vnárať; 12. 11. 2026) – pomer šírok nesie inline grid-template-columns */
+.stlpce{display:grid;gap:12px 18px;align-items:start;margin:10px 0;clear:both}
+.stlpce .stlpce{gap:10px 12px;margin:8px 0 0}
+/* zvislé zarovnanie kratšieho stĺpca (md: :::stlpce 60 40 stred | dole; 16. 11. 2026) */
+.stlpce[data-zvislo="stred"]{align-items:center}
+.stlpce[data-zvislo="dole"]{align-items:end}
+/* mriežka (md: :::mriezka 30 30 40 … :::bunka 2x1 … :::; 16. 11. 2026) – tie isté bunky ako stĺpce, zlúčenie nesie inline grid-column / grid-row */
+.mriezka>.stlpec:empty{min-height:1px}
+.stlpec{min-width:0}
+.stlpec>:first-child{margin-top:0}
+.stlpec>:last-child{margin-bottom:0}
+.stlpec .fig{max-width:none;margin:0 0 10px}
+.stlpec .fig.side{float:none;width:auto;margin:0 0 10px}
+.stlpec .fig:last-child{margin-bottom:0}
+.stlpec>ul,.stlpec>ol{margin-top:0}
+/* vnorené stĺpce bývajú úzke (aj < 100 px) – popis obrázka delí slová a v tretej úrovni má menšie písmo */
+.stlpce .stlpce figcaption{-webkit-hyphens:auto;hyphens:auto;overflow-wrap:break-word}
+/* odkaz na zdroj (inline-flex) by sa v úzkom stĺpci nezalomil – dlhé DOI vytlačilo stránku do strany (mobil, 12. 11. 2026) */
+.stlpec figcaption{overflow-wrap:anywhere}
+.stlpec figcaption .src-link{display:inline;overflow-wrap:anywhere}
+.stlpec figcaption .src-link svg{display:inline;vertical-align:-1px;margin-right:2px}
+.stlpce .stlpce .stlpce figcaption{font-size:calc(9.5px*var(--z,1));line-height:1.3}
+@media screen and (max-width:820px){
+  /* na mobile vonkajšie stĺpce pod seba (len obrazovka – tlačová strana je tiež užšia než 820 px, tam ostávajú vedľa seba); vnorené (obrázky v stĺpci) ostávajú vedľa seba */
+  .stlpce{display:block}
+  .stlpce>.stlpec+.stlpec{margin-top:12px}
+  .stlpce .stlpce{display:grid}
+  .stlpce .stlpce>.stlpec+.stlpec{margin-top:0}
+  /* mriežka na mobile: bunky pod seba, prázdne (držia miesto v rozložení) sa vynechajú */
+  .mriezka>.stlpec:empty{display:none}
+}
+@media screen and (min-width:981px){
+  .box,.fig,.fig-row{clear:both}
+  .fig-row .fig{clear:none}
+  /* obrázok obtekaný textom (md: titulok obrázka … | side [right] fw=340): vľavo alebo vpravo vedľa odseku;
+     tabuľky, schémy, nadpisy a boxy ho neobtekajú */
+  .fig.side{float:left;clear:both;width:min(38%,var(--fw,340px));margin:2px 22px 10px 0}
+  .fig.side.right{float:right;margin:2px 0 10px 22px}
+  .sec-h,.sub-h,.micro,.diagram,.chart,.table,.cols,.fork,.chain,.flow-2,.quiz,.contents{clear:both}
+  .sec-body::after{content:"";display:block;clear:both}
+}
+@media (max-width:820px){
+  .fig-row{display:block}
+  .fig-row .fig{margin-bottom:12px;max-width:min(100%,var(--fw,100%))}
+  /* rad s 3 a viac obrázkami (12. 11. 2026, PATOLA 12.4.1 – štyri nálezy vedľa seba): na mobile po dvoch, nie každý na celú šírku */
+  .fig-row:has(>.fig:nth-child(3)){display:grid;grid-template-columns:1fr 1fr;gap:12px 10px;align-items:start}
+  .fig-row:has(>.fig:nth-child(3)) .fig{margin:0;max-width:none}
+}
+@media print{
+  .box{background:#fff;border:1px solid #999;border-left:4px solid var(--c)}
+  .box.k-jadro{border:0;border-top:1.5px solid #000}
+  .box.k-skr{border:0}
+  .fig figcaption .src-link{display:inline;color:#555}
+  .fig figcaption .src-link svg{display:none}
+  .fig figcaption .src-link[href]::after{content:" (" attr(href) ")";font-size:calc(8px*var(--z,1));word-break:break-all}
+  .fig-row{display:block;overflow:hidden}
+  /* po dvoch v riadku: nepárny vľavo, párny vpravo (pri 3 a viac obrázkoch sa tretí predtým postavil pod druhý vpravo) */
+  .fig-row .fig{float:left;clear:left;width:calc(50% - 8px);margin:0 0 10px}
+  .fig-row .fig:nth-child(even){float:right;clear:right}
+  /* tlačová strana je užšia než 981 px, obtekanie sa preto zapína zvlášť */
+  .fig.side{float:left;clear:both;width:38%;margin:0 16px 8px 0}
+  .fig.side.right{float:right;margin:0 0 8px 16px}
+  .sec-body::after{content:"";display:block;clear:both}
+}
+
+/* ══ náhľad inej kapitoly (assets/js/peek.js) ═════════════════════
+   Panel prekryje stred a pravý stĺpec; hlavička a ľavý obsah ostávajú.
+   --pk-left / --pk-top dopočíta skript z polohy bočného panela a hlavičky.
+   Maximalizácia = --pk-m → 0 (prechod na left/top/right/bottom, 0,5 s).   */
+.pk-backdrop{position:fixed;z-index:44;left:var(--pk-left,0px);top:var(--pk-top,52px);right:0;bottom:0;
+  background:rgba(32,28,40,.30);-webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px);
+  opacity:0;transition:opacity .22s ease}
+.pk-backdrop.pk-in{opacity:1}
+.pk-backdrop.pk-max-on{opacity:0;transition:opacity .5s ease}
+.pk{--pk-m:16px;--pk-ease:cubic-bezier(.4,0,.2,1);
+  position:fixed;z-index:45;
+  left:calc(var(--pk-left,0px) + var(--pk-m));top:calc(var(--pk-top,52px) + var(--pk-m));
+  right:var(--pk-m);bottom:var(--pk-m);
+  display:flex;flex-direction:column;overflow:hidden;
+  background:var(--paper);border:1px solid var(--color-neutral-300);border-radius:12px;
+  box-shadow:0 22px 56px rgba(20,16,32,.30),0 2px 8px rgba(20,16,32,.12);
+  opacity:0;transform:translateY(12px) scale(.985);
+  transition:opacity .22s ease,transform .28s cubic-bezier(.2,.7,.2,1)}
+.pk.pk-in{opacity:1;transform:none}
+.pk.pk-max-on{--pk-m:0px;border-radius:0;border-color:transparent;box-shadow:0 0 0 rgba(0,0,0,0);
+  transition:left .5s var(--pk-ease),top .5s var(--pk-ease),right .5s var(--pk-ease),bottom .5s var(--pk-ease),
+    border-radius .5s var(--pk-ease),box-shadow .5s ease,border-color .5s ease}
+.pk-bar{flex:none;display:flex;align-items:center;gap:4px;height:44px;padding:0 8px 0 14px;overflow:hidden;
+  border-bottom:1px solid var(--color-neutral-200);background:var(--color-neutral-50,#faf9fb);
+  font-family:var(--site-font,system-ui,sans-serif);font-size:calc(12.5px*var(--z,1));color:var(--color-text);
+  transition:height .5s var(--pk-ease),opacity .3s ease,border-color .5s ease}
+.pk.pk-max-on .pk-bar{height:0;opacity:0;border-color:transparent}
+.pk-kind{flex:none;font-size:calc(10px*var(--z,1));letter-spacing:.12em;text-transform:uppercase;font-weight:600;
+  color:var(--color-accent-700);padding:3px 7px;border-radius:4px;
+  background:color-mix(in srgb,var(--color-accent) 10%,transparent);margin-right:6px}
+.pk-title{flex:1;min-width:0;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pk-btn{flex:none;display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;
+  border:0;border-radius:7px;background:transparent;color:var(--color-neutral-600);cursor:pointer;
+  transition:background .15s ease,color .15s ease}
+.pk-btn svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.pk-btn-max:hover{background:color-mix(in srgb,var(--color-accent) 12%,transparent);color:var(--color-accent-700)}
+.pk-btn-close:hover{background:color-mix(in srgb,var(--color-accent-2) 14%,transparent);color:var(--color-accent-2-700)}
+.pk-btn:focus-visible{outline:2px solid var(--color-accent);outline-offset:1px}
+.pk-btn:active{transform:scale(.94)}
+.pk-frame{flex:1;display:block;width:100%;min-height:0;border:0;background:var(--paper)}
+/* rám je skrytý, kým sa vnútri kapitola nenačíta a nenastaví na cieľový odsek – inak by bolo vidieť skok zo začiatku */
+.pk:not(.pk-ready) .pk-frame{opacity:0}
+.pk:not(.pk-ready),.pk:not(.pk-ready) *{cursor:progress}
+.pk-load{position:relative;flex:none;height:0;overflow:visible;pointer-events:none}
+.pk-load i{position:absolute;left:0;top:0;height:3px;width:40%;opacity:0;transform:translateX(-100%);
+  background:linear-gradient(90deg,var(--color-accent),var(--color-accent-2))}
+.pk-load.on i{opacity:1;animation:pk-slide 1.1s ease-in-out infinite}
+@keyframes pk-slide{0%{transform:translateX(-100%)}100%{transform:translateX(250%)}}
+@media (max-width:980px){.pk{--pk-m:8px}}
+
+/* kým je náhľad otvorený: stránka pod ním stojí, posuvník nahradí odsadenie */
+html.pk-lock{overflow:hidden}
+html.pk-lock body{padding-right:var(--pk-sbw,0px)}
+
+/* bočný obsah pri maximalizácii (skript presunie body a animuje posun) */
+.pk-nav-gap{height:18px;margin:6px 8px 0;border-bottom:1px dashed var(--color-neutral-300)}
+.site-header .crumb{transition:opacity .25s ease}
+.site-header .crumb.pk-fade{opacity:0}
+
+/* ── úvodné načítanie kapitoly (assets/js/peek.js, skorá trieda v tools/build.js) ──────────────
+   Pri otvorení od začiatku (pf-intro): 
+   biela plocha s kolieskom → hlavička kapitoly (po načítaní písma) sa zjaví za .2 s →
+   po načítaní všetkého zvyšok „odmaskuje“ zhora nadol (prvá obrazovka 0,6 s, ostatok ďalších 0,3 s; popri tom sa obsah zo zmenšenia a rozmazania zaostrí).
+   Pri otvorení uprostred (F5/Späť, odkaz na sekciu; pf-mid) sa hlavička nezjavuje zvlášť: po obnovení pozície sa odmaskuje viditeľná časť zhora nadol a zväčšuje sa od stredu obrazovky. Horná lišta ostáva stále. Všetko je pod html.pf-intro, ktorú skript po animácii (alebo po 8 s) zloží. */
+@property --pf-p{syntax:"<length>";inherits:false;initial-value:0px}
+@property --pf-t{syntax:"<number>";inherits:true;initial-value:0}
+@property --pf-hb{syntax:"<length>";inherits:false;initial-value:0px}
+@keyframes pf-spin{to{transform:rotate(360deg)}}
+@media screen{
+  html.pf-intro{background:var(--paper)}
+  html.pf-intro::after{opacity:1;transition:opacity .2s ease;
+    content:"";position:fixed;z-index:5;left:50%;top:50%;width:34px;height:34px;margin:-17px 0 0 -17px;
+    box-sizing:border-box;border:3px solid color-mix(in srgb,var(--color-accent) 18%,transparent);
+    border-top-color:var(--color-accent);border-radius:50%;animation:pf-spin .8s linear infinite;pointer-events:none}
+  html.pf-intro.pf-hero::after{opacity:0}
+  html.pf-intro .site-shell{
+    --pf-edge:240px;
+    -webkit-mask-image:linear-gradient(180deg,#000 calc(var(--pf-p) - var(--pf-edge)),transparent var(--pf-p)),linear-gradient(180deg,#000 var(--pf-hb),transparent var(--pf-hb));
+    mask-image:linear-gradient(180deg,#000 calc(var(--pf-p) - var(--pf-edge)),transparent var(--pf-p)),linear-gradient(180deg,#000 var(--pf-hb),transparent var(--pf-hb))}
+  .pf-veil{position:fixed;left:0;right:0;bottom:0;top:var(--site-header-h,52px);z-index:30;pointer-events:none;
+    -webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px)}
+  /* zväčšenie celej stránky (vrátane okrajových poznámok a ich čiar); hlavička sa vyrovná opačným pohybom */
+  html.pf-intro.pf-go .page{transform:translateY(calc((1 - var(--pf-t))*36px)) scale(calc(.93 + .07*var(--pf-t)))}
+  html.pf-intro.pf-go:not(.pf-mid) .chapter-hero{transform:translateY(calc(-36px*(1 - var(--pf-t))/(.93 + .07*var(--pf-t)))) scale(calc(1/(.93 + .07*var(--pf-t))))}
+  html.pf-intro:not(.pf-mid) .chapter-hero{opacity:0}
+  html.pf-intro.pf-hero .chapter-hero{opacity:1;transition:opacity .2s ease}
+  html.pf-intro .site-sidebar,html.pf-intro .toc-expand{opacity:0}
+  html.pf-intro.pf-go .site-sidebar,html.pf-intro.pf-go .toc-expand{opacity:1;transition:opacity .5s ease}
+}
+@media (prefers-reduced-motion:reduce){html.pf-intro::after{animation:none}}
+
+/* stránka vnútri náhľadu: len obsah, bez hlavičky a bočného panela */
+html.pk-restoring body{visibility:hidden}
+/* fork: na samostatnom riadku je len nadpis stĺpca; tučné slová v texte ostávajú vo vete */
+.fork>div>b:not(:first-child){display:inline;margin:0}
+.pk-embed .site-header,.pk-embed .site-sidebar,.pk-embed .reading-progress,
+.pk-embed .reading-pct,.pk-embed .skip-link{display:none!important}
+
+/* návrat tlačidlom Späť */
+.pk-back-in .site-main{animation:pk-back .35s cubic-bezier(.2,.7,.2,1)}
+.pk-back-in .site-sidebar nav{animation:pk-fadein .35s ease}
+@keyframes pk-back{from{opacity:0;transform:translateX(-32px)}to{opacity:1;transform:none}}
+@keyframes pk-fadein{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){
+  .pk,.pk.pk-max-on,.pk-bar,.pk-backdrop{transition:none}
+  .pk-back-in .site-main,.pk-back-in .site-sidebar nav{animation:none}
+}
+@media print{.pk,.pk-backdrop{display:none!important}}
+
+/* ══ tlač ═════════════════════════════════════════════════════════
+   Strana A4 má ~700 px, takže sa v tlači zapínajú mobilné pravidlá
+   z chapter.css (@media max-width:820px): graf s posuvníkom, tabuľka ako blok.
+   Tu ich vraciame a riešime zlom strán.                                    */
+@page{size:A4;margin:14mm 15mm 16mm}
+@media print{
+  .page{padding:0!important}
+  .chart{overflow:visible!important;max-width:100%}
+  .chart svg{min-width:0!important;max-width:100%!important}
+  .table{display:table!important;overflow:visible!important;width:100%}
+  .diagram{white-space:pre-wrap}
+  /* fotografia nezaberie celú stranu – inak ostávajú polovičné prázdne strany */
+  .fig{max-width:100%!important}
+  .fig img{width:auto;max-width:100%;max-height:6.5cm;margin:0 auto}
+  .fig-row .fig img{max-height:5.2cm}
+  .chart svg{max-height:9.5cm}
+  /* úspornejšia tlač (4. 10. 2026): obsah kapitoly v dvoch stĺpcoch, zdroje drobnejším písmom v dvoch stĺpcoch */
+  .contents{column-count:2;column-gap:24px}
+  .sec-body.src{font-size:calc(9.5px*var(--z,1));line-height:1.35}
+  .sec-body.src ul{column-count:2;column-gap:22px;margin-top:3px}
+  .sec-body.src li{break-inside:avoid;margin-bottom:2px}
+  /* nadpis nikdy sám na spodku strany */
+  .sec-h,.sub-h,h2,h3,.box .label{break-after:avoid;page-break-after:avoid}
+  /* dlhé boxy sa smú zlomiť (inak nechajú prázdnu pol stranu); tabuľky a riadky nie */
+  .box.keep{break-inside:auto}
+  tr,.fig,.chart,figure.keep{break-inside:avoid}
+  p,li{orphans:3;widows:3}
+  .reader-ctl,#pt-zoom{display:none!important}
+}
+
+/* lupa (assets/js/zoom.js) */
+#pt-zoom{position:fixed;inset:0;z-index:90;display:none;align-items:center;justify-content:center;
+  padding:24px;background:rgba(20,18,26,.82);-webkit-backdrop-filter:blur(5px);backdrop-filter:blur(5px);cursor:zoom-out}
+#pt-zoom.on{display:flex}
+#pt-zoom img{max-width:100%;max-height:100%;background:#fff/* aj v tmavom: priehľadný obrázok */;box-shadow:var(--shadow-lg)}
+
+/* okrajové poznámky (site.js): na pôvodnom mieste v texte ostane čiara vo farbe a hrúbke
+   ľavého okraja poznámky, ktorá vedie až k nej; poznámka na čiare sedí spodkom.
+   Dlhé odkazy sa musia zalamovať, inak presiahnu úzky stĺpec (204–254 px, --side-w v site.css) a stránka dostane vodorovný posuv */
+.side-anchor{display:block;height:0;margin:10px 0;padding:0;position:relative;z-index:4;pointer-events:none}
+/* zalomenie čiary k poznámke, ktorú iná odtlačila nižšie (zvislý + vodorovný úsek, site.js) */
+.side-anchor i{display:none;position:absolute;background-color:inherit}
+/* prerušovaná čiara od nadpisu sekcie k Jadru na okraji (site.js: drawLead) */
+.jadro-lead{position:absolute;z-index:4;pointer-events:none;overflow:visible}
+.jadro-lead path{fill:none;stroke:var(--color-neutral-500);stroke-width:1;stroke-dasharray:3 4}
+@media (max-width:980px){.side-anchor,.jadro-lead{display:none!important}}
+@media print{.jadro-lead{display:none!important}}
+@media (min-width:981px){.box.side-note{margin:0}}
+@media print{.side-anchor{display:none}}
+@media screen and (min-width:981px){.side-note{transform:none!important;overflow-wrap:anywhere}}
+.xref,.xref-soon{white-space:normal}
+/* dlhé slovo alebo adresa (DOI, URL v Zdrojoch) sa zalomí, keď by sa do riadku nezmestila – inak na mobile vznikne
+   bočný posuv celej stránky (kap. 6 BIOCHEM, 30. 10. 2026; stráži tools/rozlozenie.js). break-word nemení
+   min. šírku stĺpcov tabuliek ani bežné delenie textu. */
+.page{overflow-wrap:break-word}
+/* tabuľka širšia než stĺpec (site.js → markWideTables) sa posúva vo vnútri, nie celá stránka */
+@media screen{.page table.table.t-siroka{display:block;overflow-x:auto;max-width:100%}}
+
+/* ══ vlastné schémy (chapters/fig/*.svg) ═════════════════════════ */
+.chart .mk{fill:var(--color-neutral-700)}
+.chart .arw{fill:none;stroke:var(--color-neutral-700);stroke-width:1.5}
+.chart .arwd{fill:none;stroke:var(--color-neutral-600);stroke-width:1.3;stroke-dasharray:5 4}
+.chart .cell{fill:var(--color-accent-100);stroke:var(--color-accent-600);stroke-width:1.5}
+.chart .nuc{fill:var(--color-accent-400);stroke:var(--color-accent-800);stroke-width:1}
+.chart .cellm{fill:var(--color-accent-2-100);stroke:var(--color-accent-2-600);stroke-width:1.5}
+.chart .nucm{fill:var(--color-accent-2-500);stroke:var(--color-accent-2-800);stroke-width:1}
+.chart .dot{fill:var(--color-neutral-700)}
+.chart .dotm{fill:var(--color-accent-2-600)}
+.chart .lblb{font-size:11px;font-weight:600;fill:var(--color-neutral-900)}
+.chart .sub{font-size:9.5px;fill:var(--color-neutral-700)}
+.chart .zone-r{fill:var(--color-accent-2-100)}
+.chart .zone-i{fill:var(--color-accent-100)}
+.chart .s-d{stroke:var(--color-neutral-700);stroke-dasharray:6 4}
+.chart .s-t{stroke:var(--color-neutral-700);stroke-dasharray:2 4}
+.chart .fill-acc{fill:var(--color-accent-500)}
+.chart .fill-acc2{fill:var(--color-accent-2-500)}
+.chart .stk-acc{fill:none;stroke:var(--color-accent-600);stroke-width:2}
+.chart .stk-acc2{fill:none;stroke:var(--color-accent-2-600);stroke-width:2}
+.chart .stk-n{fill:none;stroke:var(--color-neutral-600);stroke-width:1.3}
+
+/* ══ štruktúrne vzorce a schémy dráh (CLAUDE.md §5.2) ═════════════
+   Vzorce kreslí tools/vzorce.js z opisov v chapters/fig/mol/, schémy skladá
+   tools/schema.js. Farebný kód je v celej knihe rovnaký:
+     žltá     = koenzým, kosubstrát          modrá (akcent) = enzým a skupina, o ktorú v reakcii ide
+     zelená ↑ = aktivuje                     červená ↓      = inhibuje (čiara končí priečkou)
+     plná čiara = premena látky              prerušovaná    = vplyv (regulácia, signál)
+     hrubá šípka = nevratný (riadiaci) krok
+   Veľkosti písma .at/.ix/.nm musia sedieť s konštantami FS/IX/NUM v tools/vzorce.js. */
+.chart{--sch-koe:#fae28c;--sch-koe-s:#c2940a;--sch-koe-t:#3a2d00;--sch-akt:#1f7d38;--sch-inh:#cd2b26}
+/* vzorec */
+.chart .bd{fill:none;stroke:var(--color-neutral-900);stroke-width:1.25;stroke-linecap:round}
+.chart .bd.bb{stroke-width:3.6;stroke-linecap:butt}
+.chart .wg{fill:var(--color-neutral-900);stroke:var(--color-neutral-900);stroke-width:.5;stroke-linejoin:round}
+.chart .at{font-size:10.5px;fill:var(--color-neutral-900)}
+.chart .at .ix{font-size:7.4px}
+.chart .pc{fill:var(--paper);stroke:var(--color-neutral-900);stroke-width:1.1}
+.chart .at.pt{font-size:9px;font-weight:600}
+.chart .nm{font-size:7px;fill:var(--color-neutral-600)}
+.chart .bd.hl{stroke:var(--color-accent-600);stroke-width:1.7}
+.chart .bd.bb.hl{stroke-width:3.6}
+.chart .wg.hl{fill:var(--color-accent-600);stroke:var(--color-accent-600)}
+.chart .at.hl{fill:var(--color-accent-700);font-weight:600}
+.chart .pc.hl{fill:var(--color-accent-100);stroke:var(--color-accent-600);stroke-width:1.5}
+/* druhá sledovaná skupina (zv2) – karmínová; len v schéme, ktorá sleduje dve skupiny naraz a nemá reguláciu */
+.chart .bd.hl2{stroke:var(--color-accent-2-600);stroke-width:1.7}
+.chart .bd.bb.hl2{stroke-width:3.6}
+.chart .wg.hl2{fill:var(--color-accent-2-600);stroke:var(--color-accent-2-600)}
+.chart .at.hl2{fill:var(--color-accent-2-700);font-weight:600}
+.chart .pc.hl2{fill:var(--color-accent-2-100);stroke:var(--color-accent-2-600);stroke-width:1.5}
+.chart .t-zv{font-size:10.5px;font-weight:700;fill:var(--color-accent-700)}
+.chart .t-zv2{font-size:10.5px;font-weight:700;fill:var(--color-accent-2-700)}
+.chart .mk-zv{fill:var(--color-accent-500)}
+/* prenos sledovanej skupiny: tenká farebná čiara POD čiernymi šípkami reakcie; .halo = podklad čiernej šípky
+   vo farbe pozadia, aby ju farebná čiara neprerušila (kreslí sa: farebné → .halo → .rx) */
+.chart .zv-s{fill:none;stroke:var(--color-accent-500);stroke-width:1.2}
+.chart .zv2-s{fill:none;stroke:var(--color-accent-2-500);stroke-width:1.2}
+.chart .halo{fill:none;stroke:var(--paper);stroke-width:5.5;stroke-linecap:butt}
+/* popis nad tenkou čiarou (mriežka, deliaca čiara fáz): biely lem preruší čiaru pod textom – text sa musí
+   kresliť ZA čiarou (tools/schemy.js to uzná len vtedy; 2. 11. 2026) */
+.chart text.lem,.chart .lem text{paint-order:stroke;stroke:var(--paper);stroke-width:4px;stroke-linejoin:round}
+.chart .br-zv{fill:none;stroke:var(--color-accent-600);stroke-width:1.3}
+.chart .br-zv2{fill:none;stroke:var(--color-accent-2-600);stroke-width:1.3}
+.chart .mk-zv2{fill:var(--color-accent-2-500)}
+.chart .mn{font-size:10.5px;font-weight:600;fill:var(--color-neutral-900)}
+.chart .ms{font-size:9px;fill:var(--color-neutral-700)}
+/* reakcia: šípka, enzým, koenzýmy */
+.chart .rx{fill:none;stroke:var(--color-neutral-800);stroke-width:1.5}
+.chart .rx.nv{stroke:var(--color-neutral-900);stroke-width:2.8}
+.chart .enz{font-size:10px;font-style:italic;fill:var(--color-accent-700)}
+.chart .enz .kr{font-style:normal;font-weight:600;fill:var(--color-neutral-900)}
+.chart .koe{fill:var(--sch-koe);stroke:var(--sch-koe-s);stroke-width:.8}
+.chart .koet{font-size:9.5px;font-weight:600;fill:var(--sch-koe-t)}
+.chart .koa{fill:none;stroke:var(--sch-koe-s);stroke-width:1.3}
+/* regulácia a iné vzťahy */
+.chart .akt{fill:none;stroke:var(--sch-akt);stroke-width:1.4;stroke-dasharray:5 3.5}
+.chart .inh{fill:none;stroke:var(--sch-inh);stroke-width:1.4;stroke-dasharray:5 3.5}
+.chart .vz{fill:none;stroke:var(--color-neutral-600);stroke-width:1.3;stroke-dasharray:5 3.5}
+.chart .akt.plna,.chart .inh.plna,.chart .vz.plna{stroke-dasharray:none}
+.chart .t-akt{font-size:10px;font-weight:600;fill:var(--sch-akt)}
+.chart .t-inh{font-size:10px;font-weight:600;fill:var(--sch-inh)}
+/* hroty */
+.chart .mk-nv{fill:var(--color-neutral-900)}
+.chart .mk-n{fill:var(--color-neutral-600)}
+.chart .mk-akt{fill:var(--sch-akt)}
+.chart .mk-koe{fill:var(--sch-koe-s)}
+.chart .mk-inh{fill:none;stroke:var(--sch-inh);stroke-width:2.2}
+/* kompartment (cytosol, mitochondria…) a jeho popis */
+.chart .komp{fill:var(--color-neutral-100);stroke:var(--color-neutral-400);stroke-width:1;stroke-dasharray:2 3}
+.chart .komp-m{fill:var(--color-accent-100);stroke:var(--color-accent-400);stroke-width:1.2}
+@media print{.chart .koe,.chart .pc,.chart .komp,.chart .komp-m{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+/* rozkliknutie (CLAUDE.md §5.2, bod 7): krúžok ⊕ rozbalí výrez pod schémou, krúžok → skočí na podrobnú
+   schému. Správanie: assets/js/schema.js; značky rk=, href=, <vyrez>: tools/schema.js. */
+.chart .rk,.chart .rk-a{cursor:pointer;outline:none}
+.chart .rk-hit{fill:transparent;stroke:transparent;stroke-width:14;pointer-events:all}
+.chart .rk-b circle{fill:var(--color-accent-600);stroke:var(--paper);stroke-width:1.3}
+.chart .rk-b path{fill:none;stroke:var(--on-accent);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.chart .rk-b.rk-l circle{fill:var(--color-neutral-700)}
+.chart .rk.is-open>.rk-b .rk-v{display:none}
+.chart .rk.is-open>.rk-b circle{fill:var(--color-accent-800)}
+.chart .rk:hover>.rk-b circle,.chart .rk:focus-visible>.rk-b circle{fill:var(--color-accent-800)}
+.chart .rk-a:hover>.rk-b circle,.chart .rk-a:focus-visible>.rk-b circle{fill:var(--color-neutral-900)}
+.chart .rk:hover>rect:not(.rk-hit),.chart .rk-a:hover>rect:not(.rk-hit),
+.chart .rk:focus-visible>rect:not(.rk-hit),.chart .rk-a:focus-visible>rect:not(.rk-hit),
+.chart .rk.is-open>rect:not(.rk-hit){stroke:var(--color-accent-600);stroke-width:1.4}
+.chart .rk:hover>.rk-hit,.chart .rk-a:hover>.rk-hit,.chart .rk:focus-visible>.rk-hit,.chart .rk-a:focus-visible>.rk-hit{fill:var(--color-accent-100)}
+.chart .rk-panel{display:none}
+.chart .rk-panel.is-open{display:inline}
+.chart .rk-bg{fill:var(--color-neutral-100)}
+.chart .rk-line{fill:none;stroke:var(--color-accent-600);stroke-width:1.5}
+.chart .rk-t{font-size:10.5px;font-weight:600;letter-spacing:.02em;fill:var(--color-accent-800)}
+.chart .rk-x circle{fill:var(--paper);stroke:var(--color-neutral-400);stroke-width:1}
+.chart .rk-x path{fill:none;stroke:var(--color-neutral-700);stroke-width:1.5;stroke-linecap:round}
+.chart .rk-x:hover circle,.chart .rk-x:focus-visible circle{stroke:var(--color-accent-600);fill:var(--color-accent-100)}
+.chart .rk-n{font-size:9.5px;fill:var(--color-neutral-800)}
+.chart .rk-n b,.chart .rk-n .b{font-weight:600}
+.rk-bar{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;margin:3px 0 2px;font-size:10.5px;line-height:1.3;color:var(--color-neutral-600)}
+.rk-bar button{font:inherit;font-weight:600;color:var(--color-accent-800);background:var(--color-accent-100);border:1px solid var(--color-accent-400);border-radius:2px;padding:2px 8px;cursor:pointer}
+.rk-bar button:hover,.rk-bar button:focus-visible{background:var(--color-accent-200);border-color:var(--color-accent-600)}
+.rk-bar i{font-style:normal;display:inline-block;width:12px;height:12px;line-height:12px;text-align:center;border-radius:50%;background:var(--color-accent-600);color:var(--on-accent);font-weight:600;font-size:10px;vertical-align:1px}
+.rk-bar i.l{background:var(--color-neutral-700)}
+@media print{
+  .rk-bar,.chart .rk-b,.chart .rk-x{display:none}
+  .chart .rk-bg{fill:none;stroke:var(--color-neutral-400);stroke-width:1}
+  figure.chart.has-rk-open svg{max-height:none}
+}
+/* ══ Odborná kontrola a otázky na zopakovanie (CLAUDE.md §1.3, §2.2) ═══════
+   Rovnaké vo všetkých knihách (KNIHY-CORE). */
+.reviewed{font-size:calc(10.5px*var(--z,1));line-height:1.4;margin:-4px 0 12px;padding:0 10px;color:var(--color-neutral-700)}
+.reviewed b{font-size:calc(9.5px*var(--z,1));letter-spacing:.1em;text-transform:uppercase;font-weight:600}
+.reviewed a{color:var(--color-accent-800)}
+ol.quiz{margin:8px 0 4px;padding-left:26px}
+ol.quiz li{margin:0 0 6px}
+ol.quiz li::marker{color:var(--color-accent-800);font-weight:600}
+/* vlastná šípka za číslom — natívny trojuholník <summary> by sa prekrýval s číslom otázky */
+ol.quiz summary{display:block;list-style:none;cursor:pointer;font-weight:600;line-height:1.45;padding-left:14px;position:relative}
+ol.quiz summary::-webkit-details-marker{display:none}
+ol.quiz summary::before{content:"▸";position:absolute;left:0;top:0;color:var(--color-accent);transition:transform .15s ease}
+ol.quiz details[open]>summary::before{transform:rotate(90deg)}
+ol.quiz summary:hover{color:var(--color-accent-800)}
+ol.quiz .ans{margin:4px 0 2px 14px;padding:6px 10px;font-size:calc(12.5px*var(--z,1));line-height:1.45;
+  background:var(--color-accent-100);border-left:3px solid var(--color-accent)}
+@media print{
+  ol.quiz summary::before{content:none}
+  ol.quiz summary{padding-left:0}
+  ol.quiz .ans{margin-left:0}
+  ol.quiz .ans{background:none;border-left:1px solid var(--color-neutral-400);font-size:calc(10px*var(--z,1))}
+}
+
+/* stĺpce vedľa seba (blok ```cols) – vodorovné členenie rovnocenných vetiev */
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px 14px;margin:9px 0 11px}
+.cols.n4{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.cols>div{padding:7px 11px 5px;background:var(--color-neutral-100);border-top:2px solid var(--color-accent-400);break-inside:avoid}
+.cols>div>p{margin:0 0 4px}
+.cols>div>ul,.cols>div>ol{margin:0 0 3px}
+@media print{.cols>div{background:none;border:1px solid var(--color-neutral-400);border-top-width:2px}}
+
+/* otázky na zopakovanie: reflektor pojmov okolo kurzora by napovedal a klik na pojem by namiesto
+   odpovede otvoril vysvetlivku → pojmy tu svietia a dajú sa otvoriť len pri zapnutom prepínači „Pojmy“ */
+html:not(.pf-terms-always) ol.quiz .pf-term{pointer-events:none;cursor:inherit}
+html:not(.pf-terms-always) ol.quiz .pf-term.is-lit{background-color:transparent;box-shadow:0 0 0 1.5px transparent}
+/* text otázky sa pri rýchlom otváraní a zatváraní (dvojklik) nemá označovať */
+ol.quiz summary{-webkit-user-select:none;user-select:none}
+/* schéma pri odpovedi otázky („@ fig-meno“ v bloku quiz) */
+ol.quiz .quiz-fig{margin:8px 0 2px}
+ol.quiz .quiz-fig img{display:block;max-width:100%;height:auto;background:#fff/* aj v tmavom: schému otočí filter, tools/tmavy.css */;border-radius:3px}
+ol.quiz .quiz-fig figcaption{margin-top:3px;font-size:calc(11.5px*var(--z,1));color:var(--color-neutral-600)}
+
+/* ══ mobil — o stupeň väčšie písmo (≈ +7 %) ══════════════════════
+   Veľkosti v chapter.css sú v px (sadzba na tlačenú stranu), takže sa na
+   úzkej obrazovke zväčšujú po jednej, každá o rovnaký krok. `screen`, lebo
+   strana A4 je užšia než 820 px a tlač by pravidlo chytila tiež.
+   Musí ostať na konci súboru — prebíja pravidlá vyššie.
+   Od 8. 10. 2026 sa každá veľkosť ešte násobí mierkou --z (site.css): nová veľkosť = calc(Npx*var(--z,1)).                    */
+@media screen and (max-width:820px){
+  .page{font-size:calc(14.5px*var(--z,1))}
+  .sec-h{font-size:calc(17px*var(--z,1))}
+  .sub-h{font-size:calc(16.5px*var(--z,1))}
+  .standfirst{font-size:calc(14px*var(--z,1))}
+  .chain,.cols-2,.cols-3,.flow-2,.lede,ol.quiz .ans{font-size:calc(13.5px*var(--z,1))}
+  .page table.table,.box .body,.rev .body,.note .body,.flag .body,.plain .body,.fork{font-size:calc(13px*var(--z,1))}
+  .contents,.deps,.next,.src p,.src li{font-size:calc(12.5px*var(--z,1))}
+  .micro{font-size:calc(12px*var(--z,1))}
+  .fig figcaption,.chart figcaption,figure.keep>figcaption,.reviewed{font-size:calc(11.5px*var(--z,1))}
+  .box .label,.rev .label,.note .label,.flag .label,.plain .label,
+  .contents .label,.deps b,.next b,.eyebrow,.src .micro{font-size:calc(10.5px*var(--z,1))}
+  /* vysvetlivky a popis v lupe (glossary.css je zdieľaný, preto tu) */
+  .pf-tip{font-size:calc(14px*var(--z,1))}
+  .pf-tip h4{font-size:calc(19px*var(--z,1))}
+  .pf-tip .kicker{font-size:calc(15px*var(--z,1))}
+  .pf-tip-body .fork > div{font-size:calc(13px*var(--z,1))}
+  .pf-tip-body .chain,.pf-tip-body .why,.pf-lb-cap{font-size:calc(13.5px*var(--z,1))}
+  .pf-tip figcaption{font-size:calc(12px*var(--z,1))}
+}
+
+/* „V tejto kapitole“: riadky sú odkazy na sekcie; vzhľad sa nemení, podčiarknutie až pri prejdení myšou */
+.contents a.row,.contents a.row:visited{color:inherit;text-decoration:none;border:0;background:none}
+.contents a.row:hover span:last-child,.contents a.row:focus-visible span:last-child{text-decoration:underline}
+
+/* okraj stránky (.page) sa odvíja od šírky okna: na užšom okne menej prázdneho miesta, na širokom viac
+   (chapter.css má pevných 50 px; mobil ≤ 820 px a tlač majú vlastné pravidlá) */
+@media screen and (min-width:821px){
+  .page{--pg-x:clamp(20px,3.6vw,84px);padding:clamp(22px,3.4vw,72px) var(--pg-x)}
+  /* hlavička kapitoly presahuje text do strán o 40 px (site.css) – najviac však o okraj stránky, inak na
+     tablete (821–980 px, kde vedľa stránky nie je stĺpec na poznámky) vytŕča z okna a stránka sa posúva do strán */
+  .chapter-hero{margin-left:calc(-1*min(40px,var(--pg-x)));margin-right:calc(-1*min(40px,var(--pg-x)))}
+}
+
+/* ══ tabuľky: hlavička stĺpcov ako zreteľný pás kategórií, jemne oddelené stĺpce a odstup od
+   okolitých odsekov – tabuľka za „…delia sa na:“ sa nesmie zlievať s textom (pripomienka autora 16. 10. 2026) */
+.page table.table{margin:12px 0 14px!important;border-top:2px solid color-mix(in srgb,var(--color-accent) 55%,var(--paper));
+  border-bottom:1px solid color-mix(in srgb,var(--color-text) 22%,transparent)}
+.page table.table thead th{background:color-mix(in srgb,var(--color-accent) 9%,var(--paper));
+  color:var(--color-accent-800);font-weight:700;letter-spacing:.07em;padding:6px 8px 5px;
+  border-bottom:1.5px solid color-mix(in srgb,var(--color-accent) 35%,var(--paper));vertical-align:bottom}
+.page table.table td{padding:4px 8px}
+.page table.table td+td,.page table.table th+th{border-left:1px solid color-mix(in srgb,var(--color-text) 9%,transparent)}
+.page table.table tbody tr:last-child td{border-bottom:0}
+.box .body table.table,.rev table.table{margin:7px 0 8px!important}
+@media print{.page table.table thead th{background:none}}
+
+/* farebné stĺpce tabuľky (hlavička v .md končí {zel} | {fial} | {ruz} | {tyrk}) – keď sú stĺpce
+   rovnocenné kategórie, ktoré si má čitateľ zapamätať ako trojicu.
+   {fial} = akcent knihy, {ruz} = akcent-2 knihy */
+.c-zel{--tc:#3f8a55}.c-fial{--tc:var(--color-accent)}.c-ruz{--tc:var(--color-accent-2)}.c-tyrk{--tc:#1f8a8a}
+.page table.table th[class^="c-"]{color:var(--tc);font-weight:700;border-top:3px solid var(--tc);
+  background:color-mix(in srgb,var(--tc) 13%,var(--paper));padding:4px 8px}
+.page table.table td[class^="c-"]{background:color-mix(in srgb,var(--tc) 5%,var(--paper));padding-left:8px}
+@media print{.page table.table th[class^="c-"],.page table.table td[class^="c-"]{background:none}}
+
+/* vlastné schémy (SVG) idú na celú šírku textu, ale nikdy nie väčšie, než aby hlavné písmo schémy
+   (10,5 jednotky viewBoxu) prerástlo písmo odseku: šírka plátna / 10,5 em, kde em je písmo odseku (.page).
+   Šírku plátna (--vb) zapisuje build.js z viewBoxu každej schémy (plátno 700 → 66,67 em, plátno 524 → 49,9 em).
+   Písmo v schéme sa nemení – mení sa len šírka schémy; užšia schéma je vycentrovaná. Stráži tools/schemy.js („písmo“). */
+figure.chart{max-width:min(100%,calc(var(--vb,700)/10.5*1em));margin-left:auto;margin-right:auto}
+
+/* ══ skrytie bočného obsahu (assets/js/toc-collapse.js) ═════════════
+   ← v paneli obsah skryje, → pod hornou lištou ho vráti; len počítač (≥ 981 px), tablet a mobile majú šuplík. */
+.site-sidebar .toc-title{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.toc-collapse,.toc-expand{
+  display:none;align-items:center;justify-content:center;flex:none;
+  width:calc(30px*var(--z,1));height:calc(30px*var(--z,1));padding:0;
+  border:1px solid var(--site-border);border-radius:6px;
+  background:var(--site-bg);color:var(--site-text);
+  font:inherit;font-size:calc(15px*var(--z,1));line-height:1;text-transform:none;letter-spacing:0;cursor:pointer;
+}
+.toc-collapse:hover,.toc-expand:hover{background:color-mix(in srgb,var(--site-text) 10%,var(--site-bg))}
+.toc-expand{position:fixed;top:calc(var(--site-header-h) + 12px);left:12px;z-index:37}
+@media (min-width:981px){
+  .toc-collapse{display:inline-flex}
+  html.toc-collapsed .site-sidebar{display:none}
+  html.toc-collapsed .toc-expand{display:inline-flex}
+}
+@media print{.toc-collapse,.toc-expand{display:none!important}}
+.pk-embed .toc-expand{display:none!important}
+
+/* ══ odhad času na kapitolu (tools/build.js, timeHtml) ═════════════
+   „Prejsť“ = prvé prečítanie, „Naučiť sa“ = naučiť sa na skúšku; rozklikne sa na predpoklady výpočtu.
+   Nová veľkosť písma = aj riadok v bloku @media max-width:820 nižšie.                                */
+.cas{margin:12px 0 0;font-family:var(--site-font,system-ui,sans-serif);font-size:calc(12px*var(--z,1));
+  color:color-mix(in srgb,var(--color-text) 78%,transparent)}
+.cas summary{display:inline-flex;flex-wrap:wrap;align-items:center;gap:4px 8px;cursor:pointer;list-style:none;
+  padding:5px 10px;border:1px solid var(--color-divider);border-radius:var(--radius-lg);background:var(--paper)}
+.cas summary::-webkit-details-marker{display:none}
+.cas summary:hover,.cas[open] summary{border-color:var(--color-accent)}
+.cas summary svg{width:14px;height:14px;flex:none;fill:none;stroke:var(--color-accent);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.cas summary b{font-weight:600;color:var(--color-text)}
+.cas summary i{font-style:normal;opacity:.45}
+.cas summary em{font-style:normal;font-size:calc(10px*var(--z,1));letter-spacing:.08em;text-transform:uppercase;opacity:.6}
+.cas p{margin:6px 0 0;max-width:46em;line-height:1.45;font-size:calc(11.5px*var(--z,1))}
+@media screen and (max-width:820px){.cas{font-size:calc(12.5px*var(--z,1))}.cas p{font-size:calc(12px*var(--z,1))}.cas summary em{font-size:calc(10.5px*var(--z,1))}}
+@media print{.cas summary{border:0;padding:0}}
+
+/* glosár: riadky „Patrí do skupiny“ / „Ďalší v skupine“ na konci okna vysvetlivky (assets/glossary/99-skupiny.js) */
+.pf-tip-body .sib{margin:10px 0 0;padding:7px 0 0;border-top:1px solid color-mix(in srgb,currentColor 18%,transparent);font-size:calc(12.5px*var(--z,1));line-height:1.7}
+.pf-tip-body .sib p{margin:0 0 3px}
+.pf-tip-body .sib p:last-child{margin-bottom:0}
+.pf-tip-body .sib b{font-weight:650;opacity:.7}
+/* zástupcovia skupiny pod sebou; .sib-h = jednovýrazový doplnok za názvom (neoznačuje sa ako pojem) */
+.pf-tip-body .sib-l{list-style:none;margin:0;padding:0}
+.pf-tip-body .sib-l li{margin:0;padding:1px 0}
+/* zoznam zástupcov nemá odrážky: bodka z `.pf-tip-body li::before` by ležala na prvom písmene názvu */
+.pf-tip-body .sib-l li::before{display:none}
+.pf-tip-body .sib-h{opacity:.65;font-size:.92em}
+.pf-tip-body .sib-h::before{content:"— "}
+
+/* ── odkaz na obrázok v texte („Obr. 7.4“) a jeho rozbalenie pod odsekom ── */
+a.figref{
+  color:inherit;text-decoration:underline dotted;text-decoration-thickness:1.5px;text-underline-offset:3px;
+  text-decoration-color:var(--color-accent,#5f42a8);cursor:zoom-in;white-space:nowrap;
+}
+a.figref:hover,a.figref[aria-expanded="true"]{color:var(--color-accent,#5f42a8)}
+a.figref[aria-expanded="true"]{cursor:pointer}
+.figref-peek{
+  position:relative;margin:10px 0 14px;overflow:hidden;
+  border:1px solid var(--color-neutral-300,#d8d6d4);background:var(--color-bg,#fff);padding:8px 10px 6px;
+  transition:height .2s ease,opacity .2s ease;
+}
+.figref-peek > figure{margin:0 auto}
+.figref-peek img,.figref-peek svg{max-width:100%;height:auto;cursor:zoom-in}
+.figref-peek img{display:block;margin:0 auto;max-height:70vh;width:auto}
+.figref-peek .figref-close{
+  position:absolute;top:4px;right:4px;z-index:2;width:26px;height:26px;padding:0;
+  display:inline-flex;align-items:center;justify-content:center;
+  border:0;border-radius:50%;background:color-mix(in srgb,var(--color-text,#201e1d) 8%,transparent);
+  color:inherit;font:inherit;line-height:1;cursor:pointer;
+}
+.figref-peek .figref-close:hover{background:color-mix(in srgb,var(--color-text,#201e1d) 16%,transparent)}
+@media (prefers-reduced-motion:reduce){.figref-peek{transition:none}}
+@media print{.figref-peek,.figref-close{display:none!important}a.figref{text-decoration:none}}
+
+/* boxy schémy ako odkazy na sekcie (napr. mapa kapitoly: <a href="#sec-8-3"> okolo boxu) */
+.chart a[href]{cursor:pointer}
+.chart a[href] rect{transition:stroke-width .15s, filter .15s}
+.chart a[href]:hover rect,.chart a[href]:focus-visible rect{stroke-width:2.2;filter:brightness(.96)}
+.chart a[href]:focus-visible{outline:none}
+
+/* ══ rozšírená verzia kapitoly (10. 11. 2026; tools/build.js → :::rozsirenie, správanie site.js) ═══════
+   Rozšírenie = text navyše pre toho, kto základ už vie. Bežne skryté, prepínač „Rozšírená verzia“ hore
+   v kapitole zapne html.pf-rozsir. Všetky rozšírenia vyzerajú rovnako (štítok „+ Rozšírenie“, pásik vľavo,
+   jemný podklad), aby bolo hneď vidno, čo je navyše. Tlač sa riadi tým, čo je práve zapnuté.
+   Nová veľkosť písma = aj riadok v bloku @media max-width:820 nižšie.                                 */
+.rozsir{display:none}
+.pf-rozsir .rozsir{display:block;position:relative;margin:14px 0 16px;padding:9px 14px 11px 16px;
+  background:var(--paper);border:1px dashed var(--color-accent-300);border-left:3px solid var(--color-accent-500);
+  animation:rozsirIn .35s ease-out both}
+@keyframes rozsirIn{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.pf-rozsir .rozsir{animation:none}}
+/* hlavička: krúžok s plusom, ROZŠÍRENIE a názov na jednej strednej osi (13. 11. 2026, opravy.docx „centruj pekne“ –
+   pri align-items:baseline sedel krúžok na účiarí a znak „+“ z písma nebol v krúžku v strede). Plus je kreslený dvoma
+   pruhmi pozadia, takže je v strede pri každom písme a zväčšení; znak „+“ v HTML ostáva pre čítačku a kopírovanie. */
+.rozsir-tag{display:flex;flex-wrap:wrap;align-items:center;gap:2px 8px;margin:0 0 6px;
+  font-family:var(--site-font,system-ui,sans-serif);font-size:calc(10.5px*var(--z,1));font-weight:600;line-height:1.3;
+  letter-spacing:.1em;text-transform:uppercase;color:var(--color-accent-700)}
+.rozsir-tag .pl{flex:none;width:calc(16px*var(--z,1));height:calc(16px*var(--z,1));margin-right:-1px;border-radius:50%;
+  font-size:0;color:transparent;overflow:hidden;
+  background:linear-gradient(var(--on-accent),var(--on-accent)) center/50% 2px no-repeat,linear-gradient(var(--on-accent),var(--on-accent)) center/2px 50% no-repeat,var(--color-accent-500)}
+.rozsir-tag .t{letter-spacing:0;text-transform:none;font-weight:600;font-size:calc(12.5px*var(--z,1));color:var(--color-text)}
+.rozsir-body>:first-child{margin-top:0}
+.rozsir-body>:last-child{margin-bottom:0}
+.rozsir-toggle{display:inline-flex;flex-wrap:wrap;align-items:center;gap:4px 9px;margin:10px 0 0;padding:5px 12px 5px 8px;
+  font:inherit;font-family:var(--site-font,system-ui,sans-serif);font-size:calc(12px*var(--z,1));cursor:pointer;
+  color:color-mix(in srgb,var(--color-text) 80%,transparent);background:var(--paper);
+  border:1px solid var(--color-divider);border-radius:var(--radius-lg)}
+.rozsir-toggle:hover,.rozsir-toggle:focus-visible{border-color:var(--color-accent)}
+.rozsir-toggle .sw{position:relative;flex:none;width:28px;height:16px;border-radius:8px;background:var(--color-neutral-300,#ccc);transition:background .2s}
+.rozsir-toggle .sw::after{content:"";position:absolute;top:2px;left:2px;width:12px;height:12px;border-radius:50%;background:#fff/* aj v tmavom: gombík prepínača */;transition:transform .2s}
+.rozsir-toggle .t{font-weight:600;color:var(--color-text)}
+.rozsir-toggle .n{font-size:calc(10.5px*var(--z,1));letter-spacing:.06em;text-transform:uppercase;opacity:.65}
+.pf-rozsir .rozsir-toggle{border-color:var(--color-accent-400);background:color-mix(in srgb,var(--color-accent-100) 70%,var(--paper))}
+.pf-rozsir .rozsir-toggle .sw{background:var(--color-accent-400)}
+.pf-rozsir .rozsir-toggle .sw::after{transform:translateX(12px)}
+@media screen and (max-width:820px){.rozsir-tag{font-size:calc(11px*var(--z,1))}.rozsir-tag .t{font-size:calc(13px*var(--z,1))}
+  .rozsir-toggle{font-size:calc(12.5px*var(--z,1))}.rozsir-toggle .n{font-size:calc(11px*var(--z,1))}}
+@media print{.rozsir-toggle{display:none}.pf-rozsir .rozsir{border:1px dashed #999;border-left:2px solid #666;animation:none}}
+
+/* ══ tlač na iPade a iPhone (26. 11. 2026, tools/build.js → ?tlac=1) ═══════
+   Safari na iOS kapitolu v ráme hlavnej stránky nevytlačí; otvorí sa preto samostatne s touto lištou
+   a tlač spustí ťuknutie na „Tlačiť / uložiť PDF“. Lišta sa netlačí. */
+.pf-tlac{position:fixed;left:50%;top:calc(var(--site-header-h,52px) + 10px);transform:translateX(-50%);z-index:95;
+  box-sizing:border-box;width:min(520px,calc(100vw - 24px));padding:11px 14px 12px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;
+  background:var(--raised);border:1px solid var(--color-accent-400);border-top:3px solid var(--color-accent);border-radius:var(--radius,3px);
+  box-shadow:0 10px 28px rgba(0,0,0,.18);font-family:var(--font-body);font-size:calc(13px*var(--z,1));line-height:1.4;color:var(--color-text)}
+.pf-tlac>b{flex:1 0 auto;font-weight:600}
+.pf-tlac-st{flex:1 0 100%;order:5;color:var(--color-neutral-700);font-size:calc(12px*var(--z,1))}
+.pf-tlac-st:empty{display:none}
+.pf-tlac button{font:inherit;font-size:calc(13px*var(--z,1));line-height:1;padding:9px 14px;border-radius:999px;cursor:pointer;
+  border:1px solid var(--color-neutral-300);background:var(--color-neutral-50,#fafafa);color:var(--color-text);-webkit-tap-highlight-color:transparent}
+.pf-tlac .pf-tlac-go{background:var(--color-accent);border-color:var(--color-accent);color:var(--on-accent);font-weight:600}
+.pf-tlac .pf-tlac-go[disabled]{opacity:.5;cursor:default}
+.pf-tlac p{flex:1 0 100%;order:6;margin:0;color:var(--color-neutral-700);font-size:calc(12px*var(--z,1))}
+.pf-tlac p[hidden]{display:none}
+.pf-tlac p.pf-tlac-help{color:var(--color-text)}
+@media screen and (max-width:820px){.pf-tlac{font-size:calc(14px*var(--z,1))}.pf-tlac button{font-size:calc(14px*var(--z,1))}
+  .pf-tlac-st,.pf-tlac p{font-size:calc(12.5px*var(--z,1))}}
+@media print{.pf-tlac{display:none!important}}
+</style>
+<link rel="stylesheet" href="../assets/styles/palette.css">
+<link rel="stylesheet" href="../assets/styles/tmavy.css">
+<link rel="manifest" href="../manifest.json">
+<meta name="theme-color" content="#a1306e">
+<meta name="pf-book" content="biola">
+<meta name="pf-subject" content="lekárskej biológie a genetiky">
+<meta name="pf-admin-port" content="8793">
+<link rel="icon" href="../assets/img/icon-32.png">
+<link rel="apple-touch-icon" href="../assets/img/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="BIOLA">
+<script src="../assets/js/pwa.js" defer></script>
+</head>
+<body>
+<!-- Súbor je GENEROVANÝ z 20_variabilita_statistika.md nástrojom tools/build.js — uprav .md, nie tento súbor. -->
+<a class="skip-link" href="#sec-20-1">Preskočiť na obsah</a>
+<header class="site-header">
+  <a class="brand" href="../index.html"><span class="mark" aria-hidden="true"></span>BIOLA</a>
+  <span class="crumb">Bunka — <b>Variabilita a štatistika</b></span>
+  <span class="spacer"></span>
+  <button class="site-toc-toggle" type="button" aria-label="Obsah kapitoly" aria-expanded="false">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+  </button>
+</header>
+
+<div class="reading-progress" role="progressbar" aria-label="Priebeh čítania kapitoly" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="bar"></div></div>
+<div class="reading-pct" aria-hidden="true">0 %</div>
+
+<button class="toc-expand" type="button" aria-label="Zobraziť obsah kapitoly" title="Zobraziť obsah">→</button>
+<div class="site-shell">
+  <aside class="site-sidebar">
+    <div class="toc-title"><span>Obsah kapitoly</span><button class="toc-collapse" type="button" aria-label="Skryť obsah kapitoly" title="Skryť obsah">←</button></div>
+    <nav></nav>
+  </aside>
+
+  <div class="site-main">
+<main class="page">
+
+<div class="chapter-hero">
+<div class="running-head">
+  <span>20 · Biologická variabilita a štatistika</span>
+  <span style="color:var(--color-accent-700)">Bunka</span>
+</div>
+
+<div class="opener">
+  <div class="cmyk-num num">
+    <span class="paper">20</span>
+    <span class="plate plate-c" aria-hidden="true">20</span>
+    <span class="plate plate-m" aria-hidden="true">20</span>
+    <span class="plate plate-y" aria-hidden="true">20</span>
+  </div>
+  <div style="padding-top:2px">
+    <div class="eyebrow">Bunka · čísla o živom</div>
+    <h1>Biologická variabilita a štatistika</h1>
+    <p class="standfirst">Na osi molekula → bunka → dedičnosť → porucha → dôkaz a zásah patrí táto kapitola k dôkazu. Vysvetľuje, prečo sa zdraví ľudia líšia a kedy rozdiel niečo znamená. Ide podľa toho, koho sa číslo týka: najprv jedného človeka, potom výberu ľudí, napokon porovnania skupín. Na konci stoja omyly, ktoré urobí aj správne vypočítaný test.</p>
+    <details class="cas"><summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><b>Prejsť</b> ≈ 30 min</span><i aria-hidden="true">·</i><span><b>Naučiť sa</b> ≈ 1 h 50 min</span><em>odhad</em></summary><p>Orientačný odhad z rozsahu kapitoly (2 421 slov, 4 schém, 7 otázok), nie meranie. <b>Prejsť</b> = prvé prečítanie s porozumením (≈ 100 slov za minútu, schéma ≈ 1,5 min). <b>Naučiť sa</b> = prvé čítanie ×2,5 (druhé čítanie s poznámkami, kreslenie dráh z pamäti) plus 5 min na každú otázku na zopakovanie. Platí pre študenta, ktorý látku ešte nepozná; rozlož to na viac dní, Anki karty sú navyše.</p></details>
+  </div>
+</div>
+</div>
+
+<p class="deps"><b>Predpoklady:</b>
+  <a class="xref" href="18_meioza_gametogeneza.html#sec-18-4">→ 18.4 Nová kombinácia</a> ·
+  <a class="xref" href="02_mikroskopia_preparaty.html#sec-2-6">→ 2.6 Krvný náter a meranie buniek</a>
+</p>
+<p class="reviewed"><b>Odborná kontrola:</b> zatiaľ neprebehla — fakty sú overené len podľa zdrojov uvedených na konci kapitoly · <a href="https://github.com/ephafy/biologia/issues/new?title=Kap.%2020%3A%20" target="_blank" rel="noopener noreferrer">Nahlásiť chybu</a></p>
+
+<div class="contents keep">
+  <div class="label">V tejto kapitole</div>
+  <a class="row" href="#sec-20-1"><span>20.1</span><span>Tri otázky nad jedným číslom</span></a>
+  <a class="row" href="#sec-20-2"><span>20.2</span><span>Prečo sa zdraví ľudia líšia</span></a>
+  <a class="row" href="#sec-20-3"><span>20.3</span><span>Normálne rozdelenie: kde sa končí norma</span></a>
+  <a class="row" href="#sec-20-4"><span>20.4</span><span>Stred a rozptyl z niekoľkých meraní</span></a>
+  <a class="row" href="#sec-20-5"><span>20.5</span><span>Ako presne poznáme priemer</span></a>
+  <a class="row" href="#sec-20-6"><span>20.6</span><span>Rozdiel, alebo náhoda: testovanie hypotéz</span></a>
+  <a class="row" href="#sec-20-7"><span>20.7</span><span>Test χ²: sedia početnosti?</span></a>
+  <a class="row" href="#sec-20-8"><span>20.8</span><span>Ktorý test kedy</span></a>
+  <a class="row" href="#sec-20-9"><span>20.9</span><span>Keď významný výsledok klame</span></a>
+  <a class="row" href="#sec-20-10"><span>20.10</span><span>Súhrn a rýchle rozlíšenie</span></a>
+  <a class="row" href="#sec-20-11"><span>20.11</span><span>Otázky na zopakovanie</span></a>
+  <a class="row" href="#sec-20-12"><span>20.12</span><span>Zdroje</span></a>
+</div>
+
+<!-- ══ 20.1 ════════════════════════════════════════════════════════════ -->
+<h2 class="sec-h" id="sec-20-1"><span class="n">20.1</span><span>Tri otázky nad jedným číslom</span></h2>
+<div class="sec-body">
+  <p>Laboratórium hlási sodík 146 mmol/l. Podľa porovnania vznikajú tri otázky (<a class="figref" href="#fig-statistika-mapa">Obr. 20.1</a>):</p>
+
+  <ul>
+    <li><b>Je to ešte norma?</b> Človek oproti zdravej populácii.</li>
+    <li><b>Ako presne poznáme priemer?</b> Zmeraní ľudia oproti všetkým ostatným.</li>
+    <li><b>Je rozdiel skutočný?</b> Skupina oproti skupine alebo očakávaniu.</li>
+  </ul>
+
+  <div class="box k-jadro aside keep">
+    <div class="label">Jadro</div>
+    <div class="body">
+      <p>S čím číslo porovnáš → <b>norma</b>, <b>presnosť</b>, alebo <b>rozdiel</b>.</p>
+    </div>
+  </div>
+
+  <figure class="chart keep" id="fig-statistika-mapa" style="--vb:720">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 275.2" role="img" aria-labelledby="tfigstatistikamapa">
+<!-- vygenerované nástrojom tools/kresli.js z fig-statistika-mapa.kresba.json – NEUPRAVUJ, uprav .json (prepíše sa pri ďalšom builde) -->
+<title id="tfigstatistikamapa">Mapa kapitoly 20. Hore príčina: ľudia sa líšia genotypom, prostredím a náhodou vo vývine. Pod ňou tri otázky podľa toho, s čím sa číslo porovnáva. Je to ešte norma? Jeden človek oproti zdravej populácii, odpoveď dá referenčné rozpätie. Ako presne poznáme priemer? Zmeraní ľudia oproti všetkým, odpoveď dá stredná chyba a interval spoľahlivosti. Je rozdiel skutočný? Skupina oproti skupine, odpoveď dá test a hodnota P. Dole omyl, ktorý pri každej otázke hrozí: mimo rozpätia neznamená chorý, stredná chyba nie je rozptyl ľudí, významný neznamená dôležitý.</title>
+<defs><marker id="mfigstatistikamapa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="mk"/></marker></defs>
+<a href="#sec-20-2" class="map-link">
+<rect class="bx-m" x="263.4" y="12" width="193.3" height="45.9" rx="3"/>
+<text class="lblb" x="360" y="29.9" text-anchor="middle">PREČO SA ĽUDIA LÍŠIA · 20.2</text>
+<text class="sub" x="360" y="46" text-anchor="middle">genotyp, prostredie, náhoda</text>
+</a>
+<a href="#sec-20-3" class="map-link">
+<rect class="bx-c" x="12" y="91.9" width="217.3" height="74.7" rx="3"/>
+<text class="lblb" x="120.7" y="117.3" text-anchor="middle">JE TO EŠTE NORMA?</text>
+<text class="sub" x="120.7" y="133.4" text-anchor="middle">20.3 · človek × zdravá populácia</text>
+<text class="sub" x="120.7" y="147.1" text-anchor="middle">referenčné rozpätie, z-skóre</text>
+</a>
+<a href="#sec-20-4" class="map-link">
+<rect class="bx-c" x="251.3" y="91.9" width="217.3" height="74.7" rx="3"/>
+<text class="lblb" x="360" y="109.8" text-anchor="middle">AKO PRESNE POZNÁME</text>
+<text class="lblb" x="360" y="124.9" text-anchor="middle">PRIEMER?</text>
+<text class="sub" x="360" y="140.9" text-anchor="middle">20.4, 20.5 · zmeraní × všetci</text>
+<text class="sub" x="360" y="154.7" text-anchor="middle">SD, stredná chyba, interval</text>
+</a>
+<a href="#sec-20-6" class="map-link">
+<rect class="bx-c" x="490.7" y="91.9" width="217.3" height="74.7" rx="3"/>
+<text class="lblb" x="599.3" y="117.3" text-anchor="middle">JE ROZDIEL SKUTOČNÝ?</text>
+<text class="sub" x="599.3" y="133.4" text-anchor="middle">20.6 až 20.8 · skupina × skupina</text>
+<text class="sub" x="599.3" y="147.1" text-anchor="middle">nulová hypotéza, P, test χ²</text>
+</a>
+<a href="#sec-20-3" class="map-link">
+<rect class="bx-k" x="12" y="196.6" width="217.3" height="45.9" rx="3"/>
+<text class="lblb" x="120.7" y="214.5" text-anchor="middle">OMYL</text>
+<text class="sub" x="120.7" y="230.5" text-anchor="middle">mimo rozpätia = chorý</text>
+</a>
+<a href="#sec-20-5" class="map-link">
+<rect class="bx-k" x="251.3" y="196.6" width="217.3" height="45.9" rx="3"/>
+<text class="lblb" x="360" y="214.5" text-anchor="middle">OMYL</text>
+<text class="sub" x="360" y="230.5" text-anchor="middle">stredná chyba = rozptyl ľudí</text>
+</a>
+<a href="#sec-20-9" class="map-link">
+<rect class="bx-k" x="490.7" y="196.6" width="217.3" height="45.9" rx="3"/>
+<text class="lblb" x="599.3" y="214.5" text-anchor="middle">OMYL</text>
+<text class="sub" x="599.3" y="230.5" text-anchor="middle">významný = dôležitý · 20.9</text>
+</a>
+<path class="arw" d="M279.4,57.9 L279.4,69.9 L120.7,69.9 L120.7,89.9" marker-end="url(#mfigstatistikamapa)"/>
+<path class="arw" d="M360,57.9 L360,89.9" marker-end="url(#mfigstatistikamapa)"/>
+<path class="arw" d="M440.6,57.9 L440.6,69.9 L599.3,69.9 L599.3,89.9" marker-end="url(#mfigstatistikamapa)"/>
+<path class="arwd" d="M120.7,166.6 L120.7,194.6" marker-end="url(#mfigstatistikamapa)"/>
+<path class="arwd" d="M360,166.6 L360,194.6" marker-end="url(#mfigstatistikamapa)"/>
+<path class="arwd" d="M599.3,166.6 L599.3,194.6" marker-end="url(#mfigstatistikamapa)"/>
+<text class="sub" x="360" y="261.3" text-anchor="middle">Plná šípka vedie k otázke, prerušovaná k omylu, ktorý pri nej hrozí.</text>
+</svg>
+    <figcaption><b>Obr. 20.1 — Mapa kapitoly: hore príčina rozdielov, v strede tri otázky, dole omyl, ktorý pri každej hrozí.</b></figcaption>
+  </figure>
+</div>
+
+<!-- ══ 20.2 ════════════════════════════════════════════════════════════ -->
+<h2 class="sec-h" id="sec-20-2"><span class="n">20.2</span><span>Prečo sa zdraví ľudia líšia</span></h2>
+<div class="sec-body">
+  <p>Dvaja zdraví ľudia sa líšia v znakoch každej úrovne, od molekúl po správanie: v zložení (biochemické, napríklad glykémia), v stavbe tela (morfologické, výška), vo funkcii (fyziologické, tlak krvi) aj v povahe (psychické). Táto <b>biologická variabilita</b> má tri príčiny podľa toho, čo majú ľudia rozdielne; číslami ju opisuje bioštatistika (biometrika).</p>
+
+  <div class="box k-jadro aside keep">
+    <div class="label">Jadro</div>
+    <div class="body">
+      <p>Genotyp, prostredie, náhoda vo vývine → odlišnosť. Jeden gén → <b>kategórie</b>. Mnoho vplyvov → <b>plynulé hodnoty</b>.</p>
+    </div>
+  </div>
+
+  <ul>
+    <li><b>Genotyp.</b> Meióza mieša alely rodičov do nových kombinácií segregáciou chromozómov a crossing-overom (<a class="xref" href="18_meioza_gametogeneza.html#sec-18-4">→ 18.4</a>), oplodnenie spojí náhodnú dvojicu gamét a nové alely pridáva mutácia (<a class="xref" href="34_mutacie_mutageny.html#sec-34-1">→ 34.1</a>). Bez dedičných rozdielov by prírodný výber nemal z čoho vyberať (<a class="xref" href="32_populacna_genetika.html#sub-32-5-1">→ 32.5.1</a>).</li>
+    <li><b>Prostredie.</b> Mení prejav genotypu, nie genotyp sám; výnimkou sú mutagény (<a class="xref" href="19_vonkajsie_prostredie.html#sec-19-2">→ 19.2</a>). Pri fenylketonúrii (<a class="xref" href="38_enzymopatie_farmakogenetika.html#sub-38-3-1">→ 38.3.1</a>) odvráti diéta od narodenia ťažké poškodenie mozgu.</li>
+    <li><b>Náhoda vo vývine.</b> Časť dejov prebieha náhodne, napríklad delenie kópií mitochondriálnej DNA (<a class="xref" href="11_mitochondrie.html#sec-11-6">→ 11.6</a>). Aj preto sa líšia jednovaječné dvojčatá.</li>
+  </ul>
+
+  <div class="box k-skr aside keep">
+    <div class="body"><span class="sk"><b>DNA</b> deoxyribonukleová kyselina</span></div>
+  </div>
+
+  <p>Počet vplyvov určí, ako sa znak opisuje (<a class="figref" href="#fig-vplyvy-zvon">Obr. 20.2</a>). O krvnej skupine rozhoduje jeden gén a ľudia patria do oddelených kategórií; znak je <b>nespojitý</b> (kvalitatívny, <a class="xref" href="27_krvne_skupiny.html#sec-27-8">→ 27.8</a>). Výšku ovplyvňuje prostredie a vyše 12 000 miest v DNA. Hodnoty na seba plynule nadväzujú, znak je <b>spojitý</b>. Číslom vyjadrený znak je <b>kvantitatívny</b> (<a class="xref" href="33_polygenna_dermatoglyfika.html#sec-33-2">→ 33.2 Hodnota na stupnici</a>), aj počet materských znamienok, ktorý spojitý nie je.</p>
+
+  <figure class="chart keep" id="fig-vplyvy-zvon" style="--vb:723.7">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="8 5.5 723.7 276" role="img" aria-labelledby="tfigvplyvyzvon">
+<title id="tfigvplyvyzvon">Tri vypočítané stĺpcové grafy. Vodorovne počet vplyvov, ktoré znak zvýšili, zvislo podiel ľudí. Pri jednom vplyve vzniknú dve kategórie po 50 percent. Pri štyroch vplyvoch je päť stupňov: 6,3, 25, 37,5, 25 a 6,3 percenta. Pri dvadsiatich vplyvoch stĺpce takmer splynú do zvona a sledujú normálnu krivku. Nespojitý znak sa počíta, spojitý sa meria.</title>
+<defs><marker id="mfigvplyvyzvon" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="mk"/></marker></defs>
+<text class="t-zv" x="105" y="26" text-anchor="middle">JEDEN VPLYV</text>
+<text class="sub" x="105" y="41" text-anchor="middle">oddelené kategórie</text>
+<rect class="bar-c" x="36.1" y="84.0" width="52.7" height="112.0" rx="0"/>
+<text class="sub" x="62.5" y="78" text-anchor="middle">50 %</text>
+<text class="sub" x="62.5" y="211" text-anchor="middle">0</text>
+<rect class="bar-c" x="121.2" y="84.0" width="52.7" height="112.0" rx="0"/>
+<text class="sub" x="147.5" y="78" text-anchor="middle">50 %</text>
+<text class="sub" x="147.5" y="211" text-anchor="middle">1</text>
+<path class="stk-n" d="M20,196 H190"/>
+<text class="lblb" x="105" y="246" text-anchor="middle">nespojitý znak: počítaj</text>
+<text class="t-zv" x="321" y="26" text-anchor="middle">ŠTYRI VPLYVY</text>
+<text class="sub" x="321" y="41" text-anchor="middle">stupne</text>
+<rect class="bar-c" x="233.2" y="177.3" width="23.6" height="18.7" rx="0"/>
+<text class="sub" x="245" y="171.333" text-anchor="middle">6,3 %</text>
+<text class="sub" x="245" y="211" text-anchor="middle">0</text>
+<rect class="bar-c" x="271.2" y="121.3" width="23.6" height="74.7" rx="0"/>
+<text class="sub" x="283" y="115.333" text-anchor="middle">25,0 %</text>
+<text class="sub" x="283" y="211" text-anchor="middle">1</text>
+<rect class="bar-c" x="309.2" y="84.0" width="23.6" height="112.0" rx="0"/>
+<text class="sub" x="321" y="78" text-anchor="middle">37,5 %</text>
+<text class="sub" x="321" y="211" text-anchor="middle">2</text>
+<rect class="bar-c" x="347.2" y="121.3" width="23.6" height="74.7" rx="0"/>
+<text class="sub" x="359" y="115.333" text-anchor="middle">25,0 %</text>
+<text class="sub" x="359" y="211" text-anchor="middle">3</text>
+<rect class="bar-c" x="385.2" y="177.3" width="23.6" height="18.7" rx="0"/>
+<text class="sub" x="397" y="171.333" text-anchor="middle">6,3 %</text>
+<text class="sub" x="397" y="211" text-anchor="middle">4</text>
+<path class="stk-n" d="M226,196 H416"/>
+<text class="lblb" x="321" y="246" text-anchor="middle">prechod</text>
+<text class="t-zv" x="576" y="26" text-anchor="middle">DVADSAŤ VPLYVOV</text>
+<text class="sub" x="576" y="41" text-anchor="middle">takmer plynulý zvon</text>
+<rect class="bar-c" x="453.3" y="195.3" width="13.9" height="0.7" rx="0"/>
+<rect class="bar-c" x="469.9" y="193.1" width="13.9" height="2.9" rx="0"/>
+<text class="sub" x="476.8" y="211" text-anchor="middle">4</text>
+<rect class="bar-c" x="486.4" y="186.6" width="13.9" height="9.4" rx="0"/>
+<rect class="bar-c" x="502.9" y="172.5" width="13.9" height="23.5" rx="0"/>
+<text class="sub" x="509.867" y="211" text-anchor="middle">6</text>
+<rect class="bar-c" x="519.5" y="149.0" width="13.9" height="47.0" rx="0"/>
+<rect class="bar-c" x="536.0" y="119.6" width="13.9" height="76.4" rx="0"/>
+<text class="sub" x="542.933" y="211" text-anchor="middle">8</text>
+<rect class="bar-c" x="552.5" y="94.2" width="13.9" height="101.8" rx="0"/>
+<rect class="bar-c" x="569.1" y="84.0" width="13.9" height="112.0" rx="0"/>
+<text class="sub" x="576" y="211" text-anchor="middle">10</text>
+<rect class="bar-c" x="585.6" y="94.2" width="13.9" height="101.8" rx="0"/>
+<rect class="bar-c" x="602.1" y="119.6" width="13.9" height="76.4" rx="0"/>
+<text class="sub" x="609.067" y="211" text-anchor="middle">12</text>
+<rect class="bar-c" x="618.7" y="149.0" width="13.9" height="47.0" rx="0"/>
+<rect class="bar-c" x="635.2" y="172.5" width="13.9" height="23.5" rx="0"/>
+<text class="sub" x="642.133" y="211" text-anchor="middle">14</text>
+<rect class="bar-c" x="651.7" y="186.6" width="13.9" height="9.4" rx="0"/>
+<rect class="bar-c" x="668.3" y="193.1" width="13.9" height="2.9" rx="0"/>
+<text class="sub" x="675.2" y="211" text-anchor="middle">16</text>
+<rect class="bar-c" x="684.8" y="195.3" width="13.9" height="0.7" rx="0"/>
+<path class="stk-acc2" d="M460.3,195.2 L464.4,194.8 L468.5,194.3 L472.7,193.7 L476.8,192.9 L480.9,191.8 L485.1,190.5 L489.2,188.8 L493.3,186.7 L497.5,184.1 L501.6,181.0 L505.7,177.4 L509.9,173.1 L514.0,168.2 L518.1,162.7 L522.3,156.6 L526.4,149.9 L530.5,142.8 L534.7,135.3 L538.8,127.6 L542.9,120.0 L547.1,112.5 L551.2,105.4 L555.3,99.0 L559.5,93.4 L563.6,88.8 L567.7,85.4 L571.9,83.3 L576.0,82.6 L580.1,83.3 L584.3,85.4 L588.4,88.8 L592.5,93.4 L596.7,99.0 L600.8,105.4 L604.9,112.5 L609.1,120.0 L613.2,127.6 L617.3,135.3 L621.5,142.8 L625.6,149.9 L629.7,156.6 L633.9,162.7 L638.0,168.2 L642.1,173.1 L646.3,177.4 L650.4,181.0 L654.5,184.1 L658.7,186.7 L662.8,188.8 L666.9,190.5 L671.1,191.8 L675.2,192.9 L679.3,193.7 L683.5,194.3 L687.6,194.8 L691.7,195.2"/>
+<text class="lbl-m" x="632.213" y="112" text-anchor="start">normálna krivka</text>
+<path class="stk-n" d="M452,196 H700"/>
+<text class="lblb" x="576" y="246" text-anchor="middle">spojitý znak: meraj</text>
+<text class="sub" x="321" y="228" text-anchor="middle">koľko vplyvov znak zvýšilo</text>
+<text class="sub" x="360" y="268" text-anchor="middle">Výška stĺpca je podiel ľudí; každý graf má vlastnú mierku.</text>
+
+</svg>
+    <figcaption><b>Obr. 20.2 — Ako z počtu vplyvov vznikne tvar rozdelenia.</b> Každý vplyv znak zvýši s pravdepodobnosťou jedna polovica; výška stĺpca je podiel ľudí (výpočet, nie meranie).</figcaption>
+  </figure>
+</div>
+
+<!-- ══ 20.3 ════════════════════════════════════════════════════════════ -->
+<h2 class="sec-h" id="sec-20-3"><span class="n">20.3</span><span>Normálne rozdelenie: kde sa končí norma</span></h2>
+<div class="sec-body">
+  <p>Veľmi vysoký je len ten, u koho takmer všetky vplyvy pôsobili jedným smerom. Krajných hodnôt je preto málo, stredných najviac. Vznikne súmerný zvon, <b>normálne (Gaussovo) rozdelenie</b>.</p>
+
+  <div class="box k-jadro aside keep">
+    <div class="label">Jadro</div>
+    <div class="body">
+      <p>Zvon = <b>priemer</b> (vrchol) + <b>SD</b> (šírka). Priemer ± 1,96 SD = <b>referenčné rozpätie</b>: 95 % zdravých.</p>
+    </div>
+  </div>
+
+  <p><b>Priemer</b> (μ) určuje miesto vrcholu, <b>smerodajná odchýlka</b> (SD, σ) šírku: ako ďaleko od priemeru hodnoty zvyčajne ležia. S väčšou SD je krivka nižšia a širšia. V rovnakom počte SD od priemeru však leží vždy rovnaký podiel ľudí (<a class="figref" href="#fig-referencne-rozpatie">Obr. 20.3</a>): do ± 1 SD 68,3 %, do ± 2 SD 95,5 %, do ± 3 SD 99,7 %.</p>
+
+  <div class="box k-skr aside keep">
+    <div class="body"><span class="sk"><b>SD</b> smerodajná odchýlka (<i>standard deviation</i>)</span></div>
+  </div>
+
+  <p><b>Referenčné rozpätie</b> laboratória je stredných 95 % hodnôt zdravých ľudí, od 2,5. do 97,5. <b>percentilu</b> (hodnoty, pod ktorou leží dané percento ľudí), pri zvone priemer ± 1,96 SD.</p>
+
+  <p>Vzdialenosť človeka od priemeru v SD udáva <b>z-skóre</b> = (hodnota − priemer) / SD. Sodík 146 pri priemere 140 a SD 2,5 mmol/l má z = +2,4, leží mimo rozpätia.</p>
+
+  <figure class="chart keep" id="fig-referencne-rozpatie" style="--vb:685.6">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="12 25.5 685.6 313.8" role="img" aria-labelledby="tfigreferencnerozpatie">
+<title id="tfigreferencnerozpatie">Normálne rozdelenie sodíka v sére zdravých ľudí vypočítané pre priemer 140 a SD 2,5 mmol/l. Stredná plocha od 135 do 145 mmol/l je referenčné rozpätie, priemer plus mínus 1,96 SD, 95 percent zdravých. Na každom okraji ostáva 2,5 percenta zdravých. Výsledok 146 mmol/l leží nad rozpätím, z-skóre je plus 2,4. Pod osou: medzi plus a mínus 1 SD je 68,3 percenta ľudí, medzi 2 SD 95,5 percenta, medzi 3 SD 99,7 percenta.</title>
+<defs><marker id="mfigreferencnerozpatie" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="mk"/></marker></defs>
+<path class="zone-i" d="M178.7,232 L178.7,207.4 L183.2,204.9 L187.8,202.3 L192.3,199.5 L196.8,196.6 L201.4,193.4 L205.9,190.1 L210.4,186.5 L215.0,182.9 L219.5,179.0 L224.0,175.0 L228.6,170.8 L233.1,166.5 L237.6,162.0 L242.2,157.4 L246.7,152.7 L251.2,147.9 L255.8,143.0 L260.3,138.0 L264.8,133.1 L269.4,128.1 L273.9,123.1 L278.4,118.1 L282.9,113.3 L287.5,108.5 L292.0,103.8 L296.5,99.2 L301.1,94.8 L305.6,90.7 L310.1,86.7 L314.7,83.0 L319.2,79.6 L323.7,76.4 L328.3,73.6 L332.8,71.1 L337.3,69.0 L341.9,67.2 L346.4,65.8 L350.9,64.8 L355.5,64.2 L360.0,64.0 L364.5,64.2 L369.1,64.8 L373.6,65.8 L378.1,67.2 L382.7,69.0 L387.2,71.1 L391.7,73.6 L396.3,76.4 L400.8,79.6 L405.3,83.0 L409.9,86.7 L414.4,90.7 L418.9,94.8 L423.5,99.2 L428.0,103.8 L432.5,108.5 L437.1,113.3 L441.6,118.1 L446.1,123.1 L450.6,128.1 L455.2,133.1 L459.7,138.0 L464.2,143.0 L468.8,147.9 L473.3,152.7 L477.8,157.4 L482.4,162.0 L486.9,166.5 L491.4,170.8 L496.0,175.0 L500.5,179.0 L505.0,182.9 L509.6,186.5 L514.1,190.1 L518.6,193.4 L523.2,196.6 L527.7,199.5 L532.2,202.3 L536.8,204.9 L541.3,207.4 L541.3,232 Z"/>
+<path class="fill-acc2" d="M34.4,232 L34.4,231.7 L36.2,231.6 L38.0,231.6 L39.8,231.6 L41.6,231.6 L43.4,231.5 L45.2,231.5 L47.0,231.5 L48.8,231.4 L50.6,231.4 L52.4,231.3 L54.2,231.3 L56.0,231.2 L57.8,231.2 L59.7,231.1 L61.5,231.1 L63.3,231.0 L65.1,231.0 L66.9,230.9 L68.7,230.8 L70.5,230.7 L72.3,230.7 L74.1,230.6 L75.9,230.5 L77.7,230.4 L79.5,230.3 L81.3,230.2 L83.1,230.1 L84.9,230.0 L86.7,229.9 L88.5,229.7 L90.3,229.6 L92.1,229.5 L93.9,229.3 L95.7,229.2 L97.5,229.0 L99.3,228.8 L101.1,228.7 L102.9,228.5 L104.7,228.3 L106.5,228.1 L108.4,227.8 L110.2,227.6 L112.0,227.4 L113.8,227.1 L115.6,226.9 L117.4,226.6 L119.2,226.3 L121.0,226.0 L122.8,225.7 L124.6,225.4 L126.4,225.1 L128.2,224.7 L130.0,224.4 L131.8,224.0 L133.6,223.6 L135.4,223.2 L137.2,222.8 L139.0,222.3 L140.8,221.9 L142.6,221.4 L144.4,220.9 L146.2,220.4 L148.0,219.8 L149.8,219.3 L151.6,218.7 L153.4,218.1 L155.3,217.5 L157.1,216.9 L158.9,216.2 L160.7,215.5 L162.5,214.8 L164.3,214.1 L166.1,213.3 L167.9,212.6 L169.7,211.8 L171.5,210.9 L173.3,210.1 L175.1,209.2 L176.9,208.3 L178.7,207.4 L178.7,232 Z"/>
+<path class="fill-acc2" d="M541.3,232 L541.3,207.4 L543.1,208.3 L544.9,209.2 L546.7,210.1 L548.5,210.9 L550.3,211.8 L552.1,212.6 L553.9,213.3 L555.7,214.1 L557.5,214.8 L559.3,215.5 L561.1,216.2 L562.9,216.9 L564.7,217.5 L566.6,218.1 L568.4,218.7 L570.2,219.3 L572.0,219.8 L573.8,220.4 L575.6,220.9 L577.4,221.4 L579.2,221.9 L581.0,222.3 L582.8,222.8 L584.6,223.2 L586.4,223.6 L588.2,224.0 L590.0,224.4 L591.8,224.7 L593.6,225.1 L595.4,225.4 L597.2,225.7 L599.0,226.0 L600.8,226.3 L602.6,226.6 L604.4,226.9 L606.2,227.1 L608.0,227.4 L609.8,227.6 L611.6,227.8 L613.5,228.1 L615.3,228.3 L617.1,228.5 L618.9,228.7 L620.7,228.8 L622.5,229.0 L624.3,229.2 L626.1,229.3 L627.9,229.5 L629.7,229.6 L631.5,229.7 L633.3,229.9 L635.1,230.0 L636.9,230.1 L638.7,230.2 L640.5,230.3 L642.3,230.4 L644.1,230.5 L645.9,230.6 L647.7,230.7 L649.5,230.7 L651.3,230.8 L653.1,230.9 L654.9,231.0 L656.7,231.0 L658.5,231.1 L660.3,231.1 L662.2,231.2 L664.0,231.2 L665.8,231.3 L667.6,231.3 L669.4,231.4 L671.2,231.4 L673.0,231.5 L674.8,231.5 L676.6,231.5 L678.4,231.6 L680.2,231.6 L682.0,231.6 L683.8,231.6 L685.6,231.7 L685.6,232 Z"/>
+<path class="stk-acc" d="M34.4,231.7 L37.7,231.6 L40.9,231.6 L44.2,231.5 L47.4,231.4 L50.7,231.4 L53.9,231.3 L57.2,231.2 L60.4,231.1 L63.7,231.0 L67.0,230.9 L70.2,230.8 L73.5,230.6 L76.7,230.5 L80.0,230.3 L83.2,230.1 L86.5,229.9 L89.8,229.6 L93.0,229.4 L96.3,229.1 L99.5,228.8 L102.8,228.5 L106.0,228.1 L109.3,227.7 L112.5,227.3 L115.8,226.8 L119.1,226.4 L122.3,225.8 L125.6,225.2 L128.8,224.6 L132.1,223.9 L135.3,223.2 L138.6,222.4 L141.8,221.6 L145.1,220.7 L148.4,219.7 L151.6,218.7 L154.9,217.6 L158.1,216.5 L161.4,215.2 L164.6,213.9 L167.9,212.6 L171.2,211.1 L174.4,209.6 L177.7,207.9 L180.9,206.2 L184.2,204.4 L187.4,202.5 L190.7,200.5 L193.9,198.5 L197.2,196.3 L200.5,194.0 L203.7,191.7 L207.0,189.2 L210.2,186.7 L213.5,184.1 L216.7,181.4 L220.0,178.6 L223.2,175.7 L226.5,172.7 L229.8,169.7 L233.0,166.5 L236.3,163.3 L239.5,160.1 L242.8,156.7 L246.0,153.3 L249.3,149.9 L252.6,146.4 L255.8,142.9 L259.1,139.4 L262.3,135.8 L265.6,132.2 L268.8,128.6 L272.1,125.1 L275.3,121.5 L278.6,117.9 L281.9,114.4 L285.1,110.9 L288.4,107.5 L291.6,104.2 L294.9,100.9 L298.1,97.7 L301.4,94.6 L304.6,91.5 L307.9,88.6 L311.2,85.9 L314.4,83.2 L317.7,80.7 L320.9,78.3 L324.2,76.1 L327.4,74.1 L330.7,72.2 L334.0,70.5 L337.2,69.0 L340.5,67.7 L343.7,66.6 L347.0,65.7 L350.2,64.9 L353.5,64.4 L356.7,64.1 L360.0,64.0 L363.3,64.1 L366.5,64.4 L369.8,64.9 L373.0,65.7 L376.3,66.6 L379.5,67.7 L382.8,69.0 L386.0,70.5 L389.3,72.2 L392.6,74.1 L395.8,76.1 L399.1,78.3 L402.3,80.7 L405.6,83.2 L408.8,85.9 L412.1,88.6 L415.4,91.5 L418.6,94.6 L421.9,97.7 L425.1,100.9 L428.4,104.2 L431.6,107.5 L434.9,110.9 L438.1,114.4 L441.4,117.9 L444.7,121.5 L447.9,125.1 L451.2,128.6 L454.4,132.2 L457.7,135.8 L460.9,139.4 L464.2,142.9 L467.4,146.4 L470.7,149.9 L474.0,153.3 L477.2,156.7 L480.5,160.1 L483.7,163.3 L487.0,166.5 L490.2,169.7 L493.5,172.7 L496.8,175.7 L500.0,178.6 L503.3,181.4 L506.5,184.1 L509.8,186.7 L513.0,189.2 L516.3,191.7 L519.5,194.0 L522.8,196.3 L526.1,198.5 L529.3,200.5 L532.6,202.5 L535.8,204.4 L539.1,206.2 L542.3,207.9 L545.6,209.6 L548.8,211.1 L552.1,212.6 L555.4,213.9 L558.6,215.2 L561.9,216.5 L565.1,217.6 L568.4,218.7 L571.6,219.7 L574.9,220.7 L578.2,221.6 L581.4,222.4 L584.7,223.2 L587.9,223.9 L591.2,224.6 L594.4,225.2 L597.7,225.8 L600.9,226.4 L604.2,226.8 L607.5,227.3 L610.7,227.7 L614.0,228.1 L617.2,228.5 L620.5,228.8 L623.7,229.1 L627.0,229.4 L630.2,229.6 L633.5,229.9 L636.8,230.1 L640.0,230.3 L643.3,230.5 L646.5,230.6 L649.8,230.8 L653.0,230.9 L656.3,231.0 L659.6,231.1 L662.8,231.2 L666.1,231.3 L669.3,231.4 L672.6,231.4 L675.8,231.5 L679.1,231.6 L682.3,231.6 L685.6,231.7"/>
+<path class="stk-acc" d="M178.7,232 V170"/>
+<path class="stk-acc" d="M541.3,232 V170"/>
+<text class="t-zv" x="360" y="136" text-anchor="middle">REFERENČNÉ ROZPÄTIE</text>
+<text class="lblb" x="360" y="153" text-anchor="middle">135 až 145 mmol/l</text>
+<text class="sub" x="360" y="169" text-anchor="middle">priemer ± 1,96 SD = 95 % zdravých</text>
+<text class="lbl-m" x="115.8" y="172" text-anchor="middle">2,5 % zdravých</text>
+<text class="sub" x="115.8" y="186" text-anchor="middle">pod rozpätím</text>
+<path class="stk-n" d="M134.3,192 L156.5,225.1"/>
+<path class="stk-acc2" d="M582,232 V74" style="stroke-width:2.4"/>
+<text class="t-zv2" x="582" y="46" text-anchor="middle">VÝSLEDOK 146 mmol/l</text>
+<text class="sub" x="582" y="62" text-anchor="middle">z = (146 − 140) / 2,5 = +2,4</text>
+<text class="lbl-m" x="594" y="172" text-anchor="start">2,5 % zdravých</text>
+<text class="sub" x="594" y="186" text-anchor="start">nad rozpätím</text>
+<path class="stk-n" d="M34.4,232 H685.6"/>
+<text class="sub" x="24" y="250" text-anchor="start">mmol/l</text>
+<text class="sub" x="24" y="266" text-anchor="start">SD</text>
+<path class="stk-n" d="M82.5,232 v5"/>
+<text class="at" x="82.5" y="250" text-anchor="middle">132,5</text>
+<text class="sub" x="82.5" y="266" text-anchor="middle">−3</text>
+<path class="stk-n" d="M175.0,232 v5"/>
+<text class="at" x="175" y="250" text-anchor="middle">135</text>
+<text class="sub" x="175" y="266" text-anchor="middle">−2</text>
+<path class="stk-n" d="M267.5,232 v5"/>
+<text class="at" x="267.5" y="250" text-anchor="middle">137,5</text>
+<text class="sub" x="267.5" y="266" text-anchor="middle">−1</text>
+<path class="stk-n" d="M360.0,232 v5"/>
+<text class="at" x="360" y="250" text-anchor="middle">140</text>
+<text class="sub" x="360" y="266" text-anchor="middle">priemer</text>
+<path class="stk-n" d="M452.5,232 v5"/>
+<text class="at" x="452.5" y="250" text-anchor="middle">142,5</text>
+<text class="sub" x="452.5" y="266" text-anchor="middle">+1</text>
+<path class="stk-n" d="M545.0,232 v5"/>
+<text class="at" x="545" y="250" text-anchor="middle">145</text>
+<text class="sub" x="545" y="266" text-anchor="middle">+2</text>
+<path class="stk-n" d="M637.5,232 v5"/>
+<text class="at" x="637.5" y="250" text-anchor="middle">147,5</text>
+<text class="sub" x="637.5" y="266" text-anchor="middle">+3</text>
+<path class="stk-n" d="M267.5,282 v8 M452.5,282 v8 M267.5,286 H318 M402,286 H452.5"/>
+<text class="at" x="360" y="290" text-anchor="middle">68,3 % ľudí</text>
+<path class="stk-n" d="M175.0,300 v8 M545.0,300 v8 M175.0,304 H318 M402,304 H545.0"/>
+<text class="at" x="360" y="308" text-anchor="middle">95,5 % ľudí</text>
+<path class="stk-n" d="M82.5,318 v8 M637.5,318 v8 M82.5,322 H318 M402,322 H637.5"/>
+<text class="at" x="360" y="326" text-anchor="middle">99,7 % ľudí</text>
+
+</svg>
+    <figcaption><b>Obr. 20.3 — Sodík v sére zdravých ľudí (krivka vypočítaná pre priemer 140 a SD 2,5 mmol/l).</b> Vyfarbený stred je referenčné rozpätie, zvislá čiara výsledok 146 mmol/l.</figcaption>
+  </figure>
+
+  <div class="box k-klin aside keep">
+    <div class="label">Klinika</div>
+    <div class="body">
+      <p><b>Zdravý a mimo normy.</b> Z 20 nezávislých vyšetrení vyjde aspoň jedno mimo rozpätia 64 % zdravých ľudí (1 − 0,95<sup>20</sup>). Hranicou choroby rozpätie nie je; kedy zasiahnuť, určuje <b>rozhodovací limit</b>.</p>
+    </div>
+  </div>
+
+  <div class="box k-klin aside keep">
+    <div class="label">Klinika</div>
+    <div class="body">
+      <p><b>Rast v jednotkách SD.</b> V raste zaostáva dieťa, ktorého výška má voči štandardu WHO pre daný vek z-skóre pod −2.</p>
+    </div>
+  </div>
+
+  <div class="box k-skr aside keep">
+    <div class="body"><span class="sk"><b>WHO</b> Svetová zdravotnícka organizácia</span></div>
+  </div>
+</div>
+
+<!-- ══ 20.4 ════════════════════════════════════════════════════════════ -->
+<h2 class="sec-h" id="sec-20-4"><span class="n">20.4</span><span>Stred a rozptyl z niekoľkých meraní</span></h2>
+<div class="sec-body">
+  <p>Priemer a SD celej populácie sa odhadujú z <b>výberu</b> (súboru) niekoľkých ľudí alebo buniek (<a class="xref" href="02_mikroskopia_preparaty.html#sec-2-6">→ 2.6</a>).</p>
+
+  <div class="box k-jadro aside keep">
+    <div class="label">Jadro</div>
+    <div class="body">
+      <p><b>Priemer</b> posunie krajná hodnota, <b>medián</b> len málo. <b>SD</b> = odmocnina z rozptylu, udáva šírku.</p>
+    </div>
+  </div>
+
+  <p><b>Histogram</b> ukáže, koľko hodnôt padlo do každej triedy rovnakej šírky (<b>frekvencia</b>); spojnica stredov jeho stĺpcov je polygón. Dva vrcholy často prezradia zmes dvoch skupín. Mnoho čísel naraz, napríklad aktivitu stoviek génov v desiatkach vzoriek, ukáže <b>tepelná mapa</b> (angl. <i>heatmap</i>): tabuľka, v ktorej farba políčka kóduje hodnotu; riadky a stĺpce sa zoradia podľa podobnosti (zhluková analýza), takže skupiny podobných vzoriek vystúpia ako farebné bloky.</p>
+
+  <div class="box k-pocut aside keep">
+    <div class="label">Môžeš počuť</div>
+    <div class="body">
+      <p><i>Grupovací koeficient</i> je staršie meno šírky triedy histogramu.</p>
+    </div>
+  </div>
+
+  <p>Stred udáva jedno z troch čísel:</p>
+
+  <ul>
+    <li><b>Priemer</b> – súčet delený počtom; nemusí ho mať nikto. Krajná hodnota ho posunie.</li>
+    <li><b>Medián</b> – prostredná hodnota, keď merania zoradíš podľa veľkosti (<b>variačný rad</b>); pri párnom počte priemer dvoch.</li>
+    <li><b>Modus</b> – najčastejšia hodnota; môže ich byť viac.</li>
+  </ul>
+
+  <p>Vo zvone sa zhodujú. Bez zvona, napríklad pri dĺžke hospitalizácie, uveď medián a <b>kvartily</b>, medzi ktorými leží prostredná polovica hodnôt. Kategórie (krvná skupina) sa opisujú počtom a percentom ľudí.</p>
+
+  <p>K priemeru patrí rozptyl, lebo rovnaký priemer majú aj veľmi odlišné súbory. Súčet odchýlok od priemeru je vždy nula, preto sa umocnia:</p>
+
+  <ul>
+    <li><b>rozptyl</b> (variancia): s² = Σ (hodnota − priemer)² / (n − 1)</li>
+    <li><b>smerodajná odchýlka</b>: SD = √s², znova v pôvodných jednotkách</li>
+  </ul>
+
+  <p>Keďže je súčet nula, poslednú odchýlku určia ostatné; voľných je n − 1, to sú <b>stupne voľnosti</b>. Keď je zmeraná celá populácia, delí sa n.</p>
+
+  <p>Rozptyl znakov v rôznych jednotkách porovná <b>variačný koeficient</b> = SD / priemer (pulz nižšie: 6,7 / 68 = 10 %).</p>
+
+  <div class="box k-kvant keep">
+    <div class="label">Príklad</div>
+    <div class="body">
+      <p><b>Pulz šiestich študentov.</b> <b>Zadanie:</b> 58, 64, 66, 70, 74 a 76 úderov za minútu. <b>Postup:</b> priemer 408 / 6 = 68, medián (66 + 70) / 2 = 68, s² = 224 / 5 = 44,8, SD = 6,7. Siedmy po behu má 124. <b>Výsledok:</b> priemer stúpne na 76, medián len na 70, SD až na 22. <b>Prečo:</b> pre medián je 124 len ďalšie miesto v poradí.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ══ 20.5 ════════════════════════════════════════════════════════════ -->
+<h2 class="sec-h" id="sec-20-5"><span class="n">20.5</span><span>Ako presne poznáme priemer</span></h2>
+<div class="sec-body">
+  <p>Iných šesť študentov by dalo iný priemer. Ako veľmi sa také priemery líšia, udáva <b>stredná chyba priemeru</b> (SE, v článkoch aj SEM).</p>
+
+  <div class="box k-skr aside keep">
+    <div class="body"><span class="sk"><b>SE</b> stredná chyba priemeru (<i>standard error</i>)</span> <span class="sk"><b>SEM</b> stredná chyba priemeru (<i>standard error of the mean</i>)</span></div>
+  </div>
+
+  <div class="box k-jadro aside keep">
+    <div class="label">Jadro</div>
+    <div class="body">
+      <p><b>SD</b> opisuje ľudí, <b>SE</b> = SD / √n presnosť priemeru.</p>
+    </div>
+  </div>
+
+  <p>Počíta sa z nej <b>95 % interval spoľahlivosti</b> (IS): priemer ± t · SE. Násobok t udáva tabuľka podľa stupňov voľnosti, vo veľkom súbore je asi 1,96. Pri opakovaných výberoch by skutočný priemer ležal asi v 95 % takých intervalov.</p>
+
+  <div class="box k-skr aside keep">
+    <div class="body"><span class="sk"><b>IS</b> interval spoľahlivosti</span></div>
+  </div>
+
+  <table class="table keep" id="tab-20-1" style="margin:6px 0">
+    <thead><tr><th></th><th class="c-zel">SD</th><th class="c-fial">SE</th><th class="c-tyrk">95 % IS</th></tr></thead>
+    <tbody>
+      <tr><td><b>Udáva</b></td><td class="c-zel">ako sa líšia ľudia</td><td class="c-fial">ako sa líšia priemery výberov</td><td class="c-tyrk">ktorý skutočný priemer sa s údajmi znáša</td></tr>
+      <tr><td><b>Väčší súbor</b></td><td class="c-zel">takmer rovnaká</td><td class="c-fial">klesá s √n</td><td class="c-tyrk">zúži sa</td></tr>
+      <tr><td><b>Pulz, n = 6</b></td><td class="c-zel">6,7</td><td class="c-fial">6,7 / √6 = 2,7</td><td class="c-tyrk">68 ± 2,571 · 2,7 → 61 až 75</td></tr>
+    </tbody>
+  </table>
+
+  <div class="box k-pozor aside keep">
+    <div class="label">Pozor</div>
+    <div class="body">
+      <p><b>Úsečka v grafe</b> môže byť SD, SE aj IS (pozri popis). Rovnaký stĺpec dajú aj odlišné súbory, malý preto ukáž bod po bode. <b>Systematickú chybu</b> (zle nastavený prístroj) väčší súbor neodstráni.</p>
+    </div>
+  </div>
+
+  <p>Veľkosť súboru sa určuje v kruhu (⟳, <a class="figref" href="#fig-kruh-subor">Obr. 20.4</a>): zmeraj → vypočítaj SE a IS → ak je interval príliš široký, pridaj merania. Na polovičnú SE treba štvornásobný súbor. <b>Bod zvratu =</b> vopred určená šírka intervalu. <b>Čo sa stane, keď zlyhá:</b> kto zber ukončí, len čo sa mu výsledok páči, vydá náhodu za nález.</p>
+
+  <figure class="chart keep" id="fig-kruh-subor" style="--vb:704">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="8 18 704 294" role="img" aria-labelledby="tfigkruhsubor">
+<title id="tfigkruhsubor">Vľavo kruh: zmeraj n ľudí, vypočítaj strednú chybu SE ako SD delené odmocninou z n, pozri, či je 95 percentný interval spoľahlivosti dosť úzky. Ak nie, pridaj merania a kruh pokračuje; na polovičnú strednú chybu treba štvornásobný súbor. Ak áno, nastal bod zvratu a dá sa rozhodnúť; šírka musí byť určená pred zberom. Vpravo interval okolo priemeru 68 úderov za minútu pri SD 6,7: pri 6 ľuďoch 61 až 75, pri 24 ľuďoch 65,2 až 70,8, pri 96 ľuďoch 66,6 až 69,4.</title>
+<defs><marker id="mfigkruhsubor" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="mk"/></marker></defs>
+<rect class="bx" x="16" y="30" width="166" height="52" rx="3"/>
+<text class="lblb" x="99" y="52.5" text-anchor="middle">ZMERAJ ĽUDÍ</text>
+<text class="sub" x="99" y="67.5" text-anchor="middle">počet n</text>
+<rect class="bx" x="226" y="30" width="166" height="52" rx="3"/>
+<text class="lblb" x="309" y="52.5" text-anchor="middle">SE = SD / √n</text>
+<text class="sub" x="309" y="67.5" text-anchor="middle">SD sa takmer nemení</text>
+<rect class="bx-c" x="226" y="154" width="166" height="52" rx="3"/>
+<text class="lblb" x="309" y="176.5" text-anchor="middle">95 % IS</text>
+<text class="sub" x="309" y="191.5" text-anchor="middle">je dosť úzky?</text>
+<rect class="bx" x="16" y="154" width="166" height="52" rx="3"/>
+<text class="lblb" x="99" y="176.5" text-anchor="middle">PRIDAJ MERANIA</text>
+<text class="sub" x="99" y="191.5" text-anchor="middle">polovičná SE = 4 × n</text>
+<path class="arw" d="M184,56 H224" marker-end="url(#mfigkruhsubor)"/>
+<path class="arw" d="M309,84 V152" marker-end="url(#mfigkruhsubor)"/>
+<path class="arw" d="M224,180 H184" marker-end="url(#mfigkruhsubor)"/>
+<path class="arw" d="M99,152 V84" marker-end="url(#mfigkruhsubor)"/>
+<text class="lbl-c" x="204" y="172" text-anchor="middle">nie</text>
+<text class="t-zv2" x="204" y="116" text-anchor="middle">⟳</text>
+<text class="sub" x="204" y="134" text-anchor="middle">kým interval nestačí</text>
+<path class="arw" d="M309,208 V250" marker-end="url(#mfigkruhsubor)"/>
+<text class="lbl-m" x="319" y="233" text-anchor="start">áno</text>
+<rect class="bx-m" x="206" y="252" width="206" height="52" rx="3"/>
+<text class="lblb" x="309" y="274.5" text-anchor="middle">BOD ZVRATU: ROZHODNI</text>
+<text class="sub" x="309" y="289.5" text-anchor="middle">šírka určená pred zberom</text>
+<text class="sub" x="99" y="272" text-anchor="middle">Koniec podľa výsledku,</text>
+<text class="sub" x="99" y="286" text-anchor="middle">nie podľa šírky:</text>
+<text class="lblb" x="99" y="300" text-anchor="middle">náhoda vyzerá ako nález</text>
+<path class="s-d" d="M426,24 V306"/>
+<text class="t-zv" x="572" y="40" text-anchor="middle">PULZ: PRIEMER A 95 % IS</text>
+<path class="s-t" d="M572,54 V236"/>
+<text class="lblb" x="452" y="78" text-anchor="start">n = 6</text>
+<text class="at" x="692" y="78" text-anchor="end">61 až 75</text>
+<path class="stk-acc" d="M466.6,92 H677.4 M466.6,86 v12 M677.4,86 v12" style="stroke-width:2.4"/>
+<circle class="dotm" cx="572" cy="92" r="4"/>
+<text class="lblb" x="452" y="132" text-anchor="start">n = 24</text>
+<text class="at" x="692" y="132" text-anchor="end">65,2 až 70,8</text>
+<path class="stk-acc" d="M529.6,146 H614.4 M529.6,140 v12 M614.4,140 v12" style="stroke-width:2.4"/>
+<circle class="dotm" cx="572" cy="146" r="4"/>
+<text class="lblb" x="452" y="186" text-anchor="start">n = 96</text>
+<text class="at" x="692" y="186" text-anchor="end">66,6 až 69,4</text>
+<path class="stk-acc" d="M551.7,200 H592.3 M551.7,194 v12 M592.3,194 v12" style="stroke-width:2.4"/>
+<circle class="dotm" cx="572" cy="200" r="4"/>
+<path class="stk-n" d="M452,238 H692"/>
+<path class="stk-n" d="M452,238 v5"/>
+<text class="at" x="452" y="256" text-anchor="middle">60</text>
+<path class="stk-n" d="M512,238 v5"/>
+<text class="at" x="512" y="256" text-anchor="middle">64</text>
+<path class="stk-n" d="M572,238 v5"/>
+<text class="at" x="572" y="256" text-anchor="middle">68</text>
+<path class="stk-n" d="M632,238 v5"/>
+<text class="at" x="632" y="256" text-anchor="middle">72</text>
+<path class="stk-n" d="M692,238 v5"/>
+<text class="at" x="692" y="256" text-anchor="middle">76</text>
+<text class="sub" x="572" y="274" text-anchor="middle">úderov za minútu</text>
+<text class="sub" x="572" y="296" text-anchor="middle">bodka = priemer, úsečka = 95 % IS</text>
+
+</svg>
+    <figcaption><b>Obr. 20.4 — Kruh rozhodovania o veľkosti súboru.</b> Vpravo sa 95 % interval zužuje, keď sa súbor dvakrát zoštvornásobí (SD ostáva 6,7).</figcaption>
+  </figure>
+
+  <div class="box k-pocut aside keep">
+    <div class="label">Môžeš počuť</div>
+    <div class="body">
+      <p><b>Pásma presnosti</b> podľa SE v percentách priemeru: do 5 % veľmi dobrý odhad, do 10 % dobrý, do 15 % dostatočný, nad 15 % slabý. Je to dohoda: 5 a 10 % používa aj indická štatistika, 15 % sme nenašli, inde odhad odmietajú až nad 20 až 30 %.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ══ 20.6 ════════════════════════════════════════════════════════════ -->
+<h2 class="sec-h" id="sec-20-6"><span class="n">20.6</span><span>Rozdiel, alebo náhoda: testovanie hypotéz</span></h2>
+<div class="sec-body">
+  <p>Dva výbery sa líšia takmer vždy, aj z tej istej populácie. Test zisťuje, či na rozdiel stačí náhoda.</p>
+
+  <div class="box k-jadro aside keep">
+    <div class="label">Jadro</div>
+    <div class="body">
+      <p><b>Nulová hypotéza</b> = rozdiel nie je. <b>P</b> pod <b>α</b> → zamietni ju.</p>
+    </div>
+  </div>
+
+  <p class="chain"><b>nulová hypotéza</b> (rozdiel nie je) → očakávané hodnoty → odchýlka nameraných od očakávaných → <b>hodnota P</b> → porovnanie s hladinou α → <b>zamietame, alebo nezamietame</b></p>
+
+  <p><b>Hodnota P</b> (od 0 do 1) je pravdepodobnosť rovnakých alebo ešte krajnejších údajov, keby nulová hypotéza platila. Čím je menšia, tým silnejší je dôkaz proti nej. <b>Hladina významnosti</b> α sa dohodne pred zberom: zvyčajne 0,05, prísnejšie 0,01 alebo 0,001. Pod týmito hranicami je výsledok významný (signifikantný), vysoko a veľmi vysoko významný, v grafoch zvyčajne jedna, dve a tri hviezdičky; nad 0,05 je nevýznamný. Pre každú α a počet stupňov voľnosti má test <b>kritickú hodnotu</b> v tabuľke svojho rozdelenia (t, F alebo χ², <a class="xref" href="#sec-20-8">→ 20.8</a>); keď ju výsledok prekročí, P je menšie než α.</p>
+
+  <div class="box k-pozor aside keep">
+    <div class="label">Pozor</div>
+    <div class="body">
+      <p><b>Čo P nie je.</b> Ani pravdepodobnosť, že nulová hypotéza platí, ani miera zhody dvoch súborov. Menší prekryv dvoch zvonov P zníži, väčší súbor však tiež.</p>
+    </div>
+  </div>
+
+  <div class="box k-pocut aside keep">
+    <div class="label">Môžeš počuť</div>
+    <div class="body">
+      <p>Stupne sa píšu aj P+, P++, P+++: <i>slabo</i>, <i>viac</i>, <i>vysoko signifikantný</i>.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ══ 20.7 ════════════════════════════════════════════════════════════ -->
+<h2 class="sec-h" id="sec-20-7"><span class="n">20.7</span><span>Test χ²: sedia početnosti?</span></h2>
+<div class="sec-body">
+  <p>Test <b>χ²</b> (chí-kvadrát) porovná, koľko jedincov v kategórii je (pozorovaná početnosť <b>O</b>) a koľko ich tam podľa hypotézy má byť (očakávaná <b>E</b>).</p>
+
+  <div class="box k-jadro aside keep">
+    <div class="label">Jadro</div>
+    <div class="body">
+      <p><b>χ² = Σ (O − E)² / E</b>. Dve kategórie, α = 0,05: kritická hodnota <b>3,84</b>. Vyššie χ² → očakávanie nesedí.</p>
+    </div>
+  </div>
+
+  <p>Odchýlka sa delí E, lebo desať jedincov váži viac pri očakávaných 20 než pri 2 000.</p>
+
+  <p><b>Stupňov voľnosti</b> je o jeden menej než kategórií, poslednú určí súčet. Kritické hodnoty pre 1, 2 a 3 stupne sú 3,84, 5,99 a 7,81. Podozrivé je aj takmer nulové χ².</p>
+
+  <div class="box k-kvant keep">
+    <div class="label">Príklad</div>
+    <div class="body">
+      <p><b>Sedí pomer 3 : 1?</b> <b>Zadanie:</b> Dve čierne myši nesú po jednej alele pre bielu srsť, čakáme 3 čierne na 1 bielu (<a class="xref" href="26_mendelizmus.html#sub-26-3-1">→ 26.3.1</a>). Zo 160 mláďat je 112 čiernych a 48 bielych. <b>Postup:</b> E = 120 a 40; χ² = (−8)² / 120 + 8² / 40 = 0,53 + 1,60 = 2,13. <b>Výsledok:</b> menej než 3,84 (P ≈ 0,14), pomer nezamietame. <b>Prečo:</b> údaje mu neodporujú, dôkaz to nie je.</p>
+    </div>
+  </div>
+
+  <div class="box k-pozor aside keep">
+    <div class="label">Pozor</div>
+    <div class="body">
+      <p><b>Do vzorca patria počty</b>, percentá zatajia veľkosť súboru. Pri niektorom E pod 5 sa volí Fisherov presný test (dve skupiny) alebo binomický (zhoda s pomerom).</p>
+    </div>
+  </div>
+</div>
+
+<!-- ══ 20.8 ════════════════════════════════════════════════════════════ -->
+<h2 class="sec-h" id="sec-20-8"><span class="n">20.8</span><span>Ktorý test kedy</span></h2>
+<div class="sec-body">
+  <p>Počíta program (GraphPad Prism, R, IBM SPSS), test vyberáš ty: podľa toho, s čím smie počítať a čo porovnávaš.</p>
+
+  <div class="box k-jadro aside keep">
+    <div class="label">Jadro</div>
+    <div class="body">
+      <p>Zvon → test z <b>priemerov</b> (t-test, ANOVA). Chýba zvon → test z <b>poradí</b>.</p>
+    </div>
+  </div>
+
+  <p><b>Studentov t-test</b> (n₁ + n₂ − 2 stupňov voľnosti) delí rozdiel priemerov jeho strednou chybou. Jednovýberový porovná priemer s danou hodnotou a zamietne ju, keď leží mimo 95 % IS (<a class="xref" href="#sec-20-5">→ 20.5</a>). Kritické t klesá so stupňami voľnosti; nad 30 sa už líši len málo a pri veľkom súbore splynie s hodnotami normálneho rozdelenia (pri α = 0,05 z 2,042 na 1,960):</p>
+
+  <table class="table keep" id="tab-20-2" style="margin:6px 0">
+    <thead><tr><th>Stupne voľnosti</th><th>α = 0,10</th><th>α = 0,05</th><th>α = 0,01</th><th>α = 0,001</th></tr></thead>
+    <tbody>
+      <tr><td><b>1</b></td><td>6,314</td><td>12,706</td><td>63,657</td><td>636,619</td></tr>
+      <tr><td><b>2</b></td><td>2,920</td><td>4,303</td><td>9,925</td><td>31,599</td></tr>
+      <tr><td><b>5</b></td><td>2,015</td><td>2,571</td><td>4,032</td><td>6,869</td></tr>
+      <tr><td><b>10</b></td><td>1,812</td><td>2,228</td><td>3,169</td><td>4,587</td></tr>
+      <tr><td><b>20</b></td><td>1,725</td><td>2,086</td><td>2,845</td><td>3,850</td></tr>
+      <tr><td><b>30</b></td><td>1,697</td><td>2,042</td><td>2,750</td><td>3,646</td></tr>
+      <tr><td><b>veľký súbor (∞)</b></td><td>1,645</td><td>1,960</td><td>2,576</td><td>3,291</td></tr>
+    </tbody>
+  </table>
+
+  <p>Tabuľka platí pre dvojstranný test: rozdiel sa hľadá oboma smermi.</p>
+
+  <p>Jednofaktorová <b>ANOVA</b> (analýza rozptylu) skúma vplyv jedného faktora, napríklad dávky lieku: či sa priemery skupín líšia viac, než zodpovedá náhodnému rozptylu. Séria t-testov by pridala falošné nálezy (<a class="xref" href="#sec-20-9">→ 20.9</a>). Test F delí rozptyl medzi skupinami rozptylom vnútri nich a má dvoje stupne voľnosti: k − 1 (k skupín) a N − k (N meraní spolu). Významné F, rovnako ako Kruskalov–Wallisov test, povie len, že sa niektoré skupiny líšia, nie ktoré. To ukáže až <b>porovnanie dvojíc</b> (<i>post hoc</i>) s korekciou na počet porovnaní: po ANOVA <b>Tukeyho test</b>, po Kruskalovom–Wallisovom <b>Dunnov test</b>, pri niekoľkých vopred vybraných dvojiciach Bonferroniho oprava.</p>
+
+  <div class="box k-skr aside keep">
+    <div class="body"><span class="sk"><b>ANOVA</b> analýza rozptylu – porovná priemery troch a viacerých skupín (<i>analysis of variance</i>)</span></div>
+  </div>
+
+  <p>Pri opakovaných meraniach toho istého človeka sa hodnotí zmena, trvalé rozdiely medzi ľuďmi odpadnú. Dve merania porovná párový t-test, bez zvona párový Wilcoxonov test: zoradí rozdiely dvojíc podľa veľkosti bez ohľadu na znamienko a sčíta poradia kladných a záporných rozdielov. Viac meraní porovná <b>ANOVA pre opakované merania</b>, z poradí <b>Friedmanov test</b>.</p>
+
+  <div class="box k-kvant keep">
+    <div class="label">Príklad</div>
+    <div class="body">
+      <p><b>Pomohol nácvik?</b> <b>Zadanie:</b> Všetci šiesti študenti majú po nácviku viac bodov než pred ním. <b>Postup:</b> Keby nácvik nepôsobil, mal by každý rozdiel znamienko + alebo − s rovnakou pravdepodobnosťou: 2<sup>6</sup> = 64 rovnako pravdepodobných možností. Samé + alebo samé − vyjdú len v dvoch. <b>Výsledok:</b> dvojstranné P = 2 / 64 = 0,031, nulovú hypotézu zamietame. <b>Prečo:</b> pri piatich študentoch by bolo P najmenej 2 / 32 = 0,063 – taký malý súbor nemôže dať významný výsledok nikdy.</p>
+    </div>
+  </div>
+
+  <div class="box k-kvant keep">
+    <div class="label">Príklad</div>
+    <div class="body">
+      <p><b>Líšia sa dve skupiny?</b> <b>Zadanie:</b> Šesť študentov má priemerný pulz 68, iných šesť po káve 76, s² je v oboch 44,8. <b>Postup:</b> SE rozdielu = √(44,8 / 6 + 44,8 / 6) = 3,86; t = 8 / 3,86 = 2,07. <b>Výsledok:</b> pre 10 stupňov voľnosti je kritické t 2,228, nulovú hypotézu nezamietame. <b>Prečo:</b> v malých súboroch je SE veľká.</p>
+    </div>
+  </div>
+
+  <table class="table keep" id="tab-20-3" style="margin:6px 0">
+    <thead><tr><th>S čím test počíta</th><th>Jedna skupina</th><th>Dve skupiny</th><th>Tri a viac</th></tr></thead>
+    <tbody>
+      <tr><td><b><b>Priemery</b></b></td><td>jednovýberový, pri dvoch meraniach párový t-test</td><td>dvojvýberový t-test</td><td>ANOVA (test F; k − 1 a N − k stupňov voľnosti)</td></tr>
+      <tr><td><b><b>Poradia</b></b></td><td>Wilcoxonov (aj párový)</td><td>Mannov–Whitneyho</td><td>Kruskalov–Wallisov (χ², stupne voľnosti: skupiny − 1), mediánový (Moodov)</td></tr>
+      <tr><td><b><b>Počty</b> v kategóriách</b></td><td>χ², pri dvoch meraniach McNemarov (áno/nie)</td><td>χ²</td><td>χ²</td></tr>
+    </tbody>
+  </table>
+
+  <p>Testy z priemerov sú <b>parametrické</b>: predpokladajú normálne rozdelenie a podobný rozptyl skupín. Zvon overí Shapirov–Wilkov test alebo <b>Q–Q graf</b>: kvantily (percentily) údajov oproti kvantilom zvona. Normálne údaje ležia na priamke, ohyb alebo odľahlý bod je odchýlka. Overuje sa každá skupina, pri párovom teste rozdiely dvojíc. <b>Neparametrické</b> testy nahradia hodnoty poradím, krajná im preto neublíži a stačia im <b>ordinálne</b> údaje, ktoré majú len poradie (štádium nádoru).</p>
+
+  <p>Či dve veličiny súvisia, ukáže <b>korelácia</b>. Koeficient r siaha od −1 (jedna stúpa, druhá klesá) cez 0 (priamkový vzťah chýba) po 1 (stúpajú spolu). <b>Pearsonov</b> ráta s hodnotami, <b>Spearmanov</b> s poradím. Príčinu nedokážu, obe môže meniť tretia. Štvorec r, <b>koeficient determinácie</b> (R²), je podiel rozptylu, ktorý vysvetlí priamka vedená bodmi, napríklad trend v čase.</p>
+</div>
+
+<!-- ══ 20.9 ════════════════════════════════════════════════════════════ -->
+<h2 class="sec-h" id="sec-20-9"><span class="n">20.9</span><span>Keď významný výsledok klame</span></h2>
+<div class="sec-body">
+  <p>Test rozhoduje podľa pravdepodobnosti, preto sa mýli dvoma smermi.</p>
+
+  <div class="box k-jadro aside keep">
+    <div class="label">Jadro</div>
+    <div class="body">
+      <p>Veľa testov → falošné nálezy. Malý súbor → prehliadnutý rozdiel. Veľký súbor → významný aj nepatrný.</p>
+    </div>
+  </div>
+
+  <ul>
+    <li><b>Chyba I. druhu:</b> zamietneme nulovú hypotézu, hoci platí. Riziko určuje α.</li>
+    <li><b>Chyba II. druhu:</b> skutočný rozdiel prehliadneme. Schopnosť zachytiť ho je <b>sila testu</b>; žiada sa aspoň 80 %, rastie so súborom.</li>
+  </ul>
+
+  <p>Falošných nálezov pribúda s počtom testov ako pri vyšetreniach (<a class="xref" href="#sec-20-3">→ 20.3</a>). <b>Bonferroniho oprava</b> preto α delí počtom testov. Pri milióne testov v celogenómovej štúdii (GWAS) vyjde 5 · 10<sup>−8</sup>.</p>
+
+  <div class="box k-skr aside keep">
+    <div class="body"><span class="sk"><b>GWAS</b> celogenómová asociačná štúdia – hľadá miesta v genóme spojené so znakom (<i>genome-wide association study</i>)</span></div>
+  </div>
+
+  <div class="box k-klin aside keep">
+    <div class="label">Klinika</div>
+    <div class="body">
+      <p><b>Významný neznamená dôležitý.</b> Liek zníži tlak 10 000 pacientov o 1 mmHg (95 % IS 0,6 až 1,4). P je pod 0,001, o úžitku však rozhoduje ten 1 mmHg.</p>
+    </div>
+  </div>
+
+  <div class="rev keep">
+    <div class="label"><span class="r">R</span>Revízia — prah 0,05</div>
+    <div class="body">
+      <p>Kedysi: P pod 0,05 je dôkaz, nad 0,05 účinok nie je. Dnes (vyhlásenie Americkej štatistickej asociácie, 2016): prah sám nerozhoduje, uvádza sa presné P, veľkosť rozdielu a IS.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ══ 20.10 ════════════════════════════════════════════════════════════ -->
+<h2 class="sec-h" id="sec-20-10"><span class="n">20.10</span><span>Súhrn a rýchle rozlíšenie</span></h2>
+<div class="sec-body">
+  <p>Otázky idú v poradí kapitoly.</p>
+
+  <table class="table keep" id="tab-20-4" style="margin:6px 0">
+    <thead><tr><th>Otázka</th><th>Čím odpovieš</th><th>Pozor</th></tr></thead>
+    <tbody>
+      <tr><td><b>Je to ešte norma?</b></td><td>referenčné rozpätie, z-skóre</td><td>mimo rozpätia ≠ chorý</td></tr>
+      <tr><td><b>Aký je súbor?</b></td><td>priemer a SD; bez zvona medián, kvartily</td><td>krajná hodnota</td></tr>
+      <tr><td><b>Ako presný je priemer?</b></td><td>SE, 95 % IS</td><td>SE nie je rozptyl ľudí</td></tr>
+      <tr><td><b>Sedia početnosti?</b></td><td>χ²</td><td>nezamietnuté ≠ dokázané</td></tr>
+      <tr><td><b>Líšia sa skupiny?</b></td><td>t-test, ANOVA, testy z poradí</td><td>významné ≠ dôležité</td></tr>
+      <tr><td><b>Súvisia veličiny?</b></td><td>korelácia</td><td>súvislosť ≠ príčina</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ══ 20.11 ════════════════════════════════════════════════════════════ -->
+<h2 class="sec-h" id="sec-20-11"><span class="n">20.11</span><span>Otázky na zopakovanie</span></h2>
+<div class="sec-body">
+  <ol class="quiz">
+    <li><details><summary>Prečo má výška ľudí tvar zvona, ale krvná skupina AB0 nie?</summary><div class="ans">Výšku skladá mnoho malých vplyvov génov a prostredia. Krajnú hodnotu dá len zriedkavá súhra takmer všetkých, strednú mnoho rôznych kombinácií. O krvnej skupine rozhoduje jeden gén, preto vzniknú oddelené kategórie. <a class="xref" href="#sec-20-2">→ 20.2</a> · <a class="xref" href="#sec-20-3">→ 20.3</a><figure class="quiz-fig"><img src="fig/fig-vplyvy-zvon.svg" alt="Ako z počtu vplyvov vznikne tvar rozdelenia" loading="lazy"><figcaption><a class="figref" href="#fig-vplyvy-zvon">Obr. 20.2</a> — Ako z počtu vplyvov vznikne tvar rozdelenia</figcaption></figure></div></details></li>
+    <li><details><summary>Prípad: zdravý 24-ročný uchádzač o štúdium má z 20 laboratórnych hodnôt jednu tesne nad hornou hranicou. Prečo to samo osebe nie je nález choroby?</summary><div class="ans">Referenčné rozpätie zahŕňa len 95 % zdravých ľudí. Pri 20 nezávislých vyšetreniach má aspoň jeden výsledok mimo asi 64 % zdravých. Rozhoduje, ako ďaleko hodnota leží, či sedí s ťažkosťami a kde je rozhodovací limit. <a class="xref" href="#sec-20-3">→ 20.3</a><figure class="quiz-fig"><img src="fig/fig-referencne-rozpatie.svg" alt="Sodík v sére zdravých ľudí (krivka vypočítaná pre priemer 140 a SD 2,5 mmol/l)" loading="lazy"><figcaption><a class="figref" href="#fig-referencne-rozpatie">Obr. 20.3</a> — Sodík v sére zdravých ľudí (krivka vypočítaná pre priemer 140 a SD 2,5 mmol/l)</figcaption></figure></div></details></li>
+    <li><details><summary>Spätne ku <a class="xref" href="02_mikroskopia_preparaty.html">kap. 2</a>: štvornásobný súbor buniek zmenší strednú chybu na polovicu. Prečo nezmenší SD a prečo neopraví zle kalibrovaný mikrometer?</summary><div class="ans">SD opisuje, ako sa bunky líšia, a to sa väčším súborom nezmení. Stredná chyba je SD delená √n, a √4 = 2: náhodné odchýlky sa v priemere viac vyrušia. Zlý mikrometer posunie všetky merania jedným smerom; to je systematická chyba, ktorú väčší súbor neodstráni. <a class="xref" href="#sec-20-5">→ 20.5</a> · <a class="xref" href="02_mikroskopia_preparaty.html#sec-2-6">→ 2.6</a><figure class="quiz-fig"><img src="fig/fig-kruh-subor.svg" alt="Kruh rozhodovania o veľkosti súboru" loading="lazy"><figcaption><a class="figref" href="#fig-kruh-subor">Obr. 20.4</a> — Kruh rozhodovania o veľkosti súboru</figcaption></figure></div></details></li>
+    <li><details><summary>Pri spätnom krížení čakáš pomer 1 : 1. Zo 160 potomkov je 95 jedného a 65 druhého typu. Sedí to?</summary><div class="ans">E = 80 a 80. χ² = 15² / 80 + 15² / 80 = 5,6, viac než 3,84, pomer 1 : 1 teda zamietame (P ≈ 0,02). Test nepovie prečo: jeden typ môže horšie prežívať alebo je hypotéza o dedení zlá. <a class="xref" href="#sec-20-7">→ 20.7</a></div></details></li>
+    <li><details><summary>Prečo je podozrivé aj veľmi malé χ²?</summary><div class="ans">Aj keď očakávaný pomer platí, náhoda počty odchýli. Ak sedia zakaždým takmer presne, náhoda v údajoch chýba a treba sa pýtať, ako vznikli: či ich niekto nezaokrúhlil alebo nevybral. <a class="xref" href="#sec-20-7">→ 20.7</a></div></details></li>
+    <li><details><summary>Spätne ku <a class="xref" href="18_meioza_gametogeneza.html">kap. 18</a>: prečo sa súrodenci líšia, hoci majú tých istých rodičov a podobné prostredie?</summary><div class="ans">V meióze každého rodiča sa homologické chromozómy rozídu náhodne a crossing-over v nich vymení úseky. Každá gaméta je preto iná. K tomu sa pridá vlastné prostredie a náhoda vo vývine. <a class="xref" href="18_meioza_gametogeneza.html#sec-18-4">→ 18.4</a> · <a class="xref" href="#sec-20-2">→ 20.2</a></div></details></li>
+    <li><details><summary>Prípad: štúdia s 12 pacientmi uzavrela, že liek neúčinkuje, lebo P = 0,20. Prečo je záver predčasný?</summary><div class="ans">P nad 0,05 hovorí len to, že údaje s nulovou hypotézou nie sú v rozpore. Malý súbor má malú silu, a tak prehliadne aj dôležitý rozdiel. Pozri interval spoľahlivosti: ak obsahuje aj klinicky dôležitý účinok, štúdia nerozhodla. <a class="xref" href="#sec-20-9">→ 20.9</a></div></details></li>
+  </ol>
+</div>
+
+<!-- ══ 20.12 ════════════════════════════════════════════════════════════ -->
+<h2 class="sec-h" id="sec-20-12"><span class="n">20.12</span><span>Zdroje</span></h2>
+<div class="sec-body src">
+  <div class="micro" style="margin-top:8px">Učebnice (kontrola faktov)</div>
+
+  <ul>
+    <li>Kaye DH, Stern HS: Reference Guide on Statistics and Research Methods. In: <i>Reference Manual on Scientific Evidence</i>, 4. vyd. Washington: National Academies Press, 2025. <a href="https://www.ncbi.nlm.nih.gov/books/NBK621595/" target="_blank" rel="noopener noreferrer">NBK621595</a></li>
+    <li>NIST/SEMATECH: <i>e-Handbook of Statistical Methods</i> – Measures of Location, Measures of Scale, Histogram, Normal Probability Plot, Scatter Plot, Quantile-Quantile Plot, Confidence Limits for the Mean, Two-Sample t-Test, Chi-Square Goodness-of-Fit Test, tabuľky kritických hodnôt t a χ², kontingenčná tabuľka, One-way ANOVA, Kruskal-Wallis Test, How can I tell if a model fits my data?, testy podielov a Fisherov presný test, viacnásobné porovnania, Mannov–Whitneyho test, Shapirov–Wilkov test, Bias and Accuracy. <a href="https://www.itl.nist.gov/div898/handbook/" target="_blank" rel="noopener noreferrer">itl.nist.gov/div898/handbook</a></li>
+    <li>NIST: <i>Dataplot Reference Manual</i> – Signed Rank Test, Friedman Test, Kruskal Wallis, Median Test, Median Score, Correlation, Coefficient of Variation. <a href="https://www.itl.nist.gov/div898/software/dataplot/" target="_blank" rel="noopener noreferrer">itl.nist.gov/div898/software/dataplot</a></li>
+  </ul>
+
+  <div class="micro" style="margin-top:8px">Databázy, odporúčania a prehľady</div>
+
+  <ul>
+    <li>CDC: <i>Principles of Epidemiology in Public Health Practice</i>, 3. vyd. – Lesson 2 (Summary), Lesson 4 (Histograms, Frequency polygons). <a href="https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson2/summary.html" target="_blank" rel="noopener noreferrer">lekcia 2</a> · <a href="https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson4/section3.html" target="_blank" rel="noopener noreferrer">lekcia 4</a></li>
+    <li>El Omda S, Sergent SR: Standard Deviation. StatPearls, aktualizácia 2024. <a href="https://www.ncbi.nlm.nih.gov/books/NBK574574/" target="_blank" rel="noopener noreferrer">NBK574574</a></li>
+    <li>Shreffler J, Huecker MR: Hypothesis Testing, P Values, Confidence Intervals, and Significance. StatPearls, aktualizácia 2023. <a href="https://www.ncbi.nlm.nih.gov/books/NBK557421/" target="_blank" rel="noopener noreferrer">NBK557421</a></li>
+    <li>Shreffler J, Huecker MR: Type I and Type II Errors and Statistical Power. StatPearls, aktualizácia 2023. <a href="https://www.ncbi.nlm.nih.gov/books/NBK557530/" target="_blank" rel="noopener noreferrer">NBK557530</a></li>
+    <li>Shreffler J, Huecker MR: Types of Variables and Commonly Used Statistical Designs. StatPearls, aktualizácia 2023. <a href="https://www.ncbi.nlm.nih.gov/books/NBK557882/" target="_blank" rel="noopener noreferrer">NBK557882</a></li>
+    <li>Wadhwa RR, Marappa-Ganeshan R: T Test. StatPearls, aktualizácia 2023. <a href="https://www.ncbi.nlm.nih.gov/books/NBK553048/" target="_blank" rel="noopener noreferrer">NBK553048</a></li>
+    <li>Tenny S, Abdelgawad I: Statistical Significance. StatPearls, aktualizácia 2023. <a href="https://www.ncbi.nlm.nih.gov/books/NBK459346/" target="_blank" rel="noopener noreferrer">NBK459346</a></li>
+    <li>Collins AC, Sutton AE: McNemar and Mann-Whitney U Tests. StatPearls, aktualizácia 2026. <a href="https://www.ncbi.nlm.nih.gov/books/NBK560699/" target="_blank" rel="noopener noreferrer">NBK560699</a></li>
+    <li>Buderer NM, Brannan GD: Comparing the Means of Independent Groups: ANOVA, ANCOVA, MANOVA, and MANCOVA. StatPearls, aktualizácia 2024. <a href="https://www.ncbi.nlm.nih.gov/books/NBK606084/" target="_blank" rel="noopener noreferrer">NBK606084</a></li>
+    <li>Porter JL, Varacallo MA: Osteoporosis. StatPearls, aktualizácia 2023 (T-skóre a z-skóre). <a href="https://www.ncbi.nlm.nih.gov/books/NBK441901/" target="_blank" rel="noopener noreferrer">NBK441901</a></li>
+    <li>Rout P, Afzal M: Hyponatremia. StatPearls, aktualizácia 2026 (hranica 135 mmol/l). <a href="https://www.ncbi.nlm.nih.gov/books/NBK470386/" target="_blank" rel="noopener noreferrer">NBK470386</a></li>
+    <li>GeneReviews: Phenylalanine Hydroxylase Deficiency. <a href="https://www.ncbi.nlm.nih.gov/books/NBK1504/" target="_blank" rel="noopener noreferrer">NBK1504</a></li>
+    <li>NHGRI, Talking Glossary: <a href="https://www.genome.gov/genetics-glossary/Phenotype" target="_blank" rel="noopener noreferrer">Phenotype</a>, <a href="https://www.genome.gov/genetics-glossary/Genetic-Variation" target="_blank" rel="noopener noreferrer">Genomic Variation</a>, <a href="https://www.genome.gov/genetics-glossary/Crossing-Over" target="_blank" rel="noopener noreferrer">Crossing Over</a>, <a href="https://www.genome.gov/genetics-glossary/Meiosis" target="_blank" rel="noopener noreferrer">Meiosis</a>.</li>
+    <li>University of California Museum of Paleontology: <i>Understanding Evolution</i> – <a href="https://evolution.berkeley.edu/evolution-101/mechanisms-the-processes-of-evolution/genetic-variation/" target="_blank" rel="noopener noreferrer">Genetic variation</a>.</li>
+    <li>MedlinePlus Genetics: <a href="https://medlineplus.gov/genetics/understanding/mutationsanddisorders/complexdisorders/" target="_blank" rel="noopener noreferrer">mnohofaktorové choroby</a>, <a href="https://medlineplus.gov/genetics/understanding/inheritance/heritability/" target="_blank" rel="noopener noreferrer">heritabilita a dvojčatá</a>, <a href="https://medlineplus.gov/genetics/understanding/traits/temperament/" target="_blank" rel="noopener noreferrer">povaha</a>, <a href="https://medlineplus.gov/genetics/understanding/mutationsanddisorders/genemutation/" target="_blank" rel="noopener noreferrer">zmeny génov</a>, <a href="https://medlineplus.gov/genetics/understanding/mutationsanddisorders/evolution/" target="_blank" rel="noopener noreferrer">varianty a evolúcia</a>.</li>
+    <li>CDC, National Center for Health Statistics: <a href="https://www.cdc.gov/nchs/hus/sources-definitions/rse.htm" target="_blank" rel="noopener noreferrer">Relative standard error</a>; Parker JD a kol.: Data Presentation Standards for Proportions. <i>Vital Health Stat</i> 2017;2(175) (staršia hranica 30 %). <a href="https://www.cdc.gov/nchs/data/series/sr_02/sr02_175.pdf" target="_blank" rel="noopener noreferrer">sr02_175</a></li>
+    <li>Hranice presnosti odhadu inde: Manna GC: Precision of Key Estimates. In: <i>75 Years of the Indian National Sample Survey</i>. Springer, 2025, s. 177–189 (abstrakt; 5 a 10 %). <a href="https://ideas.repec.org/h/spr/isbchp/978-981-96-7320-9_8.html" target="_blank" rel="noopener noreferrer">ideas.repec.org</a>; Office for National Statistics: <a href="https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/methodologies/measuringandreportingreliabilityoflabourforcesurveyandannualpopulationsurveyestimates" target="_blank" rel="noopener noreferrer">spoľahlivosť odhadov</a> (20 %); Australian Bureau of Statistics: <a href="https://www.abs.gov.au/AUSSTATS/abs@.nsf/Latestproducts/019D9A78E6E59900CA25718C001AB9B3" target="_blank" rel="noopener noreferrer">príručka 6503.0</a> (25 %).</li>
+    <li>SD a stredná chyba: Altman DG, Bland JM: <i>BMJ</i> 2005;331:903. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC1255808/" target="_blank" rel="noopener noreferrer">PMC1255808</a>; Andrade C: <i>Indian J Psychol Med</i> 2020;42:409–410. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7746895/" target="_blank" rel="noopener noreferrer">PMC7746895</a>; Mishra P a kol.: <i>Ann Card Anaesth</i> 2019;22:67–72. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6350423/" target="_blank" rel="noopener noreferrer">PMC6350423</a></li>
+    <li>Variačný koeficient: Aljohani HM a kol.: <i>PLoS One</i> 2026;21:e0337982 (abstrakt). <a href="https://doi.org/10.1371/journal.pone.0337982" target="_blank" rel="noopener noreferrer">doi:10.1371/journal.pone.0337982</a></li>
+    <li>Úsečky, stĺpce a body v grafe: Cumming G a kol.: <i>J Cell Biol</i> 2007;177:7–11. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2064100/" target="_blank" rel="noopener noreferrer">PMC2064100</a>; Weissgerber TL a kol.: <i>PLoS Biol</i> 2015;13:e1002128 (abstrakt). <a href="https://doi.org/10.1371/journal.pbio.1002128" target="_blank" rel="noopener noreferrer">doi:10.1371/journal.pbio.1002128</a>; Drummond GB, Vowler SL: <i>Br J Pharmacol</i> 2011;163:208–210 (abstrakt). <a href="https://doi.org/10.1111/j.1476-5381.2011.01251.x" target="_blank" rel="noopener noreferrer">doi:10.1111/j.1476-5381.2011.01251.x</a></li>
+    <li>Normalita rozdielov dvojíc: Yalvaç Pınarbaşı B a kol.: <i>BMC Med Educ</i> 2026;26:1693 (abstrakt). <a href="https://doi.org/10.1186/s12909-026-09973-3" target="_blank" rel="noopener noreferrer">doi:10.1186/s12909-026-09973-3</a>; Rotondi A a kol.: <i>BMC Ophthalmol</i> 2026;26:602 (abstrakt). <a href="https://doi.org/10.1186/s12886-026-05335-1" target="_blank" rel="noopener noreferrer">doi:10.1186/s12886-026-05335-1</a></li>
+    <li>Koeficient determinácie: Hazra A, Gogtay N: <i>Indian J Dermatol</i> 2016;61:593–601 (abstrakt). <a href="https://doi.org/10.4103/0019-5154.193662" target="_blank" rel="noopener noreferrer">doi:10.4103/0019-5154.193662</a></li>
+    <li>Moodov mediánový test: Clay TH a kol.: <i>Clin EEG Neurosci</i> 2026 (abstrakt). <a href="https://doi.org/10.1177/15500594261489309" target="_blank" rel="noopener noreferrer">doi:10.1177/15500594261489309</a></li>
+    <li>Náhodné oplodnenie: Kanatsu-Shinohara M a kol.: <i>Dev Cell</i> 2016;38:248–261 (abstrakt). <a href="https://doi.org/10.1016/j.devcel.2016.07.011" target="_blank" rel="noopener noreferrer">doi:10.1016/j.devcel.2016.07.011</a></li>
+    <li>Výber testu, opakované merania a korelácia: Mishra P a kol.: <i>Ann Card Anaesth</i> 2019;22:297–301. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6639881/" target="_blank" rel="noopener noreferrer">PMC6639881</a>; Schober P a kol.: <i>Anesth Analg</i> 2018;126:1763–1768 (abstrakt). <a href="https://doi.org/10.1213/ane.0000000000002864" target="_blank" rel="noopener noreferrer">doi:10.1213/ane.0000000000002864</a></li>
+    <li>Referenčné rozpätie: Ozarda Y: <i>Biochem Med (Zagreb)</i> 2016;26:5–16. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4783089/" target="_blank" rel="noopener noreferrer">PMC4783089</a>; Tan S a kol.: <i>EJIFCC</i> 2026;37:759–766 (abstrakt; sodík). <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13563528/" target="_blank" rel="noopener noreferrer">PMC13563528</a></li>
+    <li>Výška a gény: Yengo L a kol.: <i>Nature</i> 2022;610:704–712. <a href="https://doi.org/10.1038/s41586-022-05275-y" target="_blank" rel="noopener noreferrer">doi:10.1038/s41586-022-05275-y</a></li>
+    <li>Náhoda vo vývine a dvojčatá: Colacurci D a kol.: <i>Genes (Basel)</i> 2026;17:832 (abstrakt). <a href="https://doi.org/10.3390/genes17070832" target="_blank" rel="noopener noreferrer">doi:10.3390/genes17070832</a>; Kiskowski M a kol.: <i>PLoS Comput Biol</i> 2019;15:e1006943 (abstrakt). <a href="https://doi.org/10.1371/journal.pcbi.1006943" target="_blank" rel="noopener noreferrer">doi:10.1371/journal.pcbi.1006943</a>; Tafakhori A a kol.: <i>BMC Neurol</i> 2026;26:202 (abstrakt, kazuistika). <a href="https://doi.org/10.1186/s12883-026-04752-5" target="_blank" rel="noopener noreferrer">doi:10.1186/s12883-026-04752-5</a></li>
+    <li>Zaostávanie rastu: Abebe F a kol.: <i>Prim Health Care Res Dev</i> 2026;27:e140 (abstrakt). <a href="https://doi.org/10.1017/s1463423626101960" target="_blank" rel="noopener noreferrer">doi:10.1017/s1463423626101960</a>; Khan I a kol.: <i>Cureus</i> 2024;16:e68426 (abstrakt). <a href="https://doi.org/10.7759/cureus.68426" target="_blank" rel="noopener noreferrer">doi:10.7759/cureus.68426</a>; Meiyetriani E a kol.: <i>Nutrients</i> 2026;18:2309 (abstrakt). <a href="https://doi.org/10.3390/nu18142309" target="_blank" rel="noopener noreferrer">doi:10.3390/nu18142309</a></li>
+    <li>Dĺžka hospitalizácie: Sîrbu I a kol.: <i>Medicina (Kaunas)</i> 2026;62:1931 (abstrakt). <a href="https://doi.org/10.3390/medicina62101931" target="_blank" rel="noopener noreferrer">doi:10.3390/medicina62101931</a></li>
+    <li>Hodnota P a interval spoľahlivosti: Greenland S a kol.: <i>Eur J Epidemiol</i> 2016;31:337–350. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4877414/" target="_blank" rel="noopener noreferrer">PMC4877414</a>; Biau DJ a kol.: <i>Clin Orthop Relat Res</i> 2010;468:885–892. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2816758/" target="_blank" rel="noopener noreferrer">PMC2816758</a>; Di Leo G, Sardanelli F: <i>Eur Radiol Exp</i> 2020;4:18 (aj o vyhlásení Americkej štatistickej asociácie). <a href="https://doi.org/10.1186/s41747-020-0145-y" target="_blank" rel="noopener noreferrer">doi:10.1186/s41747-020-0145-y</a>; Gardner MJ, Altman DG: <i>Br Med J</i> 1986;292:746–750 (abstrakt). <a href="https://doi.org/10.1136/bmj.292.6522.746" target="_blank" rel="noopener noreferrer">doi:10.1136/bmj.292.6522.746</a></li>
+    <li>Slovné stupne významnosti: Kibebew S a kol.: <i>Sci Rep</i> 2026;16:16336 (abstrakt). <a href="https://doi.org/10.1038/s41598-026-45892-5" target="_blank" rel="noopener noreferrer">doi:10.1038/s41598-026-45892-5</a>; Vishwanathaiah S a kol.: <i>Med Sci Monit</i> 2025;31:e946802 (abstrakt). <a href="https://doi.org/10.12659/msm.946802" target="_blank" rel="noopener noreferrer">doi:10.12659/msm.946802</a></li>
+    <li>Hviezdičky významnosti a program (popisy obrázkov, metódy): Innamorati G a kol.: <i>Int J Mol Sci</i> 2025;26:147. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11720446/" target="_blank" rel="noopener noreferrer">PMC11720446</a>; Louzada-Flores VN a kol.: <i>Sci Rep</i> 2024;14:27565. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11554803/" target="_blank" rel="noopener noreferrer">PMC11554803</a></li>
+    <li>Mnoho testov a ukončenie zberu: Marees AT a kol.: <i>Int J Methods Psychiatr Res</i> 2018;27:e1608. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6001694/" target="_blank" rel="noopener noreferrer">PMC6001694</a>; Anderson RB, Crawford JC, Bailey MH: <i>Behav Res Methods</i> 2022;54:1131–1147 (abstrakt). <a href="https://doi.org/10.3758/s13428-021-01618-1" target="_blank" rel="noopener noreferrer">doi:10.3758/s13428-021-01618-1</a></li>
+    <li>Presné testy pri malých početnostiach: Monteiro-Amado F a kol.: <i>Braz Dent J</i> 2013;24:3–9 (abstrakt). <a href="https://doi.org/10.1590/0103-6440201301941" target="_blank" rel="noopener noreferrer">doi:10.1590/0103-6440201301941</a>; Francois CL, Davidowitz G: <i>J Insect Sci</i> 2020;20:19 (abstrakt; pomer v krížení). <a href="https://doi.org/10.1093/jisesa/ieaa080" target="_blank" rel="noopener noreferrer">doi:10.1093/jisesa/ieaa080</a></li>
+    <li>NIST/SEMATECH e-Handbook of Statistical Methods: <a href="https://www.itl.nist.gov/div898/handbook/prc/section4/prc433.htm" target="_blank" rel="noopener noreferrer">The ANOVA table</a>, <a href="https://www.itl.nist.gov/div898/handbook/prc/section4/prc47.htm" target="_blank" rel="noopener noreferrer">How can we make multiple comparisons?</a>, <a href="https://www.itl.nist.gov/div898/handbook/eda/section3/eda3672.htm" target="_blank" rel="noopener noreferrer">Critical Values of the Student's t Distribution</a>; Dataplot Reference Manual: <a href="https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/signrank.htm" target="_blank" rel="noopener noreferrer">Signed Rank Test</a>.</li>
+    <li>Larget B: <a href="https://pages.stat.wisc.edu/~larget/t-table.pdf" target="_blank" rel="noopener noreferrer">t table</a>. University of Wisconsin–Madison (stĺpec 0,9995).</li>
+    <li>Kim TK: Understanding one-way ANOVA using conceptual figures. <i>Korean J Anesthesiol</i> 2017;70:22–26. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5296382/" target="_blank" rel="noopener noreferrer">PMC5296382</a></li>
+    <li>Porovnanie dvojíc po ANOVA a Kruskalovom–Wallisovom teste (abstrakty): Kralick AE a kol.: <i>Integr Comp Biol</i> 2023;63:907–921 <a href="https://doi.org/10.1093/icb/icad015" target="_blank" rel="noopener noreferrer">doi:10.1093/icb/icad015</a>; Rohilla S a kol.: <i>Transfus Med</i> 2026 <a href="https://doi.org/10.1111/tme.70150" target="_blank" rel="noopener noreferrer">doi:10.1111/tme.70150</a>.</li>
+    <li>Párový Wilcoxonov test (abstrakty): Emre T, Mete F: <i>Clin Lab</i> 2026;72:2293–2299 <a href="https://doi.org/10.7754/clin.lab.2026.260204" target="_blank" rel="noopener noreferrer">doi:10.7754/clin.lab.2026.260204</a>; Manuel AL a kol.: <i>Arch Oral Biol</i> 2026;191:106692 <a href="https://doi.org/10.1016/j.archoralbio.2026.106692" target="_blank" rel="noopener noreferrer">doi:10.1016/j.archoralbio.2026.106692</a>.</li>
+    <li>Tepelná mapa (abstrakty): Skuta C, Bartůněk P, Svozil D: <i>J Cheminform</i> 2014;6:44 <a href="https://doi.org/10.1186/s13321-014-0044-4" target="_blank" rel="noopener noreferrer">doi:10.1186/s13321-014-0044-4</a>; Karataş MD: <i>BMC Plant Biol</i> 2026;26:1578 <a href="https://doi.org/10.1186/s12870-026-09382-0" target="_blank" rel="noopener noreferrer">doi:10.1186/s12870-026-09382-0</a>.</li>
+    <li>NHGRI: <a href="https://www.genome.gov/genetics-glossary/Phenotype" target="_blank" rel="noopener noreferrer">Phenotype</a> (Talking Glossary), 2026; povahové znaky (abstrakty): Hansen HMU a kol.: <i>PLoS One</i> 2025;20:e0329808 <a href="https://doi.org/10.1371/journal.pone.0329808" target="_blank" rel="noopener noreferrer">doi:10.1371/journal.pone.0329808</a>; Stolarski M a kol.: <i>J Pers</i> 2024;92:1050–1066 <a href="https://doi.org/10.1111/jopy.12870" target="_blank" rel="noopener noreferrer">doi:10.1111/jopy.12870</a>.</li>
+  </ul>
+
+  <div class="micro" style="margin-top:8px">Obrázky</div>
+
+  <p>Všetky schémy sú vlastné a vypočítané (CC BY-NC-SA 4.0); súhrn je v registri <code>ZDROJE-OBRAZKOV.md</code>.</p>
+</div>
+
+<p class="next"><b>Pokračuje v:</b>
+  <a class="xref" href="21_replikacia.html">→ 21 Replikácia DNA</a>
+</p>
+
+<div class="running-foot">
+  <span>BIOLA — poznámky z lekárskej biológie a genetiky · Kapitola 20</span>
+  <span class="tnum">§ 20.1–20.12</span>
+</div>
+
+</main>
+  </div>
+  <div class="site-spacer" aria-hidden="true"></div>
+</div>
+
+<script src="../assets/js/site.js" defer></script>
+<script src="../assets/js/peek.js" defer></script>
+<script src="../assets/js/toc-collapse.js" defer></script>
+<script>
+/* tlač kapitoly otvorenej v ráme hlavnej stránky (index.html).
+   Rodič pošle "pf:print"; Ctrl/Cmd+P vo vnútri rámu tlačí rám, nie obsah knihy. */
+(function(){
+  var imgs = function(){ return Array.prototype.slice.call(document.querySelectorAll('img[loading="lazy"]')); };
+  // lenivé obrázky sa po načítaní stránky dotiahnu na pozadí, aby v tlači neboli prázdne
+  window.addEventListener("load", function(){ setTimeout(function(){ imgs().forEach(function(i){ i.loading = "eager"; }); }, 800); });
+  // v tlači sú odpovede na otázky vidieť (zatvorený <details> by sa vytlačil bez nich)
+  var shut = [];
+  // predvolený názov súboru pri tlači = kapitola („Kapitola 3 – Zápal …“); title sa po tlači vráti
+  // (po maximalizovanom náhľade je v document.title už iná kapitola, preto sa číta až teraz)
+  var keep = null;
+  // číslo kapitoly môže mať písmeno (1a, 28b) – 9. 12. 2026 to zastavilo ukladanie MIKRY (rozlozenie.js „tlač na iPade“)
+  function printTitle(){ return document.title.replace(/^(\d+[a-z]?) · /, "Kapitola $1 – "); }
+  function titleOn(){ if (keep === null) { keep = document.title; document.title = printTitle(); } }
+  function titleOff(){ if (keep !== null) { document.title = keep; keep = null; } }
+  window.addEventListener("beforeprint", function(){ titleOn(); shut = Array.prototype.filter.call(document.querySelectorAll("ol.quiz details"), function(d){ return !d.open; }); shut.forEach(function(d){ d.open = true; }); });
+  window.addEventListener("afterprint", function(){ titleOff(); shut.forEach(function(d){ d.open = false; }); shut = []; });
+  /* iPad a iPhone (26. 11. 2026, autor: „na iPade aj iPhone nejde sťahovať PDF, nič nespraví, alebo to zle rozhodí“):
+     Safari na iOS rám nevytlačí – print() v ráme vytlačí hlavnú stránku (len pokyn „Takto sa kapitola nevytlačí“)
+     alebo ho bez priameho ťuknutia ignoruje. Hlavná stránka preto kapitolu otvorí samostatne s ?tlac=1 a tlač tu
+     spustí ťuknutie na tlačidlo (print() priamo v obsluhe ťuknutia, nie po čakaní – inak ho iOS zahodí).
+     Stráži tools/rozlozenie.js („tlač na iPade“). */
+  if (window.top === window.self && /[?&]tlac=1(&|$)/.test(location.search)) (function(){
+    var q = location.search.replace(/[?&]tlac=1(?=&|$)/, "").replace(/^&/, "?");
+    try { history.replaceState(history.state, "", location.pathname + q + location.hash); } catch (e) {}
+    var all = Array.prototype.slice.call(document.images);
+    all.forEach(function(i){ i.loading = "eager"; });
+    var t0 = Date.now(), zobral = false, el = document.createElement("div");
+    el.className = "pf-tlac";
+    el.setAttribute("role", "region");
+    el.setAttribute("aria-label", "Tlač kapitoly");
+    el.innerHTML = '<b>Tlač kapitoly</b><span class="pf-tlac-st"></span>' +
+      '<button type="button" class="pf-tlac-go" disabled>Tlačiť / uložiť PDF</button><button type="button" class="pf-tlac-x">← Späť</button>' +
+      '<p>PDF: v okne tlače ťukni na ikonu <b>Zdieľať</b> a vyber <b>Uložiť do Súborov</b>.</p><p class="pf-tlac-help" hidden></p>';
+    document.body.appendChild(el);
+    var go = el.querySelector(".pf-tlac-go"), st = el.querySelector(".pf-tlac-st"), help = el.querySelector(".pf-tlac-help");
+    (function wait(){
+      var n = all.filter(function(i){ return i.complete; }).length;
+      if (n >= all.length || Date.now() - t0 > 8000) { go.disabled = false; st.textContent = ""; }
+      else { st.textContent = "Načítavam obrázky " + n + "/" + all.length + "…"; setTimeout(wait, 200); }
+    })();
+    window.addEventListener("beforeprint", function(){ zobral = true; });
+    go.addEventListener("click", function(){
+      zobral = false;
+      help.hidden = true;
+      titleOn();
+      Array.prototype.forEach.call(document.querySelectorAll("ol.quiz details"), function(d){ d.open = true; });
+      keep = null;   // názov a otvorené odpovede ostávajú – iOS tlačí aj po návrate z print()
+      try { window.print(); } catch (e) {}
+      setTimeout(function(){
+        if (zobral || document.visibilityState !== "visible") return;
+        help.innerHTML = "Ak sa okno tlače neotvorilo: v Safari ťukni na <b>Zdieľať</b> → <b>Tlačiť</b>. V appke z plochy to iOS niekedy nedovolí – otvor knihu v Safari.";
+        help.hidden = false;
+      }, 2500);
+    });
+    el.querySelector(".pf-tlac-x").addEventListener("click", function(){
+      location.replace("../index.html#" + location.pathname.split("/").pop().replace(/\.html$/, ""));
+    });
+  })();
+  if (window.top === window.self) return;
+  // v ráme berie prehliadač názov súboru z hlavnej stránky → pošli jej názov kapitoly
+  window.addEventListener("afterprint", function(){ try { window.parent.postMessage({ pf: "title", title: null }, "*"); } catch (e) {} });
+  function printMe(){
+    var all = Array.prototype.slice.call(document.images);
+    all.forEach(function(i){ i.loading = "eager"; });
+    try { window.parent.postMessage({ pf: "title", title: printTitle() }, "*"); } catch (e) {}
+    var t0 = Date.now();
+    (function wait(){
+      if (Date.now() - t0 > 150 && (all.every(function(i){ return i.complete; }) || Date.now() - t0 > 4000)) { try { window.focus(); window.print(); } catch (e) {} }
+      else setTimeout(wait, 100);
+    })();
+  }
+  window.addEventListener("message", function(e){ if (e.data === "pf:print") printMe(); });
+  document.addEventListener("keydown", function(e){
+    if ((e.ctrlKey || e.metaKey) && !e.altKey && (e.key === "p" || e.key === "P")) { e.preventDefault(); printMe(); }
+  });
+})();
+</script>
+<script src="../assets/glossary/01-bunka.js" defer></script>
+<script src="../assets/glossary/02-mikroskopia.js" defer></script>
+<script src="../assets/glossary/03-bielkoviny-glycidy.js" defer></script>
+<script src="../assets/glossary/04-nukleove-kyseliny.js" defer></script>
+<script src="../assets/glossary/05-biomembrany.js" defer></script>
+<script src="../assets/glossary/06-membranovy-transport.js" defer></script>
+<script src="../assets/glossary/07-osmoza-hemolyza.js" defer></script>
+<script src="../assets/glossary/08-er-ribozomy.js" defer></script>
+<script src="../assets/glossary/09-golgi-exocytoza.js" defer></script>
+<script src="../assets/glossary/10-endocytoza-lyzozomy.js" defer></script>
+<script src="../assets/glossary/11-mitochondrie.js" defer></script>
+<script src="../assets/glossary/12-jadro-jadierko.js" defer></script>
+<script src="../assets/glossary/13-chromatin-chromozom.js" defer></script>
+<script src="../assets/glossary/14-signalizacia.js" defer></script>
+<script src="../assets/glossary/15-cytoskelet.js" defer></script>
+<script src="../assets/glossary/16-bunkovy-cyklus-mitoza.js" defer></script>
+<script src="../assets/glossary/17-regulacia-cyklu.js" defer></script>
+<script src="../assets/glossary/18-meioza-gametogeneza.js" defer></script>
+<script src="../assets/glossary/19-vonkajsie-prostredie.js" defer></script>
+<script src="../assets/glossary/20-variabilita-statistika.js" defer></script>
+<script src="../assets/glossary/21-replikacia.js" defer></script>
+<script src="../assets/glossary/22-transkripcia.js" defer></script>
+<script src="../assets/glossary/23-translacia.js" defer></script>
+<script src="../assets/glossary/24-epigenetika.js" defer></script>
+<script src="../assets/glossary/25-nekodujuce-rna.js" defer></script>
+<script src="../assets/glossary/26-mendelizmus.js" defer></script>
+<script src="../assets/glossary/27-krvne-skupiny.js" defer></script>
+<script src="../assets/glossary/28-interakcie-genov.js" defer></script>
+<script src="../assets/glossary/29-vazba-genov.js" defer></script>
+<script src="../assets/glossary/30-dedicnost-pohlavie.js" defer></script>
+<script src="../assets/glossary/31-rodokmene.js" defer></script>
+<script src="../assets/glossary/32-populacna-genetika.js" defer></script>
+<script src="../assets/glossary/33-polygenna-dermatoglyfika.js" defer></script>
+<script src="../assets/glossary/34-mutacie-mutageny.js" defer></script>
+<script src="../assets/glossary/35-genove-mutacie.js" defer></script>
+<script src="../assets/glossary/36-reparacia.js" defer></script>
+<script src="../assets/glossary/37-hemoglobinopatie.js" defer></script>
+<script src="../assets/glossary/38-enzymopatie-farmakogenetika.js" defer></script>
+<script src="../assets/glossary/39-karyotyp.js" defer></script>
+<script src="../assets/glossary/40-chromozomove-aberacie.js" defer></script>
+<script src="../assets/glossary/41-aneuploidie.js" defer></script>
+<script src="../assets/glossary/42-genetika-virusov.js" defer></script>
+<script src="../assets/glossary/43-mobilna-dna.js" defer></script>
+<script src="../assets/glossary/44-onkogeny-supresory.js" defer></script>
+<script src="../assets/glossary/45-onkogenne-virusy.js" defer></script>
+<script src="../assets/glossary/46-apoptoza-nekroza.js" defer></script>
+<script src="../assets/glossary/47-ontogeneza-teratologia.js" defer></script>
+<script src="../assets/glossary/48-kmenove-bunky-regeneracia.js" defer></script>
+<script src="../assets/glossary/49-imunogenetika.js" defer></script>
+<script src="../assets/glossary/50-hybridizacia-restrikcia.js" defer></script>
+<script src="../assets/glossary/51-pcr-klonovanie-sekvenovanie.js" defer></script>
+<script src="../assets/glossary/52-fuzia-monoklonalne.js" defer></script>
+<script src="../assets/glossary/53-metody-prenatalna-dg.js" defer></script>
+<script src="../assets/glossary/54-genova-terapia.js" defer></script>
+<script src="../assets/glossary/55-crispr.js" defer></script>
+<script src="../assets/glossary/96-obrazky.js" defer></script>
+<script src="../assets/glossary/98-kde.js" defer></script>
+<script src="../assets/js/pf-match.js" defer></script>
+<script src="../assets/js/glossary.js" defer></script>
+<script src="../assets/js/view-toggle.js" defer></script>
+</body>
+</html>

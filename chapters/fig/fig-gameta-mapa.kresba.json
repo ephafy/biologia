@@ -1,0 +1,22 @@
+{
+  "titul": "Mapa kapitoly 18. Štyri úlohy gaméty: polovica chromozómov (jedna replikácia a dve delenia), nové zloženie (nezávislá segregácia a crossing-over), výbava (vajíčko zásoby, spermia pohyb) a spojenie (oplodnenie). Pod každou je chyba, ktorá pri nej hrozí: nondisjunkcia, gén SRY na chromozóme X, chýbajúce spermie alebo vyčerpané folikuly a polyspermia.",
+  "sirka": 720,
+  "nadpis": "ŠTYRI ÚLOHY GAMÉTY",
+  "rady": [
+    [ { "id": "pol", "nazov": "POLOVICA · 18.2, 18.3", "text": ["jedna S fáza,", "dve delenia"], "trieda": "bx-m", "odkaz": "#sec-18-2" },
+      { "id": "nove", "nazov": "NOVÉ ZLOŽENIE · 18.4", "text": ["segregácia", "a crossing-over"], "trieda": "bx-m", "odkaz": "#sec-18-4" },
+      { "id": "vyb", "nazov": "VÝBAVA · 18.6 – 18.8", "text": ["vajíčko: zásoby,", "spermia: pohyb"], "trieda": "bx-m", "odkaz": "#sec-18-6" },
+      { "id": "spoj", "nazov": "SPOJENIE · 18.9", "text": ["jedna spermia,", "jeden oocyt"], "trieda": "bx-m", "odkaz": "#sec-18-9" } ],
+    [ { "id": "ndj", "nazov": "NONDISJUNKCIA", "text": ["18.5: chromozóm", "navyše alebo chýba"], "trieda": "bx-k", "odkaz": "#sec-18-5" },
+      { "id": "sry", "nazov": "SRY NA X", "text": ["muž", "s karyotypom 46,XX"], "trieda": "bx-k", "odkaz": "#sec-18-4" },
+      { "id": "azo", "nazov": "CHÝBAJÚCE GAMÉTY", "text": ["azoospermia,", "menopauza"], "trieda": "bx-k", "odkaz": "#sec-18-8" },
+      { "id": "poly", "nazov": "POLYSPERMIA", "text": ["triploidný", "zárodok"], "trieda": "bx-k", "odkaz": "#sec-18-9" } ]
+  ],
+  "sipky": [
+    { "od": "pol", "do": "ndj", "popis": "bez rozchodu" },
+    { "od": "nove", "do": "sry", "popis": "chybná výmena" },
+    { "od": "vyb", "do": "azo", "popis": "výroba zlyhá" },
+    { "od": "spoj", "do": "poly", "popis": "zona sa nezavrie" }
+  ],
+  "pata": "Hore je úloha, dole chyba, ktorá pri nej hrozí."
+}

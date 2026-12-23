@@ -1,0 +1,21 @@
+{
+  "titul": "Tri spôsoby, ako pôsobí liečebná monoklonálna protilátka triedy IgG, ktorej ramená (Fab) viažu cieľ a stopka (Fc) môže privolať imunitu. Prvý stojí hlavne na ramenách: protilátka obsadí receptor alebo signálnu molekulu a signál zablokuje – cetuximab a panitumumab receptor EGFR, trastuzumab HER2 (ten vyvoláva aj ADCC), infliximab a adalimumab TNF-α; delenie alebo zápal ustane. Druhý využíva stopku: rituximab sa naviaže na CD20 B-lymfocytu a stopka privolá bunkovú cytotoxicitu závislú od protilátky (ADCC), komplement a fagocytózu; bunka zahynie. Tretí cieli brzdu na T-lymfocyte: pembrolizumab zablokuje PD-1 (ďalšou brzdou je CTLA-4), T-lymfocyt sa aktivuje a napadne nádor, napríklad melanóm.",
+  "sirka": 720,
+  "rady": [
+    [ { "id": "a", "nazov": "LIEČEBNÁ PROTILÁTKA IgG", "text": ["ramená (Fab) viažu cieľ", "stopka (Fc) môže privolať imunitu"], "trieda": "bx-k", "odkaz": "#sec-52-6" } ],
+    [ { "id": "b", "nazov": "ZABLOKOVAŤ SIGNÁL", "text": ["hlavne ramená", "EGFR: cetuximab, panitumumab", "HER2: trastuzumab", "TNF-α: infliximab, adalimumab"], "trieda": "bx-m" },
+      { "id": "c", "nazov": "OZNAČIŤ BUNKU", "text": ["pracuje stopka", "CD20: rituximab", "ADCC, komplement, fagocytóza"], "trieda": "bx-c" },
+      { "id": "d", "nazov": "UVOĽNIŤ BRZDU", "text": ["cieľ je na T-lymfocyte", "PD-1: pembrolizumab", "ďalšia brzda: CTLA-4"], "trieda": "bx-m" } ],
+    [ { "id": "b2", "nazov": "SIGNÁL STOJÍ", "text": ["delenie alebo zápal ustane"], "trieda": "bx-k" },
+      { "id": "c2", "nazov": "BUNKA ZAHYNIE", "text": ["napr. B-lymfóm"], "trieda": "bx-k" },
+      { "id": "d2", "nazov": "ÚTOK NA NÁDOR", "text": ["napr. melanóm"], "trieda": "bx-k" } ]
+  ],
+  "sipky": [
+    { "od": "a", "do": "b" },
+    { "od": "a", "do": "c" },
+    { "od": "a", "do": "d" },
+    { "od": "b", "do": "b2" },
+    { "od": "c", "do": "c2" },
+    { "od": "d", "do": "d2" }
+  ]
+}

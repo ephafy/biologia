@@ -1,0 +1,22 @@
+{
+  "titul": "Štyri cesty od onkogénneho vírusu k nádoru. Hore spoločný základ: transformovaná bunka prežije a delí sa a genóm vírusu v nej ostáva ako provírus alebo epizóm. Pod ním štyri cesty podľa toho, odkiaľ pochádza signál k deleniu. Ukradnutý gén: retrovírus nesie bunkový protoonkogén ako v-onc, napríklad src v RSV. Gén zapnutý polohou: provírus sa vloží pri protoonkogén a zvýši jeho prepis, napríklad ALV pri MYC. Vírusový gén: onkoproteíny HPV, SV40, KSHV a polyómavírusu Merkelových buniek vyradia Rb a p53, bielkoviny EBV a HTLV-1 ženú rast bunky inak. Zápal a oslabená imunita: žiadny vírusový onkogén nerozhoduje, napríklad HCV a HIV-1; HBV je prechodný prípad, k zápalu pridáva vloženú DNA a bielkovinu HBx. Všetky cesty vedú ku klonu, ktorý sa stane nádorom, až keď pribudnú ďalšie mutácie.",
+  "sirka": 720,
+  "rady": [
+    [ { "id": "v", "nazov": "ONKOGÉNNY VÍRUS · 45.1", "text": ["bunka prežije a delí sa", "genóm: provírus alebo epizóm"], "trieda": "bx-k", "odkaz": "#sec-45-1" } ],
+    [ { "id": "a", "nazov": "UKRADNUTÝ GÉN", "text": ["45.2 · v-onc", "z protoonkogénu", "RSV: src"], "trieda": "bx-c", "odkaz": "#sec-45-2" },
+      { "id": "b", "nazov": "GÉN ZAPNUTÝ POLOHOU", "text": ["45.3 · provírus", "pri protoonkogéne", "ALV: MYC"], "trieda": "bx-c", "odkaz": "#sec-45-3" },
+      { "id": "c", "nazov": "VÍRUSOVÝ GÉN", "text": ["45.4 · onkoproteín", "Rb, p53: HPV, SV40,", "KSHV, MCPyV", "inak: EBV, HTLV-1"], "trieda": "bx-m", "odkaz": "#sec-45-4" },
+      { "id": "d", "nazov": "ZÁPAL A IMUNITA", "text": ["45.5 · onkogén", "nerozhoduje", "HCV, HIV-1", "HBV prechodný"], "trieda": "bx-k", "odkaz": "#sec-45-5" } ],
+    [ { "id": "k", "nazov": "KLON RASTIE · 45.6", "text": ["nádor až s ďalšími mutáciami", "brzdou je bunková imunita"], "trieda": "bx-k", "odkaz": "#sec-45-6" } ]
+  ],
+  "sipky": [
+    { "od": "v", "do": "a" },
+    { "od": "v", "do": "b" },
+    { "od": "v", "do": "c" },
+    { "od": "v", "do": "d" },
+    { "od": "a", "do": "k" },
+    { "od": "b", "do": "k" },
+    { "od": "c", "do": "k" },
+    { "od": "d", "do": "k" }
+  ]
+}

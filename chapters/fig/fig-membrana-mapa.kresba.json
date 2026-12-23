@@ -1,0 +1,22 @@
+{
+  "titul": "Mapa kapitoly 5. Lipidy sa vo vode zložia samy do dvojvrstvy. Vľavo, čo z toho plynie pre membránu samu: ostane tekutá a jej dve strany sa nepremiešajú. Vpravo, kto a kde v nej pracuje: bielkoviny, spoje medzi bunkami a vnútorné membrány bunky.",
+  "sirka": 720,
+  "nadpis": "MEMBRÁNU DRŽÍ VODA, NIE PEVNÉ VÄZBY",
+  "rady": [
+    [ { "id": "lip", "nazov": "LIPIDY · 5.2", "text": ["hlavičky k vode, chvosty k sebe"], "trieda": "bx-k", "odkaz": "#sec-5-2" } ],
+    [ { "id": "tek", "nazov": "TEKUTOSŤ · 5.3", "text": ["pohyb v rovine rýchly", "medzi vrstvami vzácny"], "trieda": "bx-c", "odkaz": "#sec-5-3" },
+      { "id": "bie", "nazov": "BIELKOVINY · 5.5", "text": ["prenášač, receptor,", "enzým, spojka"], "trieda": "bx-m", "odkaz": "#sec-5-5" } ],
+    [ { "id": "str", "nazov": "DVE STRANY · 5.4", "text": ["iné lipidy vonku a vnútri", "cukry vždy von"], "trieda": "bx-c", "odkaz": "#sec-5-4" },
+      { "id": "spo", "nazov": "SPOJE · 5.6", "text": ["bunka so susedom", "a s podkladom"], "trieda": "bx-m", "odkaz": "#sec-5-6" } ],
+    [ { "id": "org", "nazov": "MEMBRÁNY BUNKY · 5.7", "text": ["prokaryot jedna, eukaryot aj vnútri"], "trieda": "bx-k", "odkaz": "#sec-5-7" } ]
+  ],
+  "sipky": [
+    { "od": "lip", "do": "tek", "popis": "slabé sily" },
+    { "od": "lip", "do": "bie", "popis": "nesú" },
+    { "od": "tek", "do": "str", "popis": "vzácny flip-flop" },
+    { "od": "bie", "do": "spo", "popis": "držia susedov" },
+    { "od": "str", "do": "org" },
+    { "od": "spo", "do": "org" }
+  ],
+  "pata": "Vľavo vlastnosti dvojvrstvy, vpravo práca bielkovín."
+}

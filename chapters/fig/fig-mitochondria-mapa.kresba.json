@@ -1,0 +1,23 @@
+{
+  "titul": "Mapa kapitoly 11. Z baktérie v bunke vznikli dva genómy jednej organely: vlastná mtDNA a dovoz bielkovín z jadra. Spolu stavajú hrádzu, na ktorej z gradientu vzniká ATP, a tú si každá bunka prispôsobí. mtDNA sa dedí po matke a v zmesi kópií. Keď podiel zmenených kópií prekročí prah, výroba ATP zlyhá a vznikne choroba.",
+  "sirka": 720,
+  "rady": [
+    [ { "id": "povod", "nazov": "BAKTÉRIA V BUNKE · 11.2", "text": ["väčšina jej génov prešla do jadra"], "trieda": "bx-c", "odkaz": "#sec-11-2" } ],
+    [ { "id": "mtdna", "nazov": "VLASTNÁ mtDNA · 11.3", "text": ["37 génov, 13 bielkovín"], "trieda": "bx-c", "odkaz": "#sec-11-3" },
+      { "id": "dovoz", "nazov": "DOVOZ Z JADRA · 11.3", "text": ["asi 99 % bielkovín"], "trieda": "bx-m", "odkaz": "#sec-11-3" } ],
+    [ { "id": "matka", "nazov": "PO MATKE · 11.6", "text": ["všetkým deťom,", "každému iný podiel"], "trieda": "bx-c", "odkaz": "#sec-11-6" },
+      { "id": "hradza", "nazov": "HRÁDZA · 11.4", "text": ["gradient H⁺ → ATP"], "trieda": "bx-m", "odkaz": "#sec-11-4" },
+      { "id": "bunka", "nazov": "PODĽA BUNKY · 11.5", "text": ["počet, kristy, sieť"], "trieda": "bx-k", "odkaz": "#sec-11-5" } ],
+    [ { "id": "prah", "nazov": "PRAH A CHOROBA · 11.7", "text": ["ATP nestačí: mozog, sietnica, sval, srdce"], "trieda": "bx-k", "odkaz": "#sec-11-7" } ]
+  ],
+  "sipky": [
+    { "od": "povod", "do": "mtdna", "popis": "čo si nechala" },
+    { "od": "povod", "do": "dovoz", "popis": "čo odovzdala" },
+    { "od": "mtdna", "do": "matka" },
+    { "od": "mtdna", "do": "hradza" },
+    { "od": "dovoz", "do": "hradza" },
+    { "od": "hradza", "do": "bunka" },
+    { "od": "matka", "do": "prah", "popis": "chybných kópií priveľa" },
+    { "od": "hradza", "do": "prah", "popis": "výroba zlyhá" }
+  ]
+}

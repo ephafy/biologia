@@ -1,0 +1,31 @@
+/* ══════════════════════════════════════════════════════════════════════
+   PALETA BIOLA — jediné miesto, kde sa kniha vizuálne líši od ostatných.
+   Všetko ostatné (site.css, site.js, tools/chapter.css) je zdieľané z KNIHY-CORE
+   a ostáva bajt po bajte rovnaké; načítava sa POSLEDNÉ, takže prepíše tokeny
+   z <style> kapitoly aj zo site.css.
+
+   Farby sú z farbení bunky a chromozómov:
+     akcent   = Giemsova purpurová (G-pruhy pri karyotype, jadrá v krvnom nátere)
+     akcent-2 = indigo jadrového farbiva (DAPI/Hoechst – modré jadrá vo fluorescencii)
+   Zámerne mimo farieb vyhradených boxom: oranžová (Pozor), tyrkysová
+   (Zapamätaj) a žltá (revízia) a mimo farieb ostatných kníh (PATOLA fialová,
+   BIOCHEM modrá, PATFYZ azúrová, MIKRA zelená, CHIRA karmínová, INTERNÁ oceľovomodrá).
+   Zmena farby knihy = zmena týchto dvoch stupníc (9 hodnôt každá)
+   + themeColor v book.json + ikony (py tools/make_icons.py).
+   ══════════════════════════════════════════════════════════════════════ */
+:root{
+  --color-accent:#a1306e;
+  --color-accent-2:#4f46a8;
+
+  --color-accent-100:#f7eef3; --color-accent-200:#efdce6; --color-accent-300:#deb7cc;
+  --color-accent-400:#cb8daf; --color-accent-500:#b65e8e; --color-accent-600:#a1306e;
+  --color-accent-700:#84275a; --color-accent-800:#641e44; --color-accent-900:#40132c;
+
+  --color-accent-2-100:#f1f0f8; --color-accent-2-200:#e1e0f0; --color-accent-2-300:#c1bee1;
+  --color-accent-2-400:#9e99cf; --color-accent-2-500:#766fbb; --color-accent-2-600:#4f46a8;
+  --color-accent-2-700:#41398a; --color-accent-2-800:#312b68; --color-accent-2-900:#201c43;
+
+  /* shell (site.css) */
+  --site-accent:#a1306e;
+  --site-accent-2:#4f46a8;
+}

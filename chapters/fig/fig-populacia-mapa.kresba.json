@@ -1,0 +1,22 @@
+{
+  "titul": "Mapa kapitoly 32. Horný rad delí populačnú genetiku podľa toho, čo sa v populácii mení: nič (Hardyho–Weinbergova rovnováha, 32.3), len genotypy (spôsob párenia, 32.4), alely smerovanými silami (selekcia, mutácia, migrácia, meiotický ťah, 32.5) alebo alely náhodou (drift, efekt zakladateľa, hrdlo fľaše, 32.6). Dolný rad ukazuje, čo z každej vetvy vidí lekár: počet nositeľov z počtu chorých, viac recesívnych chorôb v príbuzenstve, rovnováhu protichodných síl (32.7) a chorobu častú v izolovanej komunite.",
+  "sirka": 720,
+  "nadpis": "ČO SA V POPULÁCII MENÍ Z GENERÁCIE NA GENERÁCIU",
+  "rady": [
+    [ { "id": "nic", "nazov": "NIČ · 32.3", "text": ["rovnováha:", "p², 2pq, q²"], "trieda": "bx-m", "odkaz": "#sec-32-3" },
+      { "id": "gen", "nazov": "LEN GENOTYPY · 32.4", "text": ["párenie: inbríding,", "autogamia, izoláty"], "trieda": "bx-m", "odkaz": "#sec-32-4" },
+      { "id": "smer", "nazov": "ALELY SMEROVANE · 32.5", "text": ["selekcia, mutácia,", "migrácia, ťah"], "trieda": "bx-m", "odkaz": "#sec-32-5" },
+      { "id": "nah", "nazov": "ALELY NÁHODOU · 32.6", "text": ["drift, zakladateľ,", "hrdlo fľaše"], "trieda": "bx-m", "odkaz": "#sec-32-6" } ],
+    [ { "id": "nos", "nazov": "NOSITELIA", "text": ["z chorých q²", "vypočítaj 2pq"], "trieda": "bx-k", "odkaz": "#sec-32-3" },
+      { "id": "ar", "nazov": "AR CHOROBY ↑", "text": ["viac homozygotov", "v príbuzenstve"], "trieda": "bx-k", "odkaz": "#sec-32-4" },
+      { "id": "rov", "nazov": "ROVNOVÁHA · 32.7", "text": ["mutácia × selekcia,", "výhoda heterozygota"], "trieda": "bx-c", "odkaz": "#sec-32-7" },
+      { "id": "kom", "nazov": "KOMUNITNÁ CHOROBA", "text": ["v izoláte častá,", "inde vzácna"], "trieda": "bx-k", "odkaz": "#sec-32-6" } ]
+  ],
+  "sipky": [
+    { "od": "nic", "do": "nos", "popis": "výpočet" },
+    { "od": "gen", "do": "ar", "popis": "menej Aa" },
+    { "od": "smer", "do": "rov", "popis": "sily proti sebe" },
+    { "od": "nah", "do": "kom", "popis": "malá populácia" }
+  ],
+  "pata": "Čo z toho v ambulancii (32.8): riziko nosičstva bez rodokmeňa, skríning podľa pôvodu, vplyv liečby na frekvenciu alely."
+}

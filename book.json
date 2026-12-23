@@ -1,0 +1,31 @@
+{
+  "slug": "biola",
+  "brand": "BIOLA",
+  "title": "BIOLA — lekárska biológia a genetika",
+  "footer": "poznámky z lekárskej biológie a genetiky",
+  "subject": "lekárskej biológie a genetiky",
+  "description": "Poznámky z lekárskej biológie a genetiky pre študentov medicíny: bunka, dedičnosť, mutácie, genetika človeka a molekulové metódy. Funguje aj offline.",
+  "themeColor": "#a1306e",
+  "backgroundColor": "#f3f2f2",
+  "monogram": "B",
+  "adminPort": 8793,
+  "issuesUrl": "https://github.com/ephafy/biologia/issues/new",
+  "pagesUrl": "https://ephafy.github.io/biologia/",
+  "boxes": ["MECH", "MORF", "LAB", "KVANT", "KLINIKA", "POZOR", "ZAPAMATAJ", "POCUT", "JADRO"],
+  "boxLabels": { "LAB": "V laboratóriu", "KVANT": "Príklad" },
+  "asideShort": ["LAB"],
+  "policy": {
+    "circulus": "chýba slučka (⟳: spätná väzba – napr. kontrolné body bunkového cyklu, p53–MDM2, regulácia génovej expresie) s bodom zvratu",
+    "requireFigs": false,
+    "requireJadro": true,
+    "minXref": 6,
+    "legalProtocolFrom": 1,
+    "rozsah": { "A": [2100, 2700], "B": [1300, 1700], "C": [800, 1200] },
+    "forbiddenSources": ["\\bKarp\\b", "Genetics and Genomics in Medicine"]
+  },
+  "pokrytieStrict": true,
+  "mimoPrisne": true,
+  "zdrojePodpriecinky": true,
+  "kontrolaNavyse": ["py -E -P -X utf8 pracovne/_pomocne/odkazy.py {NN}", "py -E -P -X utf8 pracovne/_pomocne/snimky.py {NN}"],
+  "publishWith": []
+}

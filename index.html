@@ -1,0 +1,1058 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BIOLA — lekárska biológia a genetika</title>
+<script>/* F5 na otvorenej kapitole (#NN_…): čítač hneď bez prelínania a bez prebliknutia obsahu knihy */if(/^#\/?\d\d[a-z]?_/.test(location.hash)){document.documentElement.classList.add("rd-boot");setTimeout(function(){document.documentElement.classList.remove("rd-boot")},3000)}</script>
+<script src="assets/js/view-early.js"></script>
+<link rel="preload" as="font" type="font/woff2" crossorigin href="assets/fonts/SourceSerif4Variable-Roman.ttf.woff2">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="assets/styles/site.css">
+<link rel="stylesheet" href="assets/styles/view-toggle.css">
+<style>
+:root{
+  --paper:#fff;--raised:#fff;--on-accent:#fff;
+  --color-bg:#f3f2f2;--color-text:#201e1d;--color-accent:#0088b0;--color-accent-2:#d6006c;
+  --color-divider:color-mix(in srgb,var(--color-text) 16%,transparent);
+  --font-heading:"Source Serif 4",system-ui,serif;--font-body:"Source Serif 4",system-ui,serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--color-text);font-family:var(--font-body);line-height:1.55}
+.cover{max-width:calc(900px*var(--z,1));margin:0 auto;padding:56px 24px 72px}
+.cover-hero{margin:0 -0.4in;padding:0 0.4in 28px;border-bottom:1px solid var(--color-divider)}
+.cover-eyebrow{font-size:calc(11px*var(--z,1));letter-spacing:.16em;text-transform:uppercase;color:var(--color-accent-2)}
+.cover h1{font-family:var(--font-heading);font-size:calc(38px*var(--z,1));line-height:1.1;letter-spacing:-.02em;margin:10px 0 14px}
+.cover .lede{font-size:calc(15px*var(--z,1));color:color-mix(in srgb,var(--color-text) 70%,transparent);max-width:52em;margin:0}
+.toc-list{list-style:none;margin:28px 0 0;padding:0;border-top:2px solid var(--color-text)}
+.toc-list li{border-bottom:1px solid var(--color-divider)}
+.toc-list a{display:flex;align-items:baseline;gap:16px;padding:18px 10px 18px 4px;text-decoration:none;color:var(--color-text);
+  transition:background .16s ease,padding-left .16s ease,padding-right .16s ease}
+.toc-list a:hover{background:var(--color-bg);padding-left:10px;padding-right:4px}
+.toc-list .num{font-family:var(--font-heading);font-size:calc(26px*var(--z,1));font-weight:600;color:var(--color-accent);min-width:1.3em}
+.toc-list .meta{flex:1;min-width:0}
+.toc-list .meta .t,.toc-list .meta .s{display:block}
+.toc-list .meta .t{font-size:calc(16px*var(--z,1));font-weight:600}
+.toc-list .meta .s{font-size:calc(12.5px*var(--z,1));color:color-mix(in srgb,var(--color-text) 60%,transparent);margin-top:2px}
+.toc-list .status{font-size:calc(10.5px*var(--z,1));letter-spacing:.08em;text-transform:uppercase;padding:3px 9px;border-radius:20px;flex:none;align-self:center}
+.status.done{background:color-mix(in srgb,var(--color-accent) 16%,transparent);color:var(--color-accent)}
+.status.todo{background:var(--color-bg);color:color-mix(in srgb,var(--color-text) 45%,transparent)}
+.toc-list li.disabled .num,.toc-list li.disabled .t{color:color-mix(in srgb,var(--color-text) 45%,transparent)}
+.toc-list li.disabled a{cursor:default;pointer-events:none}
+/* nadpis oddielu (hub.json → "oddiel"): delí obsah na časti knihy, napr. všeobecná × špeciálna */
+.toc-list li.toc-oddiel{border-bottom:2px solid var(--color-text);padding:30px 4px 8px}
+.toc-list li.toc-oddiel:first-child{padding-top:14px}
+.toc-list li.toc-oddiel h2{margin:0;font-family:var(--font-heading);font-size:calc(13px*var(--z,1));font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--color-accent)}
+/* študijné bloky: kapitoly, ktoré sa učia spolu, majú rovnaké jemné podfarbenie a pásik vľavo;
+   štyri tóny sa striedajú, aby sa susedné bloky odlíšili (oranžová ostáva vyhradená pre „Pozor“) */
+.toc-list li.blok-a{--blok:color-mix(in srgb,var(--color-accent-300) 15%,var(--paper));--blok-kraj:var(--color-accent-300)}
+.toc-list li.blok-b{--blok:color-mix(in srgb,var(--color-accent-2-300) 15%,var(--paper));--blok-kraj:var(--color-accent-2-300)}
+.toc-list li.blok-c{--blok:#f0f8f7;--blok-kraj:#a6d6d0}
+.toc-list li.blok-d{--blok:#f3f8f1;--blok-kraj:#b7d5b0}
+.toc-list li[class*="blok-"]{background:var(--blok);border-left:3px solid var(--blok-kraj)}
+.toc-list li[class*="blok-"] a{padding-left:12px}
+.toc-list li[class*="blok-"] a:hover{background:color-mix(in srgb,var(--blok-kraj) 26%,var(--blok));padding-left:18px}
+.toc-list li.blok-spolu{border-bottom-color:color-mix(in srgb,var(--blok-kraj) 45%,transparent)}
+.toc-list .meta .cas-l{display:block;margin-top:4px;font-size:calc(11.5px*var(--z,1));color:color-mix(in srgb,var(--color-text) 62%,transparent)}
+.toc-list .meta .cas-l b{font-weight:600;color:var(--color-text)}
+.toc-note.cas-sum{margin:8px 0 -14px}
+.toc-note{margin:18px 0 -14px;font-size:calc(12px*var(--z,1));color:color-mix(in srgb,var(--color-text) 55%,transparent)}
+@media print{.toc-list li[class*="blok-"]{background:none}}
+.about{margin-top:40px;padding:16px 18px;background:var(--color-bg);border-radius:8px;font-size:calc(12.5px*var(--z,1));color:color-mix(in srgb,var(--color-text) 75%,transparent)}
+.about b{color:var(--color-text)}
+/* vynútená aktualizácia offline appky (assets/js/pwa.js); skryté, kým nebeží service worker (napr. z file://) */
+.app-update{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-top:22px;font-size:calc(12.5px*var(--z,1));
+  color:color-mix(in srgb,var(--color-text) 60%,transparent)}
+.app-update[hidden]{display:none}
+.app-update button{padding:8px 14px;border-radius:20px;border:1px solid var(--color-divider);background:var(--paper);
+  color:var(--color-text);font:inherit;line-height:1;cursor:pointer;transition:background .15s ease,border-color .15s ease}
+.app-update button:hover{background:var(--color-bg);border-color:var(--color-accent)}
+.app-update button:disabled{opacity:.55;cursor:default}
+@media print{.app-update{display:none}}
+/* inštalácia offline appky (assets/js/pwa.js): tlačidlo vpravo na lište; skryté, kým prehliadač inštaláciu
+   neponúkne, a v už nainštalovanej appke */
+.app-install{display:inline-flex;align-items:center;gap:6px;flex:none;padding:7px 12px;border-radius:20px;
+  border:1px solid var(--color-accent);background:var(--color-accent);color:var(--on-accent);font:inherit;font-size:calc(12.5px*var(--z,1));
+  line-height:1;white-space:nowrap;cursor:pointer;transition:background .15s ease,border-color .15s ease}
+.app-install:hover{background:color-mix(in srgb,var(--color-accent) 86%,#000);border-color:color-mix(in srgb,var(--color-accent) 86%,#000)}
+.app-install svg{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.app-install-tip{position:absolute;top:calc(100% + 6px);right:12px;width:max-content;max-width:min(270px,calc(100vw - 24px));
+  padding:10px 12px;border:1px solid var(--color-divider);border-radius:8px;background:var(--raised);box-shadow:0 3px 14px rgba(0,0,0,.14);
+  font-size:calc(12.5px*var(--z,1));line-height:1.4;color:var(--color-text)}
+.app-install[hidden],.app-install-tip[hidden]{display:none}
+/* na mobile len ikona: dlhý nápis by rozšíril lištu a mobilný prehliadač by oddialil celú stránku */
+@media(max-width:600px){.app-install{padding:7px}.app-install .lbl{display:none}}
+
+/* presah hlavičky do strán (0,4 in) sa zmestí až od ≈ 1110 px (šírka .cover rastie s mierkou písma --z); na užšom okne smie siahať najviac po okraj .cover,
+   inak je stránka širšia než displej a na tablete sa posúva do strán – aj s kapitolou otvorenou v ráme */
+@media(max-width:1120px){.cover-hero{margin:0 -24px;padding:0 24px 28px}}
+@media(max-width:820px){.cover-hero{margin:0 -16px;padding:0 16px 22px}}
+@media(max-width:600px){.cover h1{font-size:calc(28px*var(--z,1))}.cover{padding:36px 18px 56px}}
+@media print{.cover-hero{margin:0;padding:0 0 20px}}
+
+/* ══ bezšvové otvorenie kapitoly ══════════════════════════════════════
+   Kapitola sa načíta do rámu preloženého cez lobby a prelne sa doň —
+   žiadne bliknutie bielej stránky ako pri bežnom odkaze. Odkazy zostávajú
+   skutočné <a href>, takže Ctrl/stredný klik aj vypnutý JS fungujú
+   klasicky. Adresu drží #hash (nie pushState), aby to fungovalo aj z
+   file:// bez servera. */
+#lobby{transition:opacity .26s ease}
+body.reading{overflow:hidden}
+/* lobby sa len stratí, nezväčšuje sa: zväčšené (scale > 1) presahovalo okno, dotykový prehliadač podľa neho
+   rozšíril stránku aj rám s kapitolou a tá sa potom dala posúvať do strán */
+body.reading #lobby{opacity:0}
+
+.reader{
+  position:fixed;inset:0;z-index:80;background:var(--paper);
+  opacity:0;transform:scale(.988);visibility:hidden;pointer-events:none;
+  transition:opacity .26s ease,transform .26s ease,visibility 0s linear .26s;
+}
+.reader.open{opacity:1;transform:none;visibility:visible;pointer-events:auto;transition-delay:0s}
+html.rd-boot #lobby{visibility:hidden}
+html.rd-boot .reader{opacity:1;transform:none;visibility:visible;pointer-events:auto;transition:none}
+.reader iframe{position:absolute;inset:0 0 auto 0;display:block;width:100%;height:100%;border:0;background:transparent}
+/* prepnutie kapitoly: nový rám sa načíta pod starým a ukáže sa, až keď je pripravený */
+.reader iframe.rd-next{opacity:0;pointer-events:none}
+.reader iframe.rd-show{opacity:1;pointer-events:auto}
+.reader iframe.rd-back{opacity:1;pointer-events:auto;animation:rd-back .35s cubic-bezier(.2,.7,.2,1)}
+@keyframes rd-back{from{opacity:0;transform:translateX(-32px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.reader iframe.rd-back{animation:none}}
+
+/* neurčitý prúžok, kým sa kapitola načíta */
+.reader-load{position:absolute;left:0;right:0;top:0;height:3px;overflow:hidden;opacity:0;transition:opacity .2s ease;pointer-events:none}
+.reader-load.on{opacity:1}
+/* animuje sa len počas načítania a len posunom (transform): skrytý prúžok a koliesko predtým bežali stále a posun
+   cez left znamenal prepočet rozloženia v každej snímke – aj pri čítaní a pri ťahu Flows (24. 11. 2026) */
+.reader-load i{position:absolute;inset:0 auto 0 0;width:40%;transform:translateX(-100%);
+  background:linear-gradient(90deg,var(--color-accent),var(--color-accent-2))}
+.reader-load.on i{animation:reader-slide 1.1s ease-in-out infinite}
+@keyframes reader-slide{0%{transform:translateX(-100%)}100%{transform:translateX(250%)}}
+/* koliesko na bielej ploche, kým rám ešte nič nevykreslil (kapitola si potom kreslí vlastné, rovnaké) */
+.reader-spin{position:absolute;left:50%;top:50%;width:34px;height:34px;margin:-17px 0 0 -17px;box-sizing:border-box;
+  border:3px solid color-mix(in srgb,var(--color-accent) 18%,transparent);border-top-color:var(--color-accent);border-radius:50%;
+  opacity:0;transition:opacity .2s ease;pointer-events:none}
+.reader-load.on~.reader-spin{opacity:1;animation:rd-spin .8s linear infinite}
+@keyframes rd-spin{to{transform:rotate(360deg)}}
+
+/* ovládanie čítačky – vľavo v spodnom páse (.pf-dock v site.css) spolu s % čítania a AI, v jednej vrstve;
+   pás je priehľadný a rám siaha po spodok okna (17. 11. 2026); tlačidlá majú vlastné pozadie */
+.reader-ctl{display:none;gap:6px;min-width:0;font-family:var(--site-font,system-ui,sans-serif)}
+body.reading .reader-ctl,html.rd-boot .reader-ctl{display:flex}
+.reader-ctl button,.reader-ctl a{
+  display:inline-flex;align-items:center;gap:6px;flex:none;box-sizing:border-box;height:calc(30px*var(--z,1));white-space:nowrap;
+  padding:0 12px;border-radius:20px;border:1px solid var(--color-divider);
+  background:color-mix(in srgb,var(--raised) 92%,transparent);
+  -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
+  color:var(--color-text);font:inherit;font-size:calc(12.5px*var(--z,1));line-height:1;
+  text-decoration:none;cursor:pointer;
+  transition:background .15s ease,border-color .15s ease;
+}
+.reader-ctl button:hover,.reader-ctl a:hover{background:var(--raised);border-color:var(--color-accent)}
+.reader-ctl .hint{opacity:.55;font-size:calc(11px*var(--z,1))}
+@media(max-width:600px){.reader-ctl .hint,.reader-ctl a{display:none}}
+
+@media (prefers-reduced-motion:reduce){
+  #lobby,.reader{transition:none}
+  .reader-load i{animation:none;width:100%}
+  .reader-spin{animation:none}
+  .toc-list a{transition:none}
+}
+/* pri tlači z lobby nikdy netlačíme prekryv */
+@media print{.reader,.pf-dock{display:none!important}body.reading #lobby{opacity:1;transform:none}}
+/* tlač z menu prehliadača počas čítania kapitoly: rám sa vytlačiť nedá,
+   tak namiesto obsahu knihy vytlačíme pokyn (Ctrl+P a tlačidlo tlačia kapitolu) */
+.print-hint{display:none}
+@media print{
+  body.reading #lobby{display:none!important}
+  body.reading .print-hint{display:block;font-family:var(--font-body);font-size:14pt;line-height:1.5;padding:2cm 1cm}
+}
+@media print{.site-header{display:none}}
+</style>
+<link rel="stylesheet" href="assets/styles/palette.css">
+<link rel="stylesheet" href="assets/styles/tmavy.css">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#a1306e">
+<meta name="pf-book" content="biola">
+<meta name="pf-subject" content="lekárskej biológie a genetiky">
+<meta name="pf-admin-port" content="8793">
+<link rel="icon" href="assets/img/icon-32.png">
+<link rel="apple-touch-icon" href="assets/img/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="BIOLA">
+<script src="assets/js/pwa.js" defer></script>
+</head>
+<body>
+<!-- Súbor je GENEROVANÝ nástrojom tools/build.js z hub.json a tools/hub.template.html — uprav hub.json, nie tento súbor. -->
+
+<div id="lobby">
+  <a class="skip-link" href="#main-content">Preskočiť na obsah</a>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true"></span>BIOLA</a>
+    <span class="spacer"></span>
+    <button type="button" class="app-install" id="appInstall" aria-label="Stiahnuť appku" aria-controls="appInstallTip" hidden><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M2.5 13.5h11"/></svg><span class="lbl">Stiahnuť appku</span></button>
+    <div class="app-install-tip" id="appInstallTip" role="status" hidden>Ťukni na <b>Zdieľať</b> (štvorec so šípkou nahor) a vyber <b>Pridať na plochu</b>. Appka potom funguje aj bez internetu.</div>
+  </header>
+
+  <main class="cover" id="main-content">
+    <div class="cover-hero">
+      <div class="cover-eyebrow">Osobná učebnica · funguje úplne offline</div>
+      <h1>BIOLA — poznámky z lekárskej biológie a genetiky</h1>
+      <p class="lede">Od molekuly k bunke a od génu k dedičnej chorobe: každá kapitola vysvetľuje, ako je bunka postavená a ako funguje, ako sa genetická informácia prepisuje, dedí a mení a čo z toho plynie pre lekára – od vyšetrenia karyotypu po génovú terapiu. Text, vlastné schémy aj písmo sú súčasťou knihy, takže funguje aj bez internetu; prevzaté obrázky majú pri sebe autora, zdroj a licenciu.</p>
+    </div>
+
+    <p class="toc-note">Kapitoly 1–20 tvoria bunkovú biológiu, 21–25 tok genetickej informácie, 26–33 dedičnosť znakov, 34–41 mutácie, 42–43 genetiku vírusov a baktérií, 44–48 nádory, smrť bunky a vývin, 49 imunogenetiku a 50–55 molekulové metódy a genetiku v medicíne. Rovnako podfarbené kapitoly tvoria jeden študijný blok – oplatí sa učiť ich spolu.</p>
+    <p class="toc-note cas-sum">Hotových kapitol: 55. Odhad času na všetky spolu: <b>prejsť</b> ≈ 30 h 45 min, <b>naučiť sa</b> ≈ 111 h – orientačne, pre študenta, ktorý látku ešte nepozná (predpoklady výpočtu sú pod „Prejsť / Naučiť sa“ na začiatku každej kapitoly).</p>
+    <ul class="toc-list">
+      <li class="toc-oddiel"><h2>I. Bunka</h2></li>
+      <li class="blok-a blok-spolu">
+        <a href="chapters/01_bunka.html">
+          <span class="num">1</span>
+          <span class="meta">
+            <span class="t">Bunka – základná jednotka života</span>
+            <span class="s">Bunková teória · tri princípy organizácie · tvar a veľkosť buniek · prokaryotická a eukaryotická bunka · živočíšna, rastlinná a hubová bunka · bunkové kultúry, HeLa</span>
+            <span class="cas-l"><b>Prejsť</b> ≈ 25 min · <b>Naučiť sa</b> ≈ 1 h 35 min</span>
+          </span>
+        </a>
+      </li>
+      <li class="blok-a">
+        <a href="chapters/02_mikroskopia_preparaty.html">
+          <span class="num">2</span>
+          <span class="meta">
+            <span class="t">Mikroskop a mikroskopické preparáty</span>
+            <span class="s">Svetelný mikroskop: stavba, zväčšenie, rozlišovacia schopnosť, imerzia · elektrónový mikroskop · fázový kontrast, polarizačný, fluorescenčný a konfokálny mikroskop · natívny a fixovaný preparát, vitálne farbenie, fixácia a farbenie · krvný náter a diferenciálny rozpočet · meranie buniek</span>
+            <span class="cas-l"><b>Prejsť</b> ≈ 45 min · <b>Naučiť sa</b> ≈ 2 h 30 min</span>
+          </span>
+        </a>
+      </li>
+      <li class="blok-b blok-spolu">
+        <a href="chapters/03_bielkoviny_glycidy.html">
+          <span class="num">3</span>
+          <span class="meta">
+            <span class="t">Bielkoviny a glycidy bunky</span>
+            <span class="s">Štyri úrovne stavby bielkovín, denaturácia · chaperóny, proteazóm, amyloid a prióny · štruktúrne a informačné bielkoviny, receptory · enzýmy a ich regulácia, izoenzýmy · glycidy: škrob, glykogén, celulóza · glykoproteíny, glykozaminoglykány a proteoglykány · HbA1c</span>
+            <span class="cas-l"><b>Prejsť</b> ≈ 30 min · <b>Naučiť sa</b> ≈ 1 h 50 min</span>
+          </span>
+        </a>
+      </li>
+      <li class="blok-b">
+        <a href="chapters/04_nukleove_kyseliny_geny.html">
+          <span class="num">4</span>
+          <span class="meta">
+            <span class="t">Nukleové kyseliny a gény</span>
+            <span class="s">Nukleotidy, párovanie báz a Chargaffove pravidlá · dvojzávitnica, jej formy a superzávitnica · denaturácia, hybridizácia, sonda a FISH · druhy a tvar RNA · ľudský genóm, tandemové a rozptýlené repetície, profil STR · stavba génu, gény podľa produktu, exóm</span>
+            <span class="cas-l"><b>Prejsť</b> ≈ 30 min · <b>Naučiť sa</b> ≈ 1 h 50 min</span>
+          </span>
+        </a>
+      </li>
+      <li class="blok-c blok-spolu">
+        <a href="chapters/05_biomembrany.html">
+          <span class="num">5</span>
+          <span class="meta">
+            <span class="t">Biomembrány</span>
+            <span class="s">Lipidy a mastné kyseliny, eikozanoidy · vznik dvojvrstvy, lipozóm · tekutosť, cholesterol a bod prechodu · asymetria a glykokalyx · bielkoviny membrány, tekutá mozaika, GPI kotva, lipidové rafty · medzibunkové spoje, pemfigus a pemfigoid · membrány prokaryotov a eukaryotov</span>
+            <span class="cas-l"><b>Prejsť</b> ≈ 30 min · <b>Naučiť sa</b> ≈ 1 h 55 min</span>
+          </span>
+        </a>
+      </li>
+      <li class="blok-c blok-spolu">
+        <a href="chapters/06_membranovy_transport.html">
+          <span class="num">6</span>
+          <span class="meta">
+            <span class="t">Membránový transport látok</span>
+            <span class="s">Difúzia a Fickov zákon · elektrochemický gradient a pokojový potenciál · Na⁺/K⁺-ATPáza, ostatné pumpy a ABC prenášače · iónové kanály a akčný potenciál · prenášače: uniport, symport, antiport, GLUT4, SGLT1 · skupinová translokácia baktérií · cystická fibróza a modulátory CFTR</span>
+            <span class="cas-l"><b>Prejsť</b> ≈ 45 min · <b>Naučiť sa</b> ≈ 2 h 35 min</span>
+          </span>
+        </a>
+      </li>
+      <li class="blok-c">
+        <a href="chapters/07_osmoza_hemolyza.html">
+          <span class="num">7</span>
+          <span class="meta">
+            <span class="t">Osmóza, tonicita a hemolýza</span>
+            <span class="s">Osmóza, osmotický tlak a akvaporíny · osmolarita a tonicita, hyponatriémia · turgor, plazmolýza a deplazmolýza · erytrocyt, membránový skelet a osmotická rezistencia · dedičná sférocytóza a slezina · typy hemolýzy a ich príčiny</span>
+            <span class="cas-l"><b>Prejsť</b> ≈ 25 min · <b>Naučiť sa</b> ≈ 1 h 40 min</span>
+          </span>
+        </a>
+      </li>
+      <li class="blok-d blok-spolu">
+        <a href="chapters/08_er_ribozomy.html">
+          <span class="num">8</span>
+          <span class="meta">
+            <span class="t">Endoplazmatické retikulum a ribozómy</span>
+            <span class="s">Drsné a hladké ER · lipidy, steroidy a premena liekov (P450, dve fázy) · sklad Ca²⁺ a sarkoplazmatické retikulum · ribozómy 70S a 80S, miesta A, P a E, polyzómy · signálna sekvencia, SRP a translokon · N-glykozylácia, ERAD a UPR · deficit α₁-antitrypsínu</span>
+            <span class="cas-l"><b>Prejsť</b> ≈ 35 min · <b>Naučiť sa</b> ≈ 2 h</span>
+          </span>
+        </a>
+      </li>
+      <li class="blok-d blok-spolu">
+        <a href="chapters/09_golgi_exocytoza.html">
+          <span class="num">9</span>
+          <span class="meta">
+            <span class="t">Golgiho komplex a exocytóza</span>
+            <span class="s">Vezikuly: obaly COPII, COPI a klatrín, Rab a SNARE · stavba a polarita Golgiho komplexu · úpravy cukrov, manóza-6-fosfát · stála a riadená sekrécia · návrat membrány a signál KDEL · I-bunková choroba, botulotoxín a tetanotoxín</span>
+            <span class="cas-l"><b>Prejsť</b> ≈ 25 min · <b>Naučiť sa</b> ≈ 1 h 40 min</span>
+          </span>
+        </a>
+      </li>
+      <li class="blok-d">
+        <a href="chapters/10_endocytoza_lyzozomy.html">
+          <span class="num">10</span>
+          <span class="meta">
+            <span class="t">Endocytóza, lyzozómy a peroxizómy</span>
+            <span class="s">Fagocytóza a pinocytóza · triedenie v endozóme, transcytóza · receptor LDL a familiárna hypercholesterolémia · kroky fagocytózy a chronická granulomatózna choroba · lyzozómy, autofágia a lyzozómové choroby · peroxizómy, Zellwegerov syndróm</span>
+            <span class="cas-l"><b>Prejsť</b> ≈ 40 min · <b>Naučiť sa</b> ≈ 2 h 25 min</span>
+          </span>
+        </a>
+      </li>
+      <li class="blok-a">
+        <a href="chapters/11_mitochondrie.html">
+          <span class="num">11</span>
+          <span class="meta">
+            <span class="t">Mitochondrie a mitochondriálna dedičnosť</span>
+            <span class="s">Endosymbiotický pôvod · mitochondriálny genóm vs. jadrový, dovoz bielkovín · membrány, gradient a výroba ATP · kristy, fúzia a delenie · dedičnosť po matke, heteroplazmia · prah a mitochondriálne choroby</span>
+            <span class="cas-l"><b>Prejsť</b> ≈ 25 min · <b>Naučiť sa</b> ≈ 1 h 40 min</span>
+          </span>
+        </a>
+      </li>
+      <li class="blok-b blok-spolu">
+        <a href="chapters/12_jadro_jadierko.html">
+          <span class="num">12</span>
+          <span class="meta">
+            <span class="t">Jadro a jadierko</span>
+            <span class="s">Jadrový obal a lamina, rozpad a obnova pri delení · laminopatie a Pelgerova–Huëtova anomália · jadrové póry, NLS a NES, GTPáza Ran, selinexor · jadierko: NOR, rRNA, podjednotky ribozómu · vzhľad jadierka, AgNOR, ribozómopatie</span>
+            <span class="cas-l"><b>Prejsť</b> ≈ 30 min · <b>Naučiť sa</b> ≈ 1 h 45 min</span>
+          </span>
+        </a>
+      </li>
+      <li class="blok-b">
+        <a href="chapters/13_chromatin_chromozom.html">
+          <span class="num">13</span>
+          <span class="meta">
+            <span class="t">Chromatín, históny a chromozóm</span>
+            <span class="s">Chromozóm baktérie a eukaryota, centroméra a kinetochór · teloméry a cyklus zlom–fúzia–most · nukleozóm a históny · nehistónové bielkoviny, kohezín a kondenzín, metafázový chromozóm · euchromatín a heterochromatín, FSHD</span>
+            <span class="cas-l"><b>Prejsť</b> ≈ 40 min · <b>Naučiť sa</b> ≈ 2 h 15 min</span>
+          </span>
+        </a>
+      </li>
+      <li class="blok-c">
+        <a href="chapters/14_signalizacia.html">
+          <span class="num">14</span>
+          <span class="meta">
+            <span class="t">Bunková signalizácia a receptory</span>
+            <span class="s">Typy signalizácie a receptor · vnútrobunkové receptory, NO a cGMP · ionotropné receptory: nikotínový a GABA-A · G proteíny a adrenergické receptory · druhí poslovia: cAMP, IP₃, DAG, Ca²⁺ · tyrozínkinázy, dráhy Ras–MAPK a PI3K · ukončenie signálu</span>
+            <span class="cas-l"><b>Prejsť</b> ≈ 25 min · <b>Naučiť sa</b> ≈ 1 h 35 min</span>
+          </span>
+        </a>
+      </li>
+      <li class="blok-d">
+        <a href="chapters/15_cytoskelet.html">
+          <span class="num">15</span>
+          <span class="meta">
+            <span class="t">Cytoskelet a molekulové motory</span>
+            <span class="s">Mikrofilamenty, mikrotubuly, intermediárne filamenty · molekulové motory · centrozóm · riasinky a bičíky · primárna ciliárna dyskinéza</span>
+            <span class="cas-l"><b>Prejsť</b> ≈ 20 min · <b>Naučiť sa</b> ≈ 1 h 15 min</span>
+          </span>
+        </a>
+      </li>
+      <li class="blok-a blok-spolu">
+        <a href="chapters/16_bunkovy_cyklus_mitoza.html">
+          <span class="num">16</span>
+          <span class="meta">
+            <span class="t">Bunkový cyklus a mitóza</span>
+            <span class="s">Fázy G1, S, G2, M a G0 · priebeh mitózy · deliace vretienko a kinetochór · cytokinéza · mitóza v preparáte (koreňová špička)</span>
+            <span class="cas-l"><b>Prejsť</b> ≈ 40 min · <b>Naučiť sa</b> ≈ 2 h 20 min</span>
+          </span>
+        </a>
+      </li>
+      <li class="blok-a">
+        <a href="chapters/17_regulacia_cyklu.html">
+          <span class="num">17</span>
+          <span class="meta">
+            <span class="t">Regulácia bunkového cyklu</span>
+            <span class="s">Cyklíny, CDK a ich inhibítory · reštrikčný bod: Rb a E2F · poškodená DNA: ATM, p53 a MDM2 · kontrolný bod vretienka · inhibítory CDK4/6 · mitogény, kontaktná inhibícia a návrat z G0</span>
+            <span class="cas-l"><b>Prejsť</b> ≈ 40 min · <b>Naučiť sa</b> ≈ 2 h 15 min</span>
+          </span>
+        </a>
+      </li>
+      <li class="blok-b">
+        <a href="chapters/18_meioza_gametogeneza.html">
+          <span class="num">18</span>
+          <span class="meta">
+            <span class="t">Meióza, gametogenéza a oplodnenie</span>
+            <span class="s">Meióza I a II, ploidia a množstvo DNA · profáza I, crossing-over a chiazma · nezávislá segregácia · nondisjunkcia · oogenéza a ovulácia · spermatogenéza a spermiogram · oplodnenie, blok polyspermie</span>
+            <span class="cas-l"><b>Prejsť</b> ≈ 40 min · <b>Naučiť sa</b> ≈ 2 h 25 min</span>
+          </span>
+        </a>
+      </li>
+      <li class="blok-c">
+        <a href="chapters/19_vonkajsie_prostredie.html">
+          <span class="num">19</span>
+          <span class="meta">
+            <span class="t">Vplyv vonkajšieho prostredia na bunku</span>
+            <span class="s">Bunkový stres, vratné poškodenie a bod zlomu · UV a fotodynamický jav · ionizujúce žiarenie, kyslíkový efekt a Gy × Sv · jedy podľa toho, čo zastavia · teplo, chlad a mrazenie · stresová odpoveď a Hsp · prečo sú bunky rôzne citlivé</span>
+            <span class="cas-l"><b>Prejsť</b> ≈ 30 min · <b>Naučiť sa</b> ≈ 2 h</span>
+          </span>
+        </a>
+      </li>
+      <li class="blok-d">
+        <a href="chapters/20_variabilita_statistika.html">
+          <span class="num">20</span>
+          <span class="meta">
+            <span class="t">Biologická variabilita a štatistika</span>
+            <span class="s">Genetické a negenetické príčiny variability · spojité a nespojité znaky · normálne rozdelenie a referenčné rozpätie · priemer, medián, smerodajná odchýlka · stredná chyba a interval spoľahlivosti · hodnota P, test χ², výber testu</span>
+            <span class="cas-l"><b>Prejsť</b> ≈ 30 min · <b>Naučiť sa</b> ≈ 1 h 50 min</span>
+          </span>
+        </a>
+      </li>
+      <li class="toc-oddiel"><h2>II. Tok genetickej informácie</h2></li>
+      <li class="blok-a">
+        <a href="chapters/21_replikacia.html">
+          <span class="num">21</span>
+          <span class="meta">
+            <span class="t">Replikácia DNA</span>
+            <span class="s">Semikonzervatívna replikácia a Meselsonov–Stahlov pokus · počiatky, licencovanie a raz za cyklus · polymeráza: primer, smer 5′→3′, korektúra · vidlica: vedúce a oneskorené vlákno, Okazakiho fragmenty · teloméry a telomeráza · inhibítory syntézy DNA</span>
+            <span class="cas-l"><b>Prejsť</b> ≈ 25 min · <b>Naučiť sa</b> ≈ 1 h 35 min</span>
+          </span>
+        </a>
+      </li>
+      <li class="blok-b blok-spolu">
+        <a href="chapters/22_transkripcia.html">
+          <span class="num">22</span>
+          <span class="meta">
+            <span class="t">Transkripcia a úpravy mRNA</span>
+            <span class="s">Templátové a kódujúce vlákno · promótor: σ u baktérie, TATA a všeobecné faktory u eukaryota · predĺženie, terminátor, Rho, signál poly(A) · rifampicín, α-amanitín, aktinomycín D · čiapočka, chvost, zostrih, alternatívny zostrih · operón lac · zosilňovače, tlmiče, izolátory</span>
+            <span class="cas-l"><b>Prejsť</b> ≈ 40 min · <b>Naučiť sa</b> ≈ 2 h 20 min</span>
+          </span>
+        </a>
+      </li>
+      <li class="blok-b">
+        <a href="chapters/23_translacia.html">
+          <span class="num">23</span>
+          <span class="meta">
+            <span class="t">Genetický kód, tRNA a translácia</span>
+            <span class="s">Genetický kód: trojice, degenerácia, čítací rámec, odchýlky v mitochondriách · dozrievanie tRNA, aminoacyl-tRNA-syntetázy, wobble · iniciácia, elongácia, terminácia · baktéria vs. eukaryot · antibiotiká, toxín záškrtu, predčasný stop kodón</span>
+            <span class="cas-l"><b>Prejsť</b> ≈ 25 min · <b>Naučiť sa</b> ≈ 1 h 25 min</span>
+          </span>
+        </a>
+      </li>
+      <li class="blok-c blok-spolu">
+        <a href="chapters/24_epigenetika.html">
+          <span class="num">24</span>
+          <span class="meta">
+            <span class="t">Epigenetika: metylácia DNA, históny a imprinting</span>
+            <span class="s">Bunková pamäť bez zmeny sekvencie · metylácia CpG: DNMT3 zapíše, DNMT1 s UHRF1 skopíruje · zapisovače, čítače a mazače histónov: acetylácia, metylácia, fosforylácia · pasívna a aktívna demetylácia (TET), dve vlny preprogramovania · imprinting: H19/IGF2, Praderov–Williho a Angelmanov syndróm · nádor: hypermetylácia supresora, MLH1 · bisulfit, MSP, ChIP · azacitidín, decitabín, inhibítory HDAC a EZH2</span>
+            <span class="cas-l"><b>Prejsť</b> ≈ 45 min · <b>Naučiť sa</b> ≈ 2 h 35 min</span>
+          </span>
+        </a>
+      </li>
+      <li class="blok-c">
+        <a href="chapters/25_nekodujuce_rna.html">
+          <span class="num">25</span>
+          <span class="meta">
+            <span class="t">Nekódujúce RNA a RNA interferencia</span>
+            <span class="s">miRNA, siRNA a piRNA: Drosha, Dicer, Argonaut · snoRNA a epitranskriptóm (m6A, editácia A→I) · lncRNA ako lešenie a návnada, Xist a Tsix · spínač LIN28 a let-7, miRNA a metylácia · onkomiR, supresorové miRNA, CLL, metastamiR, biomarkery · mikročip, sekvenovanie, RT-qPCR · siRNA, shRNA, ASO, mimic a antagomiR</span>
+            <span class="cas-l"><b>Prejsť</b> ≈ 30 min · <b>Naučiť sa</b> ≈ 1 h 40 min</span>
+          </span>
+        </a>
+      </li>
+      <li class="toc-oddiel"><h2>III. Dedičnosť</h2></li>
+      <li class="blok-d blok-spolu">
+        <a href="chapters/26_mendelizmus.html">
+          <span class="num">26</span>
+          <span class="meta">
+            <span class="t">Mendelovská dedičnosť</span>
+            <span class="s">Gén, alela, genotyp, fenotyp · Mendelove zákony · monohybridizmus a dihybridizmus · úplná a neúplná dominancia, kodominancia · mnohonásobné alely · penetrancia a expresivita · pravdepodobnosť v genetike</span>
+            <span class="cas-l"><b>Prejsť</b> ≈ 40 min · <b>Naučiť sa</b> ≈ 2 h 30 min</span>
+          </span>
+        </a>
+      </li>
+      <li class="blok-d blok-spolu">
+        <a href="chapters/27_krvne_skupiny.html">
+          <span class="num">27</span>
+          <span class="meta">
+            <span class="t">Krvné skupiny a polymorfné systémy krvi</span>
+            <span class="s">Antigény membrány erytrocytu · ABO: gény, antigény, protilátky · H lokus a bombajský fenotyp · sekretor a Lewis · Rh: RHD a RHCE, slabé D · hemolytická choroba plodu a novorodenca · MNSs, Duffy, Kell, Kidd · transfúzia, skúška kompatibility, vylúčenie otcovstva</span>
+            <span class="cas-l"><b>Prejsť</b> ≈ 50 min · <b>Naučiť sa</b> ≈ 3 h</span>
+          </span>
+        </a>
+      </li>
+      <li class="blok-d">
+        <a href="chapters/28_interakcie_genov.html">
+          <span class="num">28</span>
+          <span class="meta">
+            <span class="t">Interakcie nealelických génov</span>
+            <span class="s">Génová interakcia a epistáza · komplementarita 9 : 7 · recesívna epistáza 9 : 3 : 4, labrador, bombajský fenotyp · dominantná epistáza a inhibícia · duplicitné a aditívne gény · určenie typu zo štiepneho pomeru, test χ² · hemoglobín z dvoch lokusov, modifikátory</span>
+            <span class="cas-l"><b>Prejsť</b> ≈ 25 min · <b>Naučiť sa</b> ≈ 1 h 30 min</span>
+          </span>
+        </a>
+      </li>
+      <li class="blok-a">
+        <a href="chapters/29_vazba_genov.html">
+          <span class="num">29</span>
+          <span class="meta">
+            <span class="t">Väzba génov a genetické mapy</span>
+            <span class="s">Väzbové skupiny · rekombinácia a jej frekvencia · Morganove zákony · sila väzby a mapová jednotka · trojbodový test, interferencia · väzbová analýza u človeka (LOD skóre) · väzbová nerovnováha</span>
+            <span class="cas-l"><b>Prejsť</b> ≈ 25 min · <b>Naučiť sa</b> ≈ 1 h 40 min</span>
+          </span>
+        </a>
+      </li>
+      <li class="blok-b">
+        <a href="chapters/30_dedicnost_pohlavie.html">
+          <span class="num">30</span>
+          <span class="meta">
+            <span class="t">Dedičnosť viazaná na pohlavie a sex chromatín</span>
+            <span class="s">Určenie pohlavia, SRY · X-viazaná recesívna a dominantná dedičnosť · Y-viazaná dedičnosť · lyonizácia, Barrovo teliesko, stanovenie sex chromatínu · znaky ovplyvnené a obmedzené pohlavím · poruchy vývinu pohlavia</span>
+            <span class="cas-l"><b>Prejsť</b> ≈ 35 min · <b>Naučiť sa</b> ≈ 2 h 5 min</span>
+          </span>
+        </a>
+      </li>
+      <li class="blok-c">
+        <a href="chapters/31_rodokmene.html">
+          <span class="num">31</span>
+          <span class="meta">
+            <span class="t">Rodokmene a koeficient inbrídingu</span>
+            <span class="s">Symboly a zostavovanie rodokmeňa · typy monogénnej dedičnosti v rodokmeni · výpočet genetického rizika · príbuzenské sobáše · koeficient príbuznosti a inbrídingu</span>
+            <span class="cas-l"><b>Prejsť</b> ≈ 40 min · <b>Naučiť sa</b> ≈ 2 h 20 min</span>
+          </span>
+        </a>
+      </li>
+      <li class="blok-d">
+        <a href="chapters/32_populacna_genetika.html">
+          <span class="num">32</span>
+          <span class="meta">
+            <span class="t">Populačná genetika</span>
+            <span class="s">Genofond, frekvencie alel a genotypov · Hardyho–Weinbergov zákon a výpočty (autozómové a X-viazané gény, mnohonásobné alely) · selekcia a rovnováha mutácie a selekcie · genetický drift a efekt zakladateľa · migrácia · inbríding a izoláty · balansovaný polymorfizmus</span>
+            <span class="cas-l"><b>Prejsť</b> ≈ 45 min · <b>Naučiť sa</b> ≈ 2 h 30 min</span>
+          </span>
+        </a>
+      </li>
+      <li class="blok-a">
+        <a href="chapters/33_polygenna_dermatoglyfika.html">
+          <span class="num">33</span>
+          <span class="meta">
+            <span class="t">Polygénna a multifaktoriálna dedičnosť, dermatoglyfika</span>
+            <span class="s">Kvantitatívne znaky · prahový model multifaktoriálnych chorôb · heritabilita a štúdie dvojčiat · dermatoglyfy: typy vzorov, počet línií, nálezy pri chromozómových chorobách</span>
+            <span class="cas-l"><b>Prejsť</b> ≈ 30 min · <b>Naučiť sa</b> ≈ 1 h 45 min</span>
+          </span>
+        </a>
+      </li>
+      <li class="toc-oddiel"><h2>IV. Mutácie</h2></li>
+      <li class="blok-b blok-spolu">
+        <a href="chapters/34_mutacie_mutageny.html">
+          <span class="num">34</span>
+          <span class="meta">
+            <span class="t">Mutácie: rozdelenie, príčiny a fenokópie</span>
+            <span class="s">Mutácia a mutagén, náhodnosť mutácií · päť kritérií delenia · spontánne mutácie (tautoméry, depurinácia, deaminácia, vek rodičov) · fyzikálne, chemické a biologické mutagény · Amesov test · od lézie k mutácii · fenokópie a genokópie · Marfanov syndróm ako nová mutácia</span>
+            <span class="cas-l"><b>Prejsť</b> ≈ 30 min · <b>Naučiť sa</b> ≈ 1 h 45 min</span>
+          </span>
+        </a>
+      </li>
+      <li class="blok-b blok-spolu">
+        <a href="chapters/35_genove_mutacie.html">
+          <span class="num">35</span>
+          <span class="meta">
+            <span class="t">Génové mutácie</span>
+            <span class="s">Substitúcie: tranzície, transverzie · tiché, missense a nonsense mutácie · inzercie, delécie, posun čítacieho rámca · dynamické mutácie (expanzia tripletov) · podmienené mutácie · reverzia a supresia · strata a zisk funkcie</span>
+            <span class="cas-l"><b>Prejsť</b> ≈ 40 min · <b>Naučiť sa</b> ≈ 2 h 25 min</span>
+          </span>
+        </a>
+      </li>
+      <li class="blok-b">
+        <a href="chapters/36_reparacia.html">
+          <span class="num">36</span>
+          <span class="meta">
+            <span class="t">Reparácia DNA a jej poruchy</span>
+            <span class="s">Priama reparácia · excízna reparácia bázy a nukleotidov (BER, NER) · oprava chybného párovania (MMR) · zlom oboch vlákien: ohlásenie ATM, NHEJ, homologická rekombinácia, dráha FA · tolerancia poškodenia a odpoveď SOS · syndrómy chromozómovej nestability: xeroderma pigmentosum, Fanconiho anémia, ataxia-teleangiektázia, Bloomov syndróm · Lynchov syndróm, BRCA1 a BRCA2, syntetická letalita</span>
+            <span class="cas-l"><b>Prejsť</b> ≈ 40 min · <b>Naučiť sa</b> ≈ 2 h 20 min</span>
+          </span>
+        </a>
+      </li>
+      <li class="blok-c blok-spolu">
+        <a href="chapters/37_hemoglobinopatie.html">
+          <span class="num">37</span>
+          <span class="meta">
+            <span class="t">Hemoglobín a hemoglobinopatie</span>
+            <span class="s">Globínové génové rodiny a ich usporiadanie · hemoglobíny počas vývinu a prepnutie γ → β · štrukturálne varianty: HbS, HbC, HbE, Hb Zürich · talasémie α a β · dedičné pretrvávanie HbF · dôkaz a liečba (hydroxyurea, transplantácia, génová terapia)</span>
+            <span class="cas-l"><b>Prejsť</b> ≈ 30 min · <b>Naučiť sa</b> ≈ 1 h 55 min</span>
+          </span>
+        </a>
+      </li>
+      <li class="blok-c">
+        <a href="chapters/38_enzymopatie_farmakogenetika.html">
+          <span class="num">38</span>
+          <span class="meta">
+            <span class="t">Enzymopatie a farmakogenetika</span>
+            <span class="s">Gén – enzým – metabolický blok · fenylketonúria, albinizmus, alkaptonúria · galaktozémia · deficit G6PD · polymorfizmus a alozýmy · farmakokinetika: acetylátorový typ (NAT2), butyrylcholínesteráza, TPMT, DPD, warfarín, CYP2D6 a prolieky · farmakodynamika: malígna hypertermia, HLA-B*57:01 a HLA-B*15:02</span>
+            <span class="cas-l"><b>Prejsť</b> ≈ 45 min · <b>Naučiť sa</b> ≈ 2 h 40 min</span>
+          </span>
+        </a>
+      </li>
+      <li class="blok-d blok-spolu">
+        <a href="chapters/39_karyotyp.html">
+          <span class="num">39</span>
+          <span class="meta">
+            <span class="t">Karyotyp a jeho vyšetrovanie</span>
+            <span class="s">Kultivácia lymfocytov a mitogény · príprava metafázových chromozómov · klasifikácia chromozómov · pruhovacie techniky · nomenklatúra ISCN · kedy karyotyp, kedy FISH, array CGH a sekvenovanie</span>
+            <span class="cas-l"><b>Prejsť</b> ≈ 30 min · <b>Naučiť sa</b> ≈ 1 h 50 min</span>
+          </span>
+        </a>
+      </li>
+      <li class="blok-d blok-spolu">
+        <a href="chapters/40_chromozomove_aberacie.html">
+          <span class="num">40</span>
+          <span class="meta">
+            <span class="t">Štruktúrne chromozómové aberácie</span>
+            <span class="s">Zlom chromozómu, centrický a acentrický fragment · delécie, duplikácie, izochromozómy · kruhový a dicentrický chromozóm, cyklus zlom – spojenie – most, biodozimetria · inverzie a translokácie (recipročná, jednoduchá, robertsonovská) · vyvážené a nevyvážené aberácie, segregácia gamét u nosiča · efekt polohy a fúzny gén (MYC, BCR::ABL1) · mikrodelečné syndrómy (cri-du-chat, Wolfov–Hirschhornov, Williamsov, 22q11.2) · aberácie ako diagnostické markery nádorov</span>
+            <span class="cas-l"><b>Prejsť</b> ≈ 30 min · <b>Naučiť sa</b> ≈ 1 h 45 min</span>
+          </span>
+        </a>
+      </li>
+      <li class="blok-d">
+        <a href="chapters/41_aneuploidie.html">
+          <span class="num">41</span>
+          <span class="meta">
+            <span class="t">Genómové mutácie a aneuploidie</span>
+            <span class="s">Polyploidia a aneuploidia · nondisjunkcia a vek matky · mozaicizmus a mozaika ohraničená na placentu · uniparentálna dizómia · Downov, Edwardsov a Patauov syndróm · translokačná trizómia a zdravý nosič · Turnerov a Klinefelterov syndróm, 47,XXX a 47,XYY · dávka génu SHOX · sex chromatín pri aneuploidiách gonozómov</span>
+            <span class="cas-l"><b>Prejsť</b> ≈ 45 min · <b>Naučiť sa</b> ≈ 2 h 40 min</span>
+          </span>
+        </a>
+      </li>
+      <li class="toc-oddiel"><h2>V. Vírusy a baktérie</h2></li>
+      <li class="blok-a blok-spolu">
+        <a href="chapters/42_genetika_virusov.html">
+          <span class="num">42</span>
+          <span class="meta">
+            <span class="t">Genetika vírusov</span>
+            <span class="s">Stavba viriónu · typy vírusových genómov a ich rozdelenie · fázy reprodukčného cyklu · vzťahy vírus – bunka · mutácie, rekombinácie a reasortment vírusov</span>
+            <span class="cas-l"><b>Prejsť</b> ≈ 30 min · <b>Naučiť sa</b> ≈ 2 h</span>
+          </span>
+        </a>
+      </li>
+      <li class="blok-a">
+        <a href="chapters/43_mobilna_dna.html">
+          <span class="num">43</span>
+          <span class="meta">
+            <span class="t">Provírus, lyzogénia a prenos génov u baktérií</span>
+            <span class="s">Lyzogénia a profág · reverzná transkripcia, provírus a virogénia · endogénne retrovírusy a transpozóny · plazmidy · transformácia, transdukcia, konjugácia · genetický základ rezistencie na antibiotiká · inzerčná mutagenéza</span>
+            <span class="cas-l"><b>Prejsť</b> ≈ 25 min · <b>Naučiť sa</b> ≈ 1 h 40 min</span>
+          </span>
+        </a>
+      </li>
+      <li class="toc-oddiel"><h2>VI. Nádory, smrť bunky a vývin</h2></li>
+      <li class="blok-b blok-spolu">
+        <a href="chapters/44_onkogeny_supresory.html">
+          <span class="num">44</span>
+          <span class="meta">
+            <span class="t">Protoonkogény, onkogény a nádorové supresory</span>
+            <span class="s">Protoonkogény a ich produkty · aktivácia na onkogén: mutácia, amplifikácia, translokácia · onkoproteíny · nádorové supresory (Rb, p53, APC) · Knudsonova teória dvoch zásahov · viacstupňová transformácia bunky</span>
+            <span class="cas-l"><b>Prejsť</b> ≈ 40 min · <b>Naučiť sa</b> ≈ 2 h 20 min</span>
+          </span>
+        </a>
+      </li>
+      <li class="blok-b">
+        <a href="chapters/45_onkogenne_virusy.html">
+          <span class="num">45</span>
+          <span class="meta">
+            <span class="t">Onkogénne vírusy</span>
+            <span class="s">Transformácia bunky a štyri cesty od vírusu k nádoru · retrovírusy: ukradnutý v-onc a inzerčná aktivácia · onkoproteíny HPV (E5, E6, E7), SV40, EBV, KSHV a HTLV-1 · HBV, HCV a HIV-1: zápal a oslabená imunita · dysplázia krčka (CIN, LSIL, HSIL) · očkovanie proti HPV a HBV, skríning, liečba HCV</span>
+            <span class="cas-l"><b>Prejsť</b> ≈ 25 min · <b>Naučiť sa</b> ≈ 1 h 40 min</span>
+          </span>
+        </a>
+      </li>
+      <li class="blok-c">
+        <a href="chapters/46_apoptoza_nekroza.html">
+          <span class="num">46</span>
+          <span class="meta">
+            <span class="t">Apoptóza, nekróza a starnutie bunky</span>
+            <span class="s">Nekróza a apoptóza – rozdiely · vnútorná a vonkajšia dráha apoptózy, kaspázy · iné formy programovanej smrti · replikatívne starnutie · teórie starnutia · progérie</span>
+            <span class="cas-l"><b>Prejsť</b> ≈ 30 min · <b>Naučiť sa</b> ≈ 1 h 40 min</span>
+          </span>
+        </a>
+      </li>
+      <li class="blok-d blok-spolu">
+        <a href="chapters/47_ontogeneza_teratologia.html">
+          <span class="num">47</span>
+          <span class="meta">
+            <span class="t">Ontogenéza a vrodené vývojové chyby</span>
+            <span class="s">Typy vajíčok a rýh · determinácia, diferenciácia a indukcia · morfogény a gradienty · homeotické gény a homeobox · materské a zygotické gény · príčiny vrodených chýb a kritické obdobia · teratogény · morfologické typy chýb a prevencia</span>
+            <span class="cas-l"><b>Prejsť</b> ≈ 40 min · <b>Naučiť sa</b> ≈ 2 h 30 min</span>
+          </span>
+        </a>
+      </li>
+      <li class="blok-d">
+        <a href="chapters/48_kmenove_bunky_regeneracia.html">
+          <span class="num">48</span>
+          <span class="meta">
+            <span class="t">Kmeňové bunky a regenerácia</span>
+            <span class="s">Fyziologická a reparačná regenerácia · vlastnosti kmeňových buniek · totipotencia až unipotencia · embryonálne, dospelé a perinatálne kmeňové bunky · iPSC · regeneratívna medicína</span>
+            <span class="cas-l"><b>Prejsť</b> ≈ 35 min · <b>Naučiť sa</b> ≈ 2 h 5 min</span>
+          </span>
+        </a>
+      </li>
+      <li class="toc-oddiel"><h2>VII. Imunogenetika</h2></li>
+      <li class="blok-a">
+        <a href="chapters/49_imunogenetika.html">
+          <span class="num">49</span>
+          <span class="meta">
+            <span class="t">Imunogenetika: protilátky, TCR a HLA</span>
+            <span class="s">Gény imunoglobulínov · V(D)J rekombinácia, RAG · alelická exklúzia · somatická hypermutácia a prepínanie tried · gény TCR · primárne imunodeficiencie · HLA: gény, triedy, polymorfizmus, haplotyp · segregácia HLA v rodine a výber darcu · HLA a choroby</span>
+            <span class="cas-l"><b>Prejsť</b> ≈ 45 min · <b>Naučiť sa</b> ≈ 2 h 40 min</span>
+          </span>
+        </a>
+      </li>
+      <li class="toc-oddiel"><h2>VIII. Molekulové metódy a genetika v medicíne</h2></li>
+      <li class="blok-b blok-spolu">
+        <a href="chapters/50_hybridizacia_restrikcia.html">
+          <span class="num">50</span>
+          <span class="meta">
+            <span class="t">Hybridizačné metódy, reštrikcia a rekombinantná DNA</span>
+            <span class="s">Gélová elektroforéza · sondy a ich značenie · Southern a northern blot · DNA mikročipy a array CGH · FISH · reštrikčné endonukleázy · RFLP · ligácia a rekombinantná DNA in vitro</span>
+            <span class="cas-l"><b>Prejsť</b> ≈ 30 min · <b>Naučiť sa</b> ≈ 1 h 40 min</span>
+          </span>
+        </a>
+      </li>
+      <li class="blok-b blok-spolu">
+        <a href="chapters/51_pcr_klonovanie_sekvenovanie.html">
+          <span class="num">51</span>
+          <span class="meta">
+            <span class="t">PCR, klonovanie a sekvenovanie DNA</span>
+            <span class="s">Princíp PCR a jej varianty (RT-PCR, qPCR, digitálna PCR) · cDNA a syntéza génov in vitro · klonovacie vektory a knižnice · Sangerovo sekvenovanie · sekvenovanie novej generácie: exóm, genóm</span>
+            <span class="cas-l"><b>Prejsť</b> ≈ 35 min · <b>Naučiť sa</b> ≈ 2 h 10 min</span>
+          </span>
+        </a>
+      </li>
+      <li class="blok-b">
+        <a href="chapters/52_fuzia_monoklonalne.html">
+          <span class="num">52</span>
+          <span class="meta">
+            <span class="t">Fúzia buniek a monoklonálne protilátky</span>
+            <span class="s">Somatické hybridy a ich využitie · hybridómová technika · HAT médium · chimérické a humanizované protilátky · použitie v diagnostike a liečbe</span>
+            <span class="cas-l"><b>Prejsť</b> ≈ 20 min · <b>Naučiť sa</b> ≈ 1 h 15 min</span>
+          </span>
+        </a>
+      </li>
+      <li class="blok-c">
+        <a href="chapters/53_metody_prenatalna_dg.html">
+          <span class="num">53</span>
+          <span class="meta">
+            <span class="t">Metódy lekárskej genetiky a prenatálna diagnostika</span>
+            <span class="s">Metódy lekárskej genetiky a kedy ktorú · genetické poradenstvo · prenatálny skríning v 1. a 2. trimestri · NIPT · amniocentéza a odber choriových klkov · novorodenecký skríning</span>
+            <span class="cas-l"><b>Prejsť</b> ≈ 25 min · <b>Naučiť sa</b> ≈ 1 h 35 min</span>
+          </span>
+        </a>
+      </li>
+      <li class="blok-d blok-spolu">
+        <a href="chapters/54_genova_terapia.html">
+          <span class="num">54</span>
+          <span class="meta">
+            <span class="t">Génová terapia a GM v medicíne</span>
+            <span class="s">Princíp génovej terapie, ex vivo a in vivo · vírusové a nevírusové vektory · RNA lieky · príklady liečených chorôb · fetálna terapia · rekombinantné, vektorové a mRNA vakcíny · onkolytické vírusy · CAR-T bunky</span>
+            <span class="cas-l"><b>Prejsť</b> ≈ 40 min · <b>Naučiť sa</b> ≈ 2 h 25 min</span>
+          </span>
+        </a>
+      </li>
+      <li class="blok-d">
+        <a href="chapters/55_crispr.html">
+          <span class="num">55</span>
+          <span class="meta">
+            <span class="t">Editovanie genómu: CRISPR/Cas9</span>
+            <span class="s">Predchodcovia: ZFN, TALEN · systém CRISPR/Cas9 · knock-out a knock-in · nikázy a dCas9 · CRISPRi a CRISPRa · base a prime editing · RNA ako cieľ · necielené zásahy a ich riešenie</span>
+            <span class="cas-l"><b>Prejsť</b> ≈ 25 min · <b>Naučiť sa</b> ≈ 1 h 40 min</span>
+          </span>
+        </a>
+      </li>
+    </ul>
+
+    <p class="about"><b>Čo to je.</b> Bezplatná študijná učebnica lekárskej biológie a genetiky, zostavená z verejne dostupných a overiteľných medzinárodných zdrojov. Študijný materiál, nie podklad na klinické rozhodovanie. Nie je oficiálnym materiálom žiadnej vysokej školy ani inej inštitúcie a nie je s nimi spojený; autor neručí za následky jeho použitia. Rozsah tém zodpovedá bežnej osnove lekárskej biológie a genetiky; fakty sa overujú v učebniciach, genetických databázach a odborných článkoch — zoznam je na konci každej kapitoly.</p>
+    <p class="about"><b>Ako text vzniká.</b> Text píše autor s pomocou umelej inteligencie (Claude, Anthropic) podľa pravidiel projektu: nič neprevzaté ani preložené z cudzích učebníc, každé číslo a tvrdenie s doloženým zdrojom. Pri každej kapitole je uvedené, či ju už vecne skontroloval niekto ďalší. Chybu, prosím, nahlás autorovi — opravy sú vítané.</p>
+    <p class="about"><b>Ako sa z nej učiť.</b> Na konci každej kapitoly sú <b>otázky na zopakovanie</b> (odpoveď sa ukáže na klik). Glosár a otázky si stiahneš ako kartičky do aplikácie <a href="https://apps.ankiweb.net/" target="_blank" rel="noopener noreferrer">Anki</a>: <a href="anki/glosar.apkg" download>glosár s obrázkami</a> (bez obrázkov: <a href="anki/glosar.txt" download>.txt</a>) · <a href="anki/otazky.txt" download>otázky</a> (v Anki: Súbor → Importovať). Kapitola sa otvorí rovno tu; späť do obsahu sa dostaneš tlačidlom vľavo dole, klávesom <b>Esc</b> alebo tlačidlom Späť v prehliadači. Kapitolu vytlačíš alebo uložíš do PDF tlačidlom <b>Tlačiť / PDF</b> vľavo dole (alebo <b>Ctrl+P</b>).</p>
+    <p class="about"><b>Licencia.</b> Text a vlastné schémy: <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.sk" target="_blank" rel="noopener noreferrer">CC BY-NC-SA 4.0</a> — smieš ich zdieľať a upravovať na nekomerčné účely, ak uvedieš autora a zachováš rovnakú licenciu; komerčné použitie nie je dovolené. Fotografie a obrázky majú vlastné licencie, uvedené pri každom z nich (autor · zdroj · licencia) a v súbore <code>ZDROJE-OBRAZKOV.md</code>. Programový kód knihy je pod licenciou MIT. Písmo Source Serif 4 (Adobe) je pod licenciou SIL OFL 1.1 a načítava sa lokálne — kniha funguje celá aj offline.</p>
+    <div class="app-update" id="appUpdate" hidden>
+      <button type="button" id="appUpdateBtn">Aktualizovať appku</button>
+      <span id="appUpdateInfo" role="status" aria-live="polite"></span>
+    </main>
+  </div>
+</div>
+
+<div class="print-hint"><b>Takto sa kapitola nevytlačí.</b><br>Kapitola je otvorená v ráme hlavnej stránky. Zatvor toto okno tlače a použi tlačidlo <b>Tlačiť / PDF</b> vľavo dole (na iPade a iPhone sa kapitola otvorí samostatne a tlač spustíš tam) alebo klávesy <b>Ctrl+P</b> (na Macu Cmd+P). Prípadne kapitolu otvor cez <b>Otvoriť samostatne</b> a vytlač ju odtiaľ.</div>
+
+<div class="reader" id="reader" aria-hidden="true">
+  <div class="reader-load" id="readerLoad"><i></i></div>
+  <div class="reader-spin" aria-hidden="true"></div>
+  <iframe id="readerFrame" title="Kapitola" src="about:blank"></iframe>
+  <!-- ovládanie čítačky stojí v spodnom páse (.pf-dock nižšie) -->
+</div>
+
+<!-- spodný pás: všetky plávajúce tlačidlá dole v jednej vrstve (site.css → .pf-dock; % a AI doplní site.js) -->
+<div class="pf-dock">
+  <div class="pf-dock-l">
+    <div class="reader-ctl">
+      <button type="button" id="readerBack">← Obsah <span class="hint">Esc</span></button>
+      <button type="button" id="readerPrint">Tlačiť / PDF <span class="hint">Ctrl+P</span></button>
+      <a id="readerOpen" href="#" target="_self">Otvoriť samostatne ↗</a>
+    </div>
+  </div>
+  <div class="pf-dock-c"></div>
+  <div class="pf-dock-r"></div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Ak sa index otvoril *vnútri* rámu (používateľ klikol na značku
+     knihy v hlavičke kapitoly), nechceme lobby v lobby —
+     povieme rodičovi, nech rám zavrie. postMessage funguje aj medzi
+     file:// dokumentmi, kde priamy prístup do rámu blokuje prehliadač. */
+  if (window.top !== window.self) {
+    try { window.parent.postMessage("pf:home", "*"); } catch (e) {}
+  }
+
+  var reader = document.getElementById("reader");
+  var frame  = document.getElementById("readerFrame");
+  var load   = document.getElementById("readerLoad");
+  var back   = document.getElementById("readerBack");
+  var openTo = document.getElementById("readerOpen");
+  var lobby  = document.getElementById("lobby");
+
+  var links = Array.prototype.slice.call(
+    document.querySelectorAll('.toc-list li:not(.disabled) a[href$=".html"]')
+  );
+  if (!links.length) return;
+
+  var slugOf = function (href) {
+    return href.split("/").pop().replace(/\.html$/, "");
+  };
+
+  var bySlug = {};
+  links.forEach(function (a) { bySlug[slugOf(a.getAttribute("href"))] = a.getAttribute("href"); });
+
+  var current = null;     // slug práve načítaný v ráme
+  var opened  = false;    // otvorili sme rám klikom v tejto relácii?
+  var steps   = 0;        // koľko kapitol sme od obsahu otvorili za sebou
+  var pendingOpen = null; // kapitola vyžiadaná z náhľadu (assets/js/peek.js)
+  var swapping = null;    // rám, ktorý sa práve načítava na výmenu
+  var frameSlug = null;   // kapitola, ktorú ukazuje viditeľný rám (pozícia sa ukladá k nej)
+
+  function store(k, v) {
+    try {
+      if (v === undefined) return sessionStorage.getItem(k);
+      sessionStorage.setItem(k, v);
+    } catch (e) {}
+    return null;
+  }
+  var RELOAD = (function () {
+    try { var n = performance.getEntriesByType("navigation")[0]; return !!n && n.type === "reload"; } catch (e) { return false; }
+  })();
+
+  /* adresa kapitoly s pozíciou (?y=, ?a= = odsek, ktorý bol hore; assets/js/peek.js)
+     a kotvou; kapitola ?y= a ?a= po načítaní odstráni */
+  function srcOf(href, y, hash, a) {
+    return href + (y > 0 ? "?y=" + Math.round(y) + (a ? "&a=" + encodeURIComponent(a) : "") : "") + (hash || "");
+  }
+  function savedSrc(href, slug) {
+    return srcOf(href, +store("hub-y:" + slug) || 0, "", store("hub-a:" + slug) || "");
+  }
+
+  /* Nový dokument do rámu vždy v novom <iframe>: zmena src už načítaného
+     rámu pridá záznam do histórie celej karty a „← Obsah“ / Späť by potom
+     vrátili len rám. Prvé načítanie nového rámu žiadny záznam nepridá. */
+  function freshFrame(src) {
+    var nf = document.createElement("iframe");
+    nf.id = "readerFrame";
+    nf.title = "Kapitola";
+    nf.addEventListener("load", function () { if (frame === nf) load.classList.remove("on"); });
+    nf.src = src;
+    frame.replaceWith(nf);
+    frame = nf;
+  }
+
+  /* výmena kapitoly v otvorenom čítači: nový rám sa načíta pod starým,
+     ukáže sa až po správe „ready“ (kapitola je vykreslená a na mieste) —
+     z náhľadu okamžite (vyzerá rovnako), pri Späť/Vpred s animáciou */
+  function swapTo(src, mode, slug) {
+    if (swapping) { swapping.el.remove(); swapping = null; }
+    var nf = document.createElement("iframe");
+    nf.className = "rd-next";
+    nf.title = "Kapitola";
+    nf.src = src;
+    reader.insertBefore(nf, reader.querySelector(":scope > .pfl-flow"));   // Flows na mobile leží v ráme čítačky (karty-flow.js) – kapitola vždy pred ním
+    var sw = { el: nf, done: false };
+    sw.finish = function () {
+      if (sw.done) return;
+      sw.done = true;
+      clearTimeout(sw.timer);
+      if (swapping === sw) swapping = null;
+      var old = frame;
+      frame = nf;
+      frameSlug = slug;
+      nf.classList.add(mode === "back" ? "rd-back" : "rd-show");
+      nf.classList.remove("rd-next");
+      load.classList.remove("on");
+      try { nf.focus(); } catch (e) {}
+      try { if (nf.contentWindow.PF_pushPct) nf.contentWindow.PF_pushPct(); } catch (e) {}   /* % v spodnom páse */
+      setTimeout(function () {
+        old.remove();
+        nf.classList.remove("rd-show", "rd-back");
+        nf.id = "readerFrame";
+      }, mode === "back" ? 380 : 60);
+    };
+    sw.timer = setTimeout(sw.finish, 3000);
+    swapping = sw;
+  }
+
+  function show(slug) {
+    var href = bySlug[slug];
+    if (!href) { hide(); return; }
+    if (current !== slug) {
+      var first = !current || !reader.classList.contains("open");
+      var op = pendingOpen && pendingOpen.slug === slug ? pendingOpen : null;
+      pendingOpen = null;
+      current = slug;
+      load.classList.add("on");
+      if (op) {
+        var ou = srcOf(href, op.y, "", op.a);   // ni=1: po maximalizácii z náhľadu bez úvodnej animácie
+        swapTo(ou + (ou.indexOf("?") < 0 ? "?" : "&") + "ni=1" + (op.hash || ""), "open", slug);
+      } else if (first) {
+        // F5 na otvorenej kapitole → vráť ju tam, kde bola
+        freshFrame(RELOAD ? savedSrc(href, slug) : srcOf(href, 0, ""));
+        frameSlug = slug;
+      } else {
+        // Späť / Vpred medzi kapitolami
+        swapTo(savedSrc(href, slug), "back", slug);
+      }
+      RELOAD = false;
+    }
+    openTo.href = href;
+    document.body.classList.add("reading");
+    reader.classList.add("open");
+    reader.setAttribute("aria-hidden", "false");
+    lobby.setAttribute("aria-hidden", "true");
+    if ("inert" in HTMLElement.prototype) lobby.inert = true;
+    // fókus do rámu, nech klávesnica ovláda kapitolu a nie skrytý zoznam
+    setTimeout(function () { try { frame.focus(); } catch (e) {} }, 30);
+  }
+
+  function hide() {
+    document.body.classList.remove("reading");
+    reader.classList.remove("open");
+    reader.setAttribute("aria-hidden", "true");
+    lobby.removeAttribute("aria-hidden");
+    if ("inert" in HTMLElement.prototype) lobby.inert = false;
+    load.classList.remove("on");
+  }
+
+  function render() {
+    var slug = "";
+    try { slug = decodeURIComponent(location.hash.replace(/^#\/?/, "")); } catch (e) {}
+    if (slug && bySlug[slug]) show(slug); else hide();
+  }
+
+  function goHome() {
+    // ak sme sem prišli klikom, vrátime sa históriou (tlačidlo Späť ostane
+    // konzistentné); pri priamom otvorení odkazu s #hash len hash zmažeme
+    if (opened && steps === 1 && history.length > 1) { opened = false; steps = 0; history.back(); }
+    else if (location.hash) { location.hash = ""; }
+    else { hide(); }
+  }
+
+  links.forEach(function (a) {
+    a.addEventListener("click", function (e) {
+      if (e.defaultPrevented || e.button !== 0 ||
+          e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      e.preventDefault();
+      opened = true;
+      steps = 1;
+      location.hash = slugOf(a.getAttribute("href"));
+    });
+  });
+
+  frame.addEventListener("load", function () { load.classList.remove("on"); });
+  // pri vymenených rámoch zhasne prúžok až finish() v swapTo
+  back.addEventListener("click", goHome);
+
+  window.addEventListener("hashchange", render);
+
+  // tlač: rám sa vytlačí sám (kapitola počúva "pf:print", tools/build.js)
+  /* iPad a iPhone (26. 11. 2026): Safari na iOS rám nevytlačí (vytlačí hlavnú stránku alebo nespraví nič) –
+     kapitola sa otvorí samostatne s ?tlac=1 a tlač v nej spustí ťuknutie na tlačidlo (tools/build.js). */
+  var IOS = /iP(hone|ad|od)/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+  function printChapter() {
+    if (IOS) {
+      var u = openTo.href;
+      try { var l = frame.contentWindow.location; if (/\.html$/.test(l.pathname)) u = l.href; } catch (e) {}
+      location.href = u.split(/[?#]/)[0] + "?tlac=1";
+      return;
+    }
+    try { frame.contentWindow.postMessage("pf:print", "*"); } catch (e) {}
+  }
+  document.getElementById("readerPrint").addEventListener("click", printChapter);
+
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && !e.defaultPrevented) {
+      /* najprv okno AI, až ďalšie Esc zavrie kapitolu (assets/js/peek.js robí to isté v ráme) */
+      if (window.PF_AI && PF_AI.isOpen && PF_AI.isOpen()) { e.preventDefault(); PF_AI.close(); }
+      else if (reader.classList.contains("open")) goHome();
+    }
+    if ((e.ctrlKey || e.metaKey) && !e.altKey && (e.key === "p" || e.key === "P") &&
+        reader.classList.contains("open")) { e.preventDefault(); printChapter(); }
+  });
+
+  // kapitola (alebo index v ráme) hlási návrat do obsahu
+  var hubTitle = null;
+  window.addEventListener("message", function (e) {
+    var d = e.data;
+    if (d === "pf:home") { current = null; frameSlug = null; freshFrame("about:blank"); goHome(); return; }
+    if (!d || typeof d !== "object") return;
+    // nový rám hlási, že je vykreslený → ukáž ho
+    if (swapping && e.source === swapping.el.contentWindow) {
+      if (d.pf === "ready") swapping.finish();
+      return;
+    }
+    if (e.source !== frame.contentWindow) return;
+    // tlač kapitoly: predvolený názov súboru = kapitola (tools/build.js), potom späť
+    if (d.pf === "title") {
+      if (d.title) { if (hubTitle === null) hubTitle = document.title; document.title = String(d.title); }
+      else if (hubTitle !== null) { document.title = hubTitle; hubTitle = null; }
+      return;
+    }
+    // kapitola: klik na značku knihy alebo Esc (assets/js/peek.js)
+    if (d.pf === "home") { goHome(); return; }
+    if (d.pf === "scroll" && frameSlug) {
+      store("hub-y:" + frameSlug, String(d.y || 0));
+      store("hub-a:" + frameSlug, String(d.a || ""));
+    }
+    else if (d.pf === "open" && bySlug[d.slug]) {
+      // maximalizovaný náhľad: otvor kapitolu tak, aby fungovalo Späť
+      pendingOpen = { slug: d.slug, hash: d.hash || "", y: d.y || 0, a: d.a || "" };
+      opened = true;
+      steps++;
+      location.hash = d.slug;
+    }
+  });
+
+  /* Flows (assets/js/karty-flow.js): otvorí kapitolu na mieste z náhľadu tak, aby fungovalo Späť */
+  window.PF_HUB_OPEN = function (slug, hash, y, a) {
+    if (!bySlug[slug]) return false;
+    if (current === slug && reader.classList.contains("open")) {
+      try { frame.contentWindow.postMessage({ pf: "flow-goto", hash: hash || "", y: y || 0 }, "*"); } catch (e) {}
+      return true;
+    }
+    pendingOpen = { slug: slug, hash: hash || "", y: y || 0, a: a || "" };
+    opened = true;
+    steps++;
+    location.hash = slug;
+    return true;
+  };
+
+  render();
+  // čítač je už otvorený (alebo adresa nebola kapitola) — ďalej bežné prechody
+  requestAnimationFrame(function () {
+    requestAnimationFrame(function () { document.documentElement.classList.remove("rd-boot"); });
+  });
+})();
+</script>
+<script src="assets/js/site.js" defer></script>
+<script src="assets/js/view-toggle.js" defer></script>
+</body>
+</html>

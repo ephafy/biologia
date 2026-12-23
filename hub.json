@@ -1,0 +1,430 @@
+{
+ "eyebrow": "Osobná učebnica · funguje úplne offline",
+ "heading": "BIOLA — poznámky z lekárskej biológie a genetiky",
+ "lede": "Od molekuly k bunke a od génu k dedičnej chorobe: každá kapitola vysvetľuje, ako je bunka postavená a ako funguje, ako sa genetická informácia prepisuje, dedí a mení a čo z toho plynie pre lekára – od vyšetrenia karyotypu po génovú terapiu. Text, vlastné schémy aj písmo sú súčasťou knihy, takže funguje aj bez internetu; prevzaté obrázky majú pri sebe autora, zdroj a licenciu.",
+ "note": "Kapitoly 1–20 tvoria bunkovú biológiu, 21–25 tok genetickej informácie, 26–33 dedičnosť znakov, 34–41 mutácie, 42–43 genetiku vírusov a baktérií, 44–48 nádory, smrť bunky a vývin, 49 imunogenetiku a 50–55 molekulové metódy a genetiku v medicíne. Rovnako podfarbené kapitoly tvoria jeden študijný blok – oplatí sa učiť ich spolu.",
+ "chapters": [
+  {
+   "n": "1",
+   "slug": "01_bunka",
+   "oddiel": "I. Bunka",
+   "blok": "a",
+   "spolu": true,
+   "title": "Bunka – základná jednotka života",
+   "topics": "Bunková teória · tri princípy organizácie · tvar a veľkosť buniek · prokaryotická a eukaryotická bunka · živočíšna, rastlinná a hubová bunka · bunkové kultúry, HeLa"
+  },
+  {
+   "n": "2",
+   "slug": "02_mikroskopia_preparaty",
+   "blok": "a",
+   "title": "Mikroskop a mikroskopické preparáty",
+   "topics": "Svetelný mikroskop: stavba, zväčšenie, rozlišovacia schopnosť, imerzia · elektrónový mikroskop · fázový kontrast, polarizačný, fluorescenčný a konfokálny mikroskop · natívny a fixovaný preparát, vitálne farbenie, fixácia a farbenie · krvný náter a diferenciálny rozpočet · meranie buniek"
+  },
+  {
+   "n": "3",
+   "slug": "03_bielkoviny_glycidy",
+   "blok": "b",
+   "spolu": true,
+   "title": "Bielkoviny a glycidy bunky",
+   "topics": "Štyri úrovne stavby bielkovín, denaturácia · chaperóny, proteazóm, amyloid a prióny · štruktúrne a informačné bielkoviny, receptory · enzýmy a ich regulácia, izoenzýmy · glycidy: škrob, glykogén, celulóza · glykoproteíny, glykozaminoglykány a proteoglykány · HbA1c"
+  },
+  {
+   "n": "4",
+   "slug": "04_nukleove_kyseliny_geny",
+   "blok": "b",
+   "title": "Nukleové kyseliny a gény",
+   "topics": "Nukleotidy, párovanie báz a Chargaffove pravidlá · dvojzávitnica, jej formy a superzávitnica · denaturácia, hybridizácia, sonda a FISH · druhy a tvar RNA · ľudský genóm, tandemové a rozptýlené repetície, profil STR · stavba génu, gény podľa produktu, exóm"
+  },
+  {
+   "n": "5",
+   "slug": "05_biomembrany",
+   "blok": "c",
+   "spolu": true,
+   "title": "Biomembrány",
+   "topics": "Lipidy a mastné kyseliny, eikozanoidy · vznik dvojvrstvy, lipozóm · tekutosť, cholesterol a bod prechodu · asymetria a glykokalyx · bielkoviny membrány, tekutá mozaika, GPI kotva, lipidové rafty · medzibunkové spoje, pemfigus a pemfigoid · membrány prokaryotov a eukaryotov"
+  },
+  {
+   "n": "6",
+   "slug": "06_membranovy_transport",
+   "blok": "c",
+   "spolu": true,
+   "title": "Membránový transport látok",
+   "topics": "Difúzia a Fickov zákon · elektrochemický gradient a pokojový potenciál · Na⁺/K⁺-ATPáza, ostatné pumpy a ABC prenášače · iónové kanály a akčný potenciál · prenášače: uniport, symport, antiport, GLUT4, SGLT1 · skupinová translokácia baktérií · cystická fibróza a modulátory CFTR"
+  },
+  {
+   "n": "7",
+   "slug": "07_osmoza_hemolyza",
+   "blok": "c",
+   "title": "Osmóza, tonicita a hemolýza",
+   "topics": "Osmóza, osmotický tlak a akvaporíny · osmolarita a tonicita, hyponatriémia · turgor, plazmolýza a deplazmolýza · erytrocyt, membránový skelet a osmotická rezistencia · dedičná sférocytóza a slezina · typy hemolýzy a ich príčiny"
+  },
+  {
+   "n": "8",
+   "slug": "08_er_ribozomy",
+   "blok": "d",
+   "spolu": true,
+   "title": "Endoplazmatické retikulum a ribozómy",
+   "topics": "Drsné a hladké ER · lipidy, steroidy a premena liekov (P450, dve fázy) · sklad Ca²⁺ a sarkoplazmatické retikulum · ribozómy 70S a 80S, miesta A, P a E, polyzómy · signálna sekvencia, SRP a translokon · N-glykozylácia, ERAD a UPR · deficit α₁-antitrypsínu"
+  },
+  {
+   "n": "9",
+   "slug": "09_golgi_exocytoza",
+   "blok": "d",
+   "spolu": true,
+   "title": "Golgiho komplex a exocytóza",
+   "topics": "Vezikuly: obaly COPII, COPI a klatrín, Rab a SNARE · stavba a polarita Golgiho komplexu · úpravy cukrov, manóza-6-fosfát · stála a riadená sekrécia · návrat membrány a signál KDEL · I-bunková choroba, botulotoxín a tetanotoxín"
+  },
+  {
+   "n": "10",
+   "slug": "10_endocytoza_lyzozomy",
+   "blok": "d",
+   "title": "Endocytóza, lyzozómy a peroxizómy",
+   "topics": "Fagocytóza a pinocytóza · triedenie v endozóme, transcytóza · receptor LDL a familiárna hypercholesterolémia · kroky fagocytózy a chronická granulomatózna choroba · lyzozómy, autofágia a lyzozómové choroby · peroxizómy, Zellwegerov syndróm"
+  },
+  {
+   "n": "11",
+   "slug": "11_mitochondrie",
+   "blok": "a",
+   "title": "Mitochondrie a mitochondriálna dedičnosť",
+   "topics": "Endosymbiotický pôvod · mitochondriálny genóm vs. jadrový, dovoz bielkovín · membrány, gradient a výroba ATP · kristy, fúzia a delenie · dedičnosť po matke, heteroplazmia · prah a mitochondriálne choroby"
+  },
+  {
+   "n": "12",
+   "slug": "12_jadro_jadierko",
+   "blok": "b",
+   "spolu": true,
+   "title": "Jadro a jadierko",
+   "topics": "Jadrový obal a lamina, rozpad a obnova pri delení · laminopatie a Pelgerova–Huëtova anomália · jadrové póry, NLS a NES, GTPáza Ran, selinexor · jadierko: NOR, rRNA, podjednotky ribozómu · vzhľad jadierka, AgNOR, ribozómopatie"
+  },
+  {
+   "n": "13",
+   "slug": "13_chromatin_chromozom",
+   "blok": "b",
+   "title": "Chromatín, históny a chromozóm",
+   "topics": "Chromozóm baktérie a eukaryota, centroméra a kinetochór · teloméry a cyklus zlom–fúzia–most · nukleozóm a históny · nehistónové bielkoviny, kohezín a kondenzín, metafázový chromozóm · euchromatín a heterochromatín, FSHD"
+  },
+  {
+   "n": "14",
+   "slug": "14_signalizacia",
+   "blok": "c",
+   "title": "Bunková signalizácia a receptory",
+   "topics": "Typy signalizácie a receptor · vnútrobunkové receptory, NO a cGMP · ionotropné receptory: nikotínový a GABA-A · G proteíny a adrenergické receptory · druhí poslovia: cAMP, IP₃, DAG, Ca²⁺ · tyrozínkinázy, dráhy Ras–MAPK a PI3K · ukončenie signálu"
+  },
+  {
+   "n": "15",
+   "slug": "15_cytoskelet",
+   "blok": "d",
+   "title": "Cytoskelet a molekulové motory",
+   "topics": "Mikrofilamenty, mikrotubuly, intermediárne filamenty · molekulové motory · centrozóm · riasinky a bičíky · primárna ciliárna dyskinéza"
+  },
+  {
+   "n": "16",
+   "slug": "16_bunkovy_cyklus_mitoza",
+   "blok": "a",
+   "spolu": true,
+   "title": "Bunkový cyklus a mitóza",
+   "topics": "Fázy G1, S, G2, M a G0 · priebeh mitózy · deliace vretienko a kinetochór · cytokinéza · mitóza v preparáte (koreňová špička)"
+  },
+  {
+   "n": "17",
+   "slug": "17_regulacia_cyklu",
+   "blok": "a",
+   "title": "Regulácia bunkového cyklu",
+   "topics": "Cyklíny, CDK a ich inhibítory · reštrikčný bod: Rb a E2F · poškodená DNA: ATM, p53 a MDM2 · kontrolný bod vretienka · inhibítory CDK4/6 · mitogény, kontaktná inhibícia a návrat z G0"
+  },
+  {
+   "n": "18",
+   "slug": "18_meioza_gametogeneza",
+   "blok": "b",
+   "title": "Meióza, gametogenéza a oplodnenie",
+   "topics": "Meióza I a II, ploidia a množstvo DNA · profáza I, crossing-over a chiazma · nezávislá segregácia · nondisjunkcia · oogenéza a ovulácia · spermatogenéza a spermiogram · oplodnenie, blok polyspermie"
+  },
+  {
+   "n": "19",
+   "slug": "19_vonkajsie_prostredie",
+   "blok": "c",
+   "title": "Vplyv vonkajšieho prostredia na bunku",
+   "topics": "Bunkový stres, vratné poškodenie a bod zlomu · UV a fotodynamický jav · ionizujúce žiarenie, kyslíkový efekt a Gy × Sv · jedy podľa toho, čo zastavia · teplo, chlad a mrazenie · stresová odpoveď a Hsp · prečo sú bunky rôzne citlivé"
+  },
+  {
+   "n": "20",
+   "slug": "20_variabilita_statistika",
+   "blok": "d",
+   "title": "Biologická variabilita a štatistika",
+   "topics": "Genetické a negenetické príčiny variability · spojité a nespojité znaky · normálne rozdelenie a referenčné rozpätie · priemer, medián, smerodajná odchýlka · stredná chyba a interval spoľahlivosti · hodnota P, test χ², výber testu"
+  },
+  {
+   "n": "21",
+   "slug": "21_replikacia",
+   "oddiel": "II. Tok genetickej informácie",
+   "blok": "a",
+   "title": "Replikácia DNA",
+   "topics": "Semikonzervatívna replikácia a Meselsonov–Stahlov pokus · počiatky, licencovanie a raz za cyklus · polymeráza: primer, smer 5′→3′, korektúra · vidlica: vedúce a oneskorené vlákno, Okazakiho fragmenty · teloméry a telomeráza · inhibítory syntézy DNA"
+  },
+  {
+   "n": "22",
+   "slug": "22_transkripcia",
+   "blok": "b",
+   "spolu": true,
+   "title": "Transkripcia a úpravy mRNA",
+   "topics": "Templátové a kódujúce vlákno · promótor: σ u baktérie, TATA a všeobecné faktory u eukaryota · predĺženie, terminátor, Rho, signál poly(A) · rifampicín, α-amanitín, aktinomycín D · čiapočka, chvost, zostrih, alternatívny zostrih · operón lac · zosilňovače, tlmiče, izolátory"
+  },
+  {
+   "n": "23",
+   "slug": "23_translacia",
+   "blok": "b",
+   "title": "Genetický kód, tRNA a translácia",
+   "topics": "Genetický kód: trojice, degenerácia, čítací rámec, odchýlky v mitochondriách · dozrievanie tRNA, aminoacyl-tRNA-syntetázy, wobble · iniciácia, elongácia, terminácia · baktéria vs. eukaryot · antibiotiká, toxín záškrtu, predčasný stop kodón"
+  },
+  {
+   "n": "24",
+   "slug": "24_epigenetika",
+   "blok": "c",
+   "spolu": true,
+   "title": "Epigenetika: metylácia DNA, históny a imprinting",
+   "topics": "Bunková pamäť bez zmeny sekvencie · metylácia CpG: DNMT3 zapíše, DNMT1 s UHRF1 skopíruje · zapisovače, čítače a mazače histónov: acetylácia, metylácia, fosforylácia · pasívna a aktívna demetylácia (TET), dve vlny preprogramovania · imprinting: H19/IGF2, Praderov–Williho a Angelmanov syndróm · nádor: hypermetylácia supresora, MLH1 · bisulfit, MSP, ChIP · azacitidín, decitabín, inhibítory HDAC a EZH2"
+  },
+  {
+   "n": "25",
+   "slug": "25_nekodujuce_rna",
+   "blok": "c",
+   "title": "Nekódujúce RNA a RNA interferencia",
+   "topics": "miRNA, siRNA a piRNA: Drosha, Dicer, Argonaut · snoRNA a epitranskriptóm (m6A, editácia A→I) · lncRNA ako lešenie a návnada, Xist a Tsix · spínač LIN28 a let-7, miRNA a metylácia · onkomiR, supresorové miRNA, CLL, metastamiR, biomarkery · mikročip, sekvenovanie, RT-qPCR · siRNA, shRNA, ASO, mimic a antagomiR"
+  },
+  {
+   "n": "26",
+   "slug": "26_mendelizmus",
+   "oddiel": "III. Dedičnosť",
+   "blok": "d",
+   "spolu": true,
+   "title": "Mendelovská dedičnosť",
+   "topics": "Gén, alela, genotyp, fenotyp · Mendelove zákony · monohybridizmus a dihybridizmus · úplná a neúplná dominancia, kodominancia · mnohonásobné alely · penetrancia a expresivita · pravdepodobnosť v genetike"
+  },
+  {
+   "n": "27",
+   "slug": "27_krvne_skupiny",
+   "blok": "d",
+   "spolu": true,
+   "title": "Krvné skupiny a polymorfné systémy krvi",
+   "topics": "Antigény membrány erytrocytu · ABO: gény, antigény, protilátky · H lokus a bombajský fenotyp · sekretor a Lewis · Rh: RHD a RHCE, slabé D · hemolytická choroba plodu a novorodenca · MNSs, Duffy, Kell, Kidd · transfúzia, skúška kompatibility, vylúčenie otcovstva"
+  },
+  {
+   "n": "28",
+   "slug": "28_interakcie_genov",
+   "blok": "d",
+   "title": "Interakcie nealelických génov",
+   "topics": "Génová interakcia a epistáza · komplementarita 9 : 7 · recesívna epistáza 9 : 3 : 4, labrador, bombajský fenotyp · dominantná epistáza a inhibícia · duplicitné a aditívne gény · určenie typu zo štiepneho pomeru, test χ² · hemoglobín z dvoch lokusov, modifikátory"
+  },
+  {
+   "n": "29",
+   "slug": "29_vazba_genov",
+   "blok": "a",
+   "title": "Väzba génov a genetické mapy",
+   "topics": "Väzbové skupiny · rekombinácia a jej frekvencia · Morganove zákony · sila väzby a mapová jednotka · trojbodový test, interferencia · väzbová analýza u človeka (LOD skóre) · väzbová nerovnováha"
+  },
+  {
+   "n": "30",
+   "slug": "30_dedicnost_pohlavie",
+   "blok": "b",
+   "title": "Dedičnosť viazaná na pohlavie a sex chromatín",
+   "topics": "Určenie pohlavia, SRY · X-viazaná recesívna a dominantná dedičnosť · Y-viazaná dedičnosť · lyonizácia, Barrovo teliesko, stanovenie sex chromatínu · znaky ovplyvnené a obmedzené pohlavím · poruchy vývinu pohlavia"
+  },
+  {
+   "n": "31",
+   "slug": "31_rodokmene",
+   "blok": "c",
+   "title": "Rodokmene a koeficient inbrídingu",
+   "topics": "Symboly a zostavovanie rodokmeňa · typy monogénnej dedičnosti v rodokmeni · výpočet genetického rizika · príbuzenské sobáše · koeficient príbuznosti a inbrídingu"
+  },
+  {
+   "n": "32",
+   "slug": "32_populacna_genetika",
+   "blok": "d",
+   "title": "Populačná genetika",
+   "topics": "Genofond, frekvencie alel a genotypov · Hardyho–Weinbergov zákon a výpočty (autozómové a X-viazané gény, mnohonásobné alely) · selekcia a rovnováha mutácie a selekcie · genetický drift a efekt zakladateľa · migrácia · inbríding a izoláty · balansovaný polymorfizmus"
+  },
+  {
+   "n": "33",
+   "slug": "33_polygenna_dermatoglyfika",
+   "blok": "a",
+   "title": "Polygénna a multifaktoriálna dedičnosť, dermatoglyfika",
+   "topics": "Kvantitatívne znaky · prahový model multifaktoriálnych chorôb · heritabilita a štúdie dvojčiat · dermatoglyfy: typy vzorov, počet línií, nálezy pri chromozómových chorobách"
+  },
+  {
+   "n": "34",
+   "slug": "34_mutacie_mutageny",
+   "oddiel": "IV. Mutácie",
+   "blok": "b",
+   "spolu": true,
+   "title": "Mutácie: rozdelenie, príčiny a fenokópie",
+   "topics": "Mutácia a mutagén, náhodnosť mutácií · päť kritérií delenia · spontánne mutácie (tautoméry, depurinácia, deaminácia, vek rodičov) · fyzikálne, chemické a biologické mutagény · Amesov test · od lézie k mutácii · fenokópie a genokópie · Marfanov syndróm ako nová mutácia"
+  },
+  {
+   "n": "35",
+   "slug": "35_genove_mutacie",
+   "blok": "b",
+   "spolu": true,
+   "title": "Génové mutácie",
+   "topics": "Substitúcie: tranzície, transverzie · tiché, missense a nonsense mutácie · inzercie, delécie, posun čítacieho rámca · dynamické mutácie (expanzia tripletov) · podmienené mutácie · reverzia a supresia · strata a zisk funkcie"
+  },
+  {
+   "n": "36",
+   "slug": "36_reparacia",
+   "blok": "b",
+   "title": "Reparácia DNA a jej poruchy",
+   "topics": "Priama reparácia · excízna reparácia bázy a nukleotidov (BER, NER) · oprava chybného párovania (MMR) · zlom oboch vlákien: ohlásenie ATM, NHEJ, homologická rekombinácia, dráha FA · tolerancia poškodenia a odpoveď SOS · syndrómy chromozómovej nestability: xeroderma pigmentosum, Fanconiho anémia, ataxia-teleangiektázia, Bloomov syndróm · Lynchov syndróm, BRCA1 a BRCA2, syntetická letalita"
+  },
+  {
+   "n": "37",
+   "slug": "37_hemoglobinopatie",
+   "blok": "c",
+   "spolu": true,
+   "title": "Hemoglobín a hemoglobinopatie",
+   "topics": "Globínové génové rodiny a ich usporiadanie · hemoglobíny počas vývinu a prepnutie γ → β · štrukturálne varianty: HbS, HbC, HbE, Hb Zürich · talasémie α a β · dedičné pretrvávanie HbF · dôkaz a liečba (hydroxyurea, transplantácia, génová terapia)"
+  },
+  {
+   "n": "38",
+   "slug": "38_enzymopatie_farmakogenetika",
+   "blok": "c",
+   "title": "Enzymopatie a farmakogenetika",
+   "topics": "Gén – enzým – metabolický blok · fenylketonúria, albinizmus, alkaptonúria · galaktozémia · deficit G6PD · polymorfizmus a alozýmy · farmakokinetika: acetylátorový typ (NAT2), butyrylcholínesteráza, TPMT, DPD, warfarín, CYP2D6 a prolieky · farmakodynamika: malígna hypertermia, HLA-B*57:01 a HLA-B*15:02"
+  },
+  {
+   "n": "39",
+   "slug": "39_karyotyp",
+   "blok": "d",
+   "spolu": true,
+   "title": "Karyotyp a jeho vyšetrovanie",
+   "topics": "Kultivácia lymfocytov a mitogény · príprava metafázových chromozómov · klasifikácia chromozómov · pruhovacie techniky · nomenklatúra ISCN · kedy karyotyp, kedy FISH, array CGH a sekvenovanie"
+  },
+  {
+   "n": "40",
+   "slug": "40_chromozomove_aberacie",
+   "blok": "d",
+   "spolu": true,
+   "title": "Štruktúrne chromozómové aberácie",
+   "topics": "Zlom chromozómu, centrický a acentrický fragment · delécie, duplikácie, izochromozómy · kruhový a dicentrický chromozóm, cyklus zlom – spojenie – most, biodozimetria · inverzie a translokácie (recipročná, jednoduchá, robertsonovská) · vyvážené a nevyvážené aberácie, segregácia gamét u nosiča · efekt polohy a fúzny gén (MYC, BCR::ABL1) · mikrodelečné syndrómy (cri-du-chat, Wolfov–Hirschhornov, Williamsov, 22q11.2) · aberácie ako diagnostické markery nádorov"
+  },
+  {
+   "n": "41",
+   "slug": "41_aneuploidie",
+   "blok": "d",
+   "title": "Genómové mutácie a aneuploidie",
+   "topics": "Polyploidia a aneuploidia · nondisjunkcia a vek matky · mozaicizmus a mozaika ohraničená na placentu · uniparentálna dizómia · Downov, Edwardsov a Patauov syndróm · translokačná trizómia a zdravý nosič · Turnerov a Klinefelterov syndróm, 47,XXX a 47,XYY · dávka génu SHOX · sex chromatín pri aneuploidiách gonozómov"
+  },
+  {
+   "n": "42",
+   "slug": "42_genetika_virusov",
+   "oddiel": "V. Vírusy a baktérie",
+   "blok": "a",
+   "spolu": true,
+   "title": "Genetika vírusov",
+   "topics": "Stavba viriónu · typy vírusových genómov a ich rozdelenie · fázy reprodukčného cyklu · vzťahy vírus – bunka · mutácie, rekombinácie a reasortment vírusov"
+  },
+  {
+   "n": "43",
+   "slug": "43_mobilna_dna",
+   "blok": "a",
+   "title": "Provírus, lyzogénia a prenos génov u baktérií",
+   "topics": "Lyzogénia a profág · reverzná transkripcia, provírus a virogénia · endogénne retrovírusy a transpozóny · plazmidy · transformácia, transdukcia, konjugácia · genetický základ rezistencie na antibiotiká · inzerčná mutagenéza"
+  },
+  {
+   "n": "44",
+   "slug": "44_onkogeny_supresory",
+   "oddiel": "VI. Nádory, smrť bunky a vývin",
+   "blok": "b",
+   "spolu": true,
+   "title": "Protoonkogény, onkogény a nádorové supresory",
+   "topics": "Protoonkogény a ich produkty · aktivácia na onkogén: mutácia, amplifikácia, translokácia · onkoproteíny · nádorové supresory (Rb, p53, APC) · Knudsonova teória dvoch zásahov · viacstupňová transformácia bunky"
+  },
+  {
+   "n": "45",
+   "slug": "45_onkogenne_virusy",
+   "blok": "b",
+   "title": "Onkogénne vírusy",
+   "topics": "Transformácia bunky a štyri cesty od vírusu k nádoru · retrovírusy: ukradnutý v-onc a inzerčná aktivácia · onkoproteíny HPV (E5, E6, E7), SV40, EBV, KSHV a HTLV-1 · HBV, HCV a HIV-1: zápal a oslabená imunita · dysplázia krčka (CIN, LSIL, HSIL) · očkovanie proti HPV a HBV, skríning, liečba HCV"
+  },
+  {
+   "n": "46",
+   "slug": "46_apoptoza_nekroza",
+   "blok": "c",
+   "title": "Apoptóza, nekróza a starnutie bunky",
+   "topics": "Nekróza a apoptóza – rozdiely · vnútorná a vonkajšia dráha apoptózy, kaspázy · iné formy programovanej smrti · replikatívne starnutie · teórie starnutia · progérie"
+  },
+  {
+   "n": "47",
+   "slug": "47_ontogeneza_teratologia",
+   "blok": "d",
+   "spolu": true,
+   "title": "Ontogenéza a vrodené vývojové chyby",
+   "topics": "Typy vajíčok a rýh · determinácia, diferenciácia a indukcia · morfogény a gradienty · homeotické gény a homeobox · materské a zygotické gény · príčiny vrodených chýb a kritické obdobia · teratogény · morfologické typy chýb a prevencia"
+  },
+  {
+   "n": "48",
+   "slug": "48_kmenove_bunky_regeneracia",
+   "blok": "d",
+   "title": "Kmeňové bunky a regenerácia",
+   "topics": "Fyziologická a reparačná regenerácia · vlastnosti kmeňových buniek · totipotencia až unipotencia · embryonálne, dospelé a perinatálne kmeňové bunky · iPSC · regeneratívna medicína"
+  },
+  {
+   "n": "49",
+   "slug": "49_imunogenetika",
+   "oddiel": "VII. Imunogenetika",
+   "blok": "a",
+   "title": "Imunogenetika: protilátky, TCR a HLA",
+   "topics": "Gény imunoglobulínov · V(D)J rekombinácia, RAG · alelická exklúzia · somatická hypermutácia a prepínanie tried · gény TCR · primárne imunodeficiencie · HLA: gény, triedy, polymorfizmus, haplotyp · segregácia HLA v rodine a výber darcu · HLA a choroby"
+  },
+  {
+   "n": "50",
+   "slug": "50_hybridizacia_restrikcia",
+   "oddiel": "VIII. Molekulové metódy a genetika v medicíne",
+   "blok": "b",
+   "spolu": true,
+   "title": "Hybridizačné metódy, reštrikcia a rekombinantná DNA",
+   "topics": "Gélová elektroforéza · sondy a ich značenie · Southern a northern blot · DNA mikročipy a array CGH · FISH · reštrikčné endonukleázy · RFLP · ligácia a rekombinantná DNA in vitro"
+  },
+  {
+   "n": "51",
+   "slug": "51_pcr_klonovanie_sekvenovanie",
+   "blok": "b",
+   "spolu": true,
+   "title": "PCR, klonovanie a sekvenovanie DNA",
+   "topics": "Princíp PCR a jej varianty (RT-PCR, qPCR, digitálna PCR) · cDNA a syntéza génov in vitro · klonovacie vektory a knižnice · Sangerovo sekvenovanie · sekvenovanie novej generácie: exóm, genóm"
+  },
+  {
+   "n": "52",
+   "slug": "52_fuzia_monoklonalne",
+   "blok": "b",
+   "title": "Fúzia buniek a monoklonálne protilátky",
+   "topics": "Somatické hybridy a ich využitie · hybridómová technika · HAT médium · chimérické a humanizované protilátky · použitie v diagnostike a liečbe"
+  },
+  {
+   "n": "53",
+   "slug": "53_metody_prenatalna_dg",
+   "blok": "c",
+   "title": "Metódy lekárskej genetiky a prenatálna diagnostika",
+   "topics": "Metódy lekárskej genetiky a kedy ktorú · genetické poradenstvo · prenatálny skríning v 1. a 2. trimestri · NIPT · amniocentéza a odber choriových klkov · novorodenecký skríning"
+  },
+  {
+   "n": "54",
+   "slug": "54_genova_terapia",
+   "blok": "d",
+   "spolu": true,
+   "title": "Génová terapia a GM v medicíne",
+   "topics": "Princíp génovej terapie, ex vivo a in vivo · vírusové a nevírusové vektory · RNA lieky · príklady liečených chorôb · fetálna terapia · rekombinantné, vektorové a mRNA vakcíny · onkolytické vírusy · CAR-T bunky"
+  },
+  {
+   "n": "55",
+   "slug": "55_crispr",
+   "blok": "d",
+   "title": "Editovanie genómu: CRISPR/Cas9",
+   "topics": "Predchodcovia: ZFN, TALEN · systém CRISPR/Cas9 · knock-out a knock-in · nikázy a dCas9 · CRISPRi a CRISPRa · base a prime editing · RNA ako cieľ · necielené zásahy a ich riešenie"
+  }
+ ],
+ "about": [
+  "<b>Čo to je.</b> Bezplatná študijná učebnica lekárskej biológie a genetiky, zostavená z verejne dostupných a overiteľných medzinárodných zdrojov. Študijný materiál, nie podklad na klinické rozhodovanie. Nie je oficiálnym materiálom žiadnej vysokej školy ani inej inštitúcie a nie je s nimi spojený; autor neručí za následky jeho použitia. Rozsah tém zodpovedá bežnej osnove lekárskej biológie a genetiky; fakty sa overujú v učebniciach, genetických databázach a odborných článkoch — zoznam je na konci každej kapitoly.",
+  "<b>Ako text vzniká.</b> Text píše autor s pomocou umelej inteligencie (Claude, Anthropic) podľa pravidiel projektu: nič neprevzaté ani preložené z cudzích učebníc, každé číslo a tvrdenie s doloženým zdrojom. Pri každej kapitole je uvedené, či ju už vecne skontroloval niekto ďalší. Chybu, prosím, nahlás autorovi — opravy sú vítané.",
+  "<b>Ako sa z nej učiť.</b> Na konci každej kapitoly sú <b>otázky na zopakovanie</b> (odpoveď sa ukáže na klik). Glosár a otázky si stiahneš ako kartičky do aplikácie <a href=\"https://apps.ankiweb.net/\" target=\"_blank\" rel=\"noopener noreferrer\">Anki</a>: <a href=\"anki/glosar.apkg\" download>glosár s obrázkami</a> (bez obrázkov: <a href=\"anki/glosar.txt\" download>.txt</a>) · <a href=\"anki/otazky.txt\" download>otázky</a> (v Anki: Súbor → Importovať). Kapitola sa otvorí rovno tu; späť do obsahu sa dostaneš tlačidlom vľavo dole, klávesom <b>Esc</b> alebo tlačidlom Späť v prehliadači. Kapitolu vytlačíš alebo uložíš do PDF tlačidlom <b>Tlačiť / PDF</b> vľavo dole (alebo <b>Ctrl+P</b>).",
+  "<b>Licencia.</b> Text a vlastné schémy: <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0/deed.sk\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY-NC-SA 4.0</a> — smieš ich zdieľať a upravovať na nekomerčné účely, ak uvedieš autora a zachováš rovnakú licenciu; komerčné použitie nie je dovolené. Fotografie a obrázky majú vlastné licencie, uvedené pri každom z nich (autor · zdroj · licencia) a v súbore <code>ZDROJE-OBRAZKOV.md</code>. Programový kód knihy je pod licenciou MIT. Písmo Source Serif 4 (Adobe) je pod licenciou SIL OFL 1.1 a načítava sa lokálne — kniha funguje celá aj offline."
+ ]
+}

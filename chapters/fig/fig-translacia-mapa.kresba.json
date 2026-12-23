@@ -1,0 +1,21 @@
+{
+  "titul": "Mapa kapitoly 23. Hore vstupy: mRNA s poradím kodónov a aminokyselina s ATP. Kód určí, ktorý kodón znamená ktorú aminokyselinu; syntetáza nabije správnu tRNA. Na ribozóme antikodón páruje s kodónom v troch fázach: iniciácia, elongácia, terminácia. Vedľa ribozómu lieky a jedy, ktoré zasiahnu rozdiely ribozómov. Dole hotová bielkovina od N- po C-koniec.",
+  "sirka": 720,
+  "rady": [
+    [ { "id": "mrna", "nazov": "mRNA · 22.4", "text": ["poradie kodónov 5′→3′"], "trieda": "bx-k" },
+      { "id": "amk", "nazov": "AMINOKYSELINA", "text": ["a ATP"], "trieda": "bx-k" } ],
+    [ { "id": "kod", "nazov": "KÓD · 23.2", "text": ["kodón → aminokyselina"], "trieda": "bx-c", "odkaz": "#sec-23-2" },
+      { "id": "synt", "nazov": "SYNTETÁZA · 23.3", "text": ["nabije správnu tRNA"], "trieda": "bx-c", "odkaz": "#sec-23-3" } ],
+    [ { "id": "rib", "nazov": "RIBOZÓM · 23.4", "text": ["antikodón páruje s kodónom:", "iniciácia, elongácia, terminácia"], "trieda": "bx-m", "odkaz": "#sec-23-4" },
+      { "id": "liek", "nazov": "LIEKY A JEDY · 23.5", "text": ["zasiahnu rozdiely", "ribozómov"], "trieda": "bx-k", "odkaz": "#sec-23-5" } ],
+    [ { "id": "bielk", "nazov": "BIELKOVINA", "text": ["od N- po C-koniec"], "trieda": "bx-k" } ]
+  ],
+  "sipky": [
+    { "od": "mrna", "do": "kod" },
+    { "od": "amk", "do": "synt" },
+    { "od": "kod", "do": "rib" },
+    { "od": "synt", "do": "rib" },
+    { "od": "liek", "do": "rib", "popis": "zastavia", "styl": "arwd" },
+    { "od": "rib", "do": "bielk" }
+  ]
+}

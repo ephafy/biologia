@@ -1,0 +1,22 @@
+{
+  "titul": "Dva zásahy pri retinoblastóme v dvoch stĺpcoch. Vľavo dedičná forma: gaméta rodiča nesie chybnú alelu a, po oplodnení je heterozygot Aa každá bunka tela; stačí jeden somatický zásah v ktorejkoľvek bunke sietnice a vznikne nádor aa – skôr, často v oboch očiach a na viacerých miestach. Vpravo sporadická forma: gaméty aj plod majú obe alely zdravé (AA); prvý somatický zásah urobí z jednej bunky sietnice heterozygota Aa, druhý zásah v tej istej bunke dá nádor aa – neskôr, jeden, v jednom oku.",
+  "sirka": 720,
+  "rady": [
+    [ { "id": "d0", "nazov": "DEDIČNÁ: GAMÉTA", "text": ["rodič odovzdá alelu a"], "trieda": "bx-m" },
+      { "id": "s0", "nazov": "SPORADICKÁ: GAMÉTY", "text": ["obe alely zdravé"], "trieda": "bx-k" } ],
+    [ { "id": "d1", "nazov": "Aa V KAŽDEJ BUNKE", "text": ["sietnica zatiaľ zdravá"], "trieda": "bx-m" },
+      { "id": "s1", "nazov": "AA V KAŽDEJ BUNKE", "text": ["sietnica zdravá"], "trieda": "bx-k" } ],
+    [ { "id": "d2", "nazov": "aa: NÁDOR", "text": ["skôr, často obe oči", "a viac ložísk"], "trieda": "bx-c" },
+      { "id": "s2", "nazov": "Aa V JEDNEJ BUNKE", "text": ["stále zdravá"], "trieda": "bx-k" } ],
+    [ { "id": "d3", "nazov": "RODINA", "text": ["dieťa zdedí a s pravdepodobnosťou 50 %"], "trieda": "bx-m" },
+      { "id": "s3", "nazov": "aa: NÁDOR", "text": ["neskôr, jeden", "v jednom oku"], "trieda": "bx-c" } ]
+  ],
+  "sipky": [
+    { "od": "d0", "do": "d1", "popis": "oplodnenie" },
+    { "od": "s0", "do": "s1", "popis": "oplodnenie" },
+    { "od": "d1", "do": "d2", "popis": "1 somatický zásah" },
+    { "od": "s1", "do": "s2", "popis": "1. somatický zásah" },
+    { "od": "d2", "do": "d3", "popis": "nosič má deti", "styl": "arwd" },
+    { "od": "s2", "do": "s3", "popis": "2. zásah v tej istej bunke" }
+  ]
+}

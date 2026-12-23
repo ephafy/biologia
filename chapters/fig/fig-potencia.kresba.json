@@ -1,0 +1,24 @@
+{
+  "titul": "Potencia klesá s vývinom. Hore zygota, jediná nesporne totipotentná bunka: dá zárodok aj placentu. Z blastocysty vzniknú dve línie: trofoblast dá placentu a ostatné mimozárodočné tkanivo, vnútorná bunková masa je pluripotentná a dá všetky tri zárodočné listy; pluripotentné sú aj iPSC, ktoré vzniknú preprogramovaním telovej bunky. Z troch zárodočných listov pochádzajú dospelé kmeňové bunky s klesajúcim počtom línií: multipotentná krvotvorná bunka dá všetky krvinky a mezenchýmová stromálna bunka kosť, tuk a chrupavku; oligopotentná dá niekoľko blízkych typov; unipotentná jeden typ, napríklad satelitová bunka svalové vlákno.",
+  "sirka": 720,
+  "rady": [
+    [ { "id": "zy", "nazov": "ZYGOTA · TOTIPOTENTNÁ", "text": ["zárodok aj placenta"], "trieda": "bx-c" } ],
+    [ { "id": "tr", "nazov": "TROFOBLAST", "text": ["placenta, mimozárodočné", "tkanivo"], "trieda": "bx-k" },
+      { "id": "vb", "nazov": "VNÚTORNÁ BUNKOVÁ MASA", "text": ["pluripotentná: tri", "zárodočné listy"], "trieda": "bx-c" },
+      { "id": "ip", "nazov": "iPSC · 48.6", "text": ["pluripotentné po", "preprogramovaní"], "trieda": "bx-m", "odkaz": "#sec-48-6" } ],
+    [ { "id": "zl", "nazov": "TRI ZÁRODOČNÉ LISTY", "text": ["ektoderm, mezoderm,", "endoderm"], "trieda": "bx-k" } ],
+    [ { "id": "mu", "nazov": "MULTIPOTENTNÁ", "text": ["krvotvorná: krvinky;", "MSC: kosť, tuk, chrupavka"], "trieda": "bx-m" },
+      { "id": "ol", "nazov": "OLIGOPOTENTNÁ", "text": ["niekoľko", "blízkych typov"], "trieda": "bx-m" },
+      { "id": "un", "nazov": "UNIPOTENTNÁ", "text": ["jeden typ: satelitová", "bunka → svalové vlákno"], "trieda": "bx-m" } ]
+  ],
+  "sipky": [
+    { "od": "zy", "do": "tr" },
+    { "od": "zy", "do": "vb" },
+    { "od": "vb", "do": "zl" },
+    { "od": "ip", "do": "zl", "popis": "aj v kultúre", "styl": "arwd" },
+    { "od": "zl", "do": "mu" },
+    { "od": "mu", "do": "ol" },
+    { "od": "ol", "do": "un" }
+  ],
+  "pata": "Čím nižšie, tým menej línií; dospelá kmeňová bunka si pritom sebaobnovu drží."
+}

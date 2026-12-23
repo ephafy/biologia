@@ -1,0 +1,21 @@
+{
+  "titul": "Mapa kapitoly 7. Roztok určí, kam voda ide: záleží na počte častíc a na tom, ktoré membránou neprejdú. Povrch bunky určí, čo vydrží: rastlinnú bunku drží stena, erytrocyt len membrána s rezervou. Keď rezerva nestačí alebo membránu niečo poškodí, nastane hemolýza.",
+  "sirka": 720,
+  "nadpis": "VODA A OBJEM BUNKY",
+  "rady": [
+    [ { "id": "osm", "nazov": "KOĽKO ČASTÍC · 7.2", "text": ["osmóza, osmotický tlak"], "trieda": "bx-k", "odkaz": "#sec-7-2" },
+      { "id": "ton", "nazov": "KTORÉ NEPREJDÚ · 7.3", "text": ["tonicita roztoku"], "trieda": "bx-k", "odkaz": "#sec-7-3" } ],
+    [ { "id": "vod", "nazov": "SMER VODY", "text": ["k viac časticiam"], "trieda": "bx-m" } ],
+    [ { "id": "ste", "nazov": "BUNKA SO STENOU · 7.4", "text": ["dnu: turgor, von: plazmolýza"], "trieda": "bx-m", "odkaz": "#sec-7-4" },
+      { "id": "ery", "nazov": "BUNKA BEZ STENY · 7.5", "text": ["erytrocyt a rezerva povrchu"], "trieda": "bx-c", "odkaz": "#sec-7-5" } ],
+    [ { "id": "hem", "nazov": "HEMOLÝZA · 7.6", "text": ["voda, sila, látka, protilátka, gén"], "trieda": "bx-c", "odkaz": "#sec-7-6" } ]
+  ],
+  "sipky": [
+    { "od": "osm", "do": "vod" },
+    { "od": "ton", "do": "vod" },
+    { "od": "vod", "do": "ste" },
+    { "od": "vod", "do": "ery" },
+    { "od": "ery", "do": "hem", "popis": "keď nevydrží" }
+  ],
+  "pata": "Hore rozhoduje roztok, dole povrch bunky."
+}

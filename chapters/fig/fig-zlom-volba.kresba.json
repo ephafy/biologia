@@ -1,0 +1,19 @@
+{
+  "titul": "Oprava zlomu oboch vlákien. Zlom po ionizujúcom žiarení alebo pri zrútenej replikačnej vidlici najprv zachytí komplex MRN a privolá kinázu ATM, ktorá fosforyluje H2AX (γH2AX), CHK2 a p53 a zastaví cyklus. Potom rozhodne fáza cyklu. V G1 sesterská chromatída nie je a konce zlepí NHEJ: Ku70/80, DNA-PKcs a ligáza IV s XRCC4; oprava je rýchla, ale v mieste spoja sa strácajú nukleotidy. V S a G2 je k dispozícii sesterská chromatída a beží homologická rekombinácia: resekcia odhalí 3′ jednovláknové konce, BRCA2 na ne nasadí RAD51, vlákno vnikne do sesterskej dvojzávitnice a vytvorí D-slučku; sekvencia sa skopíruje presne.",
+  "sirka": 720,
+  "rady": [
+    [ { "id": "z", "nazov": "ZLOM OBOCH VLÁKIEN · 36.5", "text": ["ionizujúce žiarenie, zrútená vidlica"], "trieda": "bx-k", "odkaz": "#sec-36-5" } ],
+    [ { "id": "o", "nazov": "OHLÁSIŤ · 36.5.1", "text": ["MRN privolá ATM", "γH2AX, CHK2, p53 → cyklus stojí"], "trieda": "bx-m", "odkaz": "#sub-36-5-1" } ],
+    [ { "id": "n", "nazov": "G1: NHEJ · 36.5.2", "text": ["Ku70/80, DNA-PKcs,", "ligáza IV s XRCC4", "konce zlepí bez predlohy"], "trieda": "bx-k", "odkaz": "#sub-36-5-2" },
+      { "id": "h", "nazov": "S, G2: HR · 36.5.3", "text": ["resekcia → 3′ konce", "BRCA2 nasadí RAD51", "D-slučka v sesterskej chromatíde"], "trieda": "bx-c", "odkaz": "#sub-36-5-3" } ],
+    [ { "id": "nv", "nazov": "RÝCHLO, S CHYBOU", "text": ["stratia sa nukleotidy"], "trieda": "bx-k" },
+      { "id": "hv", "nazov": "PRESNE", "text": ["sekvencia skopírovaná"], "trieda": "bx-c" } ]
+  ],
+  "sipky": [
+    { "od": "z", "do": "o" },
+    { "od": "o", "do": "n", "popis": "sestra chýba" },
+    { "od": "o", "do": "h", "popis": "sestra je" },
+    { "od": "n", "do": "nv" },
+    { "od": "h", "do": "hv" }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "titul": "Ako sa z deaminácie cytozínu stane mutácia. Hore pôvodný pár G ≡ C; cytozín stratí aminoskupinu, kyselinou dusitou alebo spontánne, zmení sa na uracil a vznikne chybný pár G · U – lézia v jednom vlákne. Ak oprava stihne pred replikáciou, glykozyláza uracil vystrihne a pár sa vráti na G ≡ C. Ak nestihne, prvá replikácia dá dve molekuly: vlákno s guanínom vytvorí správny pár G ≡ C, vlákno s uracilom dostane oproti sebe adenín, pár U = A. Druhá replikácia skopíruje adenín a vznikne pár A = T namiesto G ≡ C, teda tranzícia G:C → A:T, ktorú oprava od pôvodného páru nerozlíši.",
+  "sirka": 720,
+  "rady": [
+    [ { "id": "p0", "nazov": "PÔVODNÝ PÁR", "text": ["G ≡ C"], "trieda": "bx-k" },
+      { "id": "le", "nazov": "LÉZIA", "text": ["C stratí –NH₂ → uracil", "chybný pár G · U"], "trieda": "bx-c" },
+      { "id": "op", "nazov": "OPRAVA STIHNE", "text": ["glykozyláza vystrihne U", "späť G ≡ C"], "trieda": "bx-k" } ],
+    [ { "id": "r1a", "nazov": "1. REPLIKÁCIA · VLÁKNO S G", "text": ["G ≡ C", "správna kópia"], "trieda": "bx-k" },
+      { "id": "r1b", "nazov": "1. REPLIKÁCIA · VLÁKNO S U", "text": ["U = A", "oproti U sa vloží A"], "trieda": "bx-c" } ],
+    [ { "id": "mu", "nazov": "2. REPLIKÁCIA · MUTÁCIA", "text": ["A = T namiesto G ≡ C", "tranzícia G:C → A:T"], "trieda": "bx-m" } ]
+  ],
+  "sipky": [
+    { "od": "p0", "do": "le", "popis": "deaminácia" },
+    { "od": "le", "do": "op", "popis": "pred replikáciou" },
+    { "od": "le", "do": "r1a", "popis": "nestihne" },
+    { "od": "le", "do": "r1b" },
+    { "od": "r1b", "do": "mu", "popis": "A páruje s T" }
+  ],
+  "pata": "Pár A = T je riadne spárovaný: oprava ho od pôvodného G ≡ C nerozlíši a každé ďalšie delenie ho skopíruje."
+}

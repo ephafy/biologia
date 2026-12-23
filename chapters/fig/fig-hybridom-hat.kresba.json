@@ -1,0 +1,25 @@
+{
+  "titul": "Hybridómová technika a výber v médiu HAT. Zo sleziny imunizovanej myši sa získajú B-lymfocyty, ktoré vedia tvoriť protilátku proti antigénu a majú enzým HGPRT záchrannej dráhy, ale v kultúre sa nedelia. Myelómová línia sa delí neobmedzene, ale HGPRT nemá (pred fúziou sa pestuje s 8-azaguanínom). Po fúzii v polyetylénglykole alebo elektrofúzii sa bunky prenesú do média HAT, kde aminopterín zablokuje syntézu nukleotidov de novo a bunka prežije len so záchrannou dráhou. Samotný lymfocyt sa nedelí a nerastie, samotný myelóm bez HGPRT zahynie, hybridóm má enzým aj delenie a rastie. Limitným riedením sa z neho vypestuje klon a ten tvorí jedinú monoklonálnu protilátku v kultúre alebo v ascite.",
+  "sirka": 720,
+  "rady": [
+    [ { "id": "l", "nazov": "B-LYMFOCYT ZO SLEZINY", "text": ["imunizovaná myš", "tvorí zvolenú protilátku", "HGPRT má, v kultúre sa nedelí"], "trieda": "bx-m", "odkaz": "#sec-52-3" },
+      { "id": "m", "nazov": "MYELÓMOVÁ LÍNIA", "text": ["delí sa neobmedzene", "HGPRT nemá", "pestovaná s 8-azaguanínom"], "trieda": "bx-k", "odkaz": "#sec-52-3" } ],
+    [ { "id": "f", "nazov": "FÚZIA · 52.2", "text": ["PEG alebo elektrofúzia"], "trieda": "bx-k", "odkaz": "#sec-52-2" } ],
+    [ { "id": "h", "nazov": "MÉDIUM HAT", "text": ["aminopterín zablokuje syntézu de novo", "prežije len bunka so záchrannou dráhou"], "trieda": "bx-m" } ],
+    [ { "id": "x1", "nazov": "SÁM LYMFOCYT", "text": ["enzým má, nedelí sa", "→ nerastie"], "trieda": "bx-k" },
+      { "id": "x2", "nazov": "HYBRIDÓM", "text": ["enzým aj delenie", "→ rastie"], "trieda": "bx-c" },
+      { "id": "x3", "nazov": "SÁM MYELÓM", "text": ["delí sa, enzým nemá", "→ zahynie"], "trieda": "bx-k" } ],
+    [ { "id": "k", "nazov": "LIMITNÉ RIEDENIE", "text": ["v jamke najviac jeden klon", "test väzby antigénu"], "trieda": "bx-c" } ],
+    [ { "id": "p", "nazov": "MONOKLONÁLNA PROTILÁTKA", "text": ["z kultúry alebo z ascitu"], "trieda": "bx-c", "odkaz": "#sec-52-5" } ]
+  ],
+  "sipky": [
+    { "od": "l", "do": "f" },
+    { "od": "m", "do": "f" },
+    { "od": "f", "do": "h" },
+    { "od": "h", "do": "x1" },
+    { "od": "h", "do": "x2" },
+    { "od": "h", "do": "x3" },
+    { "od": "x2", "do": "k" },
+    { "od": "k", "do": "p" }
+  ]
+}

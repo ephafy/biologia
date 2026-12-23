@@ -1,0 +1,22 @@
+{
+  "titul": "Mapa kapitoly podľa toho, čo sa deje s potenciou kmeňovej bunky. Hore kmeňová bunka, ktorú definuje sebaobnova a diferenciácia a ktorej počet drží nika. Pod ňou štyri smery: vo vývine potencia klesá od zygoty po unipotentnú bunku; v dospelosti ju telo používa na regeneráciu, ktorá je fyziologická alebo reparačná a končí úplnou obnovou alebo jazvou; tkanivá sa delia podľa toho, či nové bunky dodá kmeňová zásoba, návrat zrelých buniek z G0, alebo nič a ostane jazva; preprogramovaním prenosom jadra alebo štyrmi faktormi sa potencia vráti. Dole zdroje kmeňových buniek a liečba, ktorá je zavedená, skúšaná alebo neoverená.",
+  "sirka": 720,
+  "rady": [
+    [ { "id": "k", "nazov": "KMEŇOVÁ BUNKA · 48.2", "text": ["sebaobnova + diferenciácia;", "počet drží nika"], "trieda": "bx-c", "odkaz": "#sec-48-2" } ],
+    [ { "id": "p", "nazov": "VÝVIN · 48.3", "text": ["potencia klesá:", "zygota → unipotentná"], "trieda": "bx-m", "odkaz": "#sec-48-3" },
+      { "id": "r", "nazov": "REGENERÁCIA · 48.4", "text": ["spúšťač a výsledok:", "obnova alebo jazva"], "trieda": "bx", "odkaz": "#sec-48-4" },
+      { "id": "t", "nazov": "TKANIVÁ · 48.5", "text": ["kmeňová zásoba,", "návrat z G0, jazva"], "trieda": "bx", "odkaz": "#sec-48-5" },
+      { "id": "v", "nazov": "NÁVRAT · 48.6", "text": ["prenos jadra,", "štyri faktory → iPSC"], "trieda": "bx-m", "odkaz": "#sec-48-6" } ],
+    [ { "id": "z", "nazov": "ZDROJE · 48.7", "text": ["embryonálne, perinatálne,", "dospelé, iPSC"], "trieda": "bx-k", "odkaz": "#sec-48-7" },
+      { "id": "l", "nazov": "LIEČBA · 48.8", "text": ["zavedená, skúšaná,", "neoverená"], "trieda": "bx-k", "odkaz": "#sec-48-8" } ]
+  ],
+  "sipky": [
+    { "od": "k", "do": "p" },
+    { "od": "k", "do": "r" },
+    { "od": "k", "do": "t" },
+    { "od": "k", "do": "v" },
+    { "od": "p", "do": "z" },
+    { "od": "v", "do": "l" },
+    { "od": "t", "do": "l" }
+  ]
+}

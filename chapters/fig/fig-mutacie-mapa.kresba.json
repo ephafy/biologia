@@ -1,0 +1,25 @@
+{
+  "titul": "Mapa kapitoly 34. Hore zmenený znak: mutácia je dedičná zmena sekvencie DNA a vzniká náhodne; vedľa päť otázok, ktorými sa každá mutácia triedi – kto ju zdedí, aký úsek zasiahne, kedy sa prejaví, čo urobí so životom a odkiaľ prišla. V strednom rade tri pôvody zmeneného znaku: spontánna mutácia z chémie DNA a chýb kopírovania, ktorých pribúda s vekom otca; indukovaná mutácia po žiarení, chemikálii alebo víruse, ktorá najprv zanechá léziu v DNA; fenokópia, pri ktorej prostredie napodobní dedičnú poruchu a DNA ostane bez zmeny. V spodnom rade: pod spontánnou mutáciou klinika na Marfanovom syndróme, ktorý v zdravej rodine vznikne novou mutáciou; lézia sa stane mutáciou, keď replikácia predbehne opravu; mutagén sa dokáže Amesovým testom a vyšetrením chromozómov.",
+  "sirka": 720,
+  "rady": [
+    [ { "id": "zn", "nazov": "ZMENENÝ ZNAK · 34.1", "text": ["mutácia = dedičná zmena DNA", "vzniká náhodne"], "trieda": "bx-k", "odkaz": "#sec-34-1" },
+      { "id": "ot", "nazov": "PÄŤ OTÁZOK · 34.2", "text": ["kto zdedí, aký úsek, prejav,", "prežitie, pôvod"], "trieda": "bx-k", "odkaz": "#sec-34-2" } ],
+    [ { "id": "sp", "nazov": "SPONTÁNNA · 34.3", "text": ["chémia DNA, kopírovanie", "pribúda s vekom otca"], "trieda": "bx-c", "odkaz": "#sec-34-3" },
+      { "id": "in", "nazov": "INDUKOVANÁ · 34.4", "text": ["žiarenie, látka, vírus", "→ lézia v DNA"], "trieda": "bx-c", "odkaz": "#sec-34-4" },
+      { "id": "fe", "nazov": "FENOKÓPIA · 34.7", "text": ["prostredie napodobní poruchu", "DNA bez zmeny"], "trieda": "bx-m", "odkaz": "#sec-34-7" } ],
+    [ { "id": "kl", "nazov": "KLINIKA · 34.8", "text": ["Marfanov syndróm:", "nová mutácia"], "trieda": "bx-k", "odkaz": "#sec-34-8" },
+      { "id": "fx", "nazov": "LÉZIA → MUTÁCIA · 34.6", "text": ["replikácia", "predbehne opravu"], "trieda": "bx-k", "odkaz": "#sec-34-6" },
+      { "id": "dk", "nazov": "DÔKAZ · 34.5", "text": ["Amesov test,", "chromozómy"], "trieda": "bx-k", "odkaz": "#sec-34-5" } ]
+  ],
+  "sipky": [
+    { "od": "zn", "do": "ot", "popis": "triedi" },
+    { "od": "zn", "do": "sp" },
+    { "od": "zn", "do": "in" },
+    { "od": "zn", "do": "fe" },
+    { "od": "sp", "do": "fx" },
+    { "od": "in", "do": "fx" },
+    { "od": "in", "do": "dk" },
+    { "od": "sp", "do": "kl" }
+  ],
+  "pata": "Os knihy: molekula → bunka → dedičnosť → porucha → dôkaz a zásah."
+}

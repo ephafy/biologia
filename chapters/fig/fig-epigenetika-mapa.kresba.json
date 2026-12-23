@@ -1,0 +1,21 @@
+{
+  "titul": "Mapa kapitoly 24. Hore zápis značky: na DNA metyl na CpG, ktorý DNMT3 zapíše a DNMT1 kopíruje, a na histón acetyl, metyl či fosfát, ktoré pridá zapisovač, rozpozná čítač a odstráni mazač; obe značky sa navzájom posilňujú. V strede zmazanie a nové nastavenie v pohlavných bunkách a v zygote a imprint, ktorý zmazanie v zygote prežije a nesie pôvod od rodiča. Dole porucha v nádore a dôkaz a zásah: bisulfit a ChIP, azacitidín a inhibítory HDAC.",
+  "sirka": 720,
+  "rady": [
+    [ { "id": "dna", "nazov": "ZAPÍSAŤ NA DNA · 24.2", "text": ["metyl na CpG", "DNMT3 zapíše, DNMT1 kopíruje"], "trieda": "bx-c", "odkaz": "#sec-24-2" },
+      { "id": "his", "nazov": "ZAPÍSAŤ NA HISTÓN · 24.3", "text": ["acetyl, metyl, fosfát…", "zapisovač, čítač, mazač"], "trieda": "bx-c", "odkaz": "#sec-24-3" } ],
+    [ { "id": "zmaz", "nazov": "ZMAZAŤ A NASTAVIŤ · 24.4", "text": ["pasívne riedenie a TET", "pohlavné bunky a zygota"], "trieda": "bx-m", "odkaz": "#sec-24-4" },
+      { "id": "impr", "nazov": "PÔVOD OD RODIČA · 24.5", "text": ["imprint prežije zygotu", "jedna kópia sa číta"], "trieda": "bx-m", "odkaz": "#sec-24-5" } ],
+    [ { "id": "nad", "nazov": "PORUCHA: NÁDOR · 24.6", "text": ["umlčaný supresor", "hypometylovaný genóm"], "trieda": "bx-k", "odkaz": "#sec-24-6" },
+      { "id": "zas", "nazov": "DÔKAZ A ZÁSAH · 24.7", "text": ["bisulfit, ChIP", "azacitidín, inhibítory HDAC"], "trieda": "bx-k", "odkaz": "#sec-24-7" } ]
+  ],
+  "sipky": [
+    { "od": "dna", "do": "his", "popis": "posilňujú sa", "styl": "arwd" },
+    { "od": "dna", "do": "zmaz" },
+    { "od": "zmaz", "do": "impr", "popis": "unikne" },
+    { "od": "zmaz", "do": "nad", "popis": "zlý vzor" },
+    { "od": "impr", "do": "zas" },
+    { "od": "nad", "do": "zas" }
+  ],
+  "pata": "Os knihy: molekula → bunka → dedičnosť → porucha → dôkaz a zásah."
+}

@@ -1,0 +1,19 @@
+{
+  "titul": "Mapa kapitoly 37. Horný rad delí hemoglobinopatie podľa toho, čo mutácia globínového génu zmení: zloženie reťazca, teda inú aminokyselinu (štrukturálne varianty HbS, HbC, HbE, Hb Zürich, 37.3; HbE zmení aj množstvo mRNA), množstvo reťazca (talasémie β a α, 37.4), alebo čas prepisu, keď sa gén γ v dospelosti nevypne (HPFH, 37.5). Dolný rad ukazuje, čo z toho vznikne: kosáčik a kryštál s vazooklúziou a hemolýzou; nadbytok partnerského reťazca, zrazené α pri β-talasémii a tetraméry β₄ (HbH) a γ₄ (Hb Bart) pri α-talasémii; fetálny hemoglobín v dospelosti, ktorý je neškodný a zmierni β-talasémiu aj kosáčikovú chorobu.",
+  "sirka": 720,
+  "nadpis": "ČO MUTÁCIA GLOBÍNOVÉHO GÉNU ZMENÍ",
+  "rady": [
+    [ { "id": "zlo", "nazov": "ZLOŽENIE · 37.3", "text": ["iná aminokyselina:", "HbS, HbC, HbE*, Zürich", "*HbE aj málo mRNA"], "trieda": "bx-m", "odkaz": "#sec-37-3" },
+      { "id": "mno", "nazov": "MNOŽSTVO · 37.4", "text": ["reťazca vzniká málo:", "talasémia β a α"], "trieda": "bx-m", "odkaz": "#sec-37-4" },
+      { "id": "cas", "nazov": "ČAS PREPISU · 37.5", "text": ["gén γ sa nevypne:", "HPFH"], "trieda": "bx-m", "odkaz": "#sec-37-5" } ],
+    [ { "id": "kos", "nazov": "KOSÁČIK, KRYŠTÁL", "text": ["vazooklúzia,", "hemolýza"], "trieda": "bx-k", "odkaz": "#sub-37-3-1" },
+      { "id": "nad", "nazov": "NADBYTOK PARTNERA", "text": ["zrazené α; tetraméry", "β₄ (HbH), γ₄ (Hb Bart)"], "trieda": "bx-k", "odkaz": "#sec-37-4" },
+      { "id": "hbf", "nazov": "HbF V DOSPELOSTI", "text": ["neškodné; zmierni", "β-talasémiu aj HbS"], "trieda": "bx-c", "odkaz": "#sec-37-5" } ]
+  ],
+  "sipky": [
+    { "od": "zlo", "do": "kos", "popis": "polymér, kryštál" },
+    { "od": "mno", "do": "nad", "popis": "chýba partner" },
+    { "od": "cas", "do": "hbf", "popis": "viac γ" }
+  ],
+  "pata": "Východisko (37.2): rodina α na chromozóme 16, rodina β na chromozóme 11, prepnutie γ → β. Dôkaz a zásah (37.6): krvný obraz, analýza hemoglobínov, DNA; transfúzie, HbF, transplantácia, génová terapia."
+}

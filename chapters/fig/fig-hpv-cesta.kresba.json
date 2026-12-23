@@ -1,0 +1,97 @@
+{
+  "titul": "Stav genómu vysokorizikového HPV určí množstvo E6 a E7. Horný rad: DNA vírusu je epizóm, gén E2 je celý a tlmí prepis E6 a E7, ktorých je preto málo; infekcia je produktívna a virióny sa tvoria. Pri pretrvaní infekcie sa DNA vloží do chromozómu a preruší E2. Dolný rad: bez tlmenia E2 vzniká nadbytok E6 a E7, Rb a p53 sú vyradené, virióny sa netvoria a mutácie sa hromadia. S ďalšími mutáciami po rokoch až desaťročiach vznikne karcinóm; niektoré karcinómy majú DNA HPV len ako epizóm.",
+  "sirka": 720,
+  "nadpis": "STAV GENÓMU HPV URČÍ MNOŽSTVO E6 A E7",
+  "rady": [
+    [
+      {
+        "id": "g1",
+        "nazov": "GENÓM: EPIZÓM",
+        "text": [
+          "kruhová DNA mimo",
+          "chromozómu, E2 celý"
+        ],
+        "trieda": "bx-k",
+        "odkaz": "#sub-45-4-1"
+      },
+      {
+        "id": "m1",
+        "nazov": "E6, E7: MÁLO",
+        "text": [
+          "E2 tlmí ich prepis"
+        ],
+        "trieda": "bx-k"
+      },
+      {
+        "id": "b1",
+        "nazov": "BUNKA: VIRIÓNY ÁNO",
+        "text": [
+          "produktívna infekcia"
+        ],
+        "trieda": "bx-k"
+      }
+    ],
+    [
+      {
+        "id": "g2",
+        "nazov": "GENÓM: VLOŽENÝ",
+        "text": [
+          "DNA v chromozóme,",
+          "E2 prerušený"
+        ],
+        "trieda": "bx-c"
+      },
+      {
+        "id": "m2",
+        "nazov": "E6, E7: NADBYTOK",
+        "text": [
+          "prepis bez tlmenia E2"
+        ],
+        "trieda": "bx-c"
+      },
+      {
+        "id": "b2",
+        "nazov": "BUNKA: VIRIÓNY NIE",
+        "text": [
+          "Rb a p53 vyradené",
+          "mutácie sa hromadia"
+        ],
+        "trieda": "bx-c"
+      }
+    ],
+    [
+      {
+        "id": "k",
+        "nazov": "KARCINÓM · 45.6",
+        "text": [
+          "po rokoch až desaťročiach",
+          "DNA vložená, niekedy len epizóm"
+        ],
+        "trieda": "bx-m",
+        "odkaz": "#sec-45-6"
+      }
+    ]
+  ],
+  "sipky": [
+    {
+      "od": "g1",
+      "do": "g2",
+      "popis": "infekcia pretrvá"
+    },
+    {
+      "od": "m1",
+      "do": "m2",
+      "popis": "E2 chýba"
+    },
+    {
+      "od": "b1",
+      "do": "b2"
+    },
+    {
+      "od": "m2",
+      "do": "k",
+      "popis": "+ ďalšie mutácie"
+    }
+  ],
+  "pata": "Čítaj zľava doprava: stav genómu určí množstvo E6 a E7 a to, čo sa deje v bunke. Výnimka: niektoré karcinómy majú DNA HPV len ako epizóm."
+}

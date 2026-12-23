@@ -1,0 +1,19 @@
+{
+  "titul": "Mapa kapitoly 33. Hore spoločný základ: znak tvorí mnoho génov s malým účinkom spolu s prostredím. Z neho štyri spôsoby, ako taký znak čítať: ako hodnotu na stupnici (aditívne alely dajú zvon, napríklad výška a pigmentácia), ako chorobu za prahom skrytej náchylnosti (rázštep neurálnej trubice, rázštep pery), ako podobnosť jednovaječných a dvojvaječných dvojčiat, z ktorej sa odhaduje heritabilita, a ako vzor papilárnych línií kože, ktorý je hotový pred narodením a hodnotí sa vzorom, počtom línií a ryhami dlane. Šípka od hodnoty k prahu: náchylnosť je hodnota, ktorú nevidno.",
+  "sirka": 720,
+  "rady": [
+    [ { "id": "zak", "nazov": "ZÁKLAD · 33.1", "text": ["mnoho génov s malým účinkom", "+ prostredie"], "trieda": "bx-k", "odkaz": "#sec-33-1" } ],
+    [ { "id": "hod", "nazov": "HODNOTA · 33.2", "text": ["aditívne alely → zvon", "výška, pigment"], "trieda": "bx-c", "odkaz": "#sec-33-2" },
+      { "id": "pra", "nazov": "PRAH · 33.3", "text": ["náchylnosť za prahom", "NTD, rázštep"], "trieda": "bx-c", "odkaz": "#sec-33-3" },
+      { "id": "dvo", "nazov": "DVOJČATÁ · 33.4", "text": ["MZ × DZ → h²", "gény, či prostredie"], "trieda": "bx-m", "odkaz": "#sec-33-4" },
+      { "id": "vzo", "nazov": "VZOR KOŽE · 33.5", "text": ["línie pred narodením", "vzor, TRC, ryhy"], "trieda": "bx-m", "odkaz": "#sec-33-5" } ]
+  ],
+  "sipky": [
+    { "od": "zak", "do": "hod" },
+    { "od": "zak", "do": "pra" },
+    { "od": "zak", "do": "dvo" },
+    { "od": "zak", "do": "vzo" },
+    { "od": "hod", "do": "pra", "popis": "skrytá" }
+  ],
+  "pata": "Os knihy: molekula → bunka → dedičnosť → porucha → dôkaz a zásah."
+}

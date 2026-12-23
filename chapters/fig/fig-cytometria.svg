@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="4 12 704 254" role="img" aria-labelledby="tfigcytometria">
+<style data-standalone="1">
+svg{--paper:#fff;--raised:#fff;--on-accent:#fff;--color-bg:#f3f2f2;--color-surface:#eae9e9;--color-text:#201e1d;--color-accent:#0088b0;--color-accent-2:#d6006c;--color-divider:color-mix(in srgb,var(--color-text) 16%,transparent);--color-neutral-100:#f8f4f4;--color-neutral-200:#eae7e7;--color-neutral-300:#d7d3d3;--color-neutral-400:#bab6b6;--color-neutral-500:#9b9797;--color-neutral-600:#7d7979;--color-neutral-700:#605d5d;--color-neutral-800:#444141;--color-neutral-900:#2d2b2b;--color-accent-100:#e9f8ff;--color-accent-200:#cbeeff;--color-accent-300:#99e0ff;--color-accent-400:#62c5ee;--color-accent-500:#38a6cf;--color-accent-600:#1186ac;--color-accent-700:#006786;--color-accent-800:#004961;--color-accent-900:#0a303e;--color-accent-2-100:#fff1f4;--color-accent-2-200:#ffdee6;--color-accent-2-300:#ffc0d0;--color-accent-2-400:#ff90b1;--color-accent-2-500:#ff458e;--color-accent-2-600:#d82071;--color-accent-2-700:#aa0b56;--color-accent-2-800:#790e3d;--color-accent-2-900:#4b1528;--color-process-yellow:#edbb00;--font-heading:"Source Serif 4",system-ui,serif;--font-heading-weight:600;--font-body:"Source Serif 4",system-ui,serif;--font-mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;--space-1:5px;--space-2:10px;--space-3:15px;--space-4:20px;--space-6:30px;--space-8:40px;--radius-sm:1px;--radius-md:2px;--radius-lg:4px;--shadow-sm:0 1px 2px color-mix(in srgb,rgb(45,43,43) 14%,transparent);--shadow-md:0 3px 10px color-mix(in srgb,rgb(45,43,43) 16%,transparent);--shadow-lg:0 12px 32px color-mix(in srgb,rgb(45,43,43) 22%,transparent);--color-accent:#a1306e;--color-accent-2:#4f46a8;--color-accent-100:#f7eef3;--color-accent-200:#efdce6;--color-accent-300:#deb7cc;--color-accent-400:#cb8daf;--color-accent-500:#b65e8e;--color-accent-600:#a1306e;--color-accent-700:#84275a;--color-accent-800:#641e44;--color-accent-900:#40132c;--color-accent-2-100:#f1f0f8;--color-accent-2-200:#e1e0f0;--color-accent-2-300:#c1bee1;--color-accent-2-400:#9e99cf;--color-accent-2-500:#766fbb;--color-accent-2-600:#4f46a8;--color-accent-2-700:#41398a;--color-accent-2-800:#312b68;--color-accent-2-900:#201c43;--site-accent:#a1306e;--site-accent-2:#4f46a8;font-family:"Source Serif 4",Georgia,serif}
+svg{margin:12px 0;break-inside:avoid;max-width:700px}
+svg{width:100%;height:auto;display:block;font-family:var(--font-body)}
+.ax{stroke:var(--color-neutral-400);stroke-width:1}
+.grid{stroke:var(--color-neutral-300);stroke-width:1;stroke-dasharray:2 3}
+.ser{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.s-c{stroke:var(--color-accent)}
+.s-m{stroke:var(--color-accent-2)}
+.s-k{stroke:var(--color-neutral-700)}
+.f-c{fill:var(--color-accent);opacity:.13}
+.f-m{fill:var(--color-accent-2);opacity:.13}
+.band-c{fill:var(--color-accent-100)}
+.band-m{fill:var(--color-accent-2-100)}
+.tick{font-size:9.5px;fill:var(--color-neutral-600);font-variant-numeric:tabular-nums}
+.lbl{font-size:10.5px;fill:var(--color-neutral-800)}
+.lbl-c{font-size:10.5px;fill:var(--color-accent-700)}
+.lbl-m{font-size:10.5px;fill:var(--color-accent-2-700)}
+.cap{font-size:9.5px;fill:var(--color-neutral-600);letter-spacing:.08em;text-transform:uppercase}
+.mark{stroke:var(--color-neutral-800);stroke-width:1;stroke-dasharray:3 3}
+.bar-c{fill:var(--color-accent-500)}
+.bar-m{fill:var(--color-accent-2-500)}
+.bx{fill:var(--color-neutral-200)}
+.bx-c{fill:var(--color-accent-200)}
+.bx-m{fill:var(--color-accent-2-200)}
+.bx-k{fill:var(--color-neutral-100);stroke:var(--color-neutral-400)}
+.mk{fill:var(--color-neutral-700)}
+.arw{fill:none;stroke:var(--color-neutral-700);stroke-width:1.5}
+.arwd{fill:none;stroke:var(--color-neutral-600);stroke-width:1.3;stroke-dasharray:5 4}
+.cell{fill:var(--color-accent-100);stroke:var(--color-accent-600);stroke-width:1.5}
+.nuc{fill:var(--color-accent-400);stroke:var(--color-accent-800);stroke-width:1}
+.cellm{fill:var(--color-accent-2-100);stroke:var(--color-accent-2-600);stroke-width:1.5}
+.nucm{fill:var(--color-accent-2-500);stroke:var(--color-accent-2-800);stroke-width:1}
+.dot{fill:var(--color-neutral-700)}
+.dotm{fill:var(--color-accent-2-600)}
+.lblb{font-size:11px;font-weight:600;fill:var(--color-neutral-900)}
+.sub{font-size:9.5px;fill:var(--color-neutral-700)}
+.zone-r{fill:var(--color-accent-2-100)}
+.zone-i{fill:var(--color-accent-100)}
+.s-d{stroke:var(--color-neutral-700);stroke-dasharray:6 4}
+.s-t{stroke:var(--color-neutral-700);stroke-dasharray:2 4}
+.fill-acc{fill:var(--color-accent-500)}
+.fill-acc2{fill:var(--color-accent-2-500)}
+.stk-acc{fill:none;stroke:var(--color-accent-600);stroke-width:2}
+.stk-acc2{fill:none;stroke:var(--color-accent-2-600);stroke-width:2}
+.stk-n{fill:none;stroke:var(--color-neutral-600);stroke-width:1.3}
+svg{--sch-koe:#fae28c;--sch-koe-s:#c2940a;--sch-koe-t:#3a2d00;--sch-akt:#1f7d38;--sch-inh:#cd2b26}
+.bd{fill:none;stroke:var(--color-neutral-900);stroke-width:1.25;stroke-linecap:round}
+.bd.bb{stroke-width:3.6;stroke-linecap:butt}
+.wg{fill:var(--color-neutral-900);stroke:var(--color-neutral-900);stroke-width:.5;stroke-linejoin:round}
+.at{font-size:10.5px;fill:var(--color-neutral-900)}
+.at .ix{font-size:7.4px}
+.pc{fill:var(--paper);stroke:var(--color-neutral-900);stroke-width:1.1}
+.at.pt{font-size:9px;font-weight:600}
+.nm{font-size:7px;fill:var(--color-neutral-600)}
+.bd.hl{stroke:var(--color-accent-600);stroke-width:1.7}
+.bd.bb.hl{stroke-width:3.6}
+.wg.hl{fill:var(--color-accent-600);stroke:var(--color-accent-600)}
+.at.hl{fill:var(--color-accent-700);font-weight:600}
+.pc.hl{fill:var(--color-accent-100);stroke:var(--color-accent-600);stroke-width:1.5}
+.bd.hl2{stroke:var(--color-accent-2-600);stroke-width:1.7}
+.bd.bb.hl2{stroke-width:3.6}
+.wg.hl2{fill:var(--color-accent-2-600);stroke:var(--color-accent-2-600)}
+.at.hl2{fill:var(--color-accent-2-700);font-weight:600}
+.pc.hl2{fill:var(--color-accent-2-100);stroke:var(--color-accent-2-600);stroke-width:1.5}
+.t-zv{font-size:10.5px;font-weight:700;fill:var(--color-accent-700)}
+.t-zv2{font-size:10.5px;font-weight:700;fill:var(--color-accent-2-700)}
+.mk-zv{fill:var(--color-accent-500)}
+.zv-s{fill:none;stroke:var(--color-accent-500);stroke-width:1.2}
+.zv2-s{fill:none;stroke:var(--color-accent-2-500);stroke-width:1.2}
+.halo{fill:none;stroke:var(--paper);stroke-width:5.5;stroke-linecap:butt}
+text.lem,.lem text{paint-order:stroke;stroke:var(--paper);stroke-width:4px;stroke-linejoin:round}
+.br-zv{fill:none;stroke:var(--color-accent-600);stroke-width:1.3}
+.br-zv2{fill:none;stroke:var(--color-accent-2-600);stroke-width:1.3}
+.mk-zv2{fill:var(--color-accent-2-500)}
+.mn{font-size:10.5px;font-weight:600;fill:var(--color-neutral-900)}
+.ms{font-size:9px;fill:var(--color-neutral-700)}
+.rx{fill:none;stroke:var(--color-neutral-800);stroke-width:1.5}
+.rx.nv{stroke:var(--color-neutral-900);stroke-width:2.8}
+.enz{font-size:10px;font-style:italic;fill:var(--color-accent-700)}
+.enz .kr{font-style:normal;font-weight:600;fill:var(--color-neutral-900)}
+.koe{fill:var(--sch-koe);stroke:var(--sch-koe-s);stroke-width:.8}
+.koet{font-size:9.5px;font-weight:600;fill:var(--sch-koe-t)}
+.koa{fill:none;stroke:var(--sch-koe-s);stroke-width:1.3}
+.akt{fill:none;stroke:var(--sch-akt);stroke-width:1.4;stroke-dasharray:5 3.5}
+.inh{fill:none;stroke:var(--sch-inh);stroke-width:1.4;stroke-dasharray:5 3.5}
+.vz{fill:none;stroke:var(--color-neutral-600);stroke-width:1.3;stroke-dasharray:5 3.5}
+.akt.plna,.inh.plna,.vz.plna{stroke-dasharray:none}
+.t-akt{font-size:10px;font-weight:600;fill:var(--sch-akt)}
+.t-inh{font-size:10px;font-weight:600;fill:var(--sch-inh)}
+.mk-nv{fill:var(--color-neutral-900)}
+.mk-n{fill:var(--color-neutral-600)}
+.mk-akt{fill:var(--sch-akt)}
+.mk-koe{fill:var(--sch-koe-s)}
+.mk-inh{fill:none;stroke:var(--sch-inh);stroke-width:2.2}
+.komp{fill:var(--color-neutral-100);stroke:var(--color-neutral-400);stroke-width:1;stroke-dasharray:2 3}
+.komp-m{fill:var(--color-accent-100);stroke:var(--color-accent-400);stroke-width:1.2}
+.rk,.rk-a{cursor:pointer;outline:none}
+.rk-hit{fill:transparent;stroke:transparent;stroke-width:14;pointer-events:all}
+.rk-b circle{fill:var(--color-accent-600);stroke:var(--paper);stroke-width:1.3}
+.rk-b path{fill:none;stroke:var(--on-accent);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.rk-b.rk-l circle{fill:var(--color-neutral-700)}
+.rk.is-open>.rk-b .rk-v{display:none}
+.rk.is-open>.rk-b circle{fill:var(--color-accent-800)}
+.rk:hover>.rk-b circle,.rk:focus-visible>.rk-b circle{fill:var(--color-accent-800)}
+.rk-a:hover>.rk-b circle,.rk-a:focus-visible>.rk-b circle{fill:var(--color-neutral-900)}
+.rk:hover>rect:not(.rk-hit),.rk-a:hover>rect:not(.rk-hit),.rk:focus-visible>rect:not(.rk-hit),.rk-a:focus-visible>rect:not(.rk-hit),.rk.is-open>rect:not(.rk-hit){stroke:var(--color-accent-600);stroke-width:1.4}
+.rk:hover>.rk-hit,.rk-a:hover>.rk-hit,.rk:focus-visible>.rk-hit,.rk-a:focus-visible>.rk-hit{fill:var(--color-accent-100)}
+.rk-panel{display:none}
+.rk-panel.is-open{display:inline}
+.rk-bg{fill:var(--color-neutral-100)}
+.rk-line{fill:none;stroke:var(--color-accent-600);stroke-width:1.5}
+.rk-t{font-size:10.5px;font-weight:600;letter-spacing:.02em;fill:var(--color-accent-800)}
+.rk-x circle{fill:var(--paper);stroke:var(--color-neutral-400);stroke-width:1}
+.rk-x path{fill:none;stroke:var(--color-neutral-700);stroke-width:1.5;stroke-linecap:round}
+.rk-x:hover circle,.rk-x:focus-visible circle{stroke:var(--color-accent-600);fill:var(--color-accent-100)}
+.rk-n{font-size:9.5px;fill:var(--color-neutral-800)}
+.rk-n b,.rk-n .b{font-weight:600}
+a[href]{cursor:pointer}
+a[href] rect{transition:stroke-width .15s, filter .15s}
+a[href]:hover rect,a[href]:focus-visible rect{stroke-width:2.2;filter:brightness(.96)}
+a[href]:focus-visible{outline:none}
+</style>
+<title id="tfigcytometria">Schematické histogramy obsahu DNA z prietokovej cytometrie. Vodorovne množstvo DNA v bunke, zvislo počet buniek. Keď cyklus beží, je vysoký vrchol pri 2C (G1), nižší pri 4C (G2 a mitóza) a medzi nimi bunky v S fáze. Keď cyklus stojí pred S fázou, bunky sa hromadia pri 2C. Keď stojí pred mitózou, hromadia sa pri 4C.</title>
+<defs><marker id="mfigcytometria" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="mk"/></marker></defs>
+<path class="cell" d="M44.0,196.0 L45.1,196.0 L46.2,196.0 L47.3,196.0 L48.5,196.0 L49.6,196.0 L50.7,196.0 L51.8,195.9 L52.9,195.9 L54.0,195.7 L55.1,195.4 L56.2,194.8 L57.4,193.8 L58.5,192.0 L59.6,189.1 L60.7,184.7 L61.8,178.3 L62.9,169.6 L64.0,158.3 L65.1,144.8 L66.2,129.5 L67.4,113.7 L68.5,98.9 L69.6,86.6 L70.7,78.3 L71.8,75.3 L72.9,77.7 L74.0,85.3 L75.2,96.9 L76.3,110.9 L77.4,125.8 L78.5,140.0 L79.6,152.3 L80.7,162.2 L81.8,169.5 L82.9,174.4 L84.0,177.3 L85.2,178.7 L86.3,179.2 L87.4,179.1 L88.5,178.6 L89.6,178.1 L90.7,177.6 L91.8,177.1 L92.9,176.7 L94.1,176.3 L95.2,176.1 L96.3,175.9 L97.4,175.7 L98.5,175.6 L99.6,175.5 L100.7,175.4 L101.8,175.4 L103.0,175.3 L104.1,175.3 L105.2,175.3 L106.3,175.3 L107.4,175.2 L108.5,175.2 L109.6,175.2 L110.8,175.2 L111.9,175.2 L113.0,175.2 L114.1,175.2 L115.2,175.2 L116.3,175.2 L117.4,175.2 L118.5,175.2 L119.7,175.2 L120.8,175.2 L121.9,175.2 L123.0,175.2 L124.1,175.2 L125.2,175.2 L126.3,175.2 L127.4,175.2 L128.6,175.2 L129.7,175.2 L130.8,175.2 L131.9,175.2 L133.0,175.2 L134.1,175.2 L135.2,175.2 L136.3,175.2 L137.4,175.2 L138.6,175.2 L139.7,175.2 L140.8,175.2 L141.9,175.2 L143.0,175.2 L144.1,175.2 L145.2,175.2 L146.4,175.2 L147.5,175.2 L148.6,175.3 L149.7,175.3 L150.8,175.3 L151.9,175.3 L153.0,175.4 L154.1,175.4 L155.2,175.5 L156.4,175.6 L157.5,175.7 L158.6,175.8 L159.7,175.9 L160.8,176.1 L161.9,176.3 L163.0,176.5 L164.2,176.7 L165.3,176.8 L166.4,176.8 L167.5,176.6 L168.6,176.1 L169.7,175.3 L170.8,173.9 L171.9,171.9 L173.1,169.3 L174.2,166.0 L175.3,162.1 L176.4,157.8 L177.5,153.3 L178.6,149.1 L179.7,145.3 L180.8,142.4 L181.9,140.7 L183.1,140.3 L184.2,141.3 L185.3,143.7 L186.4,147.3 L187.5,151.9 L188.6,157.1 L189.7,162.6 L190.9,168.1 L192.0,173.4 L193.1,178.1 L194.2,182.3 L195.3,185.7 L196.4,188.5 L197.5,190.7 L198.6,192.4 L199.7,193.6 L200.9,194.4 L202.0,195.0 L203.1,195.4 L204.2,195.6 L205.3,195.8 L206.4,195.9 L207.5,195.9 L208.6,196.0 L209.8,196.0 L210.9,196.0 L212.0,196.0 L213.1,196.0 L214.2,196.0 L215.3,196.0 L216.4,196.0 L217.5,196.0 L218.7,196.0 L219.8,196.0 L220.9,196.0 L222.0,196.0 L222.0,196 L44.0,196 Z"/>
+<path class="stk-acc" d="M44.0,196.0 L45.1,196.0 L46.2,196.0 L47.3,196.0 L48.5,196.0 L49.6,196.0 L50.7,196.0 L51.8,195.9 L52.9,195.9 L54.0,195.7 L55.1,195.4 L56.2,194.8 L57.4,193.8 L58.5,192.0 L59.6,189.1 L60.7,184.7 L61.8,178.3 L62.9,169.6 L64.0,158.3 L65.1,144.8 L66.2,129.5 L67.4,113.7 L68.5,98.9 L69.6,86.6 L70.7,78.3 L71.8,75.3 L72.9,77.7 L74.0,85.3 L75.2,96.9 L76.3,110.9 L77.4,125.8 L78.5,140.0 L79.6,152.3 L80.7,162.2 L81.8,169.5 L82.9,174.4 L84.0,177.3 L85.2,178.7 L86.3,179.2 L87.4,179.1 L88.5,178.6 L89.6,178.1 L90.7,177.6 L91.8,177.1 L92.9,176.7 L94.1,176.3 L95.2,176.1 L96.3,175.9 L97.4,175.7 L98.5,175.6 L99.6,175.5 L100.7,175.4 L101.8,175.4 L103.0,175.3 L104.1,175.3 L105.2,175.3 L106.3,175.3 L107.4,175.2 L108.5,175.2 L109.6,175.2 L110.8,175.2 L111.9,175.2 L113.0,175.2 L114.1,175.2 L115.2,175.2 L116.3,175.2 L117.4,175.2 L118.5,175.2 L119.7,175.2 L120.8,175.2 L121.9,175.2 L123.0,175.2 L124.1,175.2 L125.2,175.2 L126.3,175.2 L127.4,175.2 L128.6,175.2 L129.7,175.2 L130.8,175.2 L131.9,175.2 L133.0,175.2 L134.1,175.2 L135.2,175.2 L136.3,175.2 L137.4,175.2 L138.6,175.2 L139.7,175.2 L140.8,175.2 L141.9,175.2 L143.0,175.2 L144.1,175.2 L145.2,175.2 L146.4,175.2 L147.5,175.2 L148.6,175.3 L149.7,175.3 L150.8,175.3 L151.9,175.3 L153.0,175.4 L154.1,175.4 L155.2,175.5 L156.4,175.6 L157.5,175.7 L158.6,175.8 L159.7,175.9 L160.8,176.1 L161.9,176.3 L163.0,176.5 L164.2,176.7 L165.3,176.8 L166.4,176.8 L167.5,176.6 L168.6,176.1 L169.7,175.3 L170.8,173.9 L171.9,171.9 L173.1,169.3 L174.2,166.0 L175.3,162.1 L176.4,157.8 L177.5,153.3 L178.6,149.1 L179.7,145.3 L180.8,142.4 L181.9,140.7 L183.1,140.3 L184.2,141.3 L185.3,143.7 L186.4,147.3 L187.5,151.9 L188.6,157.1 L189.7,162.6 L190.9,168.1 L192.0,173.4 L193.1,178.1 L194.2,182.3 L195.3,185.7 L196.4,188.5 L197.5,190.7 L198.6,192.4 L199.7,193.6 L200.9,194.4 L202.0,195.0 L203.1,195.4 L204.2,195.6 L205.3,195.8 L206.4,195.9 L207.5,195.9 L208.6,196.0 L209.8,196.0 L210.9,196.0 L212.0,196.0 L213.1,196.0 L214.2,196.0 L215.3,196.0 L216.4,196.0 L217.5,196.0 L218.7,196.0 L219.8,196.0 L220.9,196.0 L222.0,196.0"/>
+<path class="s-t" d="M44,196 H228"/>
+<path class="s-t" d="M44,196 V56"/>
+<text class="lblb" x="133" y="34" text-anchor="middle">CYKLUS BEŽÍ</text>
+<text class="sub" x="71.8125" y="212" text-anchor="middle">2C</text>
+<text class="sub" x="127.438" y="212" text-anchor="middle">S</text>
+<text class="sub" x="183.062" y="212" text-anchor="middle">4C</text>
+<text class="sub" x="133" y="232" text-anchor="middle">najviac buniek v G1</text>
+<path class="cell" d="M272.0,196.0 L273.1,196.0 L274.2,196.0 L275.3,196.0 L276.4,196.0 L277.6,196.0 L278.7,196.0 L279.8,195.9 L280.9,195.9 L282.0,195.7 L283.1,195.4 L284.2,194.7 L285.4,193.6 L286.5,191.7 L287.6,188.6 L288.7,183.8 L289.8,176.9 L290.9,167.4 L292.0,155.2 L293.1,140.5 L294.2,124.0 L295.4,106.9 L296.5,90.9 L297.6,77.7 L298.7,68.9 L299.8,65.9 L300.9,68.9 L302.0,77.5 L303.1,90.6 L304.3,106.6 L305.4,123.6 L306.5,139.9 L307.6,154.5 L308.7,166.5 L309.8,175.8 L310.9,182.5 L312.0,187.1 L313.2,190.0 L314.3,191.8 L315.4,192.8 L316.5,193.3 L317.6,193.5 L318.7,193.6 L319.8,193.6 L320.9,193.6 L322.1,193.5 L323.2,193.5 L324.3,193.5 L325.4,193.5 L326.5,193.4 L327.6,193.4 L328.7,193.4 L329.9,193.4 L331.0,193.4 L332.1,193.4 L333.2,193.4 L334.3,193.4 L335.4,193.4 L336.5,193.4 L337.6,193.4 L338.8,193.4 L339.9,193.4 L341.0,193.4 L342.1,193.4 L343.2,193.4 L344.3,193.4 L345.4,193.4 L346.5,193.4 L347.7,193.4 L348.8,193.4 L349.9,193.4 L351.0,193.4 L352.1,193.4 L353.2,193.4 L354.3,193.4 L355.4,193.4 L356.6,193.4 L357.7,193.4 L358.8,193.4 L359.9,193.4 L361.0,193.4 L362.1,193.4 L363.2,193.4 L364.3,193.4 L365.4,193.4 L366.6,193.4 L367.7,193.4 L368.8,193.4 L369.9,193.4 L371.0,193.4 L372.1,193.4 L373.2,193.4 L374.4,193.4 L375.5,193.4 L376.6,193.4 L377.7,193.4 L378.8,193.4 L379.9,193.4 L381.0,193.4 L382.1,193.4 L383.2,193.4 L384.4,193.4 L385.5,193.5 L386.6,193.5 L387.7,193.5 L388.8,193.5 L389.9,193.5 L391.0,193.5 L392.1,193.5 L393.3,193.4 L394.4,193.3 L395.5,193.2 L396.6,192.9 L397.7,192.6 L398.8,192.1 L399.9,191.4 L401.1,190.6 L402.2,189.7 L403.3,188.6 L404.4,187.5 L405.5,186.3 L406.6,185.2 L407.7,184.2 L408.8,183.5 L409.9,183.0 L411.1,182.9 L412.2,183.1 L413.3,183.6 L414.4,184.5 L415.5,185.5 L416.6,186.8 L417.7,188.1 L418.9,189.4 L420.0,190.6 L421.1,191.8 L422.2,192.7 L423.3,193.6 L424.4,194.2 L425.5,194.7 L426.6,195.1 L427.8,195.4 L428.9,195.6 L430.0,195.8 L431.1,195.9 L432.2,195.9 L433.3,195.9 L434.4,196.0 L435.5,196.0 L436.6,196.0 L437.8,196.0 L438.9,196.0 L440.0,196.0 L441.1,196.0 L442.2,196.0 L443.3,196.0 L444.4,196.0 L445.5,196.0 L446.7,196.0 L447.8,196.0 L448.9,196.0 L450.0,196.0 L450.0,196 L272.0,196 Z"/>
+<path class="stk-acc" d="M272.0,196.0 L273.1,196.0 L274.2,196.0 L275.3,196.0 L276.4,196.0 L277.6,196.0 L278.7,196.0 L279.8,195.9 L280.9,195.9 L282.0,195.7 L283.1,195.4 L284.2,194.7 L285.4,193.6 L286.5,191.7 L287.6,188.6 L288.7,183.8 L289.8,176.9 L290.9,167.4 L292.0,155.2 L293.1,140.5 L294.2,124.0 L295.4,106.9 L296.5,90.9 L297.6,77.7 L298.7,68.9 L299.8,65.9 L300.9,68.9 L302.0,77.5 L303.1,90.6 L304.3,106.6 L305.4,123.6 L306.5,139.9 L307.6,154.5 L308.7,166.5 L309.8,175.8 L310.9,182.5 L312.0,187.1 L313.2,190.0 L314.3,191.8 L315.4,192.8 L316.5,193.3 L317.6,193.5 L318.7,193.6 L319.8,193.6 L320.9,193.6 L322.1,193.5 L323.2,193.5 L324.3,193.5 L325.4,193.5 L326.5,193.4 L327.6,193.4 L328.7,193.4 L329.9,193.4 L331.0,193.4 L332.1,193.4 L333.2,193.4 L334.3,193.4 L335.4,193.4 L336.5,193.4 L337.6,193.4 L338.8,193.4 L339.9,193.4 L341.0,193.4 L342.1,193.4 L343.2,193.4 L344.3,193.4 L345.4,193.4 L346.5,193.4 L347.7,193.4 L348.8,193.4 L349.9,193.4 L351.0,193.4 L352.1,193.4 L353.2,193.4 L354.3,193.4 L355.4,193.4 L356.6,193.4 L357.7,193.4 L358.8,193.4 L359.9,193.4 L361.0,193.4 L362.1,193.4 L363.2,193.4 L364.3,193.4 L365.4,193.4 L366.6,193.4 L367.7,193.4 L368.8,193.4 L369.9,193.4 L371.0,193.4 L372.1,193.4 L373.2,193.4 L374.4,193.4 L375.5,193.4 L376.6,193.4 L377.7,193.4 L378.8,193.4 L379.9,193.4 L381.0,193.4 L382.1,193.4 L383.2,193.4 L384.4,193.4 L385.5,193.5 L386.6,193.5 L387.7,193.5 L388.8,193.5 L389.9,193.5 L391.0,193.5 L392.1,193.5 L393.3,193.4 L394.4,193.3 L395.5,193.2 L396.6,192.9 L397.7,192.6 L398.8,192.1 L399.9,191.4 L401.1,190.6 L402.2,189.7 L403.3,188.6 L404.4,187.5 L405.5,186.3 L406.6,185.2 L407.7,184.2 L408.8,183.5 L409.9,183.0 L411.1,182.9 L412.2,183.1 L413.3,183.6 L414.4,184.5 L415.5,185.5 L416.6,186.8 L417.7,188.1 L418.9,189.4 L420.0,190.6 L421.1,191.8 L422.2,192.7 L423.3,193.6 L424.4,194.2 L425.5,194.7 L426.6,195.1 L427.8,195.4 L428.9,195.6 L430.0,195.8 L431.1,195.9 L432.2,195.9 L433.3,195.9 L434.4,196.0 L435.5,196.0 L436.6,196.0 L437.8,196.0 L438.9,196.0 L440.0,196.0 L441.1,196.0 L442.2,196.0 L443.3,196.0 L444.4,196.0 L445.5,196.0 L446.7,196.0 L447.8,196.0 L448.9,196.0 L450.0,196.0"/>
+<path class="s-t" d="M272,196 H456"/>
+<path class="s-t" d="M272,196 V56"/>
+<text class="lblb" x="361" y="34" text-anchor="middle">STOJÍ PRED S FÁZOU</text>
+<text class="sub" x="299.812" y="212" text-anchor="middle">2C</text>
+<text class="sub" x="355.438" y="212" text-anchor="middle">S</text>
+<text class="sub" x="411.062" y="212" text-anchor="middle">4C</text>
+<text class="sub" x="361" y="232" text-anchor="middle">bunky sa hromadia pri 2C</text>
+<path class="cell" d="M500.0,196.0 L501.1,196.0 L502.2,196.0 L503.3,196.0 L504.4,196.0 L505.6,196.0 L506.7,196.0 L507.8,196.0 L508.9,196.0 L510.0,195.9 L511.1,195.9 L512.2,195.7 L513.4,195.5 L514.5,195.0 L515.6,194.4 L516.7,193.3 L517.8,191.8 L518.9,189.7 L520.0,187.0 L521.1,183.8 L522.2,180.1 L523.4,176.3 L524.5,172.8 L525.6,169.9 L526.7,167.9 L527.8,167.2 L528.9,167.8 L530.0,169.6 L531.1,172.4 L532.3,175.8 L533.4,179.4 L534.5,182.9 L535.6,185.9 L536.7,188.3 L537.8,190.1 L538.9,191.4 L540.0,192.1 L541.2,192.6 L542.3,192.7 L543.4,192.8 L544.5,192.7 L545.6,192.6 L546.7,192.5 L547.8,192.4 L549.0,192.4 L550.1,192.3 L551.2,192.3 L552.3,192.2 L553.4,192.2 L554.5,192.2 L555.6,192.2 L556.7,192.1 L557.9,192.1 L559.0,192.1 L560.1,192.1 L561.2,192.1 L562.3,192.1 L563.4,192.1 L564.5,192.1 L565.6,192.1 L566.8,192.1 L567.9,192.1 L569.0,192.1 L570.1,192.1 L571.2,192.1 L572.3,192.1 L573.4,192.1 L574.5,192.1 L575.6,192.1 L576.8,192.1 L577.9,192.1 L579.0,192.1 L580.1,192.1 L581.2,192.1 L582.3,192.1 L583.4,192.1 L584.5,192.1 L585.7,192.1 L586.8,192.1 L587.9,192.1 L589.0,192.1 L590.1,192.1 L591.2,192.1 L592.3,192.1 L593.5,192.1 L594.6,192.1 L595.7,192.1 L596.8,192.1 L597.9,192.1 L599.0,192.1 L600.1,192.1 L601.2,192.1 L602.4,192.1 L603.5,192.1 L604.6,192.1 L605.7,192.1 L606.8,192.1 L607.9,192.1 L609.0,192.1 L610.1,192.1 L611.2,192.1 L612.4,192.1 L613.5,192.1 L614.6,192.1 L615.7,192.0 L616.8,191.8 L617.9,191.5 L619.0,191.0 L620.1,190.2 L621.3,188.9 L622.4,187.1 L623.5,184.4 L624.6,180.7 L625.7,175.8 L626.8,169.4 L627.9,161.5 L629.0,152.0 L630.2,141.0 L631.3,128.9 L632.4,116.1 L633.5,103.3 L634.6,91.2 L635.7,80.8 L636.8,72.6 L638.0,67.5 L639.1,65.8 L640.2,67.6 L641.3,72.9 L642.4,81.1 L643.5,91.8 L644.6,104.0 L645.7,117.0 L646.9,130.0 L648.0,142.4 L649.1,153.6 L650.2,163.4 L651.3,171.6 L652.4,178.3 L653.5,183.5 L654.6,187.4 L655.8,190.2 L656.9,192.2 L658.0,193.6 L659.1,194.5 L660.2,195.1 L661.3,195.5 L662.4,195.7 L663.5,195.8 L664.6,195.9 L665.8,196.0 L666.9,196.0 L668.0,196.0 L669.1,196.0 L670.2,196.0 L671.3,196.0 L672.4,196.0 L673.5,196.0 L674.7,196.0 L675.8,196.0 L676.9,196.0 L678.0,196.0 L678.0,196 L500.0,196 Z"/>
+<path class="stk-acc" d="M500.0,196.0 L501.1,196.0 L502.2,196.0 L503.3,196.0 L504.4,196.0 L505.6,196.0 L506.7,196.0 L507.8,196.0 L508.9,196.0 L510.0,195.9 L511.1,195.9 L512.2,195.7 L513.4,195.5 L514.5,195.0 L515.6,194.4 L516.7,193.3 L517.8,191.8 L518.9,189.7 L520.0,187.0 L521.1,183.8 L522.2,180.1 L523.4,176.3 L524.5,172.8 L525.6,169.9 L526.7,167.9 L527.8,167.2 L528.9,167.8 L530.0,169.6 L531.1,172.4 L532.3,175.8 L533.4,179.4 L534.5,182.9 L535.6,185.9 L536.7,188.3 L537.8,190.1 L538.9,191.4 L540.0,192.1 L541.2,192.6 L542.3,192.7 L543.4,192.8 L544.5,192.7 L545.6,192.6 L546.7,192.5 L547.8,192.4 L549.0,192.4 L550.1,192.3 L551.2,192.3 L552.3,192.2 L553.4,192.2 L554.5,192.2 L555.6,192.2 L556.7,192.1 L557.9,192.1 L559.0,192.1 L560.1,192.1 L561.2,192.1 L562.3,192.1 L563.4,192.1 L564.5,192.1 L565.6,192.1 L566.8,192.1 L567.9,192.1 L569.0,192.1 L570.1,192.1 L571.2,192.1 L572.3,192.1 L573.4,192.1 L574.5,192.1 L575.6,192.1 L576.8,192.1 L577.9,192.1 L579.0,192.1 L580.1,192.1 L581.2,192.1 L582.3,192.1 L583.4,192.1 L584.5,192.1 L585.7,192.1 L586.8,192.1 L587.9,192.1 L589.0,192.1 L590.1,192.1 L591.2,192.1 L592.3,192.1 L593.5,192.1 L594.6,192.1 L595.7,192.1 L596.8,192.1 L597.9,192.1 L599.0,192.1 L600.1,192.1 L601.2,192.1 L602.4,192.1 L603.5,192.1 L604.6,192.1 L605.7,192.1 L606.8,192.1 L607.9,192.1 L609.0,192.1 L610.1,192.1 L611.2,192.1 L612.4,192.1 L613.5,192.1 L614.6,192.1 L615.7,192.0 L616.8,191.8 L617.9,191.5 L619.0,191.0 L620.1,190.2 L621.3,188.9 L622.4,187.1 L623.5,184.4 L624.6,180.7 L625.7,175.8 L626.8,169.4 L627.9,161.5 L629.0,152.0 L630.2,141.0 L631.3,128.9 L632.4,116.1 L633.5,103.3 L634.6,91.2 L635.7,80.8 L636.8,72.6 L638.0,67.5 L639.1,65.8 L640.2,67.6 L641.3,72.9 L642.4,81.1 L643.5,91.8 L644.6,104.0 L645.7,117.0 L646.9,130.0 L648.0,142.4 L649.1,153.6 L650.2,163.4 L651.3,171.6 L652.4,178.3 L653.5,183.5 L654.6,187.4 L655.8,190.2 L656.9,192.2 L658.0,193.6 L659.1,194.5 L660.2,195.1 L661.3,195.5 L662.4,195.7 L663.5,195.8 L664.6,195.9 L665.8,196.0 L666.9,196.0 L668.0,196.0 L669.1,196.0 L670.2,196.0 L671.3,196.0 L672.4,196.0 L673.5,196.0 L674.7,196.0 L675.8,196.0 L676.9,196.0 L678.0,196.0"/>
+<path class="s-t" d="M500,196 H684"/>
+<path class="s-t" d="M500,196 V56"/>
+<text class="lblb" x="589" y="34" text-anchor="middle">STOJÍ PRED MITÓZOU</text>
+<text class="sub" x="527.812" y="212" text-anchor="middle">2C</text>
+<text class="sub" x="583.438" y="212" text-anchor="middle">S</text>
+<text class="sub" x="639.062" y="212" text-anchor="middle">4C</text>
+<text class="sub" x="589" y="232" text-anchor="middle">bunky sa hromadia pri 4C</text>
+<text class="sub" transform="translate(24,130) rotate(-90)" text-anchor="middle">počet buniek</text>
+<text class="sub" x="360" y="254" text-anchor="middle">množstvo DNA v bunke: 2C = G1, 4C = G2 a mitóza</text>
+
+</svg>

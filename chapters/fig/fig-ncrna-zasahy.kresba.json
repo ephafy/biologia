@@ -1,0 +1,16 @@
+{
+  "titul": "Zásahy do RNA podľa toho, čo urobia s jej hladinou. Pridať: mimic dodá chýbajúcu supresorovú miRNA. Zablokovať: antagomiR zablokuje onkomiR, špongia miRNA vychytá a antisense oligonukleotid zakryje miesto na mRNA, takže preklad stojí alebo sa zmení zostrih. Odbúrať: siRNA a shRNA vedú AGO2, ktorý mRNA rozreže, a antisense oligonukleotid privolá RNázu H. Gén v DNA ostáva vo všetkých prípadoch rovnaký.",
+  "sirka": 720,
+  "rady": [
+    [ { "id": "hl", "nazov": "HLADINA RNA V BUNKE", "text": ["miRNA alebo mRNA"], "trieda": "bx-k", "odkaz": "#sec-25-7" } ],
+    [ { "id": "prid", "nazov": "↑ PRIDAŤ", "text": ["mimic: chýbajúca", "supresorová miRNA"], "trieda": "bx-m" },
+      { "id": "blok", "nazov": "ZABLOKOVAŤ", "text": ["antagomiR proti onkomiR", "špongia vychytá miRNA", "ASO zakryje miesto"], "trieda": "bx-c" },
+      { "id": "odb", "nazov": "↓ ODBÚRAŤ", "text": ["siRNA, shRNA → AGO2 reže", "ASO → RNáza H"], "trieda": "bx-c" } ]
+  ],
+  "sipky": [
+    { "od": "hl", "do": "prid" },
+    { "od": "hl", "do": "blok" },
+    { "od": "hl", "do": "odb" }
+  ],
+  "pata": "Gén v DNA ostáva rovnaký; DNA mení až knock-out či knock-in (kap. 55)."
+}

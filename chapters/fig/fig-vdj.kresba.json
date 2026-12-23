@@ -1,0 +1,19 @@
+{
+  "titul": "V(D)J rekombinácia v lokuse ťažkého reťazca IGH. V zárodočnej DNA ležia oddelene segmenty V, D, J a gény C (Cμ najbližšie k J); každý segment lemuje rekombinačná signálna sekvencia s medzerníkom 12 alebo 23 nukleotidov. Prvý strih: RAG1 a RAG2 prestrihnú pri dvojici RSS 12 a 23, NHEJ spojí D s J a DNA medzi nimi sa vystrihne ako kruh mimo chromozómu (pri TCR sa takému kruhu hovorí TREC). Druhý strih spojí V s DJ a vznikne jedinečný exón VDJ. Prepis od V po Cμ a zostrih dajú mRNA a z nej reťazec μ, takže B-lymfocyt nesie na povrchu IgM.",
+  "sirka": 720,
+  "rady": [
+    [ { "id": "z", "nazov": "ZÁRODOČNÁ DNA (IGH)", "text": ["V … V · D … D · J1–J6 · Cμ Cδ Cγ …", "pri každom segmente RSS 12 alebo 23"], "trieda": "bx-k", "odkaz": "#sub-49-3-1" } ],
+    [ { "id": "s1", "nazov": "1. STRIH: D–J", "text": ["RAG1/2 pri RSS 12 a 23,", "NHEJ spojí konce"], "trieda": "bx-c", "odkaz": "#sub-49-3-2" },
+      { "id": "kr", "nazov": "VYSTRIHNUTÁ DNA", "text": ["kruh mimo chromozómu", "(pri TCR: TREC)"], "trieda": "bx-k", "odkaz": "#sub-49-9-1" } ],
+    [ { "id": "s2", "nazov": "2. STRIH: V–DJ", "text": ["ďalší pár RSS 12/23", "→ jedinečný exón VDJ"], "trieda": "bx-c", "odkaz": "#sub-49-3-2" } ],
+    [ { "id": "pr", "nazov": "PREPIS A ZOSTRIH", "text": ["VDJ … Cμ → mRNA"], "trieda": "bx-m", "odkaz": "#sub-49-3-2" } ],
+    [ { "id": "mu", "nazov": "REŤAZEC μ", "text": ["IgM na povrchu B-lymfocytu"], "trieda": "bx-m", "odkaz": "#sec-49-4" } ]
+  ],
+  "sipky": [
+    { "od": "z", "do": "s1" },
+    { "od": "s1", "do": "kr", "styl": "arwd" },
+    { "od": "s1", "do": "s2" },
+    { "od": "s2", "do": "pr" },
+    { "od": "pr", "do": "mu" }
+  ]
+}

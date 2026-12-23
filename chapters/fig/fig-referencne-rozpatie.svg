@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="12 25.5 685.6 313.8" role="img" aria-labelledby="tfigreferencnerozpatie">
+<style data-standalone="1">
+svg{--paper:#fff;--raised:#fff;--on-accent:#fff;--color-bg:#f3f2f2;--color-surface:#eae9e9;--color-text:#201e1d;--color-accent:#0088b0;--color-accent-2:#d6006c;--color-divider:color-mix(in srgb,var(--color-text) 16%,transparent);--color-neutral-100:#f8f4f4;--color-neutral-200:#eae7e7;--color-neutral-300:#d7d3d3;--color-neutral-400:#bab6b6;--color-neutral-500:#9b9797;--color-neutral-600:#7d7979;--color-neutral-700:#605d5d;--color-neutral-800:#444141;--color-neutral-900:#2d2b2b;--color-accent-100:#e9f8ff;--color-accent-200:#cbeeff;--color-accent-300:#99e0ff;--color-accent-400:#62c5ee;--color-accent-500:#38a6cf;--color-accent-600:#1186ac;--color-accent-700:#006786;--color-accent-800:#004961;--color-accent-900:#0a303e;--color-accent-2-100:#fff1f4;--color-accent-2-200:#ffdee6;--color-accent-2-300:#ffc0d0;--color-accent-2-400:#ff90b1;--color-accent-2-500:#ff458e;--color-accent-2-600:#d82071;--color-accent-2-700:#aa0b56;--color-accent-2-800:#790e3d;--color-accent-2-900:#4b1528;--color-process-yellow:#edbb00;--font-heading:"Source Serif 4",system-ui,serif;--font-heading-weight:600;--font-body:"Source Serif 4",system-ui,serif;--font-mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;--space-1:5px;--space-2:10px;--space-3:15px;--space-4:20px;--space-6:30px;--space-8:40px;--radius-sm:1px;--radius-md:2px;--radius-lg:4px;--shadow-sm:0 1px 2px color-mix(in srgb,rgb(45,43,43) 14%,transparent);--shadow-md:0 3px 10px color-mix(in srgb,rgb(45,43,43) 16%,transparent);--shadow-lg:0 12px 32px color-mix(in srgb,rgb(45,43,43) 22%,transparent);--color-accent:#a1306e;--color-accent-2:#4f46a8;--color-accent-100:#f7eef3;--color-accent-200:#efdce6;--color-accent-300:#deb7cc;--color-accent-400:#cb8daf;--color-accent-500:#b65e8e;--color-accent-600:#a1306e;--color-accent-700:#84275a;--color-accent-800:#641e44;--color-accent-900:#40132c;--color-accent-2-100:#f1f0f8;--color-accent-2-200:#e1e0f0;--color-accent-2-300:#c1bee1;--color-accent-2-400:#9e99cf;--color-accent-2-500:#766fbb;--color-accent-2-600:#4f46a8;--color-accent-2-700:#41398a;--color-accent-2-800:#312b68;--color-accent-2-900:#201c43;--site-accent:#a1306e;--site-accent-2:#4f46a8;font-family:"Source Serif 4",Georgia,serif}
+svg{margin:12px 0;break-inside:avoid;max-width:700px}
+svg{width:100%;height:auto;display:block;font-family:var(--font-body)}
+.ax{stroke:var(--color-neutral-400);stroke-width:1}
+.grid{stroke:var(--color-neutral-300);stroke-width:1;stroke-dasharray:2 3}
+.ser{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.s-c{stroke:var(--color-accent)}
+.s-m{stroke:var(--color-accent-2)}
+.s-k{stroke:var(--color-neutral-700)}
+.f-c{fill:var(--color-accent);opacity:.13}
+.f-m{fill:var(--color-accent-2);opacity:.13}
+.band-c{fill:var(--color-accent-100)}
+.band-m{fill:var(--color-accent-2-100)}
+.tick{font-size:9.5px;fill:var(--color-neutral-600);font-variant-numeric:tabular-nums}
+.lbl{font-size:10.5px;fill:var(--color-neutral-800)}
+.lbl-c{font-size:10.5px;fill:var(--color-accent-700)}
+.lbl-m{font-size:10.5px;fill:var(--color-accent-2-700)}
+.cap{font-size:9.5px;fill:var(--color-neutral-600);letter-spacing:.08em;text-transform:uppercase}
+.mark{stroke:var(--color-neutral-800);stroke-width:1;stroke-dasharray:3 3}
+.bar-c{fill:var(--color-accent-500)}
+.bar-m{fill:var(--color-accent-2-500)}
+.bx{fill:var(--color-neutral-200)}
+.bx-c{fill:var(--color-accent-200)}
+.bx-m{fill:var(--color-accent-2-200)}
+.bx-k{fill:var(--color-neutral-100);stroke:var(--color-neutral-400)}
+.mk{fill:var(--color-neutral-700)}
+.arw{fill:none;stroke:var(--color-neutral-700);stroke-width:1.5}
+.arwd{fill:none;stroke:var(--color-neutral-600);stroke-width:1.3;stroke-dasharray:5 4}
+.cell{fill:var(--color-accent-100);stroke:var(--color-accent-600);stroke-width:1.5}
+.nuc{fill:var(--color-accent-400);stroke:var(--color-accent-800);stroke-width:1}
+.cellm{fill:var(--color-accent-2-100);stroke:var(--color-accent-2-600);stroke-width:1.5}
+.nucm{fill:var(--color-accent-2-500);stroke:var(--color-accent-2-800);stroke-width:1}
+.dot{fill:var(--color-neutral-700)}
+.dotm{fill:var(--color-accent-2-600)}
+.lblb{font-size:11px;font-weight:600;fill:var(--color-neutral-900)}
+.sub{font-size:9.5px;fill:var(--color-neutral-700)}
+.zone-r{fill:var(--color-accent-2-100)}
+.zone-i{fill:var(--color-accent-100)}
+.s-d{stroke:var(--color-neutral-700);stroke-dasharray:6 4}
+.s-t{stroke:var(--color-neutral-700);stroke-dasharray:2 4}
+.fill-acc{fill:var(--color-accent-500)}
+.fill-acc2{fill:var(--color-accent-2-500)}
+.stk-acc{fill:none;stroke:var(--color-accent-600);stroke-width:2}
+.stk-acc2{fill:none;stroke:var(--color-accent-2-600);stroke-width:2}
+.stk-n{fill:none;stroke:var(--color-neutral-600);stroke-width:1.3}
+svg{--sch-koe:#fae28c;--sch-koe-s:#c2940a;--sch-koe-t:#3a2d00;--sch-akt:#1f7d38;--sch-inh:#cd2b26}
+.bd{fill:none;stroke:var(--color-neutral-900);stroke-width:1.25;stroke-linecap:round}
+.bd.bb{stroke-width:3.6;stroke-linecap:butt}
+.wg{fill:var(--color-neutral-900);stroke:var(--color-neutral-900);stroke-width:.5;stroke-linejoin:round}
+.at{font-size:10.5px;fill:var(--color-neutral-900)}
+.at .ix{font-size:7.4px}
+.pc{fill:var(--paper);stroke:var(--color-neutral-900);stroke-width:1.1}
+.at.pt{font-size:9px;font-weight:600}
+.nm{font-size:7px;fill:var(--color-neutral-600)}
+.bd.hl{stroke:var(--color-accent-600);stroke-width:1.7}
+.bd.bb.hl{stroke-width:3.6}
+.wg.hl{fill:var(--color-accent-600);stroke:var(--color-accent-600)}
+.at.hl{fill:var(--color-accent-700);font-weight:600}
+.pc.hl{fill:var(--color-accent-100);stroke:var(--color-accent-600);stroke-width:1.5}
+.bd.hl2{stroke:var(--color-accent-2-600);stroke-width:1.7}
+.bd.bb.hl2{stroke-width:3.6}
+.wg.hl2{fill:var(--color-accent-2-600);stroke:var(--color-accent-2-600)}
+.at.hl2{fill:var(--color-accent-2-700);font-weight:600}
+.pc.hl2{fill:var(--color-accent-2-100);stroke:var(--color-accent-2-600);stroke-width:1.5}
+.t-zv{font-size:10.5px;font-weight:700;fill:var(--color-accent-700)}
+.t-zv2{font-size:10.5px;font-weight:700;fill:var(--color-accent-2-700)}
+.mk-zv{fill:var(--color-accent-500)}
+.zv-s{fill:none;stroke:var(--color-accent-500);stroke-width:1.2}
+.zv2-s{fill:none;stroke:var(--color-accent-2-500);stroke-width:1.2}
+.halo{fill:none;stroke:var(--paper);stroke-width:5.5;stroke-linecap:butt}
+text.lem,.lem text{paint-order:stroke;stroke:var(--paper);stroke-width:4px;stroke-linejoin:round}
+.br-zv{fill:none;stroke:var(--color-accent-600);stroke-width:1.3}
+.br-zv2{fill:none;stroke:var(--color-accent-2-600);stroke-width:1.3}
+.mk-zv2{fill:var(--color-accent-2-500)}
+.mn{font-size:10.5px;font-weight:600;fill:var(--color-neutral-900)}
+.ms{font-size:9px;fill:var(--color-neutral-700)}
+.rx{fill:none;stroke:var(--color-neutral-800);stroke-width:1.5}
+.rx.nv{stroke:var(--color-neutral-900);stroke-width:2.8}
+.enz{font-size:10px;font-style:italic;fill:var(--color-accent-700)}
+.enz .kr{font-style:normal;font-weight:600;fill:var(--color-neutral-900)}
+.koe{fill:var(--sch-koe);stroke:var(--sch-koe-s);stroke-width:.8}
+.koet{font-size:9.5px;font-weight:600;fill:var(--sch-koe-t)}
+.koa{fill:none;stroke:var(--sch-koe-s);stroke-width:1.3}
+.akt{fill:none;stroke:var(--sch-akt);stroke-width:1.4;stroke-dasharray:5 3.5}
+.inh{fill:none;stroke:var(--sch-inh);stroke-width:1.4;stroke-dasharray:5 3.5}
+.vz{fill:none;stroke:var(--color-neutral-600);stroke-width:1.3;stroke-dasharray:5 3.5}
+.akt.plna,.inh.plna,.vz.plna{stroke-dasharray:none}
+.t-akt{font-size:10px;font-weight:600;fill:var(--sch-akt)}
+.t-inh{font-size:10px;font-weight:600;fill:var(--sch-inh)}
+.mk-nv{fill:var(--color-neutral-900)}
+.mk-n{fill:var(--color-neutral-600)}
+.mk-akt{fill:var(--sch-akt)}
+.mk-koe{fill:var(--sch-koe-s)}
+.mk-inh{fill:none;stroke:var(--sch-inh);stroke-width:2.2}
+.komp{fill:var(--color-neutral-100);stroke:var(--color-neutral-400);stroke-width:1;stroke-dasharray:2 3}
+.komp-m{fill:var(--color-accent-100);stroke:var(--color-accent-400);stroke-width:1.2}
+.rk,.rk-a{cursor:pointer;outline:none}
+.rk-hit{fill:transparent;stroke:transparent;stroke-width:14;pointer-events:all}
+.rk-b circle{fill:var(--color-accent-600);stroke:var(--paper);stroke-width:1.3}
+.rk-b path{fill:none;stroke:var(--on-accent);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.rk-b.rk-l circle{fill:var(--color-neutral-700)}
+.rk.is-open>.rk-b .rk-v{display:none}
+.rk.is-open>.rk-b circle{fill:var(--color-accent-800)}
+.rk:hover>.rk-b circle,.rk:focus-visible>.rk-b circle{fill:var(--color-accent-800)}
+.rk-a:hover>.rk-b circle,.rk-a:focus-visible>.rk-b circle{fill:var(--color-neutral-900)}
+.rk:hover>rect:not(.rk-hit),.rk-a:hover>rect:not(.rk-hit),.rk:focus-visible>rect:not(.rk-hit),.rk-a:focus-visible>rect:not(.rk-hit),.rk.is-open>rect:not(.rk-hit){stroke:var(--color-accent-600);stroke-width:1.4}
+.rk:hover>.rk-hit,.rk-a:hover>.rk-hit,.rk:focus-visible>.rk-hit,.rk-a:focus-visible>.rk-hit{fill:var(--color-accent-100)}
+.rk-panel{display:none}
+.rk-panel.is-open{display:inline}
+.rk-bg{fill:var(--color-neutral-100)}
+.rk-line{fill:none;stroke:var(--color-accent-600);stroke-width:1.5}
+.rk-t{font-size:10.5px;font-weight:600;letter-spacing:.02em;fill:var(--color-accent-800)}
+.rk-x circle{fill:var(--paper);stroke:var(--color-neutral-400);stroke-width:1}
+.rk-x path{fill:none;stroke:var(--color-neutral-700);stroke-width:1.5;stroke-linecap:round}
+.rk-x:hover circle,.rk-x:focus-visible circle{stroke:var(--color-accent-600);fill:var(--color-accent-100)}
+.rk-n{font-size:9.5px;fill:var(--color-neutral-800)}
+.rk-n b,.rk-n .b{font-weight:600}
+a[href]{cursor:pointer}
+a[href] rect{transition:stroke-width .15s, filter .15s}
+a[href]:hover rect,a[href]:focus-visible rect{stroke-width:2.2;filter:brightness(.96)}
+a[href]:focus-visible{outline:none}
+</style>
+<title id="tfigreferencnerozpatie">Normálne rozdelenie sodíka v sére zdravých ľudí vypočítané pre priemer 140 a SD 2,5 mmol/l. Stredná plocha od 135 do 145 mmol/l je referenčné rozpätie, priemer plus mínus 1,96 SD, 95 percent zdravých. Na každom okraji ostáva 2,5 percenta zdravých. Výsledok 146 mmol/l leží nad rozpätím, z-skóre je plus 2,4. Pod osou: medzi plus a mínus 1 SD je 68,3 percenta ľudí, medzi 2 SD 95,5 percenta, medzi 3 SD 99,7 percenta.</title>
+<defs><marker id="mfigreferencnerozpatie" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="mk"/></marker></defs>
+<path class="zone-i" d="M178.7,232 L178.7,207.4 L183.2,204.9 L187.8,202.3 L192.3,199.5 L196.8,196.6 L201.4,193.4 L205.9,190.1 L210.4,186.5 L215.0,182.9 L219.5,179.0 L224.0,175.0 L228.6,170.8 L233.1,166.5 L237.6,162.0 L242.2,157.4 L246.7,152.7 L251.2,147.9 L255.8,143.0 L260.3,138.0 L264.8,133.1 L269.4,128.1 L273.9,123.1 L278.4,118.1 L282.9,113.3 L287.5,108.5 L292.0,103.8 L296.5,99.2 L301.1,94.8 L305.6,90.7 L310.1,86.7 L314.7,83.0 L319.2,79.6 L323.7,76.4 L328.3,73.6 L332.8,71.1 L337.3,69.0 L341.9,67.2 L346.4,65.8 L350.9,64.8 L355.5,64.2 L360.0,64.0 L364.5,64.2 L369.1,64.8 L373.6,65.8 L378.1,67.2 L382.7,69.0 L387.2,71.1 L391.7,73.6 L396.3,76.4 L400.8,79.6 L405.3,83.0 L409.9,86.7 L414.4,90.7 L418.9,94.8 L423.5,99.2 L428.0,103.8 L432.5,108.5 L437.1,113.3 L441.6,118.1 L446.1,123.1 L450.6,128.1 L455.2,133.1 L459.7,138.0 L464.2,143.0 L468.8,147.9 L473.3,152.7 L477.8,157.4 L482.4,162.0 L486.9,166.5 L491.4,170.8 L496.0,175.0 L500.5,179.0 L505.0,182.9 L509.6,186.5 L514.1,190.1 L518.6,193.4 L523.2,196.6 L527.7,199.5 L532.2,202.3 L536.8,204.9 L541.3,207.4 L541.3,232 Z"/>
+<path class="fill-acc2" d="M34.4,232 L34.4,231.7 L36.2,231.6 L38.0,231.6 L39.8,231.6 L41.6,231.6 L43.4,231.5 L45.2,231.5 L47.0,231.5 L48.8,231.4 L50.6,231.4 L52.4,231.3 L54.2,231.3 L56.0,231.2 L57.8,231.2 L59.7,231.1 L61.5,231.1 L63.3,231.0 L65.1,231.0 L66.9,230.9 L68.7,230.8 L70.5,230.7 L72.3,230.7 L74.1,230.6 L75.9,230.5 L77.7,230.4 L79.5,230.3 L81.3,230.2 L83.1,230.1 L84.9,230.0 L86.7,229.9 L88.5,229.7 L90.3,229.6 L92.1,229.5 L93.9,229.3 L95.7,229.2 L97.5,229.0 L99.3,228.8 L101.1,228.7 L102.9,228.5 L104.7,228.3 L106.5,228.1 L108.4,227.8 L110.2,227.6 L112.0,227.4 L113.8,227.1 L115.6,226.9 L117.4,226.6 L119.2,226.3 L121.0,226.0 L122.8,225.7 L124.6,225.4 L126.4,225.1 L128.2,224.7 L130.0,224.4 L131.8,224.0 L133.6,223.6 L135.4,223.2 L137.2,222.8 L139.0,222.3 L140.8,221.9 L142.6,221.4 L144.4,220.9 L146.2,220.4 L148.0,219.8 L149.8,219.3 L151.6,218.7 L153.4,218.1 L155.3,217.5 L157.1,216.9 L158.9,216.2 L160.7,215.5 L162.5,214.8 L164.3,214.1 L166.1,213.3 L167.9,212.6 L169.7,211.8 L171.5,210.9 L173.3,210.1 L175.1,209.2 L176.9,208.3 L178.7,207.4 L178.7,232 Z"/>
+<path class="fill-acc2" d="M541.3,232 L541.3,207.4 L543.1,208.3 L544.9,209.2 L546.7,210.1 L548.5,210.9 L550.3,211.8 L552.1,212.6 L553.9,213.3 L555.7,214.1 L557.5,214.8 L559.3,215.5 L561.1,216.2 L562.9,216.9 L564.7,217.5 L566.6,218.1 L568.4,218.7 L570.2,219.3 L572.0,219.8 L573.8,220.4 L575.6,220.9 L577.4,221.4 L579.2,221.9 L581.0,222.3 L582.8,222.8 L584.6,223.2 L586.4,223.6 L588.2,224.0 L590.0,224.4 L591.8,224.7 L593.6,225.1 L595.4,225.4 L597.2,225.7 L599.0,226.0 L600.8,226.3 L602.6,226.6 L604.4,226.9 L606.2,227.1 L608.0,227.4 L609.8,227.6 L611.6,227.8 L613.5,228.1 L615.3,228.3 L617.1,228.5 L618.9,228.7 L620.7,228.8 L622.5,229.0 L624.3,229.2 L626.1,229.3 L627.9,229.5 L629.7,229.6 L631.5,229.7 L633.3,229.9 L635.1,230.0 L636.9,230.1 L638.7,230.2 L640.5,230.3 L642.3,230.4 L644.1,230.5 L645.9,230.6 L647.7,230.7 L649.5,230.7 L651.3,230.8 L653.1,230.9 L654.9,231.0 L656.7,231.0 L658.5,231.1 L660.3,231.1 L662.2,231.2 L664.0,231.2 L665.8,231.3 L667.6,231.3 L669.4,231.4 L671.2,231.4 L673.0,231.5 L674.8,231.5 L676.6,231.5 L678.4,231.6 L680.2,231.6 L682.0,231.6 L683.8,231.6 L685.6,231.7 L685.6,232 Z"/>
+<path class="stk-acc" d="M34.4,231.7 L37.7,231.6 L40.9,231.6 L44.2,231.5 L47.4,231.4 L50.7,231.4 L53.9,231.3 L57.2,231.2 L60.4,231.1 L63.7,231.0 L67.0,230.9 L70.2,230.8 L73.5,230.6 L76.7,230.5 L80.0,230.3 L83.2,230.1 L86.5,229.9 L89.8,229.6 L93.0,229.4 L96.3,229.1 L99.5,228.8 L102.8,228.5 L106.0,228.1 L109.3,227.7 L112.5,227.3 L115.8,226.8 L119.1,226.4 L122.3,225.8 L125.6,225.2 L128.8,224.6 L132.1,223.9 L135.3,223.2 L138.6,222.4 L141.8,221.6 L145.1,220.7 L148.4,219.7 L151.6,218.7 L154.9,217.6 L158.1,216.5 L161.4,215.2 L164.6,213.9 L167.9,212.6 L171.2,211.1 L174.4,209.6 L177.7,207.9 L180.9,206.2 L184.2,204.4 L187.4,202.5 L190.7,200.5 L193.9,198.5 L197.2,196.3 L200.5,194.0 L203.7,191.7 L207.0,189.2 L210.2,186.7 L213.5,184.1 L216.7,181.4 L220.0,178.6 L223.2,175.7 L226.5,172.7 L229.8,169.7 L233.0,166.5 L236.3,163.3 L239.5,160.1 L242.8,156.7 L246.0,153.3 L249.3,149.9 L252.6,146.4 L255.8,142.9 L259.1,139.4 L262.3,135.8 L265.6,132.2 L268.8,128.6 L272.1,125.1 L275.3,121.5 L278.6,117.9 L281.9,114.4 L285.1,110.9 L288.4,107.5 L291.6,104.2 L294.9,100.9 L298.1,97.7 L301.4,94.6 L304.6,91.5 L307.9,88.6 L311.2,85.9 L314.4,83.2 L317.7,80.7 L320.9,78.3 L324.2,76.1 L327.4,74.1 L330.7,72.2 L334.0,70.5 L337.2,69.0 L340.5,67.7 L343.7,66.6 L347.0,65.7 L350.2,64.9 L353.5,64.4 L356.7,64.1 L360.0,64.0 L363.3,64.1 L366.5,64.4 L369.8,64.9 L373.0,65.7 L376.3,66.6 L379.5,67.7 L382.8,69.0 L386.0,70.5 L389.3,72.2 L392.6,74.1 L395.8,76.1 L399.1,78.3 L402.3,80.7 L405.6,83.2 L408.8,85.9 L412.1,88.6 L415.4,91.5 L418.6,94.6 L421.9,97.7 L425.1,100.9 L428.4,104.2 L431.6,107.5 L434.9,110.9 L438.1,114.4 L441.4,117.9 L444.7,121.5 L447.9,125.1 L451.2,128.6 L454.4,132.2 L457.7,135.8 L460.9,139.4 L464.2,142.9 L467.4,146.4 L470.7,149.9 L474.0,153.3 L477.2,156.7 L480.5,160.1 L483.7,163.3 L487.0,166.5 L490.2,169.7 L493.5,172.7 L496.8,175.7 L500.0,178.6 L503.3,181.4 L506.5,184.1 L509.8,186.7 L513.0,189.2 L516.3,191.7 L519.5,194.0 L522.8,196.3 L526.1,198.5 L529.3,200.5 L532.6,202.5 L535.8,204.4 L539.1,206.2 L542.3,207.9 L545.6,209.6 L548.8,211.1 L552.1,212.6 L555.4,213.9 L558.6,215.2 L561.9,216.5 L565.1,217.6 L568.4,218.7 L571.6,219.7 L574.9,220.7 L578.2,221.6 L581.4,222.4 L584.7,223.2 L587.9,223.9 L591.2,224.6 L594.4,225.2 L597.7,225.8 L600.9,226.4 L604.2,226.8 L607.5,227.3 L610.7,227.7 L614.0,228.1 L617.2,228.5 L620.5,228.8 L623.7,229.1 L627.0,229.4 L630.2,229.6 L633.5,229.9 L636.8,230.1 L640.0,230.3 L643.3,230.5 L646.5,230.6 L649.8,230.8 L653.0,230.9 L656.3,231.0 L659.6,231.1 L662.8,231.2 L666.1,231.3 L669.3,231.4 L672.6,231.4 L675.8,231.5 L679.1,231.6 L682.3,231.6 L685.6,231.7"/>
+<path class="stk-acc" d="M178.7,232 V170"/>
+<path class="stk-acc" d="M541.3,232 V170"/>
+<text class="t-zv" x="360" y="136" text-anchor="middle">REFERENČNÉ ROZPÄTIE</text>
+<text class="lblb" x="360" y="153" text-anchor="middle">135 až 145 mmol/l</text>
+<text class="sub" x="360" y="169" text-anchor="middle">priemer ± 1,96 SD = 95 % zdravých</text>
+<text class="lbl-m" x="115.8" y="172" text-anchor="middle">2,5 % zdravých</text>
+<text class="sub" x="115.8" y="186" text-anchor="middle">pod rozpätím</text>
+<path class="stk-n" d="M134.3,192 L156.5,225.1"/>
+<path class="stk-acc2" d="M582,232 V74" style="stroke-width:2.4"/>
+<text class="t-zv2" x="582" y="46" text-anchor="middle">VÝSLEDOK 146 mmol/l</text>
+<text class="sub" x="582" y="62" text-anchor="middle">z = (146 − 140) / 2,5 = +2,4</text>
+<text class="lbl-m" x="594" y="172" text-anchor="start">2,5 % zdravých</text>
+<text class="sub" x="594" y="186" text-anchor="start">nad rozpätím</text>
+<path class="stk-n" d="M34.4,232 H685.6"/>
+<text class="sub" x="24" y="250" text-anchor="start">mmol/l</text>
+<text class="sub" x="24" y="266" text-anchor="start">SD</text>
+<path class="stk-n" d="M82.5,232 v5"/>
+<text class="at" x="82.5" y="250" text-anchor="middle">132,5</text>
+<text class="sub" x="82.5" y="266" text-anchor="middle">−3</text>
+<path class="stk-n" d="M175.0,232 v5"/>
+<text class="at" x="175" y="250" text-anchor="middle">135</text>
+<text class="sub" x="175" y="266" text-anchor="middle">−2</text>
+<path class="stk-n" d="M267.5,232 v5"/>
+<text class="at" x="267.5" y="250" text-anchor="middle">137,5</text>
+<text class="sub" x="267.5" y="266" text-anchor="middle">−1</text>
+<path class="stk-n" d="M360.0,232 v5"/>
+<text class="at" x="360" y="250" text-anchor="middle">140</text>
+<text class="sub" x="360" y="266" text-anchor="middle">priemer</text>
+<path class="stk-n" d="M452.5,232 v5"/>
+<text class="at" x="452.5" y="250" text-anchor="middle">142,5</text>
+<text class="sub" x="452.5" y="266" text-anchor="middle">+1</text>
+<path class="stk-n" d="M545.0,232 v5"/>
+<text class="at" x="545" y="250" text-anchor="middle">145</text>
+<text class="sub" x="545" y="266" text-anchor="middle">+2</text>
+<path class="stk-n" d="M637.5,232 v5"/>
+<text class="at" x="637.5" y="250" text-anchor="middle">147,5</text>
+<text class="sub" x="637.5" y="266" text-anchor="middle">+3</text>
+<path class="stk-n" d="M267.5,282 v8 M452.5,282 v8 M267.5,286 H318 M402,286 H452.5"/>
+<text class="at" x="360" y="290" text-anchor="middle">68,3 % ľudí</text>
+<path class="stk-n" d="M175.0,300 v8 M545.0,300 v8 M175.0,304 H318 M402,304 H545.0"/>
+<text class="at" x="360" y="308" text-anchor="middle">95,5 % ľudí</text>
+<path class="stk-n" d="M82.5,318 v8 M637.5,318 v8 M82.5,322 H318 M402,322 H637.5"/>
+<text class="at" x="360" y="326" text-anchor="middle">99,7 % ľudí</text>
+
+</svg>

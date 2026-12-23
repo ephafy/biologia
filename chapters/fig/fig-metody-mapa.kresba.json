@@ -1,0 +1,129 @@
+{
+  "titul": "Mapa kapitoly 53. Otázka rodiny alebo lekára určí dve veci. Úroveň otázky vyberie metódu: prejav znaku v rodine a u dvojčiat, chromozómy, DNA alebo bielkovinu (53.2). Adresát vyberie stratégiu: všetkým tehotným sa ponúka prenatálny skríning (53.4), novorodencom a nosičom skríning mimo gravidity (53.7); jedincovi s podozrením alebo pri riziku nad prahom patrí diagnostický odber buniek plodu alebo placenty (53.5), ktorý vyšetria metódy laboratória. Výsledok diagnostiky aj skríningu vyloží genetické poradenstvo a rozhodne rodina (53.3).",
+  "sirka": 720,
+  "rady": [
+    [
+      {
+        "id": "q",
+        "nazov": "OTÁZKA RODINY ALEBO LEKÁRA",
+        "text": [
+          "čo hľadáme a u koho"
+        ],
+        "trieda": "bx-k",
+        "odkaz": "#sec-53-1"
+      }
+    ],
+    [
+      {
+        "id": "m",
+        "nazov": "ČÍM: ÚROVEŇ · 53.2",
+        "text": [
+          "rodina, dvojčatá,",
+          "chromozóm, DNA, bielkovina"
+        ],
+        "trieda": "bx-m",
+        "odkaz": "#sec-53-2"
+      },
+      {
+        "id": "a",
+        "nazov": "KOHO: ADRESÁT",
+        "text": [
+          "skupina bez príznakov,",
+          "alebo jedinec s podozrením"
+        ],
+        "trieda": "bx-k"
+      }
+    ],
+    [
+      {
+        "id": "d",
+        "nazov": "DIAGNOSTIKA · 53.5",
+        "text": [
+          "klky, plodová voda,",
+          "pupočníková krv",
+          "výsledok = nález"
+        ],
+        "trieda": "bx-m",
+        "odkaz": "#sec-53-5"
+      },
+      {
+        "id": "s",
+        "nazov": "SKRÍNING TEHOTNÝCH · 53.4",
+        "text": [
+          "ultrazvuk, sérum, cfDNA",
+          "výsledok = riziko"
+        ],
+        "trieda": "bx-c",
+        "odkaz": "#sec-53-4"
+      },
+      {
+        "id": "n",
+        "nazov": "MIMO GRAVIDITY · 53.7",
+        "text": [
+          "novorodenec: kvapka krvi",
+          "nosič: enzým, DNA",
+          "výsledok = riziko"
+        ],
+        "trieda": "bx-c",
+        "odkaz": "#sec-53-7"
+      }
+    ],
+    [
+      {
+        "id": "p",
+        "nazov": "PORADENSTVO · 53.3",
+        "text": [
+          "výsledok vyloží,",
+          "rozhodne rodina"
+        ],
+        "trieda": "bx-k",
+        "odkaz": "#sec-53-3"
+      }
+    ]
+  ],
+  "sipky": [
+    {
+      "od": "q",
+      "do": "m",
+      "popis": "úroveň"
+    },
+    {
+      "od": "q",
+      "do": "a",
+      "popis": "adresát"
+    },
+    {
+      "od": "m",
+      "do": "d",
+      "popis": "metódy"
+    },
+    {
+      "od": "a",
+      "do": "d",
+      "popis": "s podozrením"
+    },
+    {
+      "od": "a",
+      "do": "s",
+      "popis": "tehotné"
+    },
+    {
+      "od": "a",
+      "do": "n",
+      "popis": "mimo gravidity"
+    },
+    {
+      "od": "s",
+      "do": "d",
+      "popis": "nad prahom · 53.6"
+    },
+    {
+      "od": "d",
+      "do": "p"
+    },
+    {
+      "od": "n",
+      "do": "p"
+    }
+  ]
+}

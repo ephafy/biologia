@@ -1,0 +1,68 @@
+{
+  "titul": "Mapa kapitoly 42: cesta vírusu. Hore virión – z čoho je (genóm, kapsida, prípadne obal) a aký nesie genóm (DNA alebo RNA, jedno- alebo dvojvláknový, sedem Baltimorových tried). Oboje určuje reprodukčný cyklus v bunke: receptor, prienik, syntéza, zostavenie, uvoľnenie. Z cyklu plynú dva následky: osud bunky (lýza, perzistencia, latencia, integrácia, transformácia) a zmena genómu vírusu v populácii (mutácia, rekombinácia, reasortment).",
+  "sirka": 720,
+  "rady": [
+    [
+      {
+        "id": "vir",
+        "nazov": "VIRIÓN · 42.2",
+        "text": [
+          "genóm, kapsida,",
+          "obal s glykoproteínmi"
+        ],
+        "trieda": "bx-k",
+        "odkaz": "#sec-42-2"
+      },
+      {
+        "id": "gen",
+        "nazov": "GENÓM · 42.3",
+        "text": [
+          "DNA/RNA, ss/ds, segmenty;",
+          "sedem tried podľa cesty k mRNA"
+        ],
+        "trieda": "bx-k",
+        "odkaz": "#sec-42-3"
+      }
+    ],
+    [
+      {
+        "id": "cyk",
+        "nazov": "CYKLUS V BUNKE · 42.4",
+        "text": [
+          "receptor → prienik → syntéza",
+          "→ zostavenie → uvoľnenie ⟳"
+        ],
+        "trieda": "bx-m",
+        "odkaz": "#sec-42-4"
+      }
+    ],
+    [
+      {
+        "id": "bun",
+        "nazov": "OSUD BUNKY · 42.5",
+        "text": [
+          "lýza, perzistencia, latencia,",
+          "integrácia, transformácia"
+        ],
+        "trieda": "bx-c",
+        "odkaz": "#sec-42-5"
+      },
+      {
+        "id": "zme",
+        "nazov": "ZMENA GENÓMU · 42.6–42.7",
+        "text": [
+          "mutácia, rekombinácia,",
+          "reasortment"
+        ],
+        "trieda": "bx-c",
+        "odkaz": "#sec-42-6"
+      }
+    ]
+  ],
+  "sipky": [
+    { "od": "vir", "do": "cyk" },
+    { "od": "gen", "do": "cyk" },
+    { "od": "cyk", "do": "bun" },
+    { "od": "cyk", "do": "zme" }
+  ]
+}

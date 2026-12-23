@@ -1,0 +1,21 @@
+{
+  "titul": "Mapa kapitoly 19. Hore tri druhy záťaže od najužšieho zásahu po najširší: žiarenie zmení elektrón, látka obsadí jedno miesto, teplota zmení slabé väzby v celej bunke. Všetky vedú k bunkovému stresu. Pod ním cesta bunky: prispôsobenie stresovou odpoveďou, potom vratné poškodenie a za bodom zlomu smrť bunky.",
+  "sirka": 720,
+  "rady": [
+    [ { "id": "ziar", "nazov": "ŽIARENIE · 19.2", "text": ["zmení elektrón"], "trieda": "bx-c", "odkaz": "#sec-19-2" },
+      { "id": "latka", "nazov": "LÁTKA · 19.3", "text": ["obsadí jedno miesto"], "trieda": "bx-c", "odkaz": "#sec-19-3" },
+      { "id": "tepl", "nazov": "TEPLOTA · 19.4", "text": ["zmení slabé väzby všade"], "trieda": "bx-c", "odkaz": "#sec-19-4" } ],
+    [ { "id": "stres", "nazov": "BUNKOVÝ STRES", "text": ["rozhoduje", "dávka a čas"], "trieda": "bx-k", "odkaz": "#sec-19-1" } ],
+    [ { "id": "prisp", "nazov": "PRISPÔSOBENIE · 19.5", "text": ["stresové bielkoviny stačia"], "trieda": "bx-m", "odkaz": "#sec-19-5" },
+      { "id": "vrat", "nazov": "VRATNÉ POŠKODENIE", "text": ["príčina zmizne,", "bunka sa zotaví"], "trieda": "bx-k", "odkaz": "#sec-19-1" },
+      { "id": "smrt", "nazov": "SMRŤ BUNKY · 19.6", "text": ["za bodom zlomu,", "jedna skôr než druhá"], "trieda": "bx-k", "odkaz": "#sec-19-6" } ]
+  ],
+  "sipky": [
+    { "od": "ziar", "do": "stres" },
+    { "od": "latka", "do": "stres" },
+    { "od": "tepl", "do": "stres" },
+    { "od": "stres", "do": "prisp" },
+    { "od": "prisp", "do": "vrat" },
+    { "od": "vrat", "do": "smrt" }
+  ]
+}

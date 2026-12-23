@@ -1,0 +1,21 @@
+{
+  "titul": "Tri osudy jednej chyby rozchodu chromozómov. Chyba (nondisjunkcia alebo anafázové oneskorenie) môže nastať v gaméte, teda v meióze I alebo II, najčastejšie u matky: potom má chromozóm navyše každá bunka tela, napríklad 47,XX,+21. Ak nastane po oplodnení v mitóze zygoty alebo embrya, vznikne mozaika dvoch bunkových línií, napríklad 46,XX/47,XX,+21, s miernejším obrazom alebo s líniou len v placente (CPM). Ak trizomická zygota jeden z troch chromozómov stratí, počet je opäť správny, ale oba chromozómy páru môžu byť od jedného rodiča (uniparentálna dizómia) – s poruchou imprintingu alebo odkrytou recesívnou chorobou.",
+  "sirka": 720,
+  "rady": [
+    [ { "id": "ch", "nazov": "CHYBA ROZCHODU · 41.3", "text": ["nondisjunkcia, anafázové oneskorenie"], "trieda": "bx-k", "odkaz": "#sec-41-3" } ],
+    [ { "id": "g", "nazov": "V GAMÉTE", "text": ["meióza I alebo II", "najčastejšie u matky"], "trieda": "bx-m", "odkaz": "#sub-41-3-1" },
+      { "id": "m", "nazov": "PO OPLODNENÍ", "text": ["mitóza zygoty", "alebo embrya"], "trieda": "bx-m", "odkaz": "#sub-41-3-2" },
+      { "id": "u", "nazov": "VYROVNANÁ", "text": ["trizomická zygota", "stratí jeden chromozóm"], "trieda": "bx-m", "odkaz": "#sub-41-3-3" } ],
+    [ { "id": "g2", "nazov": "CELÉ TELO", "text": ["47,XX,+21", "v každej bunke"], "trieda": "bx-c" },
+      { "id": "m2", "nazov": "MOZAIKA", "text": ["46,XX/47,XX,+21", "miernejšia, aj len placenta"], "trieda": "bx-c" },
+      { "id": "u2", "nazov": "UPD", "text": ["počet správny, pár od", "jedného rodiča"], "trieda": "bx-c" } ]
+  ],
+  "sipky": [
+    { "od": "ch", "do": "g" },
+    { "od": "ch", "do": "m" },
+    { "od": "ch", "do": "u" },
+    { "od": "g", "do": "g2" },
+    { "od": "m", "do": "m2" },
+    { "od": "u", "do": "u2", "popis": "imprinting, recesívna alela" }
+  ]
+}

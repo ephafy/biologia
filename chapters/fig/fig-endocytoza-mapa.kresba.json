@@ -1,0 +1,26 @@
+{
+  "titul": "Mapa kapitoly 10. Náklad vstupuje tromi cestami: endocytózou malým vačkom, fagocytózou a autofágiou. Malé vačky idú do endozómu, ten náklad roztriedi a pošle do lyzozómu. Fagocytóza a autofágia ústia priamo do lyzozómu. Peroxizóm pracuje bokom a látky oxiduje. Pod každou stanicou stojí sekcia o tom, čo sa stane pri poruche: receptor LDL a familiárna hypercholesterolémia, lyzozómové choroby, poruchy peroxizómu.",
+  "sirka": 720,
+  "nadpis": "CESTA NÁKLADU DO ROZKLADU",
+  "rady": [
+    [ { "id": "endo", "nazov": "MALÝ VAČOK · 10.2", "text": ["tekutina alebo náklad,", "ktorý vyberie receptor"], "trieda": "bx-m", "odkaz": "#sec-10-2" },
+      { "id": "fago", "nazov": "FAGOCYTÓZA · 10.5", "text": ["baktéria, mŕtva bunka"], "trieda": "bx-m", "odkaz": "#sec-10-5" },
+      { "id": "auto", "nazov": "AUTOFÁGIA · 10.7", "text": ["vlastné časti bunky"], "trieda": "bx-m", "odkaz": "#sec-10-7" } ],
+    [ { "id": "ez", "nazov": "ENDOZÓM · 10.3", "text": ["kyslosť oddelí", "náklad od receptora"], "trieda": "bx-c", "odkaz": "#sec-10-3" },
+      { "id": "lyz", "nazov": "LYZOZÓM · 10.6", "text": ["hydrolázy štiepia", "pri pH okolo 5"], "trieda": "bx-c", "odkaz": "#sec-10-6" },
+      { "id": "per", "nazov": "PEROXIZÓM · 10.9", "text": ["oxidázy a kataláza,", "peroxid vodíka"], "trieda": "bx-c", "odkaz": "#sec-10-9" } ],
+    [ { "id": "ldl", "nazov": "RECEPTOR LDL · 10.4", "text": ["familiárna", "hypercholesterolémia"], "trieda": "bx-k", "odkaz": "#sec-10-4" },
+      { "id": "cho", "nazov": "LYZOZÓMOVÉ CHOROBY · 10.8", "text": ["enzým chýba,", "substrát ostane"], "trieda": "bx-k", "odkaz": "#sec-10-8" },
+      { "id": "zel", "nazov": "ZELLWEGEROV SYNDRÓM · 10.9", "text": ["bielkoviny sa", "nedostanú dnu"], "trieda": "bx-k", "odkaz": "#sec-10-9" } ]
+  ],
+  "sipky": [
+    { "od": "endo", "do": "ez" },
+    { "od": "ez", "do": "lyz" },
+    { "od": "fago", "do": "lyz" },
+    { "od": "auto", "do": "lyz" },
+    { "od": "ez", "do": "ldl", "popis": "príklad" },
+    { "od": "lyz", "do": "cho", "popis": "porucha" },
+    { "od": "per", "do": "zel", "popis": "porucha" }
+  ],
+  "pata": "Do lyzozómu vedú tri cesty. Peroxizóm na ne nenadväzuje, látky berie z cytosolu."
+}

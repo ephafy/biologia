@@ -1,0 +1,18 @@
+{
+  "titul": "Mapa kapitoly 49. Adaptívna imunita potrebuje gén molekuly, ktorá antigén rozpozná alebo ukáže. Vľavo gény, ktoré si lymfocyt poskladá sám: protilátka a receptor B-lymfocytu (49.2 až 49.5) a receptor T-lymfocytu (49.6); každý klon má iný. Vpravo gény HLA zdedené od rodičov, rovnaké vo všetkých bunkách človeka (49.7) a odovzdávané v rodine ako haplotyp (49.8). Receptor T-lymfocytu vidí peptid na molekule HLA. Dole, čo prinesie porucha: ak gén receptora nefunguje, vznikne imunodeficiencia (49.9.1); ak sa HLA líši medzi ľuďmi, telo odmietne štep a niektoré alely zvyšujú riziko chorôb (49.8, 49.9.2).",
+  "sirka": 720,
+  "rady": [
+    [ { "id": "ai", "nazov": "ADAPTÍVNA IMUNITA", "text": ["gén molekuly, ktorá antigén", "rozpozná alebo ukáže"], "trieda": "bx-k", "odkaz": "#sec-49-1" } ],
+    [ { "id": "po", "nazov": "POSKLADANÝ V LYMFOCYTE", "text": ["protilátka, BCR (49.2–49.5)", "TCR (49.6)", "každý klon iný"], "trieda": "bx-c", "odkaz": "#sec-49-3" },
+      { "id": "zd", "nazov": "ZDEDENÝ OD RODIČOV", "text": ["HLA triedy I a II (49.7)", "haplotyp v rodine (49.8)", "rovnaký vo všetkých bunkách"], "trieda": "bx-m", "odkaz": "#sec-49-7" } ],
+    [ { "id": "nf", "nazov": "GÉN NEFUNGUJE", "text": ["SCID, XLA, hyper-IgM", "→ infekcie (49.9.1)"], "trieda": "bx-c", "odkaz": "#sub-49-9-1" },
+      { "id": "in", "nazov": "INÁ ALELA, INÝ ČLOVEK", "text": ["odmietnutie štepu (49.8)", "riziko chorôb (49.9.2)"], "trieda": "bx-m", "odkaz": "#sub-49-9-2" } ]
+  ],
+  "sipky": [
+    { "od": "ai", "do": "po" },
+    { "od": "ai", "do": "zd" },
+    { "od": "zd", "do": "po", "popis": "peptid na HLA" },
+    { "od": "po", "do": "nf" },
+    { "od": "zd", "do": "in" }
+  ]
+}

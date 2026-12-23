@@ -1,0 +1,22 @@
+{
+  "titul": "Mapa kapitoly 6. Membrána je ako batéria. Lipidy ju izolujú, gradient je jej náboj a pumpy ho za ATP nabíjajú. Kanály ho vybíjajú naraz, prenášače po molekulách. Baktérie majú skratku, skupinovú translokáciu. Cystická fibróza je porucha jedného kanála.",
+  "sirka": 720,
+  "nadpis": "MEMBRÁNA AKO BATÉRIA",
+  "rady": [
+    [ { "id": "lip", "nazov": "LIPIDY IZOLUJÚ · 6.2", "text": ["prejde len malé a nenabité"], "trieda": "bx-k", "odkaz": "#sec-6-2" },
+      { "id": "pum", "nazov": "PUMPY NABÍJAJÚ · 6.4", "text": ["proti gradientu, za ATP"], "trieda": "bx-c", "odkaz": "#sec-6-4" } ],
+    [ { "id": "gra", "nazov": "GRADIENT JE NÁBOJ · 6.3", "text": ["koncentrácia + napätie"], "trieda": "bx-k", "odkaz": "#sec-6-3" } ],
+    [ { "id": "kan", "nazov": "KANÁLY VYBÍJAJÚ · 6.5", "text": ["naraz, len po gradiente"], "trieda": "bx-m", "odkaz": "#sec-6-5" },
+      { "id": "pre", "nazov": "PRENÁŠAČE MÍŇAJÚ · 6.6", "text": ["po molekulách, aj ťahajú iné"], "trieda": "bx-m", "odkaz": "#sec-6-6" } ],
+    [ { "id": "cft", "nazov": "PORUCHA · 6.8", "text": ["cystická fibróza, chybný CFTR"], "trieda": "bx-k", "odkaz": "#sec-6-8" },
+      { "id": "pts", "nazov": "SKRATKA BAKTÉRIÍ · 6.7", "text": ["látku zmenia pri prechode"], "trieda": "bx-k", "odkaz": "#sec-6-7" } ]
+  ],
+  "sipky": [
+    { "od": "lip", "do": "gra", "popis": "udržia" },
+    { "od": "pum", "do": "gra", "popis": "obnovujú" },
+    { "od": "gra", "do": "kan" },
+    { "od": "gra", "do": "pre" },
+    { "od": "kan", "do": "cft", "popis": "keď zlyhá" }
+  ],
+  "pata": "Hore to, čo gradient tvorí, dole to, čo ho míňa."
+}

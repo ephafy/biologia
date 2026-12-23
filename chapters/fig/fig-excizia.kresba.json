@@ -1,0 +1,21 @@
+{
+  "titul": "Dve excízne dráhy vedľa seba. Vľavo excízia bázy (BER): DNA-glykozyláza rozpozná a odštiepi jednu zmenenú bázu, AP endonukleáza APE1 prestrihne kostru na 5′ strane miesta bez bázy, polymeráza β vloží jeden nukleotid. Vpravo excízia nukleotidov (NER): deformáciu dvojzávitnice rozpozná XPC, dimér najprv DDB2, v prepisovanom géne zastavená RNA-polymeráza; TFIIH rozvinie okolie, XPF strihne na 5′ a XPG na 3′ strane, odíde úsek dlhý 24 až 32 nukleotidov a polymeráza ho dopíše. Obe dráhy dopisujú podľa neporušeného druhého vlákna a končia ligázou, ktorá vlákno zalepí.",
+  "sirka": 720,
+  "rady": [
+    [ { "id": "b1", "nazov": "BER: ROZPOZNAŤ BÁZU", "text": ["glykozyláza odštiepi", "jednu zmenenú bázu"], "trieda": "bx-c", "odkaz": "#sub-36-3-1" },
+      { "id": "n1", "nazov": "NER: ROZPOZNAŤ DEFORMÁCIU", "text": ["XPC (dimér najprv DDB2)", "alebo zastavená RNA-polymeráza"], "trieda": "bx-m", "odkaz": "#sub-36-3-2" } ],
+    [ { "id": "b2", "nazov": "VYSTRIHNÚŤ", "text": ["APE1 strihne kostru", "na 5′ strane AP miesta"], "trieda": "bx-k" },
+      { "id": "n2", "nazov": "VYSTRIHNÚŤ", "text": ["TFIIH rozvinie okolie", "XPF strihne 5′, XPG 3′"], "trieda": "bx-k" } ],
+    [ { "id": "b3", "nazov": "DOPÍSAŤ", "text": ["polymeráza β vloží", "1 nukleotid"], "trieda": "bx-k" },
+      { "id": "n3", "nazov": "DOPÍSAŤ", "text": ["odíde 24–32 nt,", "polymeráza ich dopíše"], "trieda": "bx-k" } ],
+    [ { "id": "lig", "nazov": "ZALEPIŤ: LIGÁZA", "text": ["predlohou bolo neporušené druhé vlákno"], "trieda": "bx-k" } ]
+  ],
+  "sipky": [
+    { "od": "b1", "do": "b2" },
+    { "od": "n1", "do": "n2" },
+    { "od": "b2", "do": "b3" },
+    { "od": "n2", "do": "n3" },
+    { "od": "b3", "do": "lig" },
+    { "od": "n3", "do": "lig" }
+  ]
+}

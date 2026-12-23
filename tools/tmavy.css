@@ -1,0 +1,89 @@
+/* TMAVÝ REŽIM – pravidlá spoločné pre všetky knihy (KNIHY-CORE, 20. 12. 2026).
+   Toto je ZDROJ. Do knihy sa dostane ako assets/styles/tmavy.css: tools/tmavy.js pred tieto pravidlá vloží paletu
+   prepočítanú z assets/styles/palette.css (akcent a akcent-2 každej knihy) a celé to zabalí do @media screen –
+   tlač a PDF sú preto vždy svetlé. Trieda html.pf-dark: assets/js/view-early.js (PF_THEME), prepínač: view-toggle.js.
+
+   Ako sa to udržiava:
+   · bežný prvok tu nemá čo robiť – stačí, že v zdieľanom štýle používa premenné (--paper plocha stránky, --raised okno
+     nad stránkou, --on-accent písmo na akcentovej ploche, --color-neutral-*, --color-accent-*); tie sa prepnú samy;
+   · sem patria len premenné s vlastnou farbou (žltá, zelená, chybové hlásenie…) a výnimky (obrázky, prelínanie farieb);
+   · holá farba v zdieľanom štýle alebo premenná bez tmavej hodnoty = chyba buildu (tools/tmavy.js → kontrolaStylov);
+     kontrast hotových stránok meria v Chrome tools/kontrast.js. */
+
+html.pf-dark{
+  color-scheme:dark;background:var(--paper);
+  --shadow-sm:0 1px 2px rgba(0,0,0,.5);--shadow-md:0 3px 10px rgba(0,0,0,.5);--shadow-lg:0 12px 32px rgba(0,0,0,.6);
+  --bx:13%;                       /* podiel farby vrstvy v podklade boxu (vo svetlom 8 %) */
+  --color-process-yellow:#e0b93a;
+  --rev-bg:#26210f;--rev-lab:#eccb62;
+  --pf-hl:#4d4716;--pf-hl-ink:#f7f0b4;
+  --pf-bar:#363944;--pf-bar-ink:#fff;
+  --pf-ok:#7fd39b;--pf-bad:#f79a85;
+  --pf-skel:#262832;--pf-skel2:#31343e;
+}
+/* prepnutie: farby naraz, bez prechodov jednotlivých prvkov */
+html.pf-theme-sw *,html.pf-theme-sw *::before,html.pf-theme-sw *::after{transition:none!important}
+
+/* Rám, ktorý ešte nič nenačítal, je „svetlý“ dokument: v tmavom prvku by dostal nepriehľadnú bielu plochu a bliklo by.
+   So svetlou schémou na ráme je do načítania priehľadný; kapitola si potom svoju tmavú plochu kreslí sama. */
+html.pf-dark iframe{color-scheme:light}
+
+/* ── vrstvy výkladu s vlastnou farbou ── */
+html.pf-dark .k-pozor{--c:#e07b3c;--cl:#f6b994}
+html.pf-dark .k-zap{--c:#35a3a3;--cl:#8edcdc}
+html.pf-dark .k-fyz,html.pf-dark .k-chem{--c:#57ab71;--cl:#a5deb5}
+html.pf-dark .c-zel{--tc:#6cc387}html.pf-dark .c-tyrk{--tc:#4cbcbc}
+html.pf-dark .chart{--sch-koe:#4b3e12;--sch-koe-s:#c9a42f;--sch-koe-t:#f7df93;--sch-akt:#6cc886;--sch-inh:#f5897f}
+
+/* stĺpce grafu nesú aj svoj popis: tmavšia výplň, aby bolo svetlé písmo čitateľné, tvar drží obrys */
+html.pf-dark .chart .bar-c{fill:var(--color-accent-300);stroke:var(--color-accent-500)}
+html.pf-dark .chart .bar-m{fill:var(--color-accent-2-300);stroke:var(--color-accent-2-500)}
+
+/* číslo kapitoly: tri farby sa vo svetlom násobia do tmavej, na tmavom podklade sa sčítajú do svetlej */
+html.pf-dark .cmyk-num .plate{mix-blend-mode:screen}
+
+/* ── obrázky ──
+   Fotografia (preparát, karyogram) si drží svoje farby – nikdy sa neinvertuje, len sa v texte o kúsok stlmí, aby biele
+   pozadie neoslňovalo; v lupe má plný jas. Priehľadný obrázok dostane biely podklad. */
+html.pf-dark .fig img,html.pf-dark .figref-peek img,html.pf-dark .pf-tip figure img{background:#fff;filter:brightness(.9)}
+/* kresba na bielom (SVG, PNG) svieti viac než fotografia – stlmí sa o kúsok viac, písmo v nej ostáva čierne na svetlej */
+html.pf-dark .fig img:where([src$=".svg" i],[src$=".png" i]),html.pf-dark .figref-peek img:where([src$=".svg" i],[src$=".png" i]),
+html.pf-dark .pf-tip figure img:where([src$=".svg" i],[src$=".png" i]){filter:brightness(.82)}
+/* vo vysvetlivke má obrázok po stranách pruhy (object-fit:contain) – fotografia JPG priehľadná nie je, pruhy ostanú tmavé */
+html.pf-dark .pf-tip figure img:is([src$=".jpg" i],[src$=".jpeg" i]){background:none}
+/* vlastná schéma vložená ako súbor (vysvetlivka, otázka, lupa) má farby v sebe – otočí sa jas, odtieň ostáva */
+html.pf-dark .fig img[src*="/fig/"],html.pf-dark .figref-peek img[src*="/fig/"],html.pf-dark .quiz-fig img[src*="fig/"][src$=".svg"],
+html.pf-dark .pf-tip figure img[src*="/fig/"][src$=".svg"],html.pf-dark .pf-tip figure img[src*="/images/gl-"][src$=".svg"],
+html.pf-dark .pf-lb-figure img[src*="/fig/"][src$=".svg"],html.pf-dark .pf-lb-figure img[src*="/images/gl-"][src$=".svg"],
+html.pf-dark .pf-svetla,html.pf-dark .pf-schema-stage>svg{filter:invert(.9) hue-rotate(180deg)}
+html.pf-dark .pf-svetla,html.pf-dark .pf-schema-stage>svg{background:#fff}
+
+/* štvorček pri „Pojmy“ ukazuje farbu zvýraznenia – v tme by tmavožltú nebolo vidno */
+html.pf-dark .pf-terms-toggle .dot{background:var(--color-process-yellow)}
+
+/* prejdenie myšou: vo svetlom prvok stmavne, v tmavom sa rozsvieti */
+html.pf-dark .chart :not(.pf-svetla)>a[href]:hover rect,html.pf-dark .chart a[href]:focus-visible rect{filter:brightness(1.18)}
+
+/* ── okná nad stránkou: tieň na tmavom nevidno, hranu drží jemná linka ── */
+html.pf-dark :is(.pf-tip,.pf-set,.pf-search,.pfai,.pfai-menu,.pf-pop,.pk,.pf-tlac,.app-install-tip,.ask-tools,.ask-toast){border-color:rgba(255,255,255,.17)}
+html.pf-dark :is(.pf-lb-cap,.ask-tools,.ask-toast,.pfai-toast,.pfai-snap-bar){outline:1px solid rgba(255,255,255,.14);outline-offset:-1px}
+html.pf-dark .pk-backdrop{background:rgba(0,0,0,.5)}
+html.pf-dark .pf-lightbox::before{background:rgba(6,6,6,.66)}
+html.pf-dark .pf-term.is-lit a,html.pf-dark .pf-term:hover a{color:inherit}
+
+/* ── AI asistent ── */
+html.pf-dark .pfai{
+  --pfai-hov:rgba(255,255,255,.08);--pfai-code:rgba(255,255,255,.11);--pfai-soft0:#252831;--pfai-soft:#2d303a;--pfai-soft2:#252831;
+  --pfai-err-bg:#3a2519;--pfai-err-l:#7d4d2f;--pfai-err:#f7cdb0;--pfai-err2:#e3ad8a;
+}
+
+/* ── hlavná stránka: veľká plocha „Flows“ v plnom akcente by v tme svietila; študijné bloky ── */
+html.pf-dark .cover-karty{background:var(--color-accent-200);color:var(--color-accent-900);box-shadow:inset 0 0 0 1px var(--color-accent-500)}
+/* študijné bloky v tme (autor 21. 12. 2026): vlastný tón bloku o kus výraznejší, homogénna plocha 80 % farba + 20 % priehľadné,
+   pásik vľavo priehľadný (blok je jedna plocha); --blok-t = plný tón, z neho aj zvýraznenie pod myšou */
+html.pf-dark .toc-list li.blok-a{--blok-t:color-mix(in srgb,var(--color-accent-300) 38%,var(--paper))}
+html.pf-dark .toc-list li.blok-b{--blok-t:color-mix(in srgb,var(--color-accent-2-300) 38%,var(--paper))}
+html.pf-dark .toc-list li.blok-c{--blok-t:color-mix(in srgb,#3f7a73 22%,var(--paper))}
+html.pf-dark .toc-list li.blok-d{--blok-t:color-mix(in srgb,#55784c 22%,var(--paper))}
+html.pf-dark .toc-list li[class*="blok-"]{--blok:color-mix(in srgb,var(--blok-t) 80%,transparent);--blok-kraj:transparent}
+html.pf-dark .toc-list li[class*="blok-"] a:hover{background:color-mix(in srgb,var(--blok-t),#fff 7%)}

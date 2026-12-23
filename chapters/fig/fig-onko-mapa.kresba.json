@@ -1,0 +1,23 @@
+{
+  "titul": "Mapa kapitoly o protoonkogénoch, onkogénoch a nádorových supresoroch. Hore dva druhy génov: plyn – protoonkogén, ktorý sa ziskom funkcie zmení na onkogén a stačí na to jedna alela, a brzda – nádorový supresor, ktorý sa vyradí stratou funkcie oboch alel. Pod plynom spôsoby aktivácie: iná bielkovina (bodová mutácia, fúzny gén) alebo priveľa bielkoviny (amplifikácia, nový sused). Pod brzdou dva zásahy: prvý z gaméty alebo somatický, druhý mutáciou, stratou heterozygotnosti alebo metyláciou. Oba vedú do jedného klonu, v ktorom sa zásahy hromadia výberom (od adenómu ku karcinómu); bunku klonu vidno podľa atypie jadra, mitóz a spotreby glukózy. Dole klinika: získaný zásah ako marker a cieľ lieku (Ph pri CML, t(8;14) pri Burkittovom lymfóme) a zdedený zásah (RB1, TP53, BRCA1/2) so sledovaním rodiny.",
+  "sirka": 720,
+  "rady": [
+    [ { "id": "pl", "nazov": "PLYN · 44.2", "text": ["protoonkogén → onkogén", "zisk funkcie, stačí 1 alela"], "trieda": "bx-c", "odkaz": "#sec-44-2" },
+      { "id": "br", "nazov": "BRZDA · 44.4", "text": ["nádorový supresor", "strata funkcie, obe alely"], "trieda": "bx-m", "odkaz": "#sec-44-4" } ],
+    [ { "id": "ak", "nazov": "AKO SA ZAPNE · 44.3", "text": ["iná bielkovina: mutácia, fúzia", "priveľa: amplifikácia, nový sused"], "trieda": "bx-c", "odkaz": "#sec-44-3" },
+      { "id": "dz", "nazov": "DVA ZÁSAHY · 44.5", "text": ["prvý z gaméty alebo somatický", "druhý: mutácia, LOH, metylácia"], "trieda": "bx-m", "odkaz": "#sec-44-5" } ],
+    [ { "id": "kl", "nazov": "JEDEN KLON · 44.7", "text": ["zásah → výhoda → ďalší zásah", "adenóm → karcinóm"], "trieda": "bx-k", "odkaz": "#sec-44-7" },
+      { "id": "vi", "nazov": "ČO UVIDÍŠ · 44.6", "text": ["atypia jadra, mitózy", "glukóza na PET"], "trieda": "bx-k", "odkaz": "#sec-44-6" } ],
+    [ { "id": "kz", "nazov": "ZÍSKANÝ ZÁSAH · 44.8", "text": ["Ph → CML, t(8;14) → Burkitt", "marker a cieľ lieku"], "trieda": "bx-k", "odkaz": "#sec-44-8" },
+      { "id": "kd", "nazov": "ZDEDENÝ ZÁSAH · 44.8", "text": ["RB1, TP53, BRCA1/2", "rodina, sledovanie"], "trieda": "bx-k", "odkaz": "#sec-44-8" } ]
+  ],
+  "sipky": [
+    { "od": "pl", "do": "ak", "popis": "mutácia" },
+    { "od": "br", "do": "dz", "popis": "mutácia" },
+    { "od": "ak", "do": "kl" },
+    { "od": "dz", "do": "kl" },
+    { "od": "kl", "do": "vi", "popis": "vidno" },
+    { "od": "kl", "do": "kz", "popis": "len v nádore" },
+    { "od": "kl", "do": "kd", "popis": "prvý v gaméte" }
+  ]
+}

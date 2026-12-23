@@ -1,0 +1,19 @@
+{
+  "titul": "Mapa kapitoly 13. Bunka musí DNA odovzdať pri delení, zbaliť do jadra a vedieť čítať. Odovzdanie potrebuje počiatky replikácie, centroméru a teloméry, zbalenie nukleozómy a slučky, čítanie otvorený chromatín. Pod každou úlohou stojí, čo sa stane, keď zlyhá: konce sa spájajú a lámu, slučky sú chybné pri syndróme Cornelie de Lange, pri dystrofii FSHD sa otvorí úsek, ktorý mal mlčať.",
+  "sirka": 720,
+  "nadpis": "ČO MUSÍ BUNKA S DNA UROBIŤ",
+  "rady": [
+    [ { "id": "odo", "nazov": "ODOVZDAŤ · 13.2", "text": ["počiatky replikácie,", "centroméra, teloméry"], "trieda": "bx-m", "odkaz": "#sec-13-2" },
+      { "id": "zba", "nazov": "ZBALIŤ · 13.4, 13.5", "text": ["históny, potom slučky", "z nehistónových bielkovín"], "trieda": "bx-m", "odkaz": "#sec-13-4" },
+      { "id": "cit", "nazov": "ČÍTAŤ · 13.6", "text": ["euchromatín sa číta,", "heterochromatín mlčí"], "trieda": "bx-m", "odkaz": "#sec-13-6" } ],
+    [ { "id": "bfb", "nazov": "STRATENÁ TELOMÉRA · 13.3", "text": ["konce sa spájajú", "a znova lámu"], "trieda": "bx-k", "odkaz": "#sec-13-3" },
+      { "id": "cdl", "nazov": "CHYBNÉ SLUČKY · 13.5", "text": ["syndróm Cornelie", "de Lange"], "trieda": "bx-k", "odkaz": "#sec-13-5" },
+      { "id": "fsh", "nazov": "OTVORENÝ ÚSEK · 13.6", "text": ["FSHD: sval číta,", "čo má mlčať"], "trieda": "bx-k", "odkaz": "#sec-13-6" } ]
+  ],
+  "sipky": [
+    { "od": "odo", "do": "bfb", "popis": "porucha" },
+    { "od": "zba", "do": "cdl", "popis": "porucha" },
+    { "od": "cit", "do": "fsh", "popis": "porucha" }
+  ],
+  "pata": "V interfáze ostane hustá asi desatina DNA, v mitóze sa zbalí celá."
+}

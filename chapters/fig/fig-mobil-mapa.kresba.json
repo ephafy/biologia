@@ -1,0 +1,101 @@
+{
+  "titul": "Mapa kapitoly 43: DNA mení miesto troma smermi. Z bunky do bunky – baktéria prijme gény transformáciou, transdukciou alebo konjugáciou. Z vírusu do chromozómu – retrovírus prepíše RNA do DNA a vloží ju ako provírus, temperovaný fág vloží svoju DNA ako profág. Z miesta na miesto – DNA transpozón sa vystrihne a vloží inde, retrotranspozón sa skopíruje cez RNA. Následky: baktéria získa znak (toxín z profága, rezistenciu z plazmidu) a vložená DNA môže prerušiť alebo zapnúť gén (inzerčná mutagenéza).",
+  "sirka": 720,
+  "rady": [
+    [
+      {
+        "id": "dna",
+        "nazov": "DNA MENÍ MIESTO",
+        "text": [
+          "odkiaľ a kam sa pohne?"
+        ],
+        "trieda": "bx-k",
+        "odkaz": "#sec-43-1"
+      }
+    ],
+    [
+      {
+        "id": "bun",
+        "nazov": "Z BUNKY DO BUNKY · 43.4",
+        "text": [
+          "transformácia, transdukcia,",
+          "konjugácia"
+        ],
+        "trieda": "bx-m",
+        "odkaz": "#sec-43-4"
+      },
+      {
+        "id": "vir",
+        "nazov": "Z VÍRUSU DO CHROMOZÓMU",
+        "text": [
+          "retrovírus → provírus · 43.2",
+          "fág → profág · 43.3"
+        ],
+        "trieda": "bx-m",
+        "odkaz": "#sec-43-2"
+      },
+      {
+        "id": "mie",
+        "nazov": "Z MIESTA NA MIESTO · 43.5",
+        "text": [
+          "DNA transpozón,",
+          "retrotranspozón"
+        ],
+        "trieda": "bx-m",
+        "odkaz": "#sec-43-5"
+      }
+    ],
+    [
+      {
+        "id": "zn",
+        "nazov": "BAKTÉRIA ZÍSKA ZNAK",
+        "text": [
+          "toxín z profága,",
+          "rezistencia z plazmidu"
+        ],
+        "trieda": "bx-c",
+        "odkaz": "#sec-43-4"
+      },
+      {
+        "id": "inz",
+        "nazov": "VLOŽENIE ZASIAHNE GÉN · 43.6",
+        "text": [
+          "inzerčná mutagenéza:",
+          "gén preruší alebo zapne"
+        ],
+        "trieda": "bx-c",
+        "odkaz": "#sec-43-6"
+      }
+    ]
+  ],
+  "sipky": [
+    {
+      "od": "dna",
+      "do": "vir"
+    },
+    {
+      "od": "dna",
+      "do": "bun"
+    },
+    {
+      "od": "dna",
+      "do": "mie"
+    },
+    {
+      "od": "vir",
+      "do": "inz"
+    },
+    {
+      "od": "mie",
+      "do": "inz"
+    },
+    {
+      "od": "vir",
+      "do": "zn"
+    },
+    {
+      "od": "bun",
+      "do": "zn"
+    }
+  ]
+}

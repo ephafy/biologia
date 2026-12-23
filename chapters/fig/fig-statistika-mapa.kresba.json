@@ -1,0 +1,22 @@
+{
+  "titul": "Mapa kapitoly 20. Hore príčina: ľudia sa líšia genotypom, prostredím a náhodou vo vývine. Pod ňou tri otázky podľa toho, s čím sa číslo porovnáva. Je to ešte norma? Jeden človek oproti zdravej populácii, odpoveď dá referenčné rozpätie. Ako presne poznáme priemer? Zmeraní ľudia oproti všetkým, odpoveď dá stredná chyba a interval spoľahlivosti. Je rozdiel skutočný? Skupina oproti skupine, odpoveď dá test a hodnota P. Dole omyl, ktorý pri každej otázke hrozí: mimo rozpätia neznamená chorý, stredná chyba nie je rozptyl ľudí, významný neznamená dôležitý.",
+  "sirka": 720,
+  "rady": [
+    [ { "id": "preco", "nazov": "PREČO SA ĽUDIA LÍŠIA · 20.2", "text": ["genotyp, prostredie, náhoda"], "trieda": "bx-m", "odkaz": "#sec-20-2" } ],
+    [ { "id": "norma", "nazov": "JE TO EŠTE NORMA?", "text": ["20.3 · človek × zdravá populácia", "referenčné rozpätie, z-skóre"], "trieda": "bx-c", "odkaz": "#sec-20-3" },
+      { "id": "presnost", "nazov": "AKO PRESNE POZNÁME PRIEMER?", "text": ["20.4, 20.5 · zmeraní × všetci", "SD, stredná chyba, interval"], "trieda": "bx-c", "odkaz": "#sec-20-4" },
+      { "id": "rozdiel", "nazov": "JE ROZDIEL SKUTOČNÝ?", "text": ["20.6 až 20.8 · skupina × skupina", "nulová hypotéza, P, test χ²"], "trieda": "bx-c", "odkaz": "#sec-20-6" } ],
+    [ { "id": "o1", "nazov": "OMYL", "text": ["mimo rozpätia = chorý"], "trieda": "bx-k", "odkaz": "#sec-20-3" },
+      { "id": "o2", "nazov": "OMYL", "text": ["stredná chyba = rozptyl ľudí"], "trieda": "bx-k", "odkaz": "#sec-20-5" },
+      { "id": "o3", "nazov": "OMYL", "text": ["významný = dôležitý · 20.9"], "trieda": "bx-k", "odkaz": "#sec-20-9" } ]
+  ],
+  "sipky": [
+    { "od": "preco", "do": "norma" },
+    { "od": "preco", "do": "presnost" },
+    { "od": "preco", "do": "rozdiel" },
+    { "od": "norma", "do": "o1", "styl": "arwd" },
+    { "od": "presnost", "do": "o2", "styl": "arwd" },
+    { "od": "rozdiel", "do": "o3", "styl": "arwd" }
+  ],
+  "pata": "Plná šípka vedie k otázke, prerušovaná k omylu, ktorý pri nej hrozí."
+}

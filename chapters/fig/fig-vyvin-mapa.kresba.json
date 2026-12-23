@@ -1,0 +1,25 @@
+{
+  "titul": "Mapa kapitoly. Zo zygoty s jedným genómom vznikajú rôzne bunky, lebo každá sa dozvie, čím má byť, z troch zdrojov: z polohy v zárodku (vonkajšia bunka sa stane trofoblastom, regulačný zárodok stratu bunky nahradí), zo signálu (zásoba od matky vo vajíčku, indukcia od susedov, gradient morfogénu) a z programu génov (kaskáda v čase, HOX gény ako adresa na osi tela). Výsledkom je diferencovaná bunka v orgáne na správnom mieste. Ak sa pokazí gén alebo zasiahne prostredie, vznikne vrodená vada; jej príčinou môže byť gén, chromozóm, teratogén alebo neznámy činiteľ. Teratogény sa delia na látky a žiarenie, infekcie a choroby matky; o následku rozhodne obdobie vývinu, v ktorom zasiahnu.",
+  "sirka": 720,
+  "rady": [
+    [ { "id": "z", "nazov": "ZYGOTA", "text": ["jeden genóm", "pre všetky bunky"], "trieda": "bx-k" } ],
+    [ { "id": "p", "nazov": "POLOHA · 47.2, 47.3", "text": ["vonku trofoblast,", "stratu nahradí regulácia"], "trieda": "bx-m", "odkaz": "#sec-47-3" },
+      { "id": "s", "nazov": "SIGNÁL · 47.4", "text": ["matka, susedia,", "gradient morfogénu"], "trieda": "bx-m", "odkaz": "#sec-47-4" },
+      { "id": "g", "nazov": "PROGRAM · 47.5", "text": ["kaskáda génov,", "HOX: adresa na osi"], "trieda": "bx-m", "odkaz": "#sec-47-5" } ],
+    [ { "id": "d", "nazov": "DIFERENCOVANÁ BUNKA", "text": ["číta svoje gény", "v orgáne na svojom mieste"], "trieda": "bx-k" } ],
+    [ { "id": "v", "nazov": "VRODENÁ VADA · 47.6", "text": ["gén, chromozóm,", "teratogén, neznáme"], "trieda": "bx-c", "odkaz": "#sec-47-6" } ],
+    [ { "id": "t", "nazov": "TERATOGÉN · 47.7", "text": ["látka, infekcia,", "choroba matky"], "trieda": "bx-c", "odkaz": "#sec-47-7" },
+      { "id": "o", "nazov": "OBDOBIE · 47.8", "text": ["do 2. týždňa, 2.–8.,", "plodové obdobie"], "trieda": "bx-c", "odkaz": "#sec-47-8" } ]
+  ],
+  "sipky": [
+    { "od": "z", "do": "p" },
+    { "od": "z", "do": "s" },
+    { "od": "z", "do": "g" },
+    { "od": "p", "do": "d" },
+    { "od": "s", "do": "d" },
+    { "od": "g", "do": "d" },
+    { "od": "d", "do": "v", "popis": "porucha génu alebo prostredia" },
+    { "od": "v", "do": "t" },
+    { "od": "v", "do": "o" }
+  ]
+}

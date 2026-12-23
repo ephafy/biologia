@@ -1,0 +1,131 @@
+{
+  "titul": "Tri obdobia citlivosti na teratogén v čase od oplodnenia a citlivé okná orgánov. Do 2. týždňa sa zárodok ešte reguluje: malú stratu buniek nahradí, pri veľkej zanikne a gravidita sa stratí, vada zvyčajne nevznikne; orgány sa ešte nezakladajú. Od 2. do 8. týždňa prebieha organogenéza a bunky sú determinované, preto zásah zanechá štruktúrnu vadu (malformáciu); prvý trimester je najcitlivejší. Srdce je najcitlivejšie v 3.–4. týždni, oko a ucho v prvých asi 5 týždňoch, končatiny asi od 20. do 36. dňa. Od 9. týždňa je plodové obdobie, orgány sú založené a zásah spôsobí najmä poruchy rastu a funkcie, napríklad mikrocefáliu alebo zákal šošovky. Vonkajšie genitálie sú najcitlivejšie v 8.–9. týždni, mozog a kostra ostávajú citlivé od 3. týždňa do konca gravidity.",
+  "sirka": 720,
+  "rady": [
+    [
+      {
+        "id": "a",
+        "nazov": "DO 2. TÝŽDŇA",
+        "text": [
+          "zárodok sa",
+          "ešte reguluje"
+        ],
+        "trieda": "bx-k"
+      },
+      {
+        "id": "b",
+        "nazov": "2.–8. TÝŽDEŇ",
+        "text": [
+          "organogenéza,",
+          "bunky determinované"
+        ],
+        "trieda": "bx-c"
+      },
+      {
+        "id": "c",
+        "nazov": "OD 9. TÝŽDŇA",
+        "text": [
+          "plodové obdobie,",
+          "orgány založené"
+        ],
+        "trieda": "bx-m"
+      }
+    ],
+    [
+      {
+        "id": "a2",
+        "nazov": "ZÁNIK ALEBO NÁHRADA",
+        "text": [
+          "malú stratu nahradí,",
+          "pri veľkej zanikne"
+        ],
+        "trieda": "bx-k"
+      },
+      {
+        "id": "b2",
+        "nazov": "ŠTRUKTÚRNA VADA",
+        "text": [
+          "malformácia;",
+          "1. trimester najcitlivejší"
+        ],
+        "trieda": "bx-c"
+      },
+      {
+        "id": "c2",
+        "nazov": "RAST A FUNKCIA",
+        "text": [
+          "mikrocefália, zákal;",
+          "mozog citlivý najdlhšie"
+        ],
+        "trieda": "bx-m"
+      }
+    ],
+    [
+      {
+        "id": "a3",
+        "nazov": "ORGÁNY",
+        "text": [
+          "ešte sa",
+          "nezakladajú"
+        ],
+        "trieda": "bx-k"
+      },
+      {
+        "id": "b3",
+        "nazov": "OKNÁ ORGÁNOV",
+        "text": [
+          "srdce 3.–4. týždeň,",
+          "oko a ucho do 5. týždňa,",
+          "končatiny 20.–36. deň"
+        ],
+        "trieda": "bx-c"
+      },
+      {
+        "id": "c3",
+        "nazov": "CITLIVÉ AJ NESKÔR",
+        "text": [
+          "genitálie 8.–9. týždeň,",
+          "mozog a kostra",
+          "do konca gravidity"
+        ],
+        "trieda": "bx-m"
+      }
+    ]
+  ],
+  "sipky": [
+    {
+      "od": "a",
+      "do": "b",
+      "popis": "čas"
+    },
+    {
+      "od": "b",
+      "do": "c",
+      "popis": "čas"
+    },
+    {
+      "od": "a",
+      "do": "a2"
+    },
+    {
+      "od": "b",
+      "do": "b2"
+    },
+    {
+      "od": "c",
+      "do": "c2"
+    },
+    {
+      "od": "a2",
+      "do": "a3"
+    },
+    {
+      "od": "b2",
+      "do": "b3"
+    },
+    {
+      "od": "c2",
+      "do": "c3"
+    }
+  ]
+}

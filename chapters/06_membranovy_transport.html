@@ -1,0 +1,2124 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>6 · Membránový transport látok</title>
+<script>/* stránka v náhľade (assets/js/peek.js) — skryť hlavičku skôr, než sa vykreslí */if(/[?&]embed=/.test(location.search))document.documentElement.classList.add("pk-embed")</script>
+<script>/* pri F5/Späť ukázať stránku až na obnovenej pozícii (peek.js odkryje; poistka 2 s) */(function(){try{var h=document.documentElement,n=performance.getEntriesByType("navigation")[0],t=n&&n.type,s=location.search;if(/[?&]y=[1-9]/.test(s)||(!/[?&]embed=/.test(s)&&(t==="reload"||t==="back_forward")&&parseInt(sessionStorage.getItem("pk-y:"+location.pathname),10)>0)){h.classList.add("pk-restoring");setTimeout(function f(){if(/(^|\s)pf-wait-/.test(h.className)&&performance.now()<6000)return setTimeout(f,100);h.classList.remove("pk-restoring")},2000)}}catch(e){}})()</script>
+<script>/* úvodné načítanie (assets/js/peek.js): pf-intro vždy (okrem náhľadu, maximalizácie z náhľadu ?ni=1 a zníženého pohybu); pf-mid, keď sa kapitola otvára uprostred (F5/Späť na uloženej pozícii, ?y=, odkaz na sekciu) */(function(){try{var h=document.documentElement,s=location.search,n=performance.getEntriesByType("navigation")[0],t=n&&n.type;if(/[?&](embed|ni)=/.test(s)||(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches))return;h.classList.add("pf-intro");if(/[?&]y=[1-9]/.test(s)||location.hash.length>1||((t==="reload"||t==="back_forward")&&parseInt(sessionStorage.getItem("pk-y:"+location.pathname),10)>0))h.classList.add("pf-mid");setTimeout(function(){h.classList.remove("pf-intro","pf-hero","pf-go","pf-mid")},8000)}catch(e){}})()</script>
+<script>/* skrytý bočný obsah (assets/js/toc-collapse.js) — zapnúť pred vykreslením, nech stránka neblikne */try{if(localStorage.getItem("pf-toc-collapsed")==="1")document.documentElement.classList.add("toc-collapsed")}catch(e){}</script>
+
+<script src="../assets/js/view-early.js"></script>
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/SourceSerif4Variable-Roman.ttf.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/SourceSerif4Variable-Italic.ttf.woff2">
+<link rel="stylesheet" href="../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../assets/styles/site.css">
+<link rel="stylesheet" href="../assets/styles/glossary.css">
+<link rel="stylesheet" href="../assets/styles/view-toggle.css">
+<style>
+/* ══ Broadsheet — design-system tokens ══════════════════════════════════ */
+:root{
+  /* plocha stránky · okno nad stránkou · písmo na akcentovej ploche (tmavé hodnoty: tools/tmavy.js) */
+  --paper:#fff; --raised:#fff; --on-accent:#fff;
+  --color-bg:#f3f2f2;
+  --color-surface:#eae9e9;
+  --color-text:#201e1d;
+  --color-accent:#0088b0;
+  --color-accent-2:#d6006c;
+  --color-divider:color-mix(in srgb,var(--color-text) 16%,transparent);
+
+  --color-neutral-100:#f8f4f4; --color-neutral-200:#eae7e7; --color-neutral-300:#d7d3d3;
+  --color-neutral-400:#bab6b6; --color-neutral-500:#9b9797; --color-neutral-600:#7d7979;
+  --color-neutral-700:#605d5d; --color-neutral-800:#444141; --color-neutral-900:#2d2b2b;
+
+  --color-accent-100:#e9f8ff; --color-accent-200:#cbeeff; --color-accent-300:#99e0ff;
+  --color-accent-400:#62c5ee; --color-accent-500:#38a6cf; --color-accent-600:#1186ac;
+  --color-accent-700:#006786; --color-accent-800:#004961; --color-accent-900:#0a303e;
+
+  --color-accent-2-100:#fff1f4; --color-accent-2-200:#ffdee6; --color-accent-2-300:#ffc0d0;
+  --color-accent-2-400:#ff90b1; --color-accent-2-500:#ff458e; --color-accent-2-600:#d82071;
+  --color-accent-2-700:#aa0b56; --color-accent-2-800:#790e3d; --color-accent-2-900:#4b1528;
+
+  --color-process-yellow:#edbb00;
+
+  --font-heading:"Source Serif 4",system-ui,serif;
+  --font-heading-weight:600;
+  --font-body:"Source Serif 4",system-ui,serif;
+  --font-mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+
+  --space-1:5px; --space-2:10px; --space-3:15px; --space-4:20px; --space-6:30px; --space-8:40px;
+  --radius-sm:1px; --radius-md:2px; --radius-lg:4px;
+
+  --shadow-sm:0 1px 2px color-mix(in srgb,rgb(45,43,43) 14%,transparent);
+  --shadow-md:0 3px 10px color-mix(in srgb,rgb(45,43,43) 16%,transparent);
+  --shadow-lg:0 12px 32px color-mix(in srgb,rgb(45,43,43) 22%,transparent);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--color-text);font-family:var(--font-body);
+  font-size:calc(15px*var(--z,1));line-height:1.55;font-weight:400;padding:0}
+h1,h2,h3,h4,h5,h6{font-family:var(--font-heading);font-weight:var(--font-heading-weight);
+  line-height:1.12;letter-spacing:-0.015em;margin:0 0 var(--space-2)}
+p{margin:0 0 var(--space-3)}
+a{color:var(--color-accent);text-underline-offset:3px}
+img{display:block;max-width:100%}
+figure{margin:0}
+figcaption{font-size:calc(11px*var(--z,1));margin-top:var(--space-1);
+  color:color-mix(in srgb,var(--color-text) 55%,transparent)}
+.text-muted{color:color-mix(in srgb,var(--color-text) 55%,transparent)}
+:focus{outline:none}
+:focus-visible{outline:2px solid var(--color-accent);outline-offset:2px}
+::selection{background:color-mix(in srgb,var(--color-accent) 30%,transparent)}
+.hr{height:1px;border:0;margin:var(--space-4) 0;background:var(--color-divider)}
+
+/* — tables — */
+.table{width:100%;border-collapse:collapse;font-size:calc(14px*var(--z,1))}
+.table th{text-align:left;font-size:calc(11px*var(--z,1));letter-spacing:0.08em;text-transform:uppercase;
+  color:color-mix(in srgb,var(--color-text) 60%,transparent);
+  padding:var(--space-2);border-bottom:1px solid var(--color-divider)}
+.table td{padding:var(--space-2);
+  border-bottom:1px solid color-mix(in srgb,var(--color-text) 8%,transparent)}
+.table tbody tr:hover{background:color-mix(in srgb,var(--color-text) 4%,transparent)}
+
+/* — tags — */
+.tag{display:inline-flex;align-items:center;font-size:calc(11px*var(--z,1));letter-spacing:0.02em;
+  padding:3px 10px;border-radius:calc(var(--radius-md)*0.75)}
+.tag-accent{background:var(--color-accent-100);color:var(--color-accent-800)}
+.tag-accent-2{background:var(--color-accent-2-100);color:var(--color-accent-2-800)}
+.tag-neutral{background:var(--color-neutral-100);color:var(--color-neutral-800)}
+
+/* — the plate numeral: three process inks, no black plate — */
+.cmyk-num{--cmyk-num-ground:var(--color-bg);position:relative;width:fit-content;
+  line-height:0.9;font-feature-settings:"pnum" 1;
+  padding:0.12em;margin:-0.12em}
+.cmyk-num .paper{color:var(--color-bg);
+  text-shadow:0.036em 0.025em 0 var(--color-bg),-0.031em -0.023em 0 var(--color-bg)}
+.cmyk-num .plate{position:absolute;inset:0.12em;mix-blend-mode:multiply}
+.cmyk-num .plate-c{color:var(--color-accent)}
+.cmyk-num .plate-m{color:var(--color-accent-2);translate:0.036em 0.025em}
+.cmyk-num .plate-y{color:var(--color-process-yellow);translate:-0.031em -0.023em}
+
+/* ══ doc-page — the printed sheet ═══════════════════════════════════════ */
+.page{--color-bg:var(--paper);margin:0 auto;background:var(--paper);
+  padding:50px;box-shadow:none;border:0;
+  font-size:calc(13.5px*var(--z,1));line-height:1.42;text-wrap:pretty}
+.page p{margin:0 0 6px;orphans:3;widows:3}
+.page ul,.page ol{margin:0 0 6px;padding-left:15px}
+.page li{margin:0 0 2px;orphans:3;widows:3}
+.page table.table{font-size:calc(12px*var(--z,1));line-height:1.3}
+.page table.table th,.page table.table td{padding:3px 8px 3px 0;vertical-align:top}
+.keep{break-inside:avoid}
+.page sup{font-size:calc(9px*var(--z,1));line-height:0}
+
+.running-head{display:flex;justify-content:space-between;align-items:baseline;
+  font-size:calc(10px*var(--z,1));letter-spacing:0.1em;text-transform:uppercase;color:var(--color-neutral-600);
+  padding-bottom:4px;border-bottom:1px solid var(--color-neutral-300);margin-bottom:14px}
+.running-foot{display:flex;justify-content:space-between;align-items:baseline;
+  font-size:calc(10px*var(--z,1));color:var(--color-neutral-600);
+  padding-top:4px;border-top:1px solid var(--color-neutral-300);margin-top:22px}
+
+/* — chapter opener — */
+.opener{display:flex;align-items:flex-start;gap:18px;margin-bottom:10px}
+.opener .num{font-family:var(--font-heading);font-size:calc(64px*var(--z,1));font-weight:600;
+  letter-spacing:-0.03em;--cmyk-num-ground:var(--paper)}
+.eyebrow{font-size:calc(10px*var(--z,1));letter-spacing:0.14em;text-transform:uppercase;
+  color:var(--color-accent-2);margin-bottom:4px}
+.opener h1{font-size:calc(29px*var(--z,1));line-height:1.05;font-weight:600;letter-spacing:-0.015em}
+.standfirst{margin:6px 0 0;font-size:calc(13px*var(--z,1));font-style:italic;
+  color:var(--color-neutral-700);max-width:46em}
+
+/* — contents block — */
+.contents{column-count:3;column-gap:22px;font-size:calc(11.5px*var(--z,1));line-height:1.35;padding:8px 0;
+  border-top:2px solid var(--color-text);border-bottom:1px solid var(--color-neutral-300);
+  margin-bottom:16px}
+.contents .label{column-span:all;font-size:calc(10px*var(--z,1));letter-spacing:0.12em;text-transform:uppercase;
+  color:var(--color-neutral-600);margin-bottom:5px}
+.contents .row{display:flex;gap:6px;break-inside:avoid}
+.contents .row span:first-child{color:var(--color-accent);font-variant-numeric:tabular-nums}
+
+/* — numbered sections — */
+.sec-h{display:flex;gap:10px;font-size:calc(16px*var(--z,1));font-weight:600;margin:0 0 5px}
+.sec-h .n{color:var(--color-accent);font-variant-numeric:tabular-nums}
+.sec-body{padding-left:calc(2.6em + 10px);margin-bottom:14px}
+.sub-h{font-size:calc(15.5px*var(--z,1));font-weight:600;margin:16px 0 5px -1.7em}
+.sub-h .n{color:var(--color-accent-700);font-variant-numeric:tabular-nums;margin-right:8px}
+.micro{font-size:calc(11px*var(--z,1));letter-spacing:0.1em;text-transform:uppercase;
+  color:var(--color-neutral-600);margin-bottom:4px}
+
+/* — callouts — */
+.flag{margin:10px 0;padding:8px 10px;background:var(--color-accent-2-100);
+  border-left:3px solid var(--color-accent-2)}
+.flag .label{font-size:calc(10px*var(--z,1));letter-spacing:0.12em;text-transform:uppercase;
+  color:var(--color-accent-2-800);margin-bottom:3px}
+.flag .body{font-size:calc(12px*var(--z,1));line-height:1.38;color:var(--color-accent-2-900)}
+.flag .body p{margin:0 0 5px}.flag .body p:last-child{margin:0}
+
+.note{margin:10px 0;padding:8px 10px;background:var(--color-accent-100);
+  border-left:3px solid var(--color-accent)}
+.note .label{font-size:calc(10px*var(--z,1));letter-spacing:0.12em;text-transform:uppercase;
+  color:var(--color-accent-800);margin-bottom:3px}
+.note .body{font-size:calc(12px*var(--z,1));line-height:1.38;color:var(--color-accent-900)}
+.note .body p{margin:0 0 5px}.note .body p:last-child{margin:0}
+
+.plain{margin:10px 0;padding:8px 10px;background:var(--color-neutral-100);
+  border-left:3px solid var(--color-neutral-400)}
+.plain .label{font-size:calc(10px*var(--z,1));letter-spacing:0.12em;text-transform:uppercase;
+  color:var(--color-neutral-700);margin-bottom:3px}
+.plain .body{font-size:calc(12px*var(--z,1));line-height:1.38;color:var(--color-neutral-900)}
+.plain .body p{margin:0 0 5px}.plain .body p:last-child{margin:0}
+
+/* — REVÍZIA block (CLAUDE.md §1.3, značka [R]) ————————————————————————
+   Zámerne NIE .note/.flag/.plain: site.js tie tri triedy vyplaví do
+   bočného stĺpca ako poznámky na okraji, a revízia patrí do hlavného
+   toku textu — je to obsah, nie komentár. Preto vlastná trieda.        */
+.rev{margin:11px 0;padding:9px 12px;break-inside:avoid;
+  background:linear-gradient(180deg,var(--rev-bg,#fffaf0),var(--paper));
+  border:1px solid color-mix(in srgb,var(--color-process-yellow) 55%,transparent);
+  border-left:4px solid var(--color-process-yellow)}
+/* štítok je blok, nie flex: v flexe by bol každý pojem glosára samostatná položka bez zalomenia (bočný posuv na mobile) */
+.rev .label{display:block;
+  font-size:calc(9.5px*var(--z,1));letter-spacing:0.12em;text-transform:uppercase;
+  color:var(--rev-lab,#7a5c00);margin-bottom:4px;font-weight:600}
+.rev .label .r{display:inline-flex;align-items:center;justify-content:center;vertical-align:-3px;margin-right:6px;
+  width:15px;height:15px;border-radius:50%;background:var(--color-process-yellow);
+  color:#3d2e00/* aj v tmavom: na žltom krúžku */;font-size:calc(9px*var(--z,1));font-weight:700;letter-spacing:0}
+.rev .body{font-size:calc(12px*var(--z,1));line-height:1.4}
+.rev .body p{margin:0 0 5px}.rev .body p:last-child{margin:0}
+.rev table.table{margin:6px 0 5px}
+
+/* — mechanism diagram in the press's own monospace — */
+.diagram{font-family:var(--font-mono);font-size:calc(10px*var(--z,1));line-height:1.35;
+  background:var(--color-surface);border-left:2px solid var(--color-neutral-400);
+  padding:9px 11px;margin:9px 0;overflow-x:auto;white-space:pre;
+  color:var(--color-neutral-900);border-radius:var(--radius-sm)}
+
+/* — kaskáda v riadku a rozvetvenie (CLAUDE.md §2.5) — */
+.chain{font-size:calc(12.5px*var(--z,1));line-height:1.5;margin:8px 0;padding:7px 10px;
+  background:var(--color-accent-100);border-left:3px solid var(--color-accent-400)}
+.chain b{color:var(--color-accent-800)}
+.fork{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;
+  margin:9px 0;font-size:calc(12px*var(--z,1));line-height:1.38}
+.fork>div{padding:7px 9px;background:var(--color-neutral-100);
+  border-top:2px solid var(--color-neutral-400)}
+.fork>div b{display:block;margin-bottom:2px;color:var(--color-neutral-900)}
+
+/* — charts — */
+.chart{margin:12px 0;break-inside:avoid;max-width:700px}
+.chart svg{width:100%;height:auto;display:block;font-family:var(--font-body)}
+.chart figcaption{font-size:calc(10.5px*var(--z,1));line-height:1.35;margin-top:4px;color:var(--color-neutral-700)}
+.chart figcaption b{color:var(--color-text)}
+.chart .ax{stroke:var(--color-neutral-400);stroke-width:1}
+.chart .grid{stroke:var(--color-neutral-300);stroke-width:1;stroke-dasharray:2 3}
+.chart .ser{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.chart .s-c{stroke:var(--color-accent)}
+.chart .s-m{stroke:var(--color-accent-2)}
+.chart .s-k{stroke:var(--color-neutral-700)}
+.chart .f-c{fill:var(--color-accent);opacity:.13}
+.chart .f-m{fill:var(--color-accent-2);opacity:.13}
+.chart .band-c{fill:var(--color-accent-100)}
+.chart .band-m{fill:var(--color-accent-2-100)}
+.chart .tick{font-size:9.5px;fill:var(--color-neutral-600);font-variant-numeric:tabular-nums}
+.chart .lbl{font-size:10.5px;fill:var(--color-neutral-800)}
+.chart .lbl-c{font-size:10.5px;fill:var(--color-accent-700)}
+.chart .lbl-m{font-size:10.5px;fill:var(--color-accent-2-700)}
+.chart .cap{font-size:9.5px;fill:var(--color-neutral-600);letter-spacing:.08em;text-transform:uppercase}
+.chart .mark{stroke:var(--color-neutral-800);stroke-width:1;stroke-dasharray:3 3}
+.chart .bar-c{fill:var(--color-accent-500)}
+.chart .bar-m{fill:var(--color-accent-2-500)}
+
+/* — krížové odkazy (CLAUDE.md §3.1) ————————————————————————————————————
+   a.xref  = odkaz na kapitolu, ktorá už existuje. Ostáva skutočným
+             <a href>, takže funguje aj bez JS a bez shellu; keď pribudne
+             split.js, otvorí sa vedľa v druhom paneli.
+   .xref-soon = tá istá informácia pre kapitolu, ktorá ešte nie je
+             napísaná. Zámerne NIE <a>: mŕtvy odkaz je horší než žiadny.
+             Text nesie číslo aj názov, takže dáva zmysel aj v tlači.   */
+.xref{color:var(--color-accent-700);text-decoration:none;
+  border-bottom:1px solid color-mix(in srgb,var(--color-accent) 45%,transparent);
+  white-space:nowrap}
+.xref:hover{background:var(--color-accent-100);border-bottom-color:var(--color-accent)}
+.xref-soon{color:var(--color-neutral-600);
+  border-bottom:1px dotted var(--color-neutral-400);white-space:nowrap;cursor:help}
+
+.deps,.next{font-size:calc(11.5px*var(--z,1));line-height:1.5;margin:0 0 10px;padding:7px 10px;
+  background:var(--color-neutral-100);border-top:2px solid var(--color-neutral-400)}
+.deps b,.next b{font-size:calc(10px*var(--z,1));letter-spacing:.1em;text-transform:uppercase;
+  color:var(--color-neutral-700);margin-right:6px}
+.next{border-top-color:var(--color-accent);background:var(--color-accent-100);margin:16px 0 0}
+.next b{color:var(--color-accent-800)}
+
+/* — two/three column content blocks — */
+.cols-2{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;
+  font-size:calc(12.5px*var(--z,1));line-height:1.35}
+.cols-3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;
+  font-size:calc(12.5px*var(--z,1));line-height:1.35}
+.flow-2{column-count:2;column-gap:22px;font-size:calc(12.5px*var(--z,1));line-height:1.38}
+
+.lede{font-size:calc(12.5px*var(--z,1));color:var(--color-neutral-700)}
+b,strong{font-weight:600}
+.tnum{font-variant-numeric:tabular-nums}
+
+@media screen and (min-width:981px){
+  .sec-h,.sub-h,.micro,.hr,.diagram,.chart,.table,.running-foot,
+  .cols-2,.cols-3,.flow-2,.note,.flag,.plain,.rev,.fork,.chain{clear:both}
+  .sec-body::after{content:"";display:block;clear:both}
+}
+
+@media (max-width:820px){
+  body{padding:0}
+  .page{padding:20px 16px}
+  .contents{column-count:2}
+  .cols-3,.cols-2,.flow-2{grid-template-columns:1fr;column-count:1;display:block}
+  .cols-3>div,.cols-2>div{margin-bottom:12px}
+  .sec-body{padding-left:0}
+  .sub-h{margin-left:0}
+  .opener{gap:12px}
+  .opener .num{font-size:calc(46px*var(--z,1))}
+  .table{display:block;overflow-x:auto}
+  .chart{overflow-x:auto}
+  .chart svg{max-width:none;min-width:100%}
+  .xref,.xref-soon{white-space:normal}
+}
+@media print{
+  body{background:#fff;padding:0}
+  .page{max-width:none;padding:0.7in}
+  .diagram{overflow:visible}
+  .cols-2,.cols-3{display:block}
+  .cols-2>div,.cols-3>div{margin-bottom:8px}
+  .flow-2{column-count:1}
+  .contents{column-count:1}
+  .xref{color:#000;border-bottom:0}
+  .xref-soon{color:#444;border-bottom:0}
+  .rev{background:#fff;border:1px solid #999;border-left:4px solid #999}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+/* — doplnky pre generované kapitoly (tools/build.js) — */
+.src p,.src li{font-size:calc(11.5px*var(--z,1));line-height:1.4}
+.src ul{padding-left:16px}
+.src .micro{font-size:calc(10px*var(--z,1))}
+figure.keep>.diagram{margin:9px 0 3px}
+figure.keep>figcaption{font-size:calc(10.5px*var(--z,1));line-height:1.35;color:var(--color-neutral-700);margin:0 0 9px}
+figure.keep>figcaption b{color:var(--color-text)}
+.page code{font-family:var(--font-mono);font-size:.92em}
+.chart .bx{fill:var(--color-neutral-200)}
+.chart .bx-c{fill:var(--color-accent-200)}
+.chart .bx-m{fill:var(--color-accent-2-200)}
+.chart .bx-k{fill:var(--color-neutral-100);stroke:var(--color-neutral-400)}
+
+/* ══ farebné boxy = vrstvy výkladu (CLAUDE.md §1.1, §5.1); každá kniha používa svoju podmnožinu (book.json → boxes) ══
+   Vlastné triedy (.box), NIE .note/.flag/.plain — tie site.js vyplavuje do
+   okraja ako poznámky, kým boxy sú jadro textu.  --c = farba pásika,
+   --cl = tmavší odtieň pre štítok (kontrast na tónovanom pozadí).        */
+.box{--c:var(--color-neutral-500);--cl:var(--color-neutral-800);
+  margin:10px 0;padding:8px 10px;break-inside:avoid;
+  background:color-mix(in srgb,var(--c) var(--bx,8%),var(--paper));border-left:3px solid var(--c)}
+.box .label{font-size:calc(10px*var(--z,1));letter-spacing:.12em;text-transform:uppercase;font-weight:600;
+  color:var(--cl);margin-bottom:3px}
+/* jednotka v nadpise veľkými písmenami (build.js → jednotky()): µm nesmie byť MM */
+.jedn{text-transform:none}
+.box .body{font-size:calc(12px*var(--z,1));line-height:1.38}
+.box .body>*:last-child{margin-bottom:0}
+.box .body p{margin:0 0 5px}
+.box .body ul,.box .body ol{margin:0 0 5px}
+.box .body table.table{margin:5px 0}
+/* reťaz vnútri boxu alebo revízie: ľavú čiaru už má box – druhá by bola „dvojitá ľavá čiara“ (pripomienka autora 31. 10. 2026) */
+.box .chain,.rev .chain,.box .fork,.rev .fork{border-left:0}
+.box .chain,.rev .chain{padding-left:9px}
+.k-mech{--c:var(--color-accent);--cl:var(--color-accent-800)}
+.k-morf,.k-reg{--c:var(--color-accent-2);--cl:var(--color-accent-2-800)}
+.k-detek,.k-lab,.k-kvant{--c:var(--color-neutral-500);--cl:var(--color-neutral-800)}
+.k-klin{--c:var(--color-accent-800);--cl:var(--color-accent-900)}
+.k-pozor{--c:#d9601a;--cl:#8a3b08}
+.k-zap{--c:#1f8a8a;--cl:#0f5555}
+.k-fyz,.k-chem{--c:#3f8a55;--cl:#24582f}
+/* „Môžeš počuť“ – pojem alebo údaj z osnovy, ktorý sa nepodarilo doložiť: bez farebnej plochy, prerušovaný pásik */
+.k-pocut{--c:var(--color-neutral-500);--cl:var(--color-neutral-700);background:none;border-left:2px dashed var(--color-neutral-500)}
+.box.k-pocut .body{color:var(--color-neutral-800)}
+
+/* ══ okraj stránky (CLAUDE.md §5.3) ═══════════════════════════════
+   Jadro (hlavná myšlienka sekcie) a Skratky nie sú vrstva výkladu → bez farebnej
+   plochy a bez ľavého pásika. Šírka pásika 0 zároveň znamená, že site.js k nim
+   nekreslí čiaru cez text (čiara má hrúbku ľavého okraja poznámky).           */
+.k-jadro{--cl:var(--color-neutral-900);background:none;border-left:0;
+  border-top:2px solid var(--color-neutral-900);padding:5px 0 1px}
+.k-jadro .body{line-height:1.42}
+.k-skr{background:var(--color-neutral-100);border-left:0;padding:4px 8px;margin:3px 0 9px}
+.box.k-skr .body{font-size:calc(10.5px*var(--z,1));line-height:1.4;color:var(--color-neutral-700)}
+.k-skr .sk b{font-weight:600;color:var(--color-text)}
+.k-skr .sk+.sk::before{content:"· "}
+@media screen and (min-width:981px){
+  /* na okraji jedna skratka na riadok; v texte (mobil, tlač) idú za sebou */
+  .k-skr.side-note .sk{display:block;margin:0 0 2px}
+  .k-skr.side-note .sk+.sk::before{content:none}
+}
+/* mobil: skratky rastú s ostatným písmom (blok na konci súboru ich pre vyššiu špecifickosť nezachytí) */
+@media screen and (max-width:820px){.box.k-skr .body{font-size:calc(11.5px*var(--z,1))}}
+
+/* ══ obrázky (rovnaké pravidlá vo všetkých knihách) ═
+   --fw = najväčšia rozumná šírka zobrazenia; malý obrázok sa nerozmaže.   */
+.fig{margin:11px auto;break-inside:avoid;max-width:min(100%,var(--fw,100%))}
+.fig img{display:block;width:100%;height:auto;background:transparent;border:0;cursor:zoom-in}
+.fig figcaption{font-size:calc(10.5px*var(--z,1));line-height:1.35;margin-top:4px;color:var(--color-neutral-700)}
+.fig figcaption b{color:var(--color-text)}
+.fig figcaption .src-link{display:inline-flex;align-items:center;gap:3px;
+  color:var(--color-neutral-500);text-decoration:none}
+.fig figcaption .src-link:hover{color:var(--color-accent);text-decoration:underline}
+.fig figcaption .src-link svg{width:10px;height:10px;flex:none;
+  fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.fig-row{display:flex;flex-wrap:wrap;align-items:flex-start;gap:14px;margin:11px 0}
+.fig-row .fig{flex:var(--ar,1) 1 0;min-width:0;margin:0;max-width:none}
+/* stĺpce z editora (md: :::stlpce 60 40 … :::stlpec … :::, smú sa vnárať; 12. 11. 2026) – pomer šírok nesie inline grid-template-columns */
+.stlpce{display:grid;gap:12px 18px;align-items:start;margin:10px 0;clear:both}
+.stlpce .stlpce{gap:10px 12px;margin:8px 0 0}
+/* zvislé zarovnanie kratšieho stĺpca (md: :::stlpce 60 40 stred | dole; 16. 11. 2026) */
+.stlpce[data-zvislo="stred"]{align-items:center}
+.stlpce[data-zvislo="dole"]{align-items:end}
+/* mriežka (md: :::mriezka 30 30 40 … :::bunka 2x1 … :::; 16. 11. 2026) – tie isté bunky ako stĺpce, zlúčenie nesie inline grid-column / grid-row */
+.mriezka>.stlpec:empty{min-height:1px}
+.stlpec{min-width:0}
+.stlpec>:first-child{margin-top:0}
+.stlpec>:last-child{margin-bottom:0}
+.stlpec .fig{max-width:none;margin:0 0 10px}
+.stlpec .fig.side{float:none;width:auto;margin:0 0 10px}
+.stlpec .fig:last-child{margin-bottom:0}
+.stlpec>ul,.stlpec>ol{margin-top:0}
+/* vnorené stĺpce bývajú úzke (aj < 100 px) – popis obrázka delí slová a v tretej úrovni má menšie písmo */
+.stlpce .stlpce figcaption{-webkit-hyphens:auto;hyphens:auto;overflow-wrap:break-word}
+/* odkaz na zdroj (inline-flex) by sa v úzkom stĺpci nezalomil – dlhé DOI vytlačilo stránku do strany (mobil, 12. 11. 2026) */
+.stlpec figcaption{overflow-wrap:anywhere}
+.stlpec figcaption .src-link{display:inline;overflow-wrap:anywhere}
+.stlpec figcaption .src-link svg{display:inline;vertical-align:-1px;margin-right:2px}
+.stlpce .stlpce .stlpce figcaption{font-size:calc(9.5px*var(--z,1));line-height:1.3}
+@media screen and (max-width:820px){
+  /* na mobile vonkajšie stĺpce pod seba (len obrazovka – tlačová strana je tiež užšia než 820 px, tam ostávajú vedľa seba); vnorené (obrázky v stĺpci) ostávajú vedľa seba */
+  .stlpce{display:block}
+  .stlpce>.stlpec+.stlpec{margin-top:12px}
+  .stlpce .stlpce{display:grid}
+  .stlpce .stlpce>.stlpec+.stlpec{margin-top:0}
+  /* mriežka na mobile: bunky pod seba, prázdne (držia miesto v rozložení) sa vynechajú */
+  .mriezka>.stlpec:empty{display:none}
+}
+@media screen and (min-width:981px){
+  .box,.fig,.fig-row{clear:both}
+  .fig-row .fig{clear:none}
+  /* obrázok obtekaný textom (md: titulok obrázka … | side [right] fw=340): vľavo alebo vpravo vedľa odseku;
+     tabuľky, schémy, nadpisy a boxy ho neobtekajú */
+  .fig.side{float:left;clear:both;width:min(38%,var(--fw,340px));margin:2px 22px 10px 0}
+  .fig.side.right{float:right;margin:2px 0 10px 22px}
+  .sec-h,.sub-h,.micro,.diagram,.chart,.table,.cols,.fork,.chain,.flow-2,.quiz,.contents{clear:both}
+  .sec-body::after{content:"";display:block;clear:both}
+}
+@media (max-width:820px){
+  .fig-row{display:block}
+  .fig-row .fig{margin-bottom:12px;max-width:min(100%,var(--fw,100%))}
+  /* rad s 3 a viac obrázkami (12. 11. 2026, PATOLA 12.4.1 – štyri nálezy vedľa seba): na mobile po dvoch, nie každý na celú šírku */
+  .fig-row:has(>.fig:nth-child(3)){display:grid;grid-template-columns:1fr 1fr;gap:12px 10px;align-items:start}
+  .fig-row:has(>.fig:nth-child(3)) .fig{margin:0;max-width:none}
+}
+@media print{
+  .box{background:#fff;border:1px solid #999;border-left:4px solid var(--c)}
+  .box.k-jadro{border:0;border-top:1.5px solid #000}
+  .box.k-skr{border:0}
+  .fig figcaption .src-link{display:inline;color:#555}
+  .fig figcaption .src-link svg{display:none}
+  .fig figcaption .src-link[href]::after{content:" (" attr(href) ")";font-size:calc(8px*var(--z,1));word-break:break-all}
+  .fig-row{display:block;overflow:hidden}
+  /* po dvoch v riadku: nepárny vľavo, párny vpravo (pri 3 a viac obrázkoch sa tretí predtým postavil pod druhý vpravo) */
+  .fig-row .fig{float:left;clear:left;width:calc(50% - 8px);margin:0 0 10px}
+  .fig-row .fig:nth-child(even){float:right;clear:right}
+  /* tlačová strana je užšia než 981 px, obtekanie sa preto zapína zvlášť */
+  .fig.side{float:left;clear:both;width:38%;margin:0 16px 8px 0}
+  .fig.side.right{float:right;margin:0 0 8px 16px}
+  .sec-body::after{content:"";display:block;clear:both}
+}
+
+/* ══ náhľad inej kapitoly (assets/js/peek.js) ═════════════════════
+   Panel prekryje stred a pravý stĺpec; hlavička a ľavý obsah ostávajú.
+   --pk-left / --pk-top dopočíta skript z polohy bočného panela a hlavičky.
+   Maximalizácia = --pk-m → 0 (prechod na left/top/right/bottom, 0,5 s).   */
+.pk-backdrop{position:fixed;z-index:44;left:var(--pk-left,0px);top:var(--pk-top,52px);right:0;bottom:0;
+  background:rgba(32,28,40,.30);-webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px);
+  opacity:0;transition:opacity .22s ease}
+.pk-backdrop.pk-in{opacity:1}
+.pk-backdrop.pk-max-on{opacity:0;transition:opacity .5s ease}
+.pk{--pk-m:16px;--pk-ease:cubic-bezier(.4,0,.2,1);
+  position:fixed;z-index:45;
+  left:calc(var(--pk-left,0px) + var(--pk-m));top:calc(var(--pk-top,52px) + var(--pk-m));
+  right:var(--pk-m);bottom:var(--pk-m);
+  display:flex;flex-direction:column;overflow:hidden;
+  background:var(--paper);border:1px solid var(--color-neutral-300);border-radius:12px;
+  box-shadow:0 22px 56px rgba(20,16,32,.30),0 2px 8px rgba(20,16,32,.12);
+  opacity:0;transform:translateY(12px) scale(.985);
+  transition:opacity .22s ease,transform .28s cubic-bezier(.2,.7,.2,1)}
+.pk.pk-in{opacity:1;transform:none}
+.pk.pk-max-on{--pk-m:0px;border-radius:0;border-color:transparent;box-shadow:0 0 0 rgba(0,0,0,0);
+  transition:left .5s var(--pk-ease),top .5s var(--pk-ease),right .5s var(--pk-ease),bottom .5s var(--pk-ease),
+    border-radius .5s var(--pk-ease),box-shadow .5s ease,border-color .5s ease}
+.pk-bar{flex:none;display:flex;align-items:center;gap:4px;height:44px;padding:0 8px 0 14px;overflow:hidden;
+  border-bottom:1px solid var(--color-neutral-200);background:var(--color-neutral-50,#faf9fb);
+  font-family:var(--site-font,system-ui,sans-serif);font-size:calc(12.5px*var(--z,1));color:var(--color-text);
+  transition:height .5s var(--pk-ease),opacity .3s ease,border-color .5s ease}
+.pk.pk-max-on .pk-bar{height:0;opacity:0;border-color:transparent}
+.pk-kind{flex:none;font-size:calc(10px*var(--z,1));letter-spacing:.12em;text-transform:uppercase;font-weight:600;
+  color:var(--color-accent-700);padding:3px 7px;border-radius:4px;
+  background:color-mix(in srgb,var(--color-accent) 10%,transparent);margin-right:6px}
+.pk-title{flex:1;min-width:0;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pk-btn{flex:none;display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;
+  border:0;border-radius:7px;background:transparent;color:var(--color-neutral-600);cursor:pointer;
+  transition:background .15s ease,color .15s ease}
+.pk-btn svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.pk-btn-max:hover{background:color-mix(in srgb,var(--color-accent) 12%,transparent);color:var(--color-accent-700)}
+.pk-btn-close:hover{background:color-mix(in srgb,var(--color-accent-2) 14%,transparent);color:var(--color-accent-2-700)}
+.pk-btn:focus-visible{outline:2px solid var(--color-accent);outline-offset:1px}
+.pk-btn:active{transform:scale(.94)}
+.pk-frame{flex:1;display:block;width:100%;min-height:0;border:0;background:var(--paper)}
+/* rám je skrytý, kým sa vnútri kapitola nenačíta a nenastaví na cieľový odsek – inak by bolo vidieť skok zo začiatku */
+.pk:not(.pk-ready) .pk-frame{opacity:0}
+.pk:not(.pk-ready),.pk:not(.pk-ready) *{cursor:progress}
+.pk-load{position:relative;flex:none;height:0;overflow:visible;pointer-events:none}
+.pk-load i{position:absolute;left:0;top:0;height:3px;width:40%;opacity:0;transform:translateX(-100%);
+  background:linear-gradient(90deg,var(--color-accent),var(--color-accent-2))}
+.pk-load.on i{opacity:1;animation:pk-slide 1.1s ease-in-out infinite}
+@keyframes pk-slide{0%{transform:translateX(-100%)}100%{transform:translateX(250%)}}
+@media (max-width:980px){.pk{--pk-m:8px}}
+
+/* kým je náhľad otvorený: stránka pod ním stojí, posuvník nahradí odsadenie */
+html.pk-lock{overflow:hidden}
+html.pk-lock body{padding-right:var(--pk-sbw,0px)}
+
+/* bočný obsah pri maximalizácii (skript presunie body a animuje posun) */
+.pk-nav-gap{height:18px;margin:6px 8px 0;border-bottom:1px dashed var(--color-neutral-300)}
+.site-header .crumb{transition:opacity .25s ease}
+.site-header .crumb.pk-fade{opacity:0}
+
+/* ── úvodné načítanie kapitoly (assets/js/peek.js, skorá trieda v tools/build.js) ──────────────
+   Pri otvorení od začiatku (pf-intro): 
+   biela plocha s kolieskom → hlavička kapitoly (po načítaní písma) sa zjaví za .2 s →
+   po načítaní všetkého zvyšok „odmaskuje“ zhora nadol (prvá obrazovka 0,6 s, ostatok ďalších 0,3 s; popri tom sa obsah zo zmenšenia a rozmazania zaostrí).
+   Pri otvorení uprostred (F5/Späť, odkaz na sekciu; pf-mid) sa hlavička nezjavuje zvlášť: po obnovení pozície sa odmaskuje viditeľná časť zhora nadol a zväčšuje sa od stredu obrazovky. Horná lišta ostáva stále. Všetko je pod html.pf-intro, ktorú skript po animácii (alebo po 8 s) zloží. */
+@property --pf-p{syntax:"<length>";inherits:false;initial-value:0px}
+@property --pf-t{syntax:"<number>";inherits:true;initial-value:0}
+@property --pf-hb{syntax:"<length>";inherits:false;initial-value:0px}
+@keyframes pf-spin{to{transform:rotate(360deg)}}
+@media screen{
+  html.pf-intro{background:var(--paper)}
+  html.pf-intro::after{opacity:1;transition:opacity .2s ease;
+    content:"";position:fixed;z-index:5;left:50%;top:50%;width:34px;height:34px;margin:-17px 0 0 -17px;
+    box-sizing:border-box;border:3px solid color-mix(in srgb,var(--color-accent) 18%,transparent);
+    border-top-color:var(--color-accent);border-radius:50%;animation:pf-spin .8s linear infinite;pointer-events:none}
+  html.pf-intro.pf-hero::after{opacity:0}
+  html.pf-intro .site-shell{
+    --pf-edge:240px;
+    -webkit-mask-image:linear-gradient(180deg,#000 calc(var(--pf-p) - var(--pf-edge)),transparent var(--pf-p)),linear-gradient(180deg,#000 var(--pf-hb),transparent var(--pf-hb));
+    mask-image:linear-gradient(180deg,#000 calc(var(--pf-p) - var(--pf-edge)),transparent var(--pf-p)),linear-gradient(180deg,#000 var(--pf-hb),transparent var(--pf-hb))}
+  .pf-veil{position:fixed;left:0;right:0;bottom:0;top:var(--site-header-h,52px);z-index:30;pointer-events:none;
+    -webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px)}
+  /* zväčšenie celej stránky (vrátane okrajových poznámok a ich čiar); hlavička sa vyrovná opačným pohybom */
+  html.pf-intro.pf-go .page{transform:translateY(calc((1 - var(--pf-t))*36px)) scale(calc(.93 + .07*var(--pf-t)))}
+  html.pf-intro.pf-go:not(.pf-mid) .chapter-hero{transform:translateY(calc(-36px*(1 - var(--pf-t))/(.93 + .07*var(--pf-t)))) scale(calc(1/(.93 + .07*var(--pf-t))))}
+  html.pf-intro:not(.pf-mid) .chapter-hero{opacity:0}
+  html.pf-intro.pf-hero .chapter-hero{opacity:1;transition:opacity .2s ease}
+  html.pf-intro .site-sidebar,html.pf-intro .toc-expand{opacity:0}
+  html.pf-intro.pf-go .site-sidebar,html.pf-intro.pf-go .toc-expand{opacity:1;transition:opacity .5s ease}
+}
+@media (prefers-reduced-motion:reduce){html.pf-intro::after{animation:none}}
+
+/* stránka vnútri náhľadu: len obsah, bez hlavičky a bočného panela */
+html.pk-restoring body{visibility:hidden}
+/* fork: na samostatnom riadku je len nadpis stĺpca; tučné slová v texte ostávajú vo vete */
+.fork>div>b:not(:first-child){display:inline;margin:0}
+.pk-embed .site-header,.pk-embed .site-sidebar,.pk-embed .reading-progress,
+.pk-embed .reading-pct,.pk-embed .skip-link{display:none!important}
+
+/* návrat tlačidlom Späť */
+.pk-back-in .site-main{animation:pk-back .35s cubic-bezier(.2,.7,.2,1)}
+.pk-back-in .site-sidebar nav{animation:pk-fadein .35s ease}
+@keyframes pk-back{from{opacity:0;transform:translateX(-32px)}to{opacity:1;transform:none}}
+@keyframes pk-fadein{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){
+  .pk,.pk.pk-max-on,.pk-bar,.pk-backdrop{transition:none}
+  .pk-back-in .site-main,.pk-back-in .site-sidebar nav{animation:none}
+}
+@media print{.pk,.pk-backdrop{display:none!important}}
+
+/* ══ tlač ═════════════════════════════════════════════════════════
+   Strana A4 má ~700 px, takže sa v tlači zapínajú mobilné pravidlá
+   z chapter.css (@media max-width:820px): graf s posuvníkom, tabuľka ako blok.
+   Tu ich vraciame a riešime zlom strán.                                    */
+@page{size:A4;margin:14mm 15mm 16mm}
+@media print{
+  .page{padding:0!important}
+  .chart{overflow:visible!important;max-width:100%}
+  .chart svg{min-width:0!important;max-width:100%!important}
+  .table{display:table!important;overflow:visible!important;width:100%}
+  .diagram{white-space:pre-wrap}
+  /* fotografia nezaberie celú stranu – inak ostávajú polovičné prázdne strany */
+  .fig{max-width:100%!important}
+  .fig img{width:auto;max-width:100%;max-height:6.5cm;margin:0 auto}
+  .fig-row .fig img{max-height:5.2cm}
+  .chart svg{max-height:9.5cm}
+  /* úspornejšia tlač (4. 10. 2026): obsah kapitoly v dvoch stĺpcoch, zdroje drobnejším písmom v dvoch stĺpcoch */
+  .contents{column-count:2;column-gap:24px}
+  .sec-body.src{font-size:calc(9.5px*var(--z,1));line-height:1.35}
+  .sec-body.src ul{column-count:2;column-gap:22px;margin-top:3px}
+  .sec-body.src li{break-inside:avoid;margin-bottom:2px}
+  /* nadpis nikdy sám na spodku strany */
+  .sec-h,.sub-h,h2,h3,.box .label{break-after:avoid;page-break-after:avoid}
+  /* dlhé boxy sa smú zlomiť (inak nechajú prázdnu pol stranu); tabuľky a riadky nie */
+  .box.keep{break-inside:auto}
+  tr,.fig,.chart,figure.keep{break-inside:avoid}
+  p,li{orphans:3;widows:3}
+  .reader-ctl,#pt-zoom{display:none!important}
+}
+
+/* lupa (assets/js/zoom.js) */
+#pt-zoom{position:fixed;inset:0;z-index:90;display:none;align-items:center;justify-content:center;
+  padding:24px;background:rgba(20,18,26,.82);-webkit-backdrop-filter:blur(5px);backdrop-filter:blur(5px);cursor:zoom-out}
+#pt-zoom.on{display:flex}
+#pt-zoom img{max-width:100%;max-height:100%;background:#fff/* aj v tmavom: priehľadný obrázok */;box-shadow:var(--shadow-lg)}
+
+/* okrajové poznámky (site.js): na pôvodnom mieste v texte ostane čiara vo farbe a hrúbke
+   ľavého okraja poznámky, ktorá vedie až k nej; poznámka na čiare sedí spodkom.
+   Dlhé odkazy sa musia zalamovať, inak presiahnu úzky stĺpec (204–254 px, --side-w v site.css) a stránka dostane vodorovný posuv */
+.side-anchor{display:block;height:0;margin:10px 0;padding:0;position:relative;z-index:4;pointer-events:none}
+/* zalomenie čiary k poznámke, ktorú iná odtlačila nižšie (zvislý + vodorovný úsek, site.js) */
+.side-anchor i{display:none;position:absolute;background-color:inherit}
+/* prerušovaná čiara od nadpisu sekcie k Jadru na okraji (site.js: drawLead) */
+.jadro-lead{position:absolute;z-index:4;pointer-events:none;overflow:visible}
+.jadro-lead path{fill:none;stroke:var(--color-neutral-500);stroke-width:1;stroke-dasharray:3 4}
+@media (max-width:980px){.side-anchor,.jadro-lead{display:none!important}}
+@media print{.jadro-lead{display:none!important}}
+@media (min-width:981px){.box.side-note{margin:0}}
+@media print{.side-anchor{display:none}}
+@media screen and (min-width:981px){.side-note{transform:none!important;overflow-wrap:anywhere}}
+.xref,.xref-soon{white-space:normal}
+/* dlhé slovo alebo adresa (DOI, URL v Zdrojoch) sa zalomí, keď by sa do riadku nezmestila – inak na mobile vznikne
+   bočný posuv celej stránky (kap. 6 BIOCHEM, 30. 10. 2026; stráži tools/rozlozenie.js). break-word nemení
+   min. šírku stĺpcov tabuliek ani bežné delenie textu. */
+.page{overflow-wrap:break-word}
+/* tabuľka širšia než stĺpec (site.js → markWideTables) sa posúva vo vnútri, nie celá stránka */
+@media screen{.page table.table.t-siroka{display:block;overflow-x:auto;max-width:100%}}
+
+/* ══ vlastné schémy (chapters/fig/*.svg) ═════════════════════════ */
+.chart .mk{fill:var(--color-neutral-700)}
+.chart .arw{fill:none;stroke:var(--color-neutral-700);stroke-width:1.5}
+.chart .arwd{fill:none;stroke:var(--color-neutral-600);stroke-width:1.3;stroke-dasharray:5 4}
+.chart .cell{fill:var(--color-accent-100);stroke:var(--color-accent-600);stroke-width:1.5}
+.chart .nuc{fill:var(--color-accent-400);stroke:var(--color-accent-800);stroke-width:1}
+.chart .cellm{fill:var(--color-accent-2-100);stroke:var(--color-accent-2-600);stroke-width:1.5}
+.chart .nucm{fill:var(--color-accent-2-500);stroke:var(--color-accent-2-800);stroke-width:1}
+.chart .dot{fill:var(--color-neutral-700)}
+.chart .dotm{fill:var(--color-accent-2-600)}
+.chart .lblb{font-size:11px;font-weight:600;fill:var(--color-neutral-900)}
+.chart .sub{font-size:9.5px;fill:var(--color-neutral-700)}
+.chart .zone-r{fill:var(--color-accent-2-100)}
+.chart .zone-i{fill:var(--color-accent-100)}
+.chart .s-d{stroke:var(--color-neutral-700);stroke-dasharray:6 4}
+.chart .s-t{stroke:var(--color-neutral-700);stroke-dasharray:2 4}
+.chart .fill-acc{fill:var(--color-accent-500)}
+.chart .fill-acc2{fill:var(--color-accent-2-500)}
+.chart .stk-acc{fill:none;stroke:var(--color-accent-600);stroke-width:2}
+.chart .stk-acc2{fill:none;stroke:var(--color-accent-2-600);stroke-width:2}
+.chart .stk-n{fill:none;stroke:var(--color-neutral-600);stroke-width:1.3}
+
+/* ══ štruktúrne vzorce a schémy dráh (CLAUDE.md §5.2) ═════════════
+   Vzorce kreslí tools/vzorce.js z opisov v chapters/fig/mol/, schémy skladá
+   tools/schema.js. Farebný kód je v celej knihe rovnaký:
+     žltá     = koenzým, kosubstrát          modrá (akcent) = enzým a skupina, o ktorú v reakcii ide
+     zelená ↑ = aktivuje                     červená ↓      = inhibuje (čiara končí priečkou)
+     plná čiara = premena látky              prerušovaná    = vplyv (regulácia, signál)
+     hrubá šípka = nevratný (riadiaci) krok
+   Veľkosti písma .at/.ix/.nm musia sedieť s konštantami FS/IX/NUM v tools/vzorce.js. */
+.chart{--sch-koe:#fae28c;--sch-koe-s:#c2940a;--sch-koe-t:#3a2d00;--sch-akt:#1f7d38;--sch-inh:#cd2b26}
+/* vzorec */
+.chart .bd{fill:none;stroke:var(--color-neutral-900);stroke-width:1.25;stroke-linecap:round}
+.chart .bd.bb{stroke-width:3.6;stroke-linecap:butt}
+.chart .wg{fill:var(--color-neutral-900);stroke:var(--color-neutral-900);stroke-width:.5;stroke-linejoin:round}
+.chart .at{font-size:10.5px;fill:var(--color-neutral-900)}
+.chart .at .ix{font-size:7.4px}
+.chart .pc{fill:var(--paper);stroke:var(--color-neutral-900);stroke-width:1.1}
+.chart .at.pt{font-size:9px;font-weight:600}
+.chart .nm{font-size:7px;fill:var(--color-neutral-600)}
+.chart .bd.hl{stroke:var(--color-accent-600);stroke-width:1.7}
+.chart .bd.bb.hl{stroke-width:3.6}
+.chart .wg.hl{fill:var(--color-accent-600);stroke:var(--color-accent-600)}
+.chart .at.hl{fill:var(--color-accent-700);font-weight:600}
+.chart .pc.hl{fill:var(--color-accent-100);stroke:var(--color-accent-600);stroke-width:1.5}
+/* druhá sledovaná skupina (zv2) – karmínová; len v schéme, ktorá sleduje dve skupiny naraz a nemá reguláciu */
+.chart .bd.hl2{stroke:var(--color-accent-2-600);stroke-width:1.7}
+.chart .bd.bb.hl2{stroke-width:3.6}
+.chart .wg.hl2{fill:var(--color-accent-2-600);stroke:var(--color-accent-2-600)}
+.chart .at.hl2{fill:var(--color-accent-2-700);font-weight:600}
+.chart .pc.hl2{fill:var(--color-accent-2-100);stroke:var(--color-accent-2-600);stroke-width:1.5}
+.chart .t-zv{font-size:10.5px;font-weight:700;fill:var(--color-accent-700)}
+.chart .t-zv2{font-size:10.5px;font-weight:700;fill:var(--color-accent-2-700)}
+.chart .mk-zv{fill:var(--color-accent-500)}
+/* prenos sledovanej skupiny: tenká farebná čiara POD čiernymi šípkami reakcie; .halo = podklad čiernej šípky
+   vo farbe pozadia, aby ju farebná čiara neprerušila (kreslí sa: farebné → .halo → .rx) */
+.chart .zv-s{fill:none;stroke:var(--color-accent-500);stroke-width:1.2}
+.chart .zv2-s{fill:none;stroke:var(--color-accent-2-500);stroke-width:1.2}
+.chart .halo{fill:none;stroke:var(--paper);stroke-width:5.5;stroke-linecap:butt}
+/* popis nad tenkou čiarou (mriežka, deliaca čiara fáz): biely lem preruší čiaru pod textom – text sa musí
+   kresliť ZA čiarou (tools/schemy.js to uzná len vtedy; 2. 11. 2026) */
+.chart text.lem,.chart .lem text{paint-order:stroke;stroke:var(--paper);stroke-width:4px;stroke-linejoin:round}
+.chart .br-zv{fill:none;stroke:var(--color-accent-600);stroke-width:1.3}
+.chart .br-zv2{fill:none;stroke:var(--color-accent-2-600);stroke-width:1.3}
+.chart .mk-zv2{fill:var(--color-accent-2-500)}
+.chart .mn{font-size:10.5px;font-weight:600;fill:var(--color-neutral-900)}
+.chart .ms{font-size:9px;fill:var(--color-neutral-700)}
+/* reakcia: šípka, enzým, koenzýmy */
+.chart .rx{fill:none;stroke:var(--color-neutral-800);stroke-width:1.5}
+.chart .rx.nv{stroke:var(--color-neutral-900);stroke-width:2.8}
+.chart .enz{font-size:10px;font-style:italic;fill:var(--color-accent-700)}
+.chart .enz .kr{font-style:normal;font-weight:600;fill:var(--color-neutral-900)}
+.chart .koe{fill:var(--sch-koe);stroke:var(--sch-koe-s);stroke-width:.8}
+.chart .koet{font-size:9.5px;font-weight:600;fill:var(--sch-koe-t)}
+.chart .koa{fill:none;stroke:var(--sch-koe-s);stroke-width:1.3}
+/* regulácia a iné vzťahy */
+.chart .akt{fill:none;stroke:var(--sch-akt);stroke-width:1.4;stroke-dasharray:5 3.5}
+.chart .inh{fill:none;stroke:var(--sch-inh);stroke-width:1.4;stroke-dasharray:5 3.5}
+.chart .vz{fill:none;stroke:var(--color-neutral-600);stroke-width:1.3;stroke-dasharray:5 3.5}
+.chart .akt.plna,.chart .inh.plna,.chart .vz.plna{stroke-dasharray:none}
+.chart .t-akt{font-size:10px;font-weight:600;fill:var(--sch-akt)}
+.chart .t-inh{font-size:10px;font-weight:600;fill:var(--sch-inh)}
+/* hroty */
+.chart .mk-nv{fill:var(--color-neutral-900)}
+.chart .mk-n{fill:var(--color-neutral-600)}
+.chart .mk-akt{fill:var(--sch-akt)}
+.chart .mk-koe{fill:var(--sch-koe-s)}
+.chart .mk-inh{fill:none;stroke:var(--sch-inh);stroke-width:2.2}
+/* kompartment (cytosol, mitochondria…) a jeho popis */
+.chart .komp{fill:var(--color-neutral-100);stroke:var(--color-neutral-400);stroke-width:1;stroke-dasharray:2 3}
+.chart .komp-m{fill:var(--color-accent-100);stroke:var(--color-accent-400);stroke-width:1.2}
+@media print{.chart .koe,.chart .pc,.chart .komp,.chart .komp-m{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+/* rozkliknutie (CLAUDE.md §5.2, bod 7): krúžok ⊕ rozbalí výrez pod schémou, krúžok → skočí na podrobnú
+   schému. Správanie: assets/js/schema.js; značky rk=, href=, <vyrez>: tools/schema.js. */
+.chart .rk,.chart .rk-a{cursor:pointer;outline:none}
+.chart .rk-hit{fill:transparent;stroke:transparent;stroke-width:14;pointer-events:all}
+.chart .rk-b circle{fill:var(--color-accent-600);stroke:var(--paper);stroke-width:1.3}
+.chart .rk-b path{fill:none;stroke:var(--on-accent);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.chart .rk-b.rk-l circle{fill:var(--color-neutral-700)}
+.chart .rk.is-open>.rk-b .rk-v{display:none}
+.chart .rk.is-open>.rk-b circle{fill:var(--color-accent-800)}
+.chart .rk:hover>.rk-b circle,.chart .rk:focus-visible>.rk-b circle{fill:var(--color-accent-800)}
+.chart .rk-a:hover>.rk-b circle,.chart .rk-a:focus-visible>.rk-b circle{fill:var(--color-neutral-900)}
+.chart .rk:hover>rect:not(.rk-hit),.chart .rk-a:hover>rect:not(.rk-hit),
+.chart .rk:focus-visible>rect:not(.rk-hit),.chart .rk-a:focus-visible>rect:not(.rk-hit),
+.chart .rk.is-open>rect:not(.rk-hit){stroke:var(--color-accent-600);stroke-width:1.4}
+.chart .rk:hover>.rk-hit,.chart .rk-a:hover>.rk-hit,.chart .rk:focus-visible>.rk-hit,.chart .rk-a:focus-visible>.rk-hit{fill:var(--color-accent-100)}
+.chart .rk-panel{display:none}
+.chart .rk-panel.is-open{display:inline}
+.chart .rk-bg{fill:var(--color-neutral-100)}
+.chart .rk-line{fill:none;stroke:var(--color-accent-600);stroke-width:1.5}
+.chart .rk-t{font-size:10.5px;font-weight:600;letter-spacing:.02em;fill:var(--color-accent-800)}
+.chart .rk-x circle{fill:var(--paper);stroke:var(--color-neutral-400);stroke-width:1}
+.chart .rk-x path{fill:none;stroke:var(--color-neutral-700);stroke-width:1.5;stroke-linecap:round}
+.chart .rk-x:hover circle,.chart .rk-x:focus-visible circle{stroke:var(--color-accent-600);fill:var(--color-accent-100)}
+.chart .rk-n{font-size:9.5px;fill:var(--color-neutral-800)}
+.chart .rk-n b,.chart .rk-n .b{font-weight:600}
+.rk-bar{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;margin:3px 0 2px;font-size:10.5px;line-height:1.3;color:var(--color-neutral-600)}
+.rk-bar button{font:inherit;font-weight:600;color:var(--color-accent-800);background:var(--color-accent-100);border:1px solid var(--color-accent-400);border-radius:2px;padding:2px 8px;cursor:pointer}
+.rk-bar button:hover,.rk-bar button:focus-visible{background:var(--color-accent-200);border-color:var(--color-accent-600)}
+.rk-bar i{font-style:normal;display:inline-block;width:12px;height:12px;line-height:12px;text-align:center;border-radius:50%;background:var(--color-accent-600);color:var(--on-accent);font-weight:600;font-size:10px;vertical-align:1px}
+.rk-bar i.l{background:var(--color-neutral-700)}
+@media print{
+  .rk-bar,.chart .rk-b,.chart .rk-x{display:none}
+  .chart .rk-bg{fill:none;stroke:var(--color-neutral-400);stroke-width:1}
+  figure.chart.has-rk-open svg{max-height:none}
+}
+/* ══ Odborná kontrola a otázky na zopakovanie (CLAUDE.md §1.3, §2.2) ═══════
+   Rovnaké vo všetkých knihách (KNIHY-CORE). */
+.reviewed{font-size:calc(10.5px*var(--z,1));line-height:1.4;margin:-4px 0 12px;padding:0 10px;color:var(--color-neutral-700)}
+.reviewed b{font-size:calc(9.5px*var(--z,1));letter-spacing:.1em;text-transform:uppercase;font-weight:600}
+.reviewed a{color:var(--color-accent-800)}
+ol.quiz{margin:8px 0 4px;padding-left:26px}
+ol.quiz li{margin:0 0 6px}
+ol.quiz li::marker{color:var(--color-accent-800);font-weight:600}
+/* vlastná šípka za číslom — natívny trojuholník <summary> by sa prekrýval s číslom otázky */
+ol.quiz summary{display:block;list-style:none;cursor:pointer;font-weight:600;line-height:1.45;padding-left:14px;position:relative}
+ol.quiz summary::-webkit-details-marker{display:none}
+ol.quiz summary::before{content:"▸";position:absolute;left:0;top:0;color:var(--color-accent);transition:transform .15s ease}
+ol.quiz details[open]>summary::before{transform:rotate(90deg)}
+ol.quiz summary:hover{color:var(--color-accent-800)}
+ol.quiz .ans{margin:4px 0 2px 14px;padding:6px 10px;font-size:calc(12.5px*var(--z,1));line-height:1.45;
+  background:var(--color-accent-100);border-left:3px solid var(--color-accent)}
+@media print{
+  ol.quiz summary::before{content:none}
+  ol.quiz summary{padding-left:0}
+  ol.quiz .ans{margin-left:0}
+  ol.quiz .ans{background:none;border-left:1px solid var(--color-neutral-400);font-size:calc(10px*var(--z,1))}
+}
+
+/* stĺpce vedľa seba (blok ```cols) – vodorovné členenie rovnocenných vetiev */
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px 14px;margin:9px 0 11px}
+.cols.n4{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.cols>div{padding:7px 11px 5px;background:var(--color-neutral-100);border-top:2px solid var(--color-accent-400);break-inside:avoid}
+.cols>div>p{margin:0 0 4px}
+.cols>div>ul,.cols>div>ol{margin:0 0 3px}
+@media print{.cols>div{background:none;border:1px solid var(--color-neutral-400);border-top-width:2px}}
+
+/* otázky na zopakovanie: reflektor pojmov okolo kurzora by napovedal a klik na pojem by namiesto
+   odpovede otvoril vysvetlivku → pojmy tu svietia a dajú sa otvoriť len pri zapnutom prepínači „Pojmy“ */
+html:not(.pf-terms-always) ol.quiz .pf-term{pointer-events:none;cursor:inherit}
+html:not(.pf-terms-always) ol.quiz .pf-term.is-lit{background-color:transparent;box-shadow:0 0 0 1.5px transparent}
+/* text otázky sa pri rýchlom otváraní a zatváraní (dvojklik) nemá označovať */
+ol.quiz summary{-webkit-user-select:none;user-select:none}
+/* schéma pri odpovedi otázky („@ fig-meno“ v bloku quiz) */
+ol.quiz .quiz-fig{margin:8px 0 2px}
+ol.quiz .quiz-fig img{display:block;max-width:100%;height:auto;background:#fff/* aj v tmavom: schému otočí filter, tools/tmavy.css */;border-radius:3px}
+ol.quiz .quiz-fig figcaption{margin-top:3px;font-size:calc(11.5px*var(--z,1));color:var(--color-neutral-600)}
+
+/* ══ mobil — o stupeň väčšie písmo (≈ +7 %) ══════════════════════
+   Veľkosti v chapter.css sú v px (sadzba na tlačenú stranu), takže sa na
+   úzkej obrazovke zväčšujú po jednej, každá o rovnaký krok. `screen`, lebo
+   strana A4 je užšia než 820 px a tlač by pravidlo chytila tiež.
+   Musí ostať na konci súboru — prebíja pravidlá vyššie.
+   Od 8. 10. 2026 sa každá veľkosť ešte násobí mierkou --z (site.css): nová veľkosť = calc(Npx*var(--z,1)).                    */
+@media screen and (max-width:820px){
+  .page{font-size:calc(14.5px*var(--z,1))}
+  .sec-h{font-size:calc(17px*var(--z,1))}
+  .sub-h{font-size:calc(16.5px*var(--z,1))}
+  .standfirst{font-size:calc(14px*var(--z,1))}
+  .chain,.cols-2,.cols-3,.flow-2,.lede,ol.quiz .ans{font-size:calc(13.5px*var(--z,1))}
+  .page table.table,.box .body,.rev .body,.note .body,.flag .body,.plain .body,.fork{font-size:calc(13px*var(--z,1))}
+  .contents,.deps,.next,.src p,.src li{font-size:calc(12.5px*var(--z,1))}
+  .micro{font-size:calc(12px*var(--z,1))}
+  .fig figcaption,.chart figcaption,figure.keep>figcaption,.reviewed{font-size:calc(11.5px*var(--z,1))}
+  .box .label,.rev .label,.note .label,.flag .label,.plain .label,
+  .contents .label,.deps b,.next b,.eyebrow,.src .micro{font-size:calc(10.5px*var(--z,1))}
+  /* vysvetlivky a popis v lupe (glossary.css je zdieľaný, preto tu) */
+  .pf-tip{font-size:calc(14px*var(--z,1))}
+  .pf-tip h4{font-size:calc(19px*var(--z,1))}
+  .pf-tip .kicker{font-size:calc(15px*var(--z,1))}
+  .pf-tip-body .fork > div{font-size:calc(13px*var(--z,1))}
+  .pf-tip-body .chain,.pf-tip-body .why,.pf-lb-cap{font-size:calc(13.5px*var(--z,1))}
+  .pf-tip figcaption{font-size:calc(12px*var(--z,1))}
+}
+
+/* „V tejto kapitole“: riadky sú odkazy na sekcie; vzhľad sa nemení, podčiarknutie až pri prejdení myšou */
+.contents a.row,.contents a.row:visited{color:inherit;text-decoration:none;border:0;background:none}
+.contents a.row:hover span:last-child,.contents a.row:focus-visible span:last-child{text-decoration:underline}
+
+/* okraj stránky (.page) sa odvíja od šírky okna: na užšom okne menej prázdneho miesta, na širokom viac
+   (chapter.css má pevných 50 px; mobil ≤ 820 px a tlač majú vlastné pravidlá) */
+@media screen and (min-width:821px){
+  .page{--pg-x:clamp(20px,3.6vw,84px);padding:clamp(22px,3.4vw,72px) var(--pg-x)}
+  /* hlavička kapitoly presahuje text do strán o 40 px (site.css) – najviac však o okraj stránky, inak na
+     tablete (821–980 px, kde vedľa stránky nie je stĺpec na poznámky) vytŕča z okna a stránka sa posúva do strán */
+  .chapter-hero{margin-left:calc(-1*min(40px,var(--pg-x)));margin-right:calc(-1*min(40px,var(--pg-x)))}
+}
+
+/* ══ tabuľky: hlavička stĺpcov ako zreteľný pás kategórií, jemne oddelené stĺpce a odstup od
+   okolitých odsekov – tabuľka za „…delia sa na:“ sa nesmie zlievať s textom (pripomienka autora 16. 10. 2026) */
+.page table.table{margin:12px 0 14px!important;border-top:2px solid color-mix(in srgb,var(--color-accent) 55%,var(--paper));
+  border-bottom:1px solid color-mix(in srgb,var(--color-text) 22%,transparent)}
+.page table.table thead th{background:color-mix(in srgb,var(--color-accent) 9%,var(--paper));
+  color:var(--color-accent-800);font-weight:700;letter-spacing:.07em;padding:6px 8px 5px;
+  border-bottom:1.5px solid color-mix(in srgb,var(--color-accent) 35%,var(--paper));vertical-align:bottom}
+.page table.table td{padding:4px 8px}
+.page table.table td+td,.page table.table th+th{border-left:1px solid color-mix(in srgb,var(--color-text) 9%,transparent)}
+.page table.table tbody tr:last-child td{border-bottom:0}
+.box .body table.table,.rev table.table{margin:7px 0 8px!important}
+@media print{.page table.table thead th{background:none}}
+
+/* farebné stĺpce tabuľky (hlavička v .md končí {zel} | {fial} | {ruz} | {tyrk}) – keď sú stĺpce
+   rovnocenné kategórie, ktoré si má čitateľ zapamätať ako trojicu.
+   {fial} = akcent knihy, {ruz} = akcent-2 knihy */
+.c-zel{--tc:#3f8a55}.c-fial{--tc:var(--color-accent)}.c-ruz{--tc:var(--color-accent-2)}.c-tyrk{--tc:#1f8a8a}
+.page table.table th[class^="c-"]{color:var(--tc);font-weight:700;border-top:3px solid var(--tc);
+  background:color-mix(in srgb,var(--tc) 13%,var(--paper));padding:4px 8px}
+.page table.table td[class^="c-"]{background:color-mix(in srgb,var(--tc) 5%,var(--paper));padding-left:8px}
+@media print{.page table.table th[class^="c-"],.page table.table td[class^="c-"]{background:none}}
+
+/* vlastné schémy (SVG) idú na celú šírku textu, ale nikdy nie väčšie, než aby hlavné písmo schémy
+   (10,5 jednotky viewBoxu) prerástlo písmo odseku: šírka plátna / 10,5 em, kde em je písmo odseku (.page).
+   Šírku plátna (--vb) zapisuje build.js z viewBoxu každej schémy (plátno 700 → 66,67 em, plátno 524 → 49,9 em).
+   Písmo v schéme sa nemení – mení sa len šírka schémy; užšia schéma je vycentrovaná. Stráži tools/schemy.js („písmo“). */
+figure.chart{max-width:min(100%,calc(var(--vb,700)/10.5*1em));margin-left:auto;margin-right:auto}
+
+/* ══ skrytie bočného obsahu (assets/js/toc-collapse.js) ═════════════
+   ← v paneli obsah skryje, → pod hornou lištou ho vráti; len počítač (≥ 981 px), tablet a mobile majú šuplík. */
+.site-sidebar .toc-title{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.toc-collapse,.toc-expand{
+  display:none;align-items:center;justify-content:center;flex:none;
+  width:calc(30px*var(--z,1));height:calc(30px*var(--z,1));padding:0;
+  border:1px solid var(--site-border);border-radius:6px;
+  background:var(--site-bg);color:var(--site-text);
+  font:inherit;font-size:calc(15px*var(--z,1));line-height:1;text-transform:none;letter-spacing:0;cursor:pointer;
+}
+.toc-collapse:hover,.toc-expand:hover{background:color-mix(in srgb,var(--site-text) 10%,var(--site-bg))}
+.toc-expand{position:fixed;top:calc(var(--site-header-h) + 12px);left:12px;z-index:37}
+@media (min-width:981px){
+  .toc-collapse{display:inline-flex}
+  html.toc-collapsed .site-sidebar{display:none}
+  html.toc-collapsed .toc-expand{display:inline-flex}
+}
+@media print{.toc-collapse,.toc-expand{display:none!important}}
+.pk-embed .toc-expand{display:none!important}
+
+/* ══ odhad času na kapitolu (tools/build.js, timeHtml) ═════════════
+   „Prejsť“ = prvé prečítanie, „Naučiť sa“ = naučiť sa na skúšku; rozklikne sa na predpoklady výpočtu.
+   Nová veľkosť písma = aj riadok v bloku @media max-width:820 nižšie.                                */
+.cas{margin:12px 0 0;font-family:var(--site-font,system-ui,sans-serif);font-size:calc(12px*var(--z,1));
+  color:color-mix(in srgb,var(--color-text) 78%,transparent)}
+.cas summary{display:inline-flex;flex-wrap:wrap;align-items:center;gap:4px 8px;cursor:pointer;list-style:none;
+  padding:5px 10px;border:1px solid var(--color-divider);border-radius:var(--radius-lg);background:var(--paper)}
+.cas summary::-webkit-details-marker{display:none}
+.cas summary:hover,.cas[open] summary{border-color:var(--color-accent)}
+.cas summary svg{width:14px;height:14px;flex:none;fill:none;stroke:var(--color-accent);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.cas summary b{font-weight:600;color:var(--color-text)}
+.cas summary i{font-style:normal;opacity:.45}
+.cas summary em{font-style:normal;font-size:calc(10px*var(--z,1));letter-spacing:.08em;text-transform:uppercase;opacity:.6}
+.cas p{margin:6px 0 0;max-width:46em;line-height:1.45;font-size:calc(11.5px*var(--z,1))}
+@media screen and (max-width:820px){.cas{font-size:calc(12.5px*var(--z,1))}.cas p{font-size:calc(12px*var(--z,1))}.cas summary em{font-size:calc(10.5px*var(--z,1))}}
+@media print{.cas summary{border:0;padding:0}}
+
+/* glosár: riadky „Patrí do skupiny“ / „Ďalší v skupine“ na konci okna vysvetlivky (assets/glossary/99-skupiny.js) */
+.pf-tip-body .sib{margin:10px 0 0;padding:7px 0 0;border-top:1px solid color-mix(in srgb,currentColor 18%,transparent);font-size:calc(12.5px*var(--z,1));line-height:1.7}
+.pf-tip-body .sib p{margin:0 0 3px}
+.pf-tip-body .sib p:last-child{margin-bottom:0}
+.pf-tip-body .sib b{font-weight:650;opacity:.7}
+/* zástupcovia skupiny pod sebou; .sib-h = jednovýrazový doplnok za názvom (neoznačuje sa ako pojem) */
+.pf-tip-body .sib-l{list-style:none;margin:0;padding:0}
+.pf-tip-body .sib-l li{margin:0;padding:1px 0}
+/* zoznam zástupcov nemá odrážky: bodka z `.pf-tip-body li::before` by ležala na prvom písmene názvu */
+.pf-tip-body .sib-l li::before{display:none}
+.pf-tip-body .sib-h{opacity:.65;font-size:.92em}
+.pf-tip-body .sib-h::before{content:"— "}
+
+/* ── odkaz na obrázok v texte („Obr. 7.4“) a jeho rozbalenie pod odsekom ── */
+a.figref{
+  color:inherit;text-decoration:underline dotted;text-decoration-thickness:1.5px;text-underline-offset:3px;
+  text-decoration-color:var(--color-accent,#5f42a8);cursor:zoom-in;white-space:nowrap;
+}
+a.figref:hover,a.figref[aria-expanded="true"]{color:var(--color-accent,#5f42a8)}
+a.figref[aria-expanded="true"]{cursor:pointer}
+.figref-peek{
+  position:relative;margin:10px 0 14px;overflow:hidden;
+  border:1px solid var(--color-neutral-300,#d8d6d4);background:var(--color-bg,#fff);padding:8px 10px 6px;
+  transition:height .2s ease,opacity .2s ease;
+}
+.figref-peek > figure{margin:0 auto}
+.figref-peek img,.figref-peek svg{max-width:100%;height:auto;cursor:zoom-in}
+.figref-peek img{display:block;margin:0 auto;max-height:70vh;width:auto}
+.figref-peek .figref-close{
+  position:absolute;top:4px;right:4px;z-index:2;width:26px;height:26px;padding:0;
+  display:inline-flex;align-items:center;justify-content:center;
+  border:0;border-radius:50%;background:color-mix(in srgb,var(--color-text,#201e1d) 8%,transparent);
+  color:inherit;font:inherit;line-height:1;cursor:pointer;
+}
+.figref-peek .figref-close:hover{background:color-mix(in srgb,var(--color-text,#201e1d) 16%,transparent)}
+@media (prefers-reduced-motion:reduce){.figref-peek{transition:none}}
+@media print{.figref-peek,.figref-close{display:none!important}a.figref{text-decoration:none}}
+
+/* boxy schémy ako odkazy na sekcie (napr. mapa kapitoly: <a href="#sec-8-3"> okolo boxu) */
+.chart a[href]{cursor:pointer}
+.chart a[href] rect{transition:stroke-width .15s, filter .15s}
+.chart a[href]:hover rect,.chart a[href]:focus-visible rect{stroke-width:2.2;filter:brightness(.96)}
+.chart a[href]:focus-visible{outline:none}
+
+/* ══ rozšírená verzia kapitoly (10. 11. 2026; tools/build.js → :::rozsirenie, správanie site.js) ═══════
+   Rozšírenie = text navyše pre toho, kto základ už vie. Bežne skryté, prepínač „Rozšírená verzia“ hore
+   v kapitole zapne html.pf-rozsir. Všetky rozšírenia vyzerajú rovnako (štítok „+ Rozšírenie“, pásik vľavo,
+   jemný podklad), aby bolo hneď vidno, čo je navyše. Tlač sa riadi tým, čo je práve zapnuté.
+   Nová veľkosť písma = aj riadok v bloku @media max-width:820 nižšie.                                 */
+.rozsir{display:none}
+.pf-rozsir .rozsir{display:block;position:relative;margin:14px 0 16px;padding:9px 14px 11px 16px;
+  background:var(--paper);border:1px dashed var(--color-accent-300);border-left:3px solid var(--color-accent-500);
+  animation:rozsirIn .35s ease-out both}
+@keyframes rozsirIn{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.pf-rozsir .rozsir{animation:none}}
+/* hlavička: krúžok s plusom, ROZŠÍRENIE a názov na jednej strednej osi (13. 11. 2026, opravy.docx „centruj pekne“ –
+   pri align-items:baseline sedel krúžok na účiarí a znak „+“ z písma nebol v krúžku v strede). Plus je kreslený dvoma
+   pruhmi pozadia, takže je v strede pri každom písme a zväčšení; znak „+“ v HTML ostáva pre čítačku a kopírovanie. */
+.rozsir-tag{display:flex;flex-wrap:wrap;align-items:center;gap:2px 8px;margin:0 0 6px;
+  font-family:var(--site-font,system-ui,sans-serif);font-size:calc(10.5px*var(--z,1));font-weight:600;line-height:1.3;
+  letter-spacing:.1em;text-transform:uppercase;color:var(--color-accent-700)}
+.rozsir-tag .pl{flex:none;width:calc(16px*var(--z,1));height:calc(16px*var(--z,1));margin-right:-1px;border-radius:50%;
+  font-size:0;color:transparent;overflow:hidden;
+  background:linear-gradient(var(--on-accent),var(--on-accent)) center/50% 2px no-repeat,linear-gradient(var(--on-accent),var(--on-accent)) center/2px 50% no-repeat,var(--color-accent-500)}
+.rozsir-tag .t{letter-spacing:0;text-transform:none;font-weight:600;font-size:calc(12.5px*var(--z,1));color:var(--color-text)}
+.rozsir-body>:first-child{margin-top:0}
+.rozsir-body>:last-child{margin-bottom:0}
+.rozsir-toggle{display:inline-flex;flex-wrap:wrap;align-items:center;gap:4px 9px;margin:10px 0 0;padding:5px 12px 5px 8px;
+  font:inherit;font-family:var(--site-font,system-ui,sans-serif);font-size:calc(12px*var(--z,1));cursor:pointer;
+  color:color-mix(in srgb,var(--color-text) 80%,transparent);background:var(--paper);
+  border:1px solid var(--color-divider);border-radius:var(--radius-lg)}
+.rozsir-toggle:hover,.rozsir-toggle:focus-visible{border-color:var(--color-accent)}
+.rozsir-toggle .sw{position:relative;flex:none;width:28px;height:16px;border-radius:8px;background:var(--color-neutral-300,#ccc);transition:background .2s}
+.rozsir-toggle .sw::after{content:"";position:absolute;top:2px;left:2px;width:12px;height:12px;border-radius:50%;background:#fff/* aj v tmavom: gombík prepínača */;transition:transform .2s}
+.rozsir-toggle .t{font-weight:600;color:var(--color-text)}
+.rozsir-toggle .n{font-size:calc(10.5px*var(--z,1));letter-spacing:.06em;text-transform:uppercase;opacity:.65}
+.pf-rozsir .rozsir-toggle{border-color:var(--color-accent-400);background:color-mix(in srgb,var(--color-accent-100) 70%,var(--paper))}
+.pf-rozsir .rozsir-toggle .sw{background:var(--color-accent-400)}
+.pf-rozsir .rozsir-toggle .sw::after{transform:translateX(12px)}
+@media screen and (max-width:820px){.rozsir-tag{font-size:calc(11px*var(--z,1))}.rozsir-tag .t{font-size:calc(13px*var(--z,1))}
+  .rozsir-toggle{font-size:calc(12.5px*var(--z,1))}.rozsir-toggle .n{font-size:calc(11px*var(--z,1))}}
+@media print{.rozsir-toggle{display:none}.pf-rozsir .rozsir{border:1px dashed #999;border-left:2px solid #666;animation:none}}
+
+/* ══ tlač na iPade a iPhone (26. 11. 2026, tools/build.js → ?tlac=1) ═══════
+   Safari na iOS kapitolu v ráme hlavnej stránky nevytlačí; otvorí sa preto samostatne s touto lištou
+   a tlač spustí ťuknutie na „Tlačiť / uložiť PDF“. Lišta sa netlačí. */
+.pf-tlac{position:fixed;left:50%;top:calc(var(--site-header-h,52px) + 10px);transform:translateX(-50%);z-index:95;
+  box-sizing:border-box;width:min(520px,calc(100vw - 24px));padding:11px 14px 12px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;
+  background:var(--raised);border:1px solid var(--color-accent-400);border-top:3px solid var(--color-accent);border-radius:var(--radius,3px);
+  box-shadow:0 10px 28px rgba(0,0,0,.18);font-family:var(--font-body);font-size:calc(13px*var(--z,1));line-height:1.4;color:var(--color-text)}
+.pf-tlac>b{flex:1 0 auto;font-weight:600}
+.pf-tlac-st{flex:1 0 100%;order:5;color:var(--color-neutral-700);font-size:calc(12px*var(--z,1))}
+.pf-tlac-st:empty{display:none}
+.pf-tlac button{font:inherit;font-size:calc(13px*var(--z,1));line-height:1;padding:9px 14px;border-radius:999px;cursor:pointer;
+  border:1px solid var(--color-neutral-300);background:var(--color-neutral-50,#fafafa);color:var(--color-text);-webkit-tap-highlight-color:transparent}
+.pf-tlac .pf-tlac-go{background:var(--color-accent);border-color:var(--color-accent);color:var(--on-accent);font-weight:600}
+.pf-tlac .pf-tlac-go[disabled]{opacity:.5;cursor:default}
+.pf-tlac p{flex:1 0 100%;order:6;margin:0;color:var(--color-neutral-700);font-size:calc(12px*var(--z,1))}
+.pf-tlac p[hidden]{display:none}
+.pf-tlac p.pf-tlac-help{color:var(--color-text)}
+@media screen and (max-width:820px){.pf-tlac{font-size:calc(14px*var(--z,1))}.pf-tlac button{font-size:calc(14px*var(--z,1))}
+  .pf-tlac-st,.pf-tlac p{font-size:calc(12.5px*var(--z,1))}}
+@media print{.pf-tlac{display:none!important}}
+</style>
+<link rel="stylesheet" href="../assets/styles/palette.css">
+<link rel="stylesheet" href="../assets/styles/tmavy.css">
+<link rel="manifest" href="../manifest.json">
+<meta name="theme-color" content="#a1306e">
+<meta name="pf-book" content="biola">
+<meta name="pf-subject" content="lekárskej biológie a genetiky">
+<meta name="pf-admin-port" content="8793">
+<link rel="icon" href="../assets/img/icon-32.png">
+<link rel="apple-touch-icon" href="../assets/img/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="BIOLA">
+<script src="../assets/js/pwa.js" defer></script>
+</head>
+<body>
+<!-- Súbor je GENEROVANÝ z 06_membranovy_transport.md nástrojom tools/build.js — uprav .md, nie tento súbor. -->
+<a class="skip-link" href="#sec-6-1">Preskočiť na obsah</a>
+<header class="site-header">
+  <a class="brand" href="../index.html"><span class="mark" aria-hidden="true"></span>BIOLA</a>
+  <span class="crumb">Bunka — <b>Membránový transport</b></span>
+  <span class="spacer"></span>
+  <button class="site-toc-toggle" type="button" aria-label="Obsah kapitoly" aria-expanded="false">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+  </button>
+</header>
+
+<div class="reading-progress" role="progressbar" aria-label="Priebeh čítania kapitoly" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="bar"></div></div>
+<div class="reading-pct" aria-hidden="true">0 %</div>
+
+<button class="toc-expand" type="button" aria-label="Zobraziť obsah kapitoly" title="Zobraziť obsah">→</button>
+<div class="site-shell">
+  <aside class="site-sidebar">
+    <div class="toc-title"><span>Obsah kapitoly</span><button class="toc-collapse" type="button" aria-label="Skryť obsah kapitoly" title="Skryť obsah">←</button></div>
+    <nav></nav>
+  </aside>
+
+  <div class="site-main">
+<main class="page">
+
+<div class="chapter-hero">
+<div class="running-head">
+  <span>6 · Membránový transport látok</span>
+  <span style="color:var(--color-accent-700)">Bunka</span>
+</div>
+
+<div class="opener">
+  <div class="cmyk-num num">
+    <span class="paper">6</span>
+    <span class="plate plate-c" aria-hidden="true">6</span>
+    <span class="plate plate-m" aria-hidden="true">6</span>
+    <span class="plate plate-y" aria-hidden="true">6</span>
+  </div>
+  <div style="padding-top:2px">
+    <div class="eyebrow">Bunka · prechod látok</div>
+    <h1>Membránový transport látok</h1>
+    <p class="standfirst">Na osi molekula → bunka → dedičnosť → porucha → dôkaz a zásah táto kapitola ukazuje, ako bunka využíva vlastnú hranicu. Lipidy zastavia všetko, čo má náboj, a preto sa na membráne dá nahromadiť energia ako v batérii. Pumpy ju nabíjajú, kanály a prenášače ju míňajú. Cystická fibróza potom ukáže, čo spôsobí jediný chybný kanál.</p>
+    <details class="cas"><summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><b>Prejsť</b> ≈ 45 min</span><i aria-hidden="true">·</i><span><b>Naučiť sa</b> ≈ 2 h 35 min</span><em>odhad</em></summary><p>Orientačný odhad z rozsahu kapitoly (3 530 slov, 6 schém, 9 otázok), nie meranie. <b>Prejsť</b> = prvé prečítanie s porozumením (≈ 100 slov za minútu, schéma ≈ 1,5 min). <b>Naučiť sa</b> = prvé čítanie ×2,5 (druhé čítanie s poznámkami, kreslenie dráh z pamäti) plus 5 min na každú otázku na zopakovanie. Platí pre študenta, ktorý látku ešte nepozná; rozlož to na viac dní, Anki karty sú navyše.</p></details>
+  </div>
+</div>
+</div>
+
+<p class="deps"><b>Predpoklady:</b>
+  <a class="xref" href="05_biomembrany.html#sec-5-2">→ 5.2 Lipidy: prečo dvojvrstva vznikne sama</a> ·
+  <a class="xref" href="05_biomembrany.html#sec-5-5">→ 5.5 Bielkoviny: mozaika, ktorá pracuje</a>
+</p>
+<p class="reviewed"><b>Odborná kontrola:</b> zatiaľ neprebehla — fakty sú overené len podľa zdrojov uvedených na konci kapitoly · <a href="https://github.com/ephafy/biologia/issues/new?title=Kap.%206%3A%20" target="_blank" rel="noopener noreferrer">Nahlásiť chybu</a></p>
+
+<div class="contents keep">
+  <div class="label">V tejto kapitole</div>
+  <a class="row" href="#sec-6-1"><span>6.1</span><span>Dve otázky: kadiaľ a čo látku poháňa</span></a>
+  <a class="row" href="#sec-6-2"><span>6.2</span><span>Cez lipidy: čo prejde samo</span></a>
+  <a class="row" href="#sec-6-3"><span>6.3</span><span>Gradient ako batéria</span></a>
+  <a class="row" href="#sec-6-4"><span>6.4</span><span>Pumpy batériu nabíjajú</span></a>
+  <a class="row" href="#sec-6-5"><span>6.5</span><span>Kanály batériu vybíjajú naraz</span></a>
+  <a class="row" href="#sec-6-6"><span>6.6</span><span>Prenášače míňajú gradient po molekulách</span></a>
+  <a class="row" href="#sec-6-7"><span>6.7</span><span>Skupinová translokácia: skratka baktérií</span></a>
+  <a class="row" href="#sec-6-8"><span>6.8</span><span>Cystická fibróza: jeden chybný kanál</span></a>
+  <a class="row" href="#sec-6-9"><span>6.9</span><span>Súhrn a rýchle rozlíšenie</span></a>
+  <a class="row" href="#sec-6-10"><span>6.10</span><span>Otázky na zopakovanie</span></a>
+  <a class="row" href="#sec-6-11"><span>6.11</span><span>Zdroje</span></a>
+</div>
+
+<!-- ══ 6.1 ════════════════════════════════════════════════════════════ -->
+<h2 class="sec-h" id="sec-6-1"><span class="n">6.1</span><span>Dve otázky: kadiaľ a čo látku poháňa</span></h2>
+<div class="sec-body">
+  <p>Pri každej látke sa pýtaj dvakrát. <b>Kadiaľ</b> prejde: cez lipidy, kanálom, alebo prenášačom? A <b>čo ju poháňa</b>: ide po gradiente, alebo proti nemu? <b>Gradient</b> je rozdiel medzi dvoma stranami membrány, najčastejšie v koncentrácii (koncentračný gradient). Po ňom látka ide sama, proti nemu ju musí niekto tlačiť.</p>
+
+  <div class="box k-jadro aside keep">
+    <div class="label">Jadro</div>
+    <div class="body">
+      <p><b>Pasívny</b> transport ide po gradiente a energiu nežiada. <b>Aktívny</b> ide proti nemu a platí. Lipidmi a kanálom sa dá ísť len pasívne, proti gradientu tlačí iba prenášač.</p>
+    </div>
+  </div>
+
+  <table class="table keep" id="tab-6-1" style="margin:6px 0">
+    <thead><tr><th>Cesta</th><th>Po gradiente (pasívne)</th><th>Proti gradientu (aktívne)</th></tr></thead>
+    <tbody>
+      <tr><td><b>Cez lipidy</b></td><td>jednoduchá difúzia: O₂, CO₂</td><td>nejde</td></tr>
+      <tr><td><b>Kanálom</b></td><td>uľahčená difúzia: ióny, voda</td><td>nejde</td></tr>
+      <tr><td><b>Prenášačom</b></td><td>uľahčená (usmernená) difúzia: glukóza, aminokyseliny, nukleozidy</td><td>pumpa na ATP, alebo spriahnutie s iným gradientom</td></tr>
+    </tbody>
+  </table>
+
+  <div class="box k-skr aside keep">
+    <div class="body"><span class="sk"><b>ATP</b> adenozíntrifosfát – hlavný prenášač energie v bunke</span></div>
+  </div>
+
+  <p>Keď látke po gradiente pomôže bielkovina, či už kanál, alebo prenášač, hovorí sa <b>uľahčená</b> (usmernená) <b>difúzia</b>. K pasívnym dejom patrí aj osmóza: voda prejde membránou na stranu, kde je viac rozpustených častíc (<a class="xref" href="07_osmoza_hemolyza.html#sec-7-2">→ 7.2</a>). Membrána niečo prepustí a niečo nie, je <b>selektívne priepustná</b> (polopriepustná, semipermeabilná). Kapitola ju berie ako batériu (<a class="figref" href="#fig-transport-mapa">Obr. 6.1</a>): lipidy izolujú (<a class="xref" href="#sec-6-2">→ 6.2</a>), gradient je náboj (<a class="xref" href="#sec-6-3">→ 6.3</a>), pumpy nabíjajú (<a class="xref" href="#sec-6-4">→ 6.4</a>), kanály vybíjajú naraz (<a class="xref" href="#sec-6-5">→ 6.5</a>), prenášače míňajú po jednej molekule (<a class="xref" href="#sec-6-6">→ 6.6</a>). Baktérie poznajú skratku (<a class="xref" href="#sec-6-7">→ 6.7</a>). Nakoniec príde porucha (<a class="xref" href="#sec-6-8">→ 6.8</a>). Veľké molekuly idú vo vačkoch (<a class="xref" href="10_endocytoza_lyzozomy.html#sec-10-2">→ 10.2</a>).</p>
+
+  <figure class="chart keep" id="fig-transport-mapa" style="--vb:720">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 346.4" role="img" aria-labelledby="tfigtransportmapa">
+<!-- vygenerované nástrojom tools/kresli.js z fig-transport-mapa.kresba.json – NEUPRAVUJ, uprav .json (prepíše sa pri ďalšom builde) -->
+<title id="tfigtransportmapa">Mapa kapitoly 6. Membrána je ako batéria. Lipidy ju izolujú, gradient je jej náboj a pumpy ho za ATP nabíjajú. Kanály ho vybíjajú naraz, prenášače po molekulách. Baktérie majú skratku, skupinovú translokáciu. Cystická fibróza je porucha jedného kanála.</title>
+<defs><marker id="mfigtransportmapa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="mk"/></marker></defs>
+<text class="cap" x="360" y="18.8" text-anchor="middle">MEMBRÁNA AKO BATÉRIA</text>
+<a href="#sec-6-2" class="map-link">
+<rect class="bx-k" x="12" y="30.7" width="337" height="45.9" rx="3"/>
+<text class="lblb" x="180.5" y="48.7" text-anchor="middle">LIPIDY IZOLUJÚ · 6.2</text>
+<text class="sub" x="180.5" y="64.7" text-anchor="middle">prejde len malé a nenabité</text>
+</a>
+<a href="#sec-6-4" class="map-link">
+<rect class="bx-c" x="371" y="30.7" width="337" height="45.9" rx="3"/>
+<text class="lblb" x="539.5" y="48.7" text-anchor="middle">PUMPY NABÍJAJÚ · 6.4</text>
+<text class="sub" x="539.5" y="64.7" text-anchor="middle">proti gradientu, za ATP</text>
+</a>
+<a href="#sec-6-3" class="map-link">
+<rect class="bx-k" x="273.4" y="111.3" width="173.3" height="45.9" rx="3"/>
+<text class="lblb" x="360" y="129.3" text-anchor="middle">GRADIENT JE NÁBOJ · 6.3</text>
+<text class="sub" x="360" y="145.3" text-anchor="middle">koncentrácia + napätie</text>
+</a>
+<a href="#sec-6-5" class="map-link">
+<rect class="bx-m" x="12" y="187.2" width="337" height="45.9" rx="3"/>
+<text class="lblb" x="180.5" y="205.1" text-anchor="middle">KANÁLY VYBÍJAJÚ · 6.5</text>
+<text class="sub" x="180.5" y="221.2" text-anchor="middle">naraz, len po gradiente</text>
+</a>
+<a href="#sec-6-6" class="map-link">
+<rect class="bx-m" x="371" y="187.2" width="337" height="45.9" rx="3"/>
+<text class="lblb" x="539.5" y="205.1" text-anchor="middle">PRENÁŠAČE MÍŇAJÚ · 6.6</text>
+<text class="sub" x="539.5" y="221.2" text-anchor="middle">po molekulách, aj ťahajú iné</text>
+</a>
+<a href="#sec-6-8" class="map-link">
+<rect class="bx-k" x="12" y="267.8" width="337" height="45.9" rx="3"/>
+<text class="lblb" x="180.5" y="285.7" text-anchor="middle">PORUCHA · 6.8</text>
+<text class="sub" x="180.5" y="301.8" text-anchor="middle">cystická fibróza, chybný CFTR</text>
+</a>
+<a href="#sec-6-7" class="map-link">
+<rect class="bx-k" x="371" y="267.8" width="337" height="45.9" rx="3"/>
+<text class="lblb" x="539.5" y="285.7" text-anchor="middle">SKRATKA BAKTÉRIÍ · 6.7</text>
+<text class="sub" x="539.5" y="301.8" text-anchor="middle">látku zmenia pri prechode</text>
+</a>
+<path class="arw" d="M315,76.6 L315,109.3" marker-end="url(#mfigtransportmapa)"/>
+<path class="arw" d="M405,76.6 L405,109.3" marker-end="url(#mfigtransportmapa)"/>
+<path class="arw" d="M315,157.2 L315,185.2" marker-end="url(#mfigtransportmapa)"/>
+<path class="arw" d="M405,157.2 L405,185.2" marker-end="url(#mfigtransportmapa)"/>
+<path class="arw" d="M180.5,233.1 L180.5,265.8" marker-end="url(#mfigtransportmapa)"/>
+<text class="sub" x="322" y="96.4">udržia</text>
+<text class="sub" x="412" y="96.4">obnovujú</text>
+<text class="sub" x="187.5" y="252.9">keď zlyhá</text>
+<text class="sub" x="360" y="332.5" text-anchor="middle">Hore to, čo gradient tvorí, dole to, čo ho míňa.</text>
+</svg>
+    <figcaption><b>Obr. 6.1 — Mapa kapitoly: membrána ako batéria – kto ju izoluje, kto nabíja a kto míňa.</b></figcaption>
+  </figure>
+</div>
+
+<!-- ══ 6.2 ════════════════════════════════════════════════════════════ -->
+<h2 class="sec-h" id="sec-6-2"><span class="n">6.2</span><span>Cez lipidy: čo prejde samo</span></h2>
+<div class="sec-body">
+  <p>Molekuly sa ustavične pohybujú, a tak sa samy rozptýlia z miesta, kde ich je viac, tam, kde ich je menej. Ak pritom prejdú priamo dvojvrstvou (<a class="xref" href="05_biomembrany.html#sec-5-2">→ 5.2</a>), je to <b>jednoduchá difúzia</b>.</p>
+
+  <div class="box k-jadro aside keep">
+    <div class="label">Jadro</div>
+    <div class="body">
+      <p>Prejde malé a nenabité: O₂, CO₂, etanol. Neprejde glukóza ani nič nabité. Rýchlosť ↑ rozdiel koncentrácií, plocha, teplota; ↓ hrúbka membrány, veľkosť molekuly.</p>
+    </div>
+  </div>
+
+  <p>O prechode rozhoduje, či sa molekula vie vzdať vody:</p>
+
+  <p class="chain">látka obklopená vodou → na ceste dnu musí vodu odložiť a vnoriť sa medzi hydrofóbne chvosty → nepolárna (lipofilná) to zvládne ľahko → nabitú voda drží príliš pevne → <b>pre ióny je dvojvrstva bariéra, hoci vodu prepúšťa asi miliardukrát lepšie než ióny</b></p>
+
+  <p>Samy tak prejdú plyny vrátane dusíka, uhľovodíky, étery a steroidné hormóny; mastným kyselinám pomáhajú aj bielkoviny. Malá polárna molekula bez náboja – voda, močovina, etanol – prejde tiež, voda a močovina pomalšie.</p>
+
+  <p>Rýchlosť opisuje <b>Fickov zákon</b>: rastie s rozdielom koncentrácií, plochou, teplotou a priepustnosťou membrány pre danú látku, klesá s hrúbkou membrány a veľkosťou molekuly. Pľúcam preto difúzia stačí: majú tenkú stenu a veľkú plochu.</p>
+
+  <p>V neživom roztoku sa difúzia vyrovná v <b>rovnováhe</b>, keď molekuly prechádzajú oboma smermi rovnako často (<b>fyzikálno-chemická difúzia</b>). Živá bunka ju pri mnohých látkach nikdy nedosiahne. Kyslík aj glukózu hneď spotrebuje, vnútri ich ostáva málo, a tak pritekajú stále (<b>biologická difúzia</b>).</p>
+
+  <div class="box k-klin aside keep">
+    <div class="label">Klinika</div>
+    <div class="body">
+      <p><b>Liek prejde, keď nemá náboj.</b> Nenabitá forma lieku sa rozpúšťa v lipidoch a prejde, nabitá ostane stáť. Do mozgu, ktorého cievy majú bunky zlepené tesnými spojmi, sa malá molekula dostane tým ľahšie, čím lepšie sa rozpúšťa v tukoch – preto anestetikum propofol, rozpustné v tukoch, uspí do minúty po podaní do žily.</p>
+    </div>
+  </div>
+
+  <div class="box k-pozor aside keep">
+    <div class="label">Pozor</div>
+    <div class="body">
+      <p><b>Alkohol nie je „pomalá hydrofilná látka“.</b> Etanol je malý a nenabitý, dvojvrstvou prejde sám. Nástup účinku brzdí žalúdok: z neho sa vstrebáva pomaly, z tenkého čreva rýchlo. Nalačno sa tam dostane skôr, preto skôr udrie.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ══ 6.3 ════════════════════════════════════════════════════════════ -->
+<h2 class="sec-h" id="sec-6-3"><span class="n">6.3</span><span>Gradient ako batéria</span></h2>
+<div class="sec-body">
+  <p>Pri ióne nerozhoduje len koncentrácia, ale aj elektrické napätie na membráne. Spolu tvoria <b>elektrochemický gradient</b>, ktorý určí, kam sa ión pohne. Vnútri bunky (intracelulárne) a v jej okolí (extracelulárne) sú koncentrácie iónov rôzne.</p>
+
+  <div class="box k-jadro aside keep">
+    <div class="label">Jadro</div>
+    <div class="body">
+      <p>Vnútri veľa K⁺, vonku veľa Na⁺, Ca²⁺ a Cl⁻. K⁺ uniká von → vnútro je záporné = <b>pokojový potenciál</b>, v neuróne asi −70 mV. Na⁺ ťahá dnu koncentrácia aj napätie.</p>
+    </div>
+  </div>
+
+  <table class="table keep" id="tab-6-2" style="margin:6px 0">
+    <thead><tr><th>Ión</th><th>V bunke : v okolí (mmol/l)</th><th>Kam ho ženie koncentrácia</th><th>Čo robí záporné vnútro</th></tr></thead>
+    <tbody>
+      <tr><td><b>K⁺</b></td><td>140 : 5</td><td>von</td><td>brzdí ho</td></tr>
+      <tr><td><b>Na⁺</b></td><td>5–15 : 145</td><td>dnu</td><td>ťahá ho tiež dnu</td></tr>
+      <tr><td><b>Ca²⁺</b></td><td>0,0001 : 1–2</td><td>dnu</td><td>ťahá ho tiež dnu</td></tr>
+      <tr><td><b>Cl⁻</b></td><td>5–15 : 110</td><td>dnu</td><td>vytláča ho von</td></tr>
+    </tbody>
+  </table>
+
+  <p>Hodnoty platia pre voľné ióny bežnej bunky cicavca. Voľného horčíka (Mg²⁺) je v bunke asi 0,5 a vonku 1–2 mmol/l; väčšinu viažu v bunke bielkoviny.</p>
+
+  <p>Samotný rozdiel koncentrácií napätie nevytvorí. Musí sa pohnúť náboj, a to umožnia únikové draslíkové kanály, otvorené aj v pokoji:</p>
+
+  <p class="chain">pumpa nahromadí K⁺ vnútri → K⁺ uniká von stále otvorenými kanálmi → záporné ióny, viazané v bunke, za ním neprejdú → vnútro stráca kladný náboj a stáva sa záporným → záporné vnútro K⁺ priťahuje späť → <b>obe sily sa takmer vyrovnajú: pokojový potenciál</b></p>
+
+  <p>Stačí nepatrné množstvo iónov, koncentrácie sa takmer nezmenia.</p>
+
+  <div class="box k-kvant keep">
+    <div class="label">Príklad</div>
+    <div class="body">
+      <p><b>Ktorý ión sa tlačí viac?</b> Zadanie: K⁺ je vnútri 140 a vonku 5 mmol/l, Na⁺ vnútri 15 a vonku 145 mmol/l, pokojový potenciál je −70 mV. Postup: napätie, pri ktorom by sa tok jednomocného kladného iónu zastavil, dáva <b>Nernstova rovnica</b>, pri 37 °C E = 61 mV · log (vonku/vnútri). Pre K⁺ je to 61 · log (5/140) = −88 mV, pre Na⁺ 61 · log (145/15) = +60 mV. Výsledok: draslík je od rovnováhy vzdialený len 18 mV, sodík až 130 mV. Prečo na tom záleží: draslík v pokoji iba presakuje, sodík vrazí dnu hneď, ako dostane cestu.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ══ 6.4 ════════════════════════════════════════════════════════════ -->
+<h2 class="sec-h" id="sec-6-4"><span class="n">6.4</span><span>Pumpy batériu nabíjajú</span></h2>
+<div class="sec-body">
+  <p>Presakovaním by sa gradient pomaly vybil. Obnovujú ho <b>pumpy</b> – prenášače, ktoré ženú ióny proti gradientu a platia priamo štiepením ATP. To je <b>primárny aktívny transport</b>. Rozpad 1 mol ATP na ADP uvoľní za štandardných podmienok asi 30 kJ, v bunke, kde je ATP oveľa viac než ADP, asi 50 kJ.</p>
+
+  <div class="box k-skr aside keep">
+    <div class="body"><span class="sk"><b>ADP</b> adenozíndifosfát – vzniká, keď sa ATP minie</span></div>
+  </div>
+
+  <div class="box k-jadro aside keep">
+    <div class="label">Jadro</div>
+    <div class="body">
+      <p><b>Na⁺/K⁺-ATPáza</b>: 1 ATP = 3 Na⁺ von, 2 K⁺ dnu. Drží gradienty aj objem bunky. Bez ATP: Na⁺ dnu → bunka opuchne.</p>
+    </div>
+  </div>
+
+  <p><b>Sodíkovo-draslíková pumpa</b> (Na⁺/K⁺-ATPáza) strieda dva tvary (<a class="figref" href="#fig-pumpa">Obr. 6.2</a>): jeden sa otvára dnu a viaže sodík, druhý von a viaže draslík. Preklápa ju fosfát z ATP – pripojí sa (fosforylácia), keď je na mieste sodík, odpadne (defosforylácia), keď je na mieste draslík. Živočíšnu bunku stojí štvrtinu až tretinu všetkej energie, neurón až dve tretiny. Von vynesie viac kladných nábojov, než prinesie dnu, je teda <b>elektrogénna</b>; k pokojovému potenciálu však sama zriedka pridá viac než jeho desatinu.</p>
+
+  <figure class="chart keep" id="fig-pumpa" style="--vb:700">
+    <svg class="pf-svetla" xmlns="http://www.w3.org/2000/svg" viewBox="0 14 700 308" role="img" aria-labelledby="tfigpumpa" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape">
+<title id="tfigpumpa">Sodíkovo-draslíková pumpa strieda dva tvary. Tvar otvorený dnu naviaže tri ióny sodíka. Pripojí sa fosfát z ATP, pumpa sa preklopí, otvorí von a sodík pustí. Vonku naviaže dva ióny draslíka, fosfát odpadne, pumpa sa preklopí späť a draslík pustí dnu.</title>
+<defs><marker id="mfigpumpa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="mk"/></marker>
+<linearGradient id="pump-mem" x2="0" y2="1"><stop offset="0" stop-color="#c3bfea"/><stop offset="0.25" stop-color="#e3e1f4"/><stop offset="0.5" stop-color="#f4f3fc"/><stop offset="0.75" stop-color="#e3e1f4"/><stop offset="1" stop-color="#c3bfea"/></linearGradient>
+<radialGradient id="pump-lip" cx=".32" cy=".24" r=".8"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#b6afe8"/><stop offset="1" stop-color="#766fbb"/></radialGradient>
+<radialGradient id="pump-na" cx=".32" cy=".24" r=".8"><stop offset="0" stop-color="#fff2fa"/><stop offset="0.3333333333333333" stop-color="#e797c1"/><stop offset="0.6666666666666666" stop-color="#c0558f"/><stop offset="1" stop-color="#84275a"/></radialGradient>
+<radialGradient id="pump-k" cx=".32" cy=".24" r=".8"><stop offset="0" stop-color="#f4f1ff"/><stop offset="0.3333333333333333" stop-color="#aaa1ef"/><stop offset="0.6666666666666666" stop-color="#766acb"/><stop offset="1" stop-color="#41398a"/></radialGradient>
+<radialGradient id="pump-ph" cx=".32" cy=".24" r=".8"><stop offset="0" stop-color="#bab6b6"/><stop offset="0.5" stop-color="#605d5d"/><stop offset="1" stop-color="#2d2b2b"/></radialGradient>
+<linearGradient id="pump-rod" x2="1" y2=".08"><stop offset="0" stop-color="#258993"/><stop offset="0.25" stop-color="#a7ede6"/><stop offset="0.5" stop-color="#65cacc"/><stop offset="0.75" stop-color="#43aeaf"/><stop offset="1" stop-color="#177681"/></linearGradient>
+<linearGradient id="pump-gate" x2="0" y2="1"><stop offset="0" stop-color="#a7ede6"/><stop offset="0.5" stop-color="#43aeaf"/><stop offset="1" stop-color="#177681"/></linearGradient>
+<linearGradient id="pump-well" x2="0" y2="1"><stop offset="0" stop-color="#488e98"/><stop offset="0.3333333333333333" stop-color="#bde5e7"/><stop offset="0.6666666666666666" stop-color="#effafa"/><stop offset="1" stop-color="#ffffff"/></linearGradient>
+</defs>
+<g id="illustration" inkscape:groupmode="layer" inkscape:label="Ilustrácia" data-kontrola="nie">
+<g>
+<rect x="7" y="132" width="686" height="70" fill="url(#pump-mem)" stroke="#9993cd"/>
+<g transform="translate(132 137) scale(1 1)" opacity="1"><path d="M-1.6 3 Q-3 10 -1 16 L-2 26 M1.6 3 L2 13 L3 18 L2 26" stroke="#938bc9" stroke-width="1.5" stroke-linecap="round" fill="none"/><circle r="4" fill="url(#pump-lip)" stroke="#665ea8" stroke-width=".7"/></g>
+<g transform="translate(132 197) scale(1 -1)" opacity="1"><path d="M-1.6 3 Q-3 10 -1 16 L-2 26 M1.6 3 L2 13 L3 18 L2 26" stroke="#938bc9" stroke-width="1.5" stroke-linecap="round" fill="none"/><circle r="4" fill="url(#pump-lip)" stroke="#665ea8" stroke-width=".7"/></g>
+<g transform="translate(123 137) scale(1 1)" opacity="1"><path d="M-1.6 3 Q-3 10 -1 16 L-2 26 M1.6 3 L2 13 L3 18 L2 26" stroke="#938bc9" stroke-width="1.5" stroke-linecap="round" fill="none"/><circle r="4" fill="url(#pump-lip)" stroke="#665ea8" stroke-width=".7"/></g>
+<g transform="translate(123 197) scale(1 -1)" opacity="1"><path d="M-1.6 3 Q-3 10 -1 16 L-2 26 M1.6 3 L2 13 L3 18 L2 26" stroke="#938bc9" stroke-width="1.5" stroke-linecap="round" fill="none"/><circle r="4" fill="url(#pump-lip)" stroke="#665ea8" stroke-width=".7"/></g>
+<g transform="translate(114 137) scale(1 1)" opacity="0.85"><path d="M-1.6 3 Q-3 10 -1 16 L-2 26 M1.6 3 L2 13 L3 18 L2 26" stroke="#938bc9" stroke-width="1.5" stroke-linecap="round" fill="none"/><circle r="4" fill="url(#pump-lip)" stroke="#665ea8" stroke-width=".7"/></g>
+<g transform="translate(114 197) scale(1 -1)" opacity="0.85"><path d="M-1.6 3 Q-3 10 -1 16 L-2 26 M1.6 3 L2 13 L3 18 L2 26" stroke="#938bc9" stroke-width="1.5" stroke-linecap="round" fill="none"/><circle r="4" fill="url(#pump-lip)" stroke="#665ea8" stroke-width=".7"/></g>
+<g transform="translate(105 137) scale(1 1)" opacity="0.48"><path d="M-1.6 3 Q-3 10 -1 16 L-2 26 M1.6 3 L2 13 L3 18 L2 26" stroke="#938bc9" stroke-width="1.5" stroke-linecap="round" fill="none"/><circle r="4" fill="url(#pump-lip)" stroke="#665ea8" stroke-width=".7"/></g>
+<g transform="translate(105 197) scale(1 -1)" opacity="0.48"><path d="M-1.6 3 Q-3 10 -1 16 L-2 26 M1.6 3 L2 13 L3 18 L2 26" stroke="#938bc9" stroke-width="1.5" stroke-linecap="round" fill="none"/><circle r="4" fill="url(#pump-lip)" stroke="#665ea8" stroke-width=".7"/></g>
+<g transform="translate(96 137) scale(1 1)" opacity="0.16"><path d="M-1.6 3 Q-3 10 -1 16 L-2 26 M1.6 3 L2 13 L3 18 L2 26" stroke="#938bc9" stroke-width="1.5" stroke-linecap="round" fill="none"/><circle r="4" fill="url(#pump-lip)" stroke="#665ea8" stroke-width=".7"/></g>
+<g transform="translate(96 197) scale(1 -1)" opacity="0.16"><path d="M-1.6 3 Q-3 10 -1 16 L-2 26 M1.6 3 L2 13 L3 18 L2 26" stroke="#938bc9" stroke-width="1.5" stroke-linecap="round" fill="none"/><circle r="4" fill="url(#pump-lip)" stroke="#665ea8" stroke-width=".7"/></g>
+<g transform="translate(220 137) scale(1 1)" opacity="1"><path d="M-1.6 3 Q-3 10 -1 16 L-2 26 M1.6 3 L2 13 L3 18 L2 26" stroke="#938bc9" stroke-width="1.5" stroke-linecap="round" fill="none"/><circle r="4" fill="url(#pump-lip)" stroke="#665ea8" stroke-width=".7"/></g>
+<g transform="translate(220 197) scale(1 -1)" opacity="1"><path d="M-1.6 3 Q-3 10 -1 16 L-2 26 M1.6 3 L2 13 L3 18 L2 26" stroke="#938bc9" stroke-width="1.5" stroke-linecap="round" fill="none"/><circle r="4" fill="url(#pump-lip)" stroke="#665ea8" stroke-width=".7"/></g>
+<g transform="translate(229 137) scale(1 1)" opacity="1"><path d="M-1.6 3 Q-3 10 -1 16 L-2 26 M1.6 3 L2 13 L3 18 L2 26" stroke="#938bc9" stroke-width="1.5" stroke-linecap="round" fill="none"/><circle r="4" fill="url(#pump-lip)" stroke="#665ea8" stroke-width=".7"/></g>
+<g transform="translate(229 197) scale(1 -1)" opacity="1"><path d="M-1.6 3 Q-3 10 -1 16 L-2 26 M1.6 3 L2 13 L3 18 L2 26" stroke="#938bc9" stroke-width="1.5" stroke-linecap="round" fill="none"/><circle r="4" fill="url(#pump-lip)" stroke="#665ea8" stroke-width=".7"/></g>
+<g transform="translate(238 137) scale(1 1)" opacity="0.85"><path d="M-1.6 3 Q-3 10 -1 16 L-2 26 M1.6 3 L2 13 L3 18 L2 26" stroke="#938bc9" stroke-width="1.5" stroke-linecap="round" fill="none"/><circle r="4" fill="url(#pump-lip)" stroke="#665ea8" stroke-width=".7"/></g>
+<g transform="translate(238 197) scale(1 -1)" opacity="0.85"><path d="M-1.6 3 Q-3 10 -1 16 L-2 26 M1.6 3 L2 13 L3 18 L2 26" stroke="#938bc9" stroke-width="1.5" stroke-linecap="round" fill="none"/><circle r="4" fill="url(#pump-lip)" stroke="#665ea8" stroke-width=".7"/></g>
+<g transform="translate(247 137) scale(1 1)" opacity="0.48"><path d="M-1.6 3 Q-3 10 -1 16 L-2 26 M1.6 3 L2 13 L3 18 L2 26" stroke="#938bc9" stroke-width="1.5" stroke-linecap="round" fill="none"/><circle r="4" fill="url(#pump-lip)" stroke="#665ea8" stroke-width=".7"/></g>
+<g transform="translate(247 197) scale(1 -1)" opacity="0.48"><path d="M-1.6 3 Q-3 10 -1 16 L-2 26 M1.6 3 L2 13 L3 18 L2 26" stroke="#938bc9" stroke-width="1.5" stroke-linecap="round" fill="none"/><circle r="4" fill="url(#pump-lip)" stroke="#665ea8" stroke-width=".7"/></g>
+<g transform="translate(256 137) scale(1 1)" opacity="0.16"><path d="M-1.6 3 Q-3 10 -1 16 L-2 26 M1.6 3 L2 13 L3 18 L2 26" stroke="#938bc9" stroke-width="1.5" stroke-linecap="round" fill="none"/><circle r="4" fill="url(#pump-lip)" stroke="#665ea8" stroke-width=".7"/></g>
+<g transform="translate(256 197) scale(1 -1)" opacity="0.16"><path d="M-1.6 3 Q-3 10 -1 16 L-2 26 M1.6 3 L2 13 L3 18 L2 26" stroke="#938bc9" stroke-width="1.5" stroke-linecap="round" fill="none"/><circle r="4" fill="url(#pump-lip)" stroke="#665ea8" stroke-width=".7"/></g>
+<g transform="translate(176 167) scale(1 1)" stroke="#166f7a" stroke-width="1.25">
+<path fill="url(#pump-gate)" d="M-35 -13 Q-35 -49 -10 -44 Q0 -42 10 -44 Q35 -49 35 -13Z"/>
+<path fill="url(#pump-well)" stroke="none" d="M-34 40 L-22 -8 Q0 -31 22 -8 L34 40Z"/>
+<g transform="scale(-1 1)" fill="url(#pump-rod)">
+<rect x="26" y="-38" width="24" height="79" rx="12" transform="rotate(-5 38 0)"/>
+<path d="M1 -26 C-2 -46 26 -56 32 -33 C39 -10 32 4 41 25 C50 45 26 55 21 35 C15 13 19 -12 7 -15 Q1 -17 1 -26Z"/>
+<path d="M6 -27 Q8 -41 21 -39 M18 -6 C23 7 20 24 26 35" fill="none" stroke="#dcfffa" stroke-width="2.4" stroke-linecap="round" opacity=".69"/></g>
+<g transform="scale(1 1)" fill="url(#pump-rod)">
+<rect x="26" y="-38" width="24" height="79" rx="12" transform="rotate(-5 38 0)"/>
+<path d="M1 -26 C-2 -46 26 -56 32 -33 C39 -10 32 4 41 25 C50 45 26 55 21 35 C15 13 19 -12 7 -15 Q1 -17 1 -26Z"/>
+<path d="M6 -27 Q8 -41 21 -39 M18 -6 C23 7 20 24 26 35" fill="none" stroke="#dcfffa" stroke-width="2.4" stroke-linecap="round" opacity=".69"/></g>
+</g>
+<g transform="translate(480 137) scale(1 1)" opacity="1"><path d="M-1.6 3 Q-3 10 -1 16 L-2 26 M1.6 3 L2 13 L3 18 L2 26" stroke="#938bc9" stroke-width="1.5" stroke-linecap="round" fill="none"/><circle r="4" fill="url(#pump-lip)" stroke="#665ea8" stroke-width=".7"/></g>
+<g transform="translate(480 197) scale(1 -1)" opacity="1"><path d="M-1.6 3 Q-3 10 -1 16 L-2 26 M1.6 3 L2 13 L3 18 L2 26" stroke="#938bc9" stroke-width="1.5" stroke-linecap="round" fill="none"/><circle r="4" fill="url(#pump-lip)" stroke="#665ea8" stroke-width=".7"/></g>
+<g transform="translate(471 137) scale(1 1)" opacity="1"><path d="M-1.6 3 Q-3 10 -1 16 L-2 26 M1.6 3 L2 13 L3 18 L2 26" stroke="#938bc9" stroke-width="1.5" stroke-linecap="round" fill="none"/><circle r="4" fill="url(#pump-lip)" stroke="#665ea8" stroke-width=".7"/></g>
+<g transform="translate(471 197) scale(1 -1)" opacity="1"><path d="M-1.6 3 Q-3 10 -1 16 L-2 26 M1.6 3 L2 13 L3 18 L2 26" stroke="#938bc9" stroke-width="1.5" stroke-linecap="round" fill="none"/><circle r="4" fill="url(#pump-lip)" stroke="#665ea8" stroke-width=".7"/></g>
+<g transform="translate(462 137) scale(1 1)" opacity="0.85"><path d="M-1.6 3 Q-3 10 -1 16 L-2 26 M1.6 3 L2 13 L3 18 L2 26" stroke="#938bc9" stroke-width="1.5" stroke-linecap="round" fill="none"/><circle r="4" fill="url(#pump-lip)" stroke="#665ea8" stroke-width=".7"/></g>
+<g transform="translate(462 197) scale(1 -1)" opacity="0.85"><path d="M-1.6 3 Q-3 10 -1 16 L-2 26 M1.6 3 L2 13 L3 18 L2 26" stroke="#938bc9" stroke-width="1.5" stroke-linecap="round" fill="none"/><circle r="4" fill="url(#pump-lip)" stroke="#665ea8" stroke-width=".7"/></g>
+<g transform="translate(453 137) scale(1 1)" opacity="0.48"><path d="M-1.6 3 Q-3 10 -1 16 L-2 26 M1.6 3 L2 13 L3 18 L2 26" stroke="#938bc9" stroke-width="1.5" stroke-linecap="round" fill="none"/><circle r="4" fill="url(#pump-lip)" stroke="#665ea8" stroke-width=".7"/></g>
+<g transform="translate(453 197) scale(1 -1)" opacity="0.48"><path d="M-1.6 3 Q-3 10 -1 16 L-2 26 M1.6 3 L2 13 L3 18 L2 26" stroke="#938bc9" stroke-width="1.5" stroke-linecap="round" fill="none"/><circle r="4" fill="url(#pump-lip)" stroke="#665ea8" stroke-width=".7"/></g>
+<g transform="translate(444 137) scale(1 1)" opacity="0.16"><path d="M-1.6 3 Q-3 10 -1 16 L-2 26 M1.6 3 L2 13 L3 18 L2 26" stroke="#938bc9" stroke-width="1.5" stroke-linecap="round" fill="none"/><circle r="4" fill="url(#pump-lip)" stroke="#665ea8" stroke-width=".7"/></g>
+<g transform="translate(444 197) scale(1 -1)" opacity="0.16"><path d="M-1.6 3 Q-3 10 -1 16 L-2 26 M1.6 3 L2 13 L3 18 L2 26" stroke="#938bc9" stroke-width="1.5" stroke-linecap="round" fill="none"/><circle r="4" fill="url(#pump-lip)" stroke="#665ea8" stroke-width=".7"/></g>
+<g transform="translate(568 137) scale(1 1)" opacity="1"><path d="M-1.6 3 Q-3 10 -1 16 L-2 26 M1.6 3 L2 13 L3 18 L2 26" stroke="#938bc9" stroke-width="1.5" stroke-linecap="round" fill="none"/><circle r="4" fill="url(#pump-lip)" stroke="#665ea8" stroke-width=".7"/></g>
+<g transform="translate(568 197) scale(1 -1)" opacity="1"><path d="M-1.6 3 Q-3 10 -1 16 L-2 26 M1.6 3 L2 13 L3 18 L2 26" stroke="#938bc9" stroke-width="1.5" stroke-linecap="round" fill="none"/><circle r="4" fill="url(#pump-lip)" stroke="#665ea8" stroke-width=".7"/></g>
+<g transform="translate(577 137) scale(1 1)" opacity="1"><path d="M-1.6 3 Q-3 10 -1 16 L-2 26 M1.6 3 L2 13 L3 18 L2 26" stroke="#938bc9" stroke-width="1.5" stroke-linecap="round" fill="none"/><circle r="4" fill="url(#pump-lip)" stroke="#665ea8" stroke-width=".7"/></g>
+<g transform="translate(577 197) scale(1 -1)" opacity="1"><path d="M-1.6 3 Q-3 10 -1 16 L-2 26 M1.6 3 L2 13 L3 18 L2 26" stroke="#938bc9" stroke-width="1.5" stroke-linecap="round" fill="none"/><circle r="4" fill="url(#pump-lip)" stroke="#665ea8" stroke-width=".7"/></g>
+<g transform="translate(586 137) scale(1 1)" opacity="0.85"><path d="M-1.6 3 Q-3 10 -1 16 L-2 26 M1.6 3 L2 13 L3 18 L2 26" stroke="#938bc9" stroke-width="1.5" stroke-linecap="round" fill="none"/><circle r="4" fill="url(#pump-lip)" stroke="#665ea8" stroke-width=".7"/></g>
+<g transform="translate(586 197) scale(1 -1)" opacity="0.85"><path d="M-1.6 3 Q-3 10 -1 16 L-2 26 M1.6 3 L2 13 L3 18 L2 26" stroke="#938bc9" stroke-width="1.5" stroke-linecap="round" fill="none"/><circle r="4" fill="url(#pump-lip)" stroke="#665ea8" stroke-width=".7"/></g>
+<g transform="translate(595 137) scale(1 1)" opacity="0.48"><path d="M-1.6 3 Q-3 10 -1 16 L-2 26 M1.6 3 L2 13 L3 18 L2 26" stroke="#938bc9" stroke-width="1.5" stroke-linecap="round" fill="none"/><circle r="4" fill="url(#pump-lip)" stroke="#665ea8" stroke-width=".7"/></g>
+<g transform="translate(595 197) scale(1 -1)" opacity="0.48"><path d="M-1.6 3 Q-3 10 -1 16 L-2 26 M1.6 3 L2 13 L3 18 L2 26" stroke="#938bc9" stroke-width="1.5" stroke-linecap="round" fill="none"/><circle r="4" fill="url(#pump-lip)" stroke="#665ea8" stroke-width=".7"/></g>
+<g transform="translate(604 137) scale(1 1)" opacity="0.16"><path d="M-1.6 3 Q-3 10 -1 16 L-2 26 M1.6 3 L2 13 L3 18 L2 26" stroke="#938bc9" stroke-width="1.5" stroke-linecap="round" fill="none"/><circle r="4" fill="url(#pump-lip)" stroke="#665ea8" stroke-width=".7"/></g>
+<g transform="translate(604 197) scale(1 -1)" opacity="0.16"><path d="M-1.6 3 Q-3 10 -1 16 L-2 26 M1.6 3 L2 13 L3 18 L2 26" stroke="#938bc9" stroke-width="1.5" stroke-linecap="round" fill="none"/><circle r="4" fill="url(#pump-lip)" stroke="#665ea8" stroke-width=".7"/></g>
+<g transform="translate(524 167) scale(1 -1)" stroke="#166f7a" stroke-width="1.25">
+<path fill="url(#pump-gate)" d="M-35 -13 Q-35 -49 -10 -44 Q0 -42 10 -44 Q35 -49 35 -13Z"/>
+<path fill="url(#pump-well)" stroke="none" d="M-34 40 L-22 -8 Q0 -31 22 -8 L34 40Z"/>
+<g transform="scale(-1 1)" fill="url(#pump-rod)">
+<rect x="26" y="-38" width="24" height="79" rx="12" transform="rotate(-5 38 0)"/>
+<path d="M0 -21 C0 -32 0 -45 15 -46 Q28 -47 32 -33 C39 -10 32 4 41 25 C50 45 26 55 21 35 C15 13 19 -7 9 -11 Q0 -14 0 -21Z"/>
+<path d="M6 -27 Q8 -41 21 -39 M18 -6 C23 7 20 24 26 35" fill="none" stroke="#dcfffa" stroke-width="2.4" stroke-linecap="round" opacity=".69"/></g>
+<g transform="scale(1 1)" fill="url(#pump-rod)">
+<rect x="26" y="-38" width="24" height="79" rx="12" transform="rotate(-5 38 0)"/>
+<path d="M0 -21 C0 -32 0 -45 15 -46 Q28 -47 32 -33 C39 -10 32 4 41 25 C50 45 26 55 21 35 C15 13 19 -7 9 -11 Q0 -14 0 -21Z"/>
+<path d="M6 -27 Q8 -41 21 -39 M18 -6 C23 7 20 24 26 35" fill="none" stroke="#dcfffa" stroke-width="2.4" stroke-linecap="round" opacity=".69"/></g>
+</g>
+<g transform="translate(176 0)">
+<path d="M37 200 C39 194 46 192 51 199 C56 207 67 202 76 209 C90 219 82 239 65 240 C50 242 39 234 40 222 C41 213 32 209 37 200Z" fill="url(#pump-gate)" stroke="#166f7a" stroke-width="1.25"/>
+<path d="M46 217 Q49 207 64 209" fill="none" stroke="#dcfffa" stroke-width="2.4" stroke-linecap="round" opacity=".69"/>
+</g>
+<g transform="translate(524 0)">
+<path d="M37 200 C39 194 46 192 51 199 C56 207 67 202 76 209 C90 219 82 239 65 240 C50 242 39 234 40 222 C41 213 32 209 37 200Z" fill="url(#pump-gate)" stroke="#166f7a" stroke-width="1.25"/>
+<path d="M46 217 Q49 207 64 209" fill="none" stroke="#dcfffa" stroke-width="2.4" stroke-linecap="round" opacity=".69"/>
+</g>
+<circle cx="176" cy="166" r="7" fill="url(#pump-na)" stroke="#84275a"/>
+<circle cx="166" cy="184" r="7" fill="url(#pump-na)" stroke="#84275a"/>
+<circle cx="186" cy="184" r="7" fill="url(#pump-na)" stroke="#84275a"/>
+<circle cx="515" cy="160" r="7" fill="url(#pump-k)" stroke="#41398a"/>
+<circle cx="533" cy="160" r="7" fill="url(#pump-k)" stroke="#41398a"/>
+<circle cx="597" cy="235" r="4.6" fill="url(#pump-ph)" stroke="#444141"/>
+<path class="arw" d="M238,152 L462,152" marker-end="url(#mfigpumpa)"/>
+<path class="arw" d="M462,182 L238,182" marker-end="url(#mfigpumpa)"/>
+<path class="arw" d="M150,292 L150,222" marker-end="url(#mfigpumpa)"/>
+<path class="arw" d="M202,222 L202,292" marker-end="url(#mfigpumpa)"/>
+<path class="arw" d="M498,112 L498,42" marker-end="url(#mfigpumpa)"/>
+<path class="arw" d="M550,42 L550,112" marker-end="url(#mfigpumpa)"/>
+</g></g>
+<g id="labels" inkscape:groupmode="layer" inkscape:label="Popisy">
+<g>
+<text class="lblb" x="350" y="120" text-anchor="middle">fosfát z ATP sa pripojí</text>
+<text class="lblb" x="350" y="224" text-anchor="middle">fosfát odpadne</text>
+<text class="lbl-c" x="140" y="262" text-anchor="end">3 Na⁺ nastúpia</text>
+<text class="lbl-m" x="212" y="262" text-anchor="start">2 K⁺ vystúpia</text>
+<text class="lbl-c" x="488" y="76" text-anchor="end">3 Na⁺ vystúpia</text>
+<text class="lbl-m" x="560" y="76" text-anchor="start">2 K⁺ nastúpia</text>
+<text class="lblb" x="14" y="34" text-anchor="start">VONKU</text>
+<text class="sub" x="14" y="50" text-anchor="start">veľa Na⁺, málo K⁺</text>
+<text class="lblb" x="686" y="290" text-anchor="end">VNÚTRI</text>
+<text class="sub" x="686" y="306" text-anchor="end">málo Na⁺, veľa K⁺</text>
+<text class="sub" x="176" y="112" text-anchor="middle">otvorená dnu</text>
+<text class="sub" x="524" y="230" text-anchor="middle">otvorená von</text>
+<text class="sub" x="64" y="171" text-anchor="middle">membrána</text>
+<text class="sub" x="636" y="171" text-anchor="middle">membrána</text>
+</g></g>
+</svg>
+    <figcaption><b>Obr. 6.2 — Na⁺/K⁺-ATPáza: dva tvary, medzi ktorými pumpu preklápa pripojenie a odštiepenie fosfátu.</b></figcaption>
+  </figure>
+
+  <p>Pumpa stráži stálosť vnútra (homeostázu) a riadi sa sama (⟳, <a class="figref" href="#fig-bod-zvratu-pumpy">Obr. 6.3</a>): čím viac sodíka pretečie dnu, tým viac ho pumpa viaže, zrýchli a hladina sodíka v bunke klesne.</p>
+
+  <figure class="chart keep" id="fig-bod-zvratu-pumpy" style="--vb:700">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 306" role="img" aria-labelledby="tfigbodzvratupumpy">
+<title id="tfigbodzvratupumpy">Kruh pumpy a presakovania. Sodík stále preteká do bunky, vnútri ho pribudne, pumpa má viac čo viazať a zrýchli, hladina sodíka klesne a objem bunky sa udrží; presakovanie trvá, a tak kruh beží stále. Bodom zvratu je výkon pumpy, ktorý už nestačí na presakovanie: pod ním vniká dnu sodík, chlorid a voda a bunka opuchne.</title>
+<defs><marker id="mfigbodzvratupumpy" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="mk"/></marker></defs>
+<rect class="bx-k" x="6" y="20" width="190" height="58" rx="3"/>
+<text class="lblb" x="101" y="45.5" text-anchor="middle">presakovanie</text>
+<text class="sub" x="101" y="60.5" text-anchor="middle">Na⁺ stále preteká dnu</text>
+<rect class="bx-m" x="262" y="20" width="176" height="58" rx="3"/>
+<text class="lblb" x="350" y="45.5" text-anchor="middle">Na⁺ vnútri stúpne</text>
+<text class="sub" x="350" y="60.5" text-anchor="middle">pumpa má viac čo viazať</text>
+<rect class="bx-c" x="504" y="20" width="190" height="58" rx="3"/>
+<text class="lblb" x="599" y="45.5" text-anchor="middle">pumpa zrýchli</text>
+<text class="sub" x="599" y="60.5" text-anchor="middle">1 ATP = 3 Na⁺ von</text>
+<rect class="bx-c" x="262" y="130" width="176" height="58" rx="3"/>
+<text class="lblb" x="350" y="155.5" text-anchor="middle">Na⁺ vnútri klesne</text>
+<text class="sub" x="350" y="170.5" text-anchor="middle">objem bunky sa udrží</text>
+<path class="arw" d="M198,49 L260,49" marker-end="url(#mfigbodzvratupumpy)"/>
+<path class="arw" d="M440,49 L502,49" marker-end="url(#mfigbodzvratupumpy)"/>
+<path class="arw" d="M599,80 L599,159 L440,159" marker-end="url(#mfigbodzvratupumpy)"/>
+<path class="arw" d="M350,128 L350,80" marker-end="url(#mfigbodzvratupumpy)"/>
+<text class="sub" x="340" y="108" text-anchor="end">⟳ presakovanie trvá</text>
+<rect class="bx-k" x="6" y="206" width="688" height="92" rx="3"/>
+<text class="lblb" x="350" y="225" text-anchor="middle">BOD ZVRATU: PUMPA UŽ NESTAČÍ NA PRESAKOVANIE</text>
+<path class="arw" d="M28,244 L672,244" marker-end="url(#mfigbodzvratupumpy)"/>
+<text class="sub" x="668" y="236" text-anchor="end">výkon pumpy (ATP)</text>
+<circle class="mk-zv2" cx="262" cy="244" r="5"/>
+<rect class="bx-m" x="22" y="254" width="226" height="34" rx="2"/>
+<text class="lblb" x="135" y="268" text-anchor="middle">bunka opuchne</text>
+<text class="sub" x="135" y="282" text-anchor="middle">dnu ide Na⁺, Cl⁻ a voda</text>
+<rect class="bx-c" x="276" y="254" width="396" height="34" rx="2"/>
+<text class="lblb" x="474" y="268" text-anchor="middle">objem je stály</text>
+<text class="sub" x="474" y="282" text-anchor="middle">pumpa vynesie toľko, koľko pretečie</text>
+
+</svg>
+    <figcaption><b>Obr. 6.3 — Kruh pumpy a presakovania; keď výkon pumpy klesne pod bod zvratu, bunka opuchne.</b></figcaption>
+  </figure>
+
+  <p><b>Bod zvratu =</b> najnižší výkon pumpy, ktorý ešte stačí na presakovanie. <b>Čo sa stane, keď zlyhá:</b> keď prestane tiecť krv, chýba kyslík a dôjde ATP; do bunky vniká sodík a chlorid, za nimi osmózou voda (<a class="xref" href="07_osmoza_hemolyza.html#sec-7-2">→ 7.2</a>) a bunka napuchne. V mozgu je to <b>cytotoxický edém</b>. Za bodom zvratu sa objem nevráti sám, ani keď pumpa opäť pracuje.</p>
+
+  <p>Ďalšie pumpy sa delia podľa toho, ako zaobchádzajú s ATP:</p>
+
+  <ul>
+    <li><b>Typ P</b> si fosfát na chvíľu pripojí na seba, ako sodíkovo-draslíková pumpa. <b>Vápniková pumpa</b> (Ca²⁺-ATPáza) vracia vápnik z cytosolu svalu do sarkoplazmatického retikula, jeho hladkého ER, a tak sa sval uvoľní (<a class="xref" href="08_er_ribozomy.html#sec-8-3">→ 8.3</a>). <b>H⁺/K⁺-ATPáza</b> okysľuje žalúdok; nezvratne ju vyradia inhibítory protónovej pumpy. Typu P sú aj dve pumpy medi, ATP7A a ATP7B (nižšie).</li>
+    <li><b>Typ V</b> (protónová pumpa organel) okysľuje lyzozómy (<a class="xref" href="10_endocytoza_lyzozomy.html#sec-10-6">→ 10.6</a>). Príbuzný <b>typ F</b> ide opačne: protóny ním tečú po gradiente a ATP vzniká (<a class="xref" href="11_mitochondrie.html#sec-11-4">→ 11.4</a>).</li>
+    <li><b>ABC prenášače</b> majú dve miesta, ktoré ATP viažu (<i>ATP-binding cassette</i>). Baktérie nimi berú živiny, napríklad cukry, aminokyseliny alebo síran. Ľudský P-glykoproteín naopak látky z bunky vyháňa.</li>
+  </ul>
+
+  <div class="box k-skr aside keep">
+    <div class="body"><span class="sk"><b>ER</b> endoplazmatické retikulum</span> <span class="sk"><b>ABC</b> rodina prenášačov s dvoma miestami pre ATP (<i>ATP-binding cassette</i>)</span></div>
+  </div>
+
+  <div class="box k-klin aside keep">
+    <div class="label">Klinika</div>
+    <div class="body">
+      <p><b>Nádor, ktorý liek vyhodí.</b> Nádorová bunka s množstvom P-glykoproteínu (gén <i>ABCB1</i>, ABC prenášač) vypumpuje cytostatikum skôr, než zaúčinkuje. Odolá tak naraz viacerým liekom, ktoré si nie sú podobné – mnohopočetná lieková rezistencia. Rovnako lieky vyháňa príbuzný ABC prenášač <b>MRP1</b> (<i>multidrug resistance-associated protein 1</i>, gén <i>ABCC1</i>).</p>
+    </div>
+  </div>
+
+  <div class="box k-skr aside keep">
+    <div class="body"><span class="sk"><b>MRP1</b> ABC prenášač spojený s mnohopočetnou liekovou rezistenciou (<i>multidrug resistance-associated protein 1</i>)</span></div>
+  </div>
+
+  <p><b>Pumpy medi.</b> Meď potrebujú enzýmy, napríklad cytochróm c oxidáza dýchacieho reťazca (<a class="xref" href="11_mitochondrie.html#sec-11-4">→ 11.4</a>) či dopamín-β-hydroxyláza; v nadbytku je však jedovatá. Rozvádzajú ju dve <b>ATPázy medi</b>, pumpy typu P. Sedia v Golgiho aparáte, kde meď dodajú bielkovinám, a keď jej v bunke pribudne, vynášajú ju von. Ich gény ležia na rôznych chromozómoch, preto sa poruchy dedia inak a meď pri jednej prebýva, pri druhej chýba:</p>
+
+  <table class="table keep" id="tab-6-3" style="margin:6px 0">
+    <thead><tr><th></th><th><b>Wilsonova choroba</b></th><th><b>Menkesova choroba</b></th></tr></thead>
+    <tbody>
+      <tr><td><b>Gén a lokus</b></td><td><i>ATP7B</i>, 13q14.3</td><td><i>ATP7A</i>, Xq21.1</td></tr>
+      <tr><td><b>Dedičnosť</b></td><td>autozómovo recesívna</td><td>X-viazaná recesívna, chorí sú chlapci</td></tr>
+      <tr><td><b>Kde chyba rozhoduje</b></td><td>hepatocyt: meď nejde do ceruloplazmínu ani do žlče</td><td>bunka čreva: meď nejde z potravy do krvi</td></tr>
+      <tr><td><b>Meď v tele</b></td><td>prebýva v pečeni, mozgu, rohovke</td><td>chýba mozgu a enzýmom, uviazne v čreve a obličkách</td></tr>
+      <tr><td><b>Prvé príznaky</b></td><td>spravidla v dospievaní</td><td>v dojčenskom veku</td></tr>
+      <tr><td><b>Liečba</b></td><td>chelátory, zinok, transplantácia pečene</td><td>meď podkožne do 28. dňa života</td></tr>
+    </tbody>
+  </table>
+
+  <p><b>Wilsonova choroba</b> (hepatolentikulárna degenerácia) postihuje asi 1 z 30 000 ľudí, nosičom je asi 1 z 90. ATP7B v hepatocyte vkladá meď do <b>ceruloplazmínu</b>, bielkoviny, ktorá ju nesie krvou, a prebytok vynáša do žlče:</p>
+
+  <p class="chain">chybná ATP7B → meď sa nevloží do ceruloplazmínu a neodíde žlčou → hromadí sa v pečeni a poškodí ju → pečeň púšťa do krvi meď bez ceruloplazmínu → <b>meď sa usadí v mozgu (bazálne gangliá) a na okraji rohovky</b></p>
+
+  <p>Príznaky prichádzajú medzi 6. a 45. rokom, u detí obvykle z pečene, neskôr z mozgu: tras, porucha hybnosti, zmeny nálady a správania. Meď na okraji rohovky tvorí zelenohnedý <b>Kayserov–Fleischerov prstenec</b>. (<a class="figref" href="#fig-6-4" data-fig="fig-6-4">Obr. 6.4</a>)</p>
+
+  <figure class="fig keep" id="fig-6-4" style="--fw:288px">
+    <img src="../assets/images/kayser-fleischer-prstenec.jpg" width="288" height="191" alt="Kayserov–Fleischerov prstenec pri Wilsonovej chorobe: hnedastý lem medi na okraji rohovky." loading="lazy">
+    <figcaption><b>Obr. 6.4 — Kayserov–Fleischerov prstenec pri Wilsonovej chorobe: hnedastý lem medi na okraji rohovky.</b> <a class="src-link" href="https://commons.wikimedia.org/wiki/File:Kayser-Fleischer_ring.jpg" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3h7v7"></path><path d="M21 3l-9 9"></path><path d="M19 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h6"></path></svg>Herbert L. Fred, Hendrik A. van Dijk · Wikimedia Commons · CC BY 3.0</a></figcaption>
+  </figure>
+
+  <div class="box k-lab aside keep">
+    <div class="label">V laboratóriu</div>
+    <div class="body">
+      <p><b>Dôkaz Wilsonovej choroby.</b> Ceruloplazmín v sére pod 0,2 g/l, meď v moči za 24 h nad 40 µg (s príznakmi spravidla nad 100 µg), prstenec pod štrbinovou lampou. Pri nejasnom náleze meď v biopsii pečene nad 250 µg/g suchej hmotnosti alebo dve chybné kópie <i>ATP7B</i>.</p>
+    </div>
+  </div>
+
+  <div class="box k-klin aside keep">
+    <div class="label">Klinika</div>
+    <div class="body">
+      <p><b>Meď sa dá odčerpať.</b> Wilsonova choroba sa lieči celý život: <b>chelátory</b> D-penicilamín a trientín meď viažu, soli zinku bránia jej vstrebaniu v čreve. Pri zlyhaní pečene pomôže transplantácia, lebo nová pečeň má zdravú ATP7B. Súrodenec chorého má riziko 25 % a lieči sa už pred príznakmi.</p>
+    </div>
+  </div>
+
+  <p><b>Menkesova choroba</b> je opačný obraz (<a class="xref" href="30_dedicnost_pohlavie.html#sec-30-6">→ 30.6</a>). ATP7A v bunke čreva nepustí meď z potravy ďalej, meď uviazne v čreve a obličkách a mozgu chýba. Ochabnú enzýmy s meďou: lyzyloxidáza, ktorá spevňuje spojivo, dopamín-β-hydroxyláza aj cytochróm c oxidáza. Dojča má riedke, skrútené vlasy, neprospieva a jeho nervový systém upadá. Pod mikroskopom je vlas sploštený a v nepravidelných odstupoch stočený o 180° okolo svojej osi (<b>pili torti</b>, <a class="figref" href="#fig-6-5" data-fig="fig-6-5">Obr. 6.5</a>). Asi tretina prípadov je nová mutácia. Meď sa preto podáva podkožne, okolo čreva; začatá do 28. dňa života zlepší prežívanie aj vývin.</p>
+
+  <figure class="fig keep" id="fig-6-5" style="--fw:380px">
+    <img src="../assets/images/pili-torti-menkes.jpg" width="600" height="428" alt="Pili torti pri Menkesovej chorobe: vlasy pod svetelným mikroskopom, šípka ukazuje miesto, kde sa vlas stáča okolo svojej osi." loading="lazy">
+    <figcaption><b>Obr. 6.5 — Pili torti pri Menkesovej chorobe: vlasy pod svetelným mikroskopom, šípka ukazuje miesto, kde sa vlas stáča okolo svojej osi.</b> <a class="src-link" href="https://commons.wikimedia.org/wiki/File:Menkes_disease3.jpg" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3h7v7"></path><path d="M21 3l-9 9"></path><path d="M19 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h6"></path></svg>Datta AK, Ghosh T, Nayak K, Ghosh M · Wikimedia Commons · CC BY-SA 3.0</a></figcaption>
+  </figure>
+</div>
+
+<!-- ══ 6.5 ════════════════════════════════════════════════════════════ -->
+<h2 class="sec-h" id="sec-6-5"><span class="n">6.5</span><span>Kanály batériu vybíjajú naraz</span></h2>
+<div class="sec-body">
+  <p><b>Iónový kanál</b> je bielkovina s vodným pórom – cesta, ktorou hydrofilná častica obíde lipidy. Keď je otvorený, ióny ním po elektrochemickom gradiente len pretekajú. Zdroj energie sa naň pripojiť nedá, preto je vždy pasívny.</p>
+
+  <div class="box k-jadro aside keep">
+    <div class="label">Jadro</div>
+    <div class="body">
+      <p>Kanál je rýchly (až 100 miliónov iónov za sekundu), <b>selektívny</b> a <b>vrátkovaný</b> – otvorí ho napätie, ligand alebo ťah. Nikdy nepumpuje.</p>
+    </div>
+  </div>
+
+  <p>Od prenášača ho odlišujú tri vlastnosti:</p>
+
+  <ul>
+    <li><b>Rýchlosť.</b> Kanál sa pri každom ióne nepreklápa, preto je asi stotisíckrát rýchlejší než najrýchlejší prenášač. Celkový tok rastie s počtom otvorených kanálov.</li>
+    <li><b>Selektivita.</b> Kanály sú sodíkové, draslíkové, vápnikové alebo chloridové. Draslíkový nepustí ani menší sodík: ión musí v úzkom mieste vymeniť vodný obal za kyslíky bielkoviny. Tie sú rozostavené na mieru draslíku; menší sodík na ne nedosiahne, a tak sa vody nevzdá.</li>
+    <li><b>Vrátkovanie</b> (regulovateľnosť). Väčšina kanálov je na rozdiel od únikových (<a class="xref" href="#sec-6-3">→ 6.3</a>) zatvorená a otvorí ich zmena napätia, ligand, napríklad neuromediátor, alebo mechanický ťah – vo vláskových bunkách vnútorného ucha ním kanály otvorí zvuk (<b>Cortiho orgán</b>) alebo pohyb hlavy (vestibulárny aparát).</li>
+  </ul>
+
+  <div class="box k-klin aside keep">
+    <div class="label">Klinika</div>
+    <div class="body">
+      <p><b>Znecitlivenie zvnútra.</b> Lidokaín prejde membránou nervu v nenabitej forme. V bunke získa náboj a zvnútra upchá sodíkový kanál. Akčný potenciál nevznikne a bolesť sa do mozgu nedostane.</p>
+    </div>
+  </div>
+
+  <p>Súhra dvoch napätím vrátkovaných kanálov, sodíkového a draslíkového, je <b>akčný potenciál</b>:</p>
+
+  <p class="chain">podnet oslabí záporné napätie → otvoria sa sodíkové kanály → Na⁺ vrazí dnu a vnútro sa na okamih stane kladným → sodíkové kanály sa samy zablokujú (<b>inaktivácia</b>) a otvoria sa draslíkové → K⁺ odíde von → <b>napätie sa vráti a o niekoľko milisekúnd je kanál opäť pripravený</b></p>
+
+  <p>Do susednej bunky svalu prejde vzruch medzerovými spojmi (<a class="xref" href="05_biomembrany.html#sec-5-6">→ 5.6</a>). Keď sú v predsieňach srdca chybné (konexín 40, gén <i>GJA5</i>), vzruch sa šíri nerovnomerne, svalovina sa nestiahne naraz a hrozí <b>fibrilácia predsiení</b>.</p>
+
+  <div class="box k-klin aside keep">
+    <div class="label">Klinika</div>
+    <div class="body">
+      <p><b>Srdce, ktoré sa neskoro upokojí.</b> Pri dedičnom syndróme dlhého QT je chybný draslíkový kanál (<i>KCNQ1</i>, <i>KCNH2</i>), zriedkavejšie sodíkový (<i>SCN5A</i>). Napätie sa vracia pomaly a hrozí arytmia; prvým znakom býva odpadnutie, pri <i>KCNQ1</i> najmä pri námahe, napríklad pri plávaní. Ten istý kanál <i>KCNH2</i> (hERG) blokujú aj lieky, napríklad makrolidy alebo haloperidol.</p>
+    </div>
+  </div>
+
+  <div class="box k-skr aside keep">
+    <div class="body"><span class="sk"><b>QT</b> úsek EKG od začiatku sťahu komôr po návrat napätia</span> <span class="sk"><b>hERG</b> draslíkový kanál srdca, ktorý kóduje gén <i>KCNH2</i></span></div>
+  </div>
+</div>
+
+<!-- ══ 6.6 ════════════════════════════════════════════════════════════ -->
+<h2 class="sec-h" id="sec-6-6"><span class="n">6.6</span><span>Prenášače míňajú gradient po molekulách</span></h2>
+<div class="sec-body">
+  <p><b>Prenášač</b> (transportér) pracuje podobne ako enzým, látku však nemení, len premiestni (<a class="xref" href="03_bielkoviny_glycidy.html#sec-3-4">→ 3.4</a>). Látku (substrát) rozpozná a naviaže, zmení tvar a uvoľní ju na druhej strane. Na obe strany naraz sa neotvorí nikdy.</p>
+
+  <div class="box k-jadro aside keep">
+    <div class="label">Jadro</div>
+    <div class="body">
+      <p><b>Uniport</b> nesie jednu látku po gradiente. <b>Symport</b> a <b>antiport</b> nechajú jeden ión ísť po gradiente a tým ťahajú druhú látku proti nemu = <b>sekundárny aktívny transport</b>.</p>
+    </div>
+  </div>
+
+  <p>Z väzby plynie <b>nasýtenie</b> (<a class="figref" href="#fig-nasytenie">Obr. 6.6</a>). Jednoduchá difúzia sa s koncentráciou zrýchľuje stále, prenos bielkovinou len dovtedy, kým nie sú všetky prenášače obsadené. Potom pomôže iba viac prenášačov. Tak účinkuje inzulín: vo svale a tukovom tkanive presunie <b>GLUT4</b> z vačkov do plazmatickej membrány; pri inzulínovej rezistencii sa ich tam dostane málo. Rovnako sa nasýti enzým a aj jemu pomôže len viac molekúl. Bunka ich na podnet vyrobí – to je <b>enzýmová indukcia</b>: barbituráty takto zvýšia v pečeni množstvo enzýmov cytochrómu P450 a lieky sa potom odbúrajú rýchlejšie (<a class="xref" href="08_er_ribozomy.html#sec-8-2">→ 8.2</a>). Bielkovina, ktorá vzniká až na podnet, je <b>inducibilná</b>. Môže to byť aj prenášač: <i>Escherichia coli</i> vyrobí prenášač laktózy, permeázu, až keď laktózu dostane (<a class="xref" href="22_transkripcia.html#sec-22-5">→ 22.5</a>).</p>
+
+  <div class="box k-skr aside keep">
+    <div class="body"><span class="sk"><b>GLUT</b> prenášač glukózy po gradiente (<i>glucose transporter</i>); číslo je druh</span></div>
+  </div>
+
+  <figure class="chart keep" id="fig-nasytenie" style="--vb:620">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 14 620 268" role="img" aria-labelledby="tfignasytenie">
+<title id="tfignasytenie">Graf rýchlosti prechodu podľa koncentrácie látky. Jednoduchá difúzia je priamka, rastie stále. Krivka prenášača najprv rastie strmo a potom sa vyrovná na najvyššej rýchlosti, keď sú všetky prenášače obsadené. Pri polovičnom nasýtení je rýchlosť polovica najvyššej.</title>
+<defs><marker id="mfignasytenie" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="mk"/></marker></defs>
+<path class="arw" d="M70,250 L610,250" marker-end="url(#mfignasytenie)"/>
+<path class="arw" d="M70,250 L70,26" marker-end="url(#mfignasytenie)"/>
+<text class="sub" x="606" y="270" text-anchor="end">koncentrácia látky</text>
+<text class="sub" x="80" y="34" text-anchor="start">rýchlosť prechodu</text>
+<path class="stk-acc2" d="M70,250 L580,56.2"/>
+<path class="stk-acc" d="M70,250 L76,240.5 L82,232.4 L88,225.5 L94,219.4 L100,214.0 L106,209.2 L112,205.0 L118,201.2 L124,197.7 L130,194.6 L136,191.8 L142,189.2 L148,186.8 L154,184.5 L160,182.5 L166,180.6 L172,178.8 L178,177.2 L184,175.7 L190,174.2 L196,172.9 L202,171.6 L208,170.4 L214,169.3 L220,168.2 L226,167.2 L232,166.2 L238,165.3 L244,164.4 L250,163.6 L256,162.8 L262,162.1 L268,161.3 L274,160.7 L280,160.0 L286,159.4 L292,158.8 L298,158.2 L304,157.6 L310,157.1 L316,156.6 L322,156.1 L328,155.6 L334,155.1 L340,154.7 L346,154.3 L352,153.9 L358,153.5 L364,153.1 L370,152.7 L376,152.3 L382,152.0 L388,151.6 L394,151.3 L400,151.0 L406,150.7 L412,150.4 L418,150.1 L424,149.8 L430,149.5 L436,149.3 L442,149.0 L448,148.8 L454,148.5 L460,148.3 L466,148.0 L472,147.8 L478,147.6 L484,147.4 L490,147.1 L496,146.9 L502,146.7 L508,146.5 L514,146.3 L520,146.2 L526,146.0 L532,145.8 L538,145.6 L544,145.4 L550,145.3 L556,145.1 L562,144.9 L568,144.8 L574,144.6 L580,144.5"/>
+<path class="arwd" d="M70,130 L580,130"/>
+<text class="sub" x="78" y="123" text-anchor="start">najvyššia rýchlosť: všetky prenášače sú obsadené</text>
+<path class="arwd" d="M140,250 L140,190.0 L70,190.0"/>
+<text class="sub" x="140" y="268" text-anchor="middle">polovičné nasýtenie</text>
+<text class="sub" x="62" y="194" text-anchor="end">polovica</text>
+<text class="lbl-m" x="490" y="60" text-anchor="end">jednoduchá difúzia</text>
+<text class="lbl-c" x="584" y="172" text-anchor="end">prenášač</text>
+
+</svg>
+    <figcaption><b>Obr. 6.6 — Rýchlosť prechodu a koncentrácia: jednoduchá difúzia rastie stále, prenášač sa nasýti.</b></figcaption>
+  </figure>
+
+  <div class="box k-klin aside keep">
+    <div class="label">Klinika</div>
+    <div class="body">
+      <p><b>Mozog hladuje pri normálnej glykémii.</b> Cez stenu mozgových ciev nesie glukózu len GLUT1 (gén <i>SLC2A1</i>). Jedna chybná kópia stačí na záchvaty a zaostávanie vývinu; v likvore je glukózy málo, v krvi dosť. Pomáha ketogénna diéta, lebo mozgu dá náhradné palivo, ketolátky.</p>
+    </div>
+  </div>
+
+  <p><b>Sekundárny aktívny transport</b> (<b>kotransport</b>) spojí dva prenosy: prenášač nechá jeden ión ísť po gradiente a jeho energiou potiahne inú látku proti jej gradientu. Keď idú obe tým istým smerom, je to <b>symport</b>, keď proti sebe, <b>antiport</b>.</p>
+
+  <table class="table keep" id="tab-6-4" style="margin:6px 0">
+    <thead><tr><th>Typ</th><th>Čo nesie</th><th>Príklad</th></tr></thead>
+    <tbody>
+      <tr><td><b><b>Uniport</b></b></td><td>jednu látku po jej gradiente</td><td>glukóza do bunky prenášačom GLUT</td></tr>
+      <tr><td><b><b>Symport</b></b></td><td>dve látky tým istým smerom</td><td>2 Na⁺ a glukóza do enterocytu (<b>SGLT1</b>)</td></tr>
+      <tr><td><b><b>Antiport</b> (výmenník)</b></td><td>dve látky proti sebe</td><td>Na⁺ dnu a Ca²⁺ von; v erytrocyte HCO₃⁻ za Cl⁻; v mitochondrii nukleotidy ADP za ATP</td></tr>
+    </tbody>
+  </table>
+
+  <div class="box k-skr aside keep">
+    <div class="body"><span class="sk"><b>SGLT</b> spoločný prenášač sodíka a glukózy (<i>sodium-glucose transporter</i>)</span></div>
+  </div>
+
+  <div class="box k-klin aside keep">
+    <div class="label">Klinika</div>
+    <div class="body">
+      <p><b>Prenášač ako cieľ lieku.</b> Inhibítory SGLT2 zabránia obličke vrátiť glukózu do krvi a tá odíde močom; podávajú sa pri diabete 2. typu aj pri zlyhávaní srdca. <b>Digoxín</b> brzdí sodíkovo-draslíkovú pumpu srdca: vnútri pribudne Na⁺, výmenník vyvezie menej Ca²⁺ a sťah zosilnie. Predávkovanie vyvolá arytmie.</p>
+    </div>
+  </div>
+
+  <p>Symport vysvetľuje, ako sliznica čreva vtiahne aj poslednú glukózu (<a class="figref" href="#fig-enterocyt">Obr. 6.7</a>):</p>
+
+  <p class="chain">pumpa v dolnej membráne drží v enterocyte málo Na⁺ → Na⁺ vchádza z čreva po gradiente → SGLT1 ho pustí len s glukózou, a tak ju vtiahne aj proti jej gradientu → glukózy je v bunke viac než v krvi → <b>dolu odíde uniportom GLUT2 po gradiente, bez ďalšej energie</b></p>
+
+  <div class="box k-pozor aside keep">
+    <div class="label">Pozor</div>
+    <div class="body">
+      <p><b>Sodík nevchádza vedľa glukózy vlastným kanálom.</b> Ide tým istým prenášačom. Práve preto ju môže ťahať.</p>
+    </div>
+  </div>
+
+  <p>Funguje to, len kým sú horné a dolné prenášače každý na svojom mieste; oddeľuje ich tesný spoj (<a class="xref" href="05_biomembrany.html#sec-5-6">→ 5.6</a>). A len kým beží pumpa: SGLT1 sám ATP nepotrebuje, míňa gradient, ktorý ona nabila.</p>
+
+  <div class="box k-klin aside keep">
+    <div class="label">Klinika</div>
+    <div class="body">
+      <p><b>Cukor v roztoku proti hnačke.</b> Pri cholere črevo stráca veľa vody, spoločný príjem sodíka a glukózy však pracuje ďalej a voda ide osmózou za nimi. Roztok soli s glukózou ju preto vráti ústami a zachraňuje milióny životov. Kto má chybný SGLT1 (gén <i>SLC5A1</i>), má ťažkú hnačku od narodenia; prestane, keď sa z potravy vynechajú glukóza, galaktóza a laktóza.</p>
+    </div>
+  </div>
+
+  <figure class="chart keep" id="fig-enterocyt" style="--vb:700">
+    <svg class="pf-svetla" xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" viewBox="0 0 700 300" role="img" aria-labelledby="tfigenterocyt">
+<title id="tfigenterocyt">Prechod glukózy bunkou čreva. V hornej membráne prenášač SGLT1 vpustí dva ióny sodíka len spolu s glukózou; sodík ide po gradiente a glukózu ťahá proti jej gradientu. V dolnej membráne glukóza odchádza do krvi uniportom GLUT2 po gradiente a sodíkovo-draslíková pumpa za ATP vracia sodík von. Horné a dolné prenášače oddeľuje tesný spoj.</title>
+<defs><marker id="mfigenterocyt" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="mk"/></marker>
+<radialGradient id="ec-cell" cx="32%" cy="24%" r="80%"><stop offset="0" stop-color="#faf6f5"/><stop offset="0.5" stop-color="#faf6f5"/><stop offset="1" stop-color="#f1ebea"/></radialGradient>
+<linearGradient id="ec-rim" ><stop offset="0" stop-color="#aaa3d5"/><stop offset="0.3333333333333333" stop-color="#fffefe"/><stop offset="0.6666666666666666" stop-color="#e3e1f4"/><stop offset="1" stop-color="#938cca"/></linearGradient>
+<linearGradient id="ec-zip" ><stop offset="0" stop-color="#41398a"/><stop offset="0.3333333333333333" stop-color="#9289d9"/><stop offset="0.6666666666666666" stop-color="#534aa8"/><stop offset="1" stop-color="#41398a"/></linearGradient>
+<linearGradient id="ec-helix" ><stop offset="0" stop-color="#319b9f"/><stop offset="0.25" stop-color="#a7ede6"/><stop offset="0.5" stop-color="#71d3cf"/><stop offset="0.75" stop-color="#43aeaf"/><stop offset="1" stop-color="#177681"/></linearGradient>
+<radialGradient id="ec-face" cx="32%" cy="24%" r="80%"><stop offset="0" stop-color="#edfffb"/><stop offset="0.3333333333333333" stop-color="#d8fcf6"/><stop offset="0.6666666666666666" stop-color="#b1eee6"/><stop offset="1" stop-color="#3b9fa4"/></radialGradient>
+<radialGradient id="ec-na" cx="32%" cy="24%" r="80%"><stop offset="0" stop-color="#fff4fa"/><stop offset="0.3333333333333333" stop-color="#e18ab9"/><stop offset="0.6666666666666666" stop-color="#b83c82"/><stop offset="1" stop-color="#84275a"/></radialGradient>
+<radialGradient id="ec-k" cx="32%" cy="24%" r="80%"><stop offset="0" stop-color="#f4f2ff"/><stop offset="0.3333333333333333" stop-color="#a39ae9"/><stop offset="0.6666666666666666" stop-color="#7466c9"/><stop offset="1" stop-color="#41398a"/></radialGradient>
+<linearGradient id="ec-ring" ><stop offset="0" stop-color="#41398a"/><stop offset="0.3333333333333333" stop-color="#a39ae9"/><stop offset="0.6666666666666666" stop-color="#6d60c4"/><stop offset="1" stop-color="#41398a"/></linearGradient>
+</defs>
+<g id="illustration" inkscape:groupmode="layer" inkscape:label="Ilustrácia" data-kontrola="nie" transform="translate(0 -8)">
+<path d="M29 62 H115 Q130 62 142 74 v9 C142 89 134 91 134 101 V232 Q134 252 114 252 H30 Q10 252 10 232 V101 C10 91 10 89 10 83 V74 Q14 62 29 62Z" fill="url(#ec-cell)" stroke="#504794" stroke-width="3.6"/>
+<path d="M29 62 H115 Q130 62 142 74 v9 C142 89 134 91 134 101 V232 Q134 252 114 252 H30 Q10 252 10 232 V101 C10 91 10 89 10 83 V74 Q14 62 29 62Z" fill="none" stroke="url(#ec-rim)" stroke-width="1.9"/>
+<path d="M14 223 V102 M31 65 H113" stroke="white" opacity=".85" stroke-width="2" stroke-linecap="round"/>
+<path d="M169 62 H431 Q446 62 458 74 v9 C458 89 450 91 450 101 V232 Q450 252 430 252 H170 Q150 252 150 232 V101 C150 91 142 89 142 83 V74 Q154 62 169 62Z" fill="url(#ec-cell)" stroke="#504794" stroke-width="3.6"/>
+<path d="M169 62 H431 Q446 62 458 74 v9 C458 89 450 91 450 101 V232 Q450 252 430 252 H170 Q150 252 150 232 V101 C150 91 142 89 142 83 V74 Q154 62 169 62Z" fill="none" stroke="url(#ec-rim)" stroke-width="1.9"/>
+<path d="M154 223 V102 M171 65 H429" stroke="white" opacity=".85" stroke-width="2" stroke-linecap="round"/>
+<path d="M485 62 H507 Q522 62 526 74 v9 C526 89 526 91 526 101 V232 Q526 252 506 252 H486 Q466 252 466 232 V101 C466 91 458 89 458 83 V74 Q470 62 485 62Z" fill="url(#ec-cell)" stroke="#504794" stroke-width="3.6"/>
+<path d="M485 62 H507 Q522 62 526 74 v9 C526 89 526 91 526 101 V232 Q526 252 506 252 H486 Q466 252 466 232 V101 C466 91 458 89 458 83 V74 Q470 62 485 62Z" fill="none" stroke="url(#ec-rim)" stroke-width="1.9"/>
+<path d="M470 223 V102 M487 65 H505" stroke="white" opacity=".85" stroke-width="2" stroke-linecap="round"/>
+<rect x="134" y="72.4" width="16" height="3.2" rx="1.6" fill="url(#ec-zip)" stroke="#41398a" stroke-width=".6"/>
+<rect x="134" y="76.9" width="16" height="3.2" rx="1.6" fill="url(#ec-zip)" stroke="#41398a" stroke-width=".6"/>
+<rect x="134" y="81.4" width="16" height="3.2" rx="1.6" fill="url(#ec-zip)" stroke="#41398a" stroke-width=".6"/>
+<rect x="450" y="72.4" width="16" height="3.2" rx="1.6" fill="url(#ec-zip)" stroke="#41398a" stroke-width=".6"/>
+<rect x="450" y="76.9" width="16" height="3.2" rx="1.6" fill="url(#ec-zip)" stroke="#41398a" stroke-width=".6"/>
+<rect x="450" y="81.4" width="16" height="3.2" rx="1.6" fill="url(#ec-zip)" stroke="#41398a" stroke-width=".6"/>
+<g transform="translate(300 62) scale(1 1)" stroke="#177681" stroke-width="1">
+<rect x="-45" y="-10" width="90" height="20" rx="9" fill="#146975"/>
+<g transform="scale(-1 1)">
+ <rect x="34" y="-12" width="19" height="24" rx="9" fill="url(#ec-helix)" transform="rotate(10 43 0)"/>
+ <rect x="20" y="-14" width="18" height="28" rx="9" fill="url(#ec-helix)" transform="rotate(-8 29 0)"/>
+ <path d="M25 -9 Q27 -13 32 -11 M43 -8 Q47 -11 49 -6" fill="none" stroke="#eafffb" stroke-width="1.8" stroke-linecap="round"/>
+ </g>
+<g transform="scale(1 1)">
+ <rect x="34" y="-12" width="19" height="24" rx="9" fill="url(#ec-helix)" transform="rotate(10 43 0)"/>
+ <rect x="20" y="-14" width="18" height="28" rx="9" fill="url(#ec-helix)" transform="rotate(-8 29 0)"/>
+ <path d="M25 -9 Q27 -13 32 -11 M43 -8 Q47 -11 49 -6" fill="none" stroke="#eafffb" stroke-width="1.8" stroke-linecap="round"/>
+ </g>
+<path d="M-25 0 C-25 -9 -19 -13 -10 -12 Q0 -8 10 -12 C20 -14 25 -8 25 0 S19 14 9 12 Q0 9 -9 12 C-19 14 -25 9 -25 0Z" fill="url(#ec-face)"/>
+<path d="M-20 -5 Q-17 -10 -10 -9" fill="none" stroke="white" stroke-width="2" stroke-linecap="round"/>
+</g>
+<g transform="translate(226 252) scale(0.85 0.94)" stroke="#177681" stroke-width="1">
+<rect x="-45" y="-10" width="90" height="20" rx="9" fill="#146975"/>
+<g transform="scale(-1 1)">
+ <rect x="34" y="-12" width="19" height="24" rx="9" fill="url(#ec-helix)" transform="rotate(10 43 0)"/>
+ <rect x="20" y="-14" width="18" height="28" rx="9" fill="url(#ec-helix)" transform="rotate(-8 29 0)"/>
+ <path d="M25 -9 Q27 -13 32 -11 M43 -8 Q47 -11 49 -6" fill="none" stroke="#eafffb" stroke-width="1.8" stroke-linecap="round"/>
+ </g>
+<g transform="scale(1 1)">
+ <rect x="34" y="-12" width="19" height="24" rx="9" fill="url(#ec-helix)" transform="rotate(10 43 0)"/>
+ <rect x="20" y="-14" width="18" height="28" rx="9" fill="url(#ec-helix)" transform="rotate(-8 29 0)"/>
+ <path d="M25 -9 Q27 -13 32 -11 M43 -8 Q47 -11 49 -6" fill="none" stroke="#eafffb" stroke-width="1.8" stroke-linecap="round"/>
+ </g>
+<path d="M-25 0 C-25 -9 -19 -13 -10 -12 Q0 -8 10 -12 C20 -14 25 -8 25 0 S19 14 9 12 Q0 9 -9 12 C-19 14 -25 9 -25 0Z" fill="url(#ec-face)"/>
+<path d="M-20 -5 Q-17 -10 -10 -9" fill="none" stroke="white" stroke-width="2" stroke-linecap="round"/>
+</g>
+<g transform="translate(370 252) scale(1.04 1.06)" stroke="#177681" stroke-width="1">
+<rect x="-45" y="-10" width="90" height="20" rx="9" fill="#146975"/>
+<g transform="scale(-1 1)">
+ <rect x="34" y="-12" width="19" height="24" rx="9" fill="url(#ec-helix)" transform="rotate(10 43 0)"/>
+ <rect x="20" y="-14" width="18" height="28" rx="9" fill="url(#ec-helix)" transform="rotate(-8 29 0)"/>
+ <path d="M25 -9 Q27 -13 32 -11 M43 -8 Q47 -11 49 -6" fill="none" stroke="#eafffb" stroke-width="1.8" stroke-linecap="round"/>
+ </g>
+<g transform="scale(1 1)">
+ <rect x="34" y="-12" width="19" height="24" rx="9" fill="url(#ec-helix)" transform="rotate(10 43 0)"/>
+ <rect x="20" y="-14" width="18" height="28" rx="9" fill="url(#ec-helix)" transform="rotate(-8 29 0)"/>
+ <path d="M25 -9 Q27 -13 32 -11 M43 -8 Q47 -11 49 -6" fill="none" stroke="#eafffb" stroke-width="1.8" stroke-linecap="round"/>
+ </g>
+<path d="M-25 0 C-25 -9 -19 -13 -10 -12 Q0 -8 10 -12 C20 -14 25 -8 25 0 S19 14 9 12 Q0 9 -9 12 C-19 14 -25 9 -25 0Z" fill="url(#ec-face)"/>
+<path d="M-20 -5 Q-17 -10 -10 -9" fill="none" stroke="white" stroke-width="2" stroke-linecap="round"/>
+</g>
+<circle cx="285" cy="25" r="4.6" fill="url(#ec-na)" stroke="#84275a" stroke-width=".6"/>
+<circle cx="295" cy="33" r="4.6" fill="url(#ec-na)" stroke="#84275a" stroke-width=".6"/>
+<circle cx="313" cy="278" r="4.6" fill="url(#ec-na)" stroke="#84275a" stroke-width=".6"/>
+<circle cx="324" cy="278" r="4.6" fill="url(#ec-na)" stroke="#84275a" stroke-width=".6"/>
+<circle cx="318.5" cy="288" r="4.6" fill="url(#ec-na)" stroke="#84275a" stroke-width=".6"/>
+<circle cx="386" cy="278" r="4.6" fill="url(#ec-k)" stroke="#41398a" stroke-width=".6"/>
+<circle cx="391" cy="289" r="4.6" fill="url(#ec-k)" stroke="#41398a" stroke-width=".6"/>
+<g transform="translate(313 29)"><path d="M0 -6 5.2 -3V3L0 6 -5.2 3V-3Z" fill="none" stroke="url(#ec-ring)" stroke-width="3.5" stroke-linejoin="round"/><path d="M-5 -3 0 -6 4 -4" fill="none" stroke="#e3e1f4" stroke-width="1"/></g>
+<g transform="translate(212 221)"><path d="M0 -6 5.2 -3V3L0 6 -5.2 3V-3Z" fill="none" stroke="url(#ec-ring)" stroke-width="3.5" stroke-linejoin="round"/><path d="M-5 -3 0 -6 4 -4" fill="none" stroke="#e3e1f4" stroke-width="1"/></g>
+<g transform="translate(212 283)"><path d="M0 -6 5.2 -3V3L0 6 -5.2 3V-3Z" fill="none" stroke="url(#ec-ring)" stroke-width="3.5" stroke-linejoin="round"/><path d="M-5 -3 0 -6 4 -4" fill="none" stroke="#e3e1f4" stroke-width="1"/></g>
+<path class="arw" d="M272,18 L272,45" marker-end="url(#mfigenterocyt)"/>
+<path class="arw" d="M328,18 L328,45" marker-end="url(#mfigenterocyt)"/>
+<path class="arw" d="M272,79 L272,106" marker-end="url(#mfigenterocyt)"/>
+<path class="arw" d="M328,79 L328,106" marker-end="url(#mfigenterocyt)"/>
+<path class="arw" d="M226,208 L226,235" marker-end="url(#mfigenterocyt)"/>
+<path class="arw" d="M226,269 L226,296" marker-end="url(#mfigenterocyt)"/>
+<path class="arw" d="M338,208 L338,235" marker-end="url(#mfigenterocyt)"/>
+<path class="arw" d="M338,269 L338,296" marker-end="url(#mfigenterocyt)"/>
+<path class="arw" d="M402,296 L402,269" marker-end="url(#mfigenterocyt)"/>
+<path class="arw" d="M402,235 L402,208" marker-end="url(#mfigenterocyt)"/>
+<path class="arw" d="M578,56 L578,140" marker-end="url(#mfigenterocyt)"/>
+<path class="arw" d="M578,168 L578,274" marker-end="url(#mfigenterocyt)"/>
+<path class="arw" d="M656,56 L656,140" marker-end="url(#mfigenterocyt)"/>
+<path class="arw" d="M656,168 L656,274" marker-end="url(#mfigenterocyt)"/>
+</g>
+<g id="labels" inkscape:groupmode="layer" inkscape:label="Popisy" transform="translate(0 -8)">
+<path d="M99 78.5 L134 78.5" style="stroke:var(--color-neutral-600);stroke-width:.8;fill:none"/>
+<text class="lbl-m" x="70" y="82" text-anchor="middle">tesný spoj</text>
+<text class="cap" x="70" y="160" text-anchor="middle">susedná</text>
+<text class="cap" x="70" y="175" text-anchor="middle">bunka</text>
+<text class="lblb" x="14" y="28" text-anchor="start">ČREVO (lúmen)</text>
+<text class="lblb" x="14" y="290" text-anchor="start">KRV</text>
+<text class="cap" x="300" y="160" text-anchor="middle">enterocyt</text>
+<text class="lblb" x="300" y="66" text-anchor="middle">SGLT1</text>
+<text class="lbl-c" x="264" y="36" text-anchor="end">2 Na⁺</text>
+<text class="lbl-m" x="336" y="36" text-anchor="start">glukóza</text>
+<text class="lblb" x="226" y="256" text-anchor="middle">GLUT2</text>
+<text class="lbl-m" x="234" y="292" text-anchor="start">glukóza</text>
+<text class="lblb" x="370" y="256" text-anchor="middle">pumpa</text>
+<text class="lbl-c" x="346" y="292" text-anchor="start">3 Na⁺</text>
+<text class="sub" x="410" y="292" text-anchor="start">2 K⁺</text>
+<text class="sub" x="370" y="224" text-anchor="middle">ATP</text>
+<text class="lbl-m" x="578" y="28" text-anchor="middle">glukóza</text>
+<text class="lbl-c" x="656" y="28" text-anchor="middle">Na⁺</text>
+<text class="sub" x="578" y="46" text-anchor="middle">málo</text>
+<text class="sub" x="656" y="46" text-anchor="middle">veľa</text>
+<text class="sub" x="578" y="157" text-anchor="middle">najviac</text>
+<text class="sub" x="656" y="157" text-anchor="middle">málo</text>
+<text class="sub" x="578" y="290" text-anchor="middle">menej</text>
+<text class="sub" x="656" y="290" text-anchor="middle">veľa</text>
+<text class="sub" x="588" y="102" text-anchor="start">proti</text>
+<text class="sub" x="588" y="224" text-anchor="start">po</text>
+<text class="sub" x="666" y="102" text-anchor="start">po</text>
+<text class="sub" x="666" y="224" text-anchor="start">proti</text>
+</g>
+</svg>
+    <figcaption><b>Obr. 6.7 — Glukóza cez bunku čreva: hore symport so sodíkom, dolu uniport a pumpa.</b></figcaption>
+  </figure>
+</div>
+
+<!-- ══ 6.7 ════════════════════════════════════════════════════════════ -->
+<h2 class="sec-h" id="sec-6-7"><span class="n">6.7</span><span>Skupinová translokácia: skratka baktérií</span></h2>
+<div class="sec-body">
+  <p>Baktéria vie gradient obísť: cukor chemicky zmení ešte počas prechodu. Živočíchy ani rastliny túto cestu nemajú. Najznámejší je <b>fosfotransferázový systém</b>: prenos a chemickú reakciu robia tie isté bielkoviny a fosfát dodá fosfoenolpyruvát, látka bohatá na energiu.</p>
+
+  <div class="box k-jadro aside keep">
+    <div class="label">Jadro</div>
+    <div class="body">
+      <p><b>Fosfotransferázový systém</b>: fosfát z fosfoenolpyruvátu sa pripojí na cukor pri prechode membránou. Vnútri je iná látka → gradient cukru nevznikne.</p>
+    </div>
+  </div>
+
+  <p class="chain">fosfoenolpyruvát odovzdá fosfát enzýmu I → ten bielkovine HPr → tá enzýmu II v membráne → enzým II ho pripojí na cukor, ktorý práve prepúšťa → <b>vnútri je glukóza-6-fosfát: má náboj, späť neprejde a voľnej glukózy nepribúda</b></p>
+
+  <div class="box k-skr aside keep">
+    <div class="body"><span class="sk"><b>HPr</b> bakteriálna bielkovina, ktorá prenáša fosfát (<i>histidine-containing protein</i>)</span></div>
+  </div>
+
+  <p>Prenos a prvý krok spracovania cukru tak baktéria zaplatí jediným fosfátom. Systém majú aj streptokoky ústnej dutiny.</p>
+
+  <div class="box k-pozor aside keep">
+    <div class="label">Pozor</div>
+    <div class="body">
+      <p><b>V čreve to nie je skupinová translokácia.</b> Disacharid rozštiepi enzým na povrchu enterocytu a až voľnú glukózu prenesie SGLT1. Predstava, že ju cez membránu prenesie sám štiepiaci enzým, sa nepotvrdila, a fosfát sa na cukor pri prechode nepripája.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ══ 6.8 ════════════════════════════════════════════════════════════ -->
+<h2 class="sec-h" id="sec-6-8"><span class="n">6.8</span><span>Cystická fibróza: jeden chybný kanál</span></h2>
+<div class="sec-body">
+  <p><b>Cystická fibróza</b> je autozómovo recesívna choroba (<a class="xref" href="26_mendelizmus.html#sec-26-9">→ 26.9</a>) génu <i>CFTR</i> na chromozóme 7. Jeho bielkovina <b>CFTR</b> prepúšťa chlorid a hydrogenuhličitan cez hornú membránu epitelu; otvorí ju fosforylácia a ATP.</p>
+
+  <div class="box k-skr aside keep">
+    <div class="body"><span class="sk"><b>CFTR</b> kanál pre chlorid a hydrogenuhličitan v epiteli (<i>cystic fibrosis transmembrane conductance regulator</i>)</span></div>
+  </div>
+
+  <div class="box k-jadro aside keep">
+    <div class="label">Jadro</div>
+    <div class="body">
+      <p>Chybný <b>CFTR</b> → chlorid neprejde. V prieduškách a pankrease hustý sekrét, v pote soľ. Chlorid v pote ≥ 60 mmol/l pri podozrení potvrdí diagnózu. Najčastejší variant <b>F508del</b> sa zle poskladá.</p>
+    </div>
+  </div>
+
+  <div class="rev keep">
+    <div class="label"><span class="r">R</span>Revízia — čo je CFTR</div>
+    <div class="body">
+      <p>Kedysi: ABC prenášač, ktorý len riadi iný, chloridový kanál. Dnes: kanálom je sám. Stavbou patrí medzi ABC prenášače, ale chlorid ním preteká po gradiente a ATP ho iba otvára.</p>
+    </div>
+  </div>
+
+  <p>Smer toku určuje gradient, nie kanál. Tá istá porucha má preto v dvoch orgánoch opačný prejav (<a class="figref" href="#fig-cftr">Obr. 6.8</a>):</p>
+
+  <ul>
+    <li><b>Kde má chlorid ísť von</b> a voda za ním, ostane sekrét bez vody a je hustý. V prieduškách sa navyše vstrebe priveľa sodíka a s ním ďalšia voda, riasinky hlien neposunú, usadí sa v ňom <i>Pseudomonas aeruginosa</i> a zápal ničí pľúca – najčastejšia príčina smrti. V pankrease upchá vývody, tráviace enzýmy neprídu do čreva a tuk ostane nestrávený; asi 85 % chorých ich potrebuje ako liek. U 15–20 % novorodencov s touto chorobou upchá hustá smolka črevo (<b>mekóniový ileus</b>).</li>
+    <li><b>Kde sa má chlorid vrátiť dnu</b>, vo vývode potnej žľazy, ostane v pote. Ten je potom slaný.</li>
+  </ul>
+
+  <p>Najmenej 95 % mužov s touto chorobou je neplodných, lebo im semenovody od narodenia chýbajú alebo sú nevyvinuté.</p>
+
+  <figure class="chart keep" id="fig-cftr" style="--vb:712">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 712 312" role="img" aria-labelledby="tfigcftr">
+<title id="tfigcftr">Kanál CFTR v dvoch orgánoch. V prieduške pustí chlorid z bunky von a voda ide za ním, hlien je riedky; pri chybnom kanáli je hlien hustý a vzniká infekcia. Vo vývode potnej žľazy má chlorid vrátiť z potu do bunky; pri chybnom kanáli soľ ostane v pote a chlorid v ňom dosiahne aspoň 60 milimolov na liter.</title>
+<defs><marker id="mfigcftr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="mk"/></marker></defs>
+<rect class="bx-k" x="6" y="6" width="340" height="300" rx="3"/>
+<text class="lblb" x="176" y="28" text-anchor="middle">PRIEDUŠKA</text>
+<text class="lbl-m" x="22" y="62" text-anchor="start">hlien na povrchu</text>
+<rect class="cell" x="22" y="112" width="308" height="92" rx="8"/>
+<text class="cap" x="76" y="164" text-anchor="middle">bunka epitelu</text>
+<rect class="cellm" x="130" y="100" width="92" height="36" rx="12"/>
+<text class="lblb" x="176" y="129" text-anchor="middle">CFTR</text>
+<path class="arw" d="M176,170 L176,139" marker-end="url(#mfigcftr)"/>
+<path class="arw" d="M176,97 L176,54" marker-end="url(#mfigcftr)"/>
+<text class="lbl-c" x="188" y="66" text-anchor="start">Cl⁻ von, voda za ním</text>
+<rect class="bx-k" x="366" y="6" width="340" height="300" rx="3"/>
+<text class="lblb" x="536" y="28" text-anchor="middle">VÝVOD POTNEJ ŽĽAZY</text>
+<text class="lbl-m" x="382" y="62" text-anchor="start">pot</text>
+<rect class="cell" x="382" y="112" width="308" height="92" rx="8"/>
+<text class="cap" x="436" y="164" text-anchor="middle">bunka epitelu</text>
+<rect class="cellm" x="490" y="100" width="92" height="36" rx="12"/>
+<text class="lblb" x="536" y="129" text-anchor="middle">CFTR</text>
+<path class="arw" d="M536,54 L536,97" marker-end="url(#mfigcftr)"/>
+<path class="arw" d="M536,139 L536,170" marker-end="url(#mfigcftr)"/>
+<text class="lbl-c" x="548" y="66" text-anchor="start">Cl⁻ späť do bunky</text>
+<rect class="bx-c" x="22" y="216" width="308" height="36" rx="2"/>
+<text class="lblb" x="176" y="231" text-anchor="middle">zdravý kanál</text>
+<text class="sub" x="176" y="246" text-anchor="middle">hlien je riedky, riasinky ho odsunú</text>
+<rect class="bx-m" x="22" y="260" width="308" height="36" rx="2"/>
+<text class="lblb" x="176" y="275" text-anchor="middle">chybný kanál</text>
+<text class="sub" x="176" y="290" text-anchor="middle">hustý hlien, infekcia</text>
+<rect class="bx-c" x="382" y="216" width="308" height="36" rx="2"/>
+<text class="lblb" x="536" y="231" text-anchor="middle">zdravý kanál</text>
+<text class="sub" x="536" y="246" text-anchor="middle">soľ sa vráti, chlorid pod 30 mmol/l</text>
+<rect class="bx-m" x="382" y="260" width="308" height="36" rx="2"/>
+<text class="lblb" x="536" y="275" text-anchor="middle">chybný kanál</text>
+<text class="sub" x="536" y="290" text-anchor="middle">slaný pot, chlorid od 60 mmol/l</text>
+
+</svg>
+    <figcaption><b>Obr. 6.8 — Ten istý kanál, dva smery: v prieduške má CFTR pustiť chlorid von, vo vývode potnej žľazy ho má vrátiť do bunky.</b></figcaption>
+  </figure>
+
+  <div class="box k-lab aside keep">
+    <div class="label">V laboratóriu</div>
+    <div class="body">
+      <p><b>Potný test.</b> Chlorid v pote pod 30 mmol/l: choroba je nepravdepodobná. 30–59 mmol/l: neurčité. Od 60 mmol/l: cystická fibróza. Novorodencov triedi skríning z kvapky krvi (imunoreaktívny trypsinogén).</p>
+    </div>
+  </div>
+
+  <div class="box k-morf keep">
+    <div class="label">Čo uvidíš</div>
+    <div class="body">
+      <p><b>Paličkovité prsty.</b> Koncové články sú hrubšie a necht sa vyklenuje (<a class="figref" href="#fig-6-9" data-fig="fig-6-9">Obr. 6.9</a>). Sprevádzajú dlhodobú chorobu pľúc, nielen cystickú fibrózu. Po transplantácii pľúc aj po liečbe, ktorá opraví CFTR, sa zmenšia.</p>
+    </div>
+  </div>
+
+  <figure class="fig keep" id="fig-6-9" style="--fw:380px">
+    <img src="../assets/images/palickovite-prsty-cf.jpg" width="960" height="718" alt="Paličkovité prsty človeka s cystickou fibrózou: koncové články sú rozšírené, necht je vyklenutý." loading="lazy">
+    <figcaption><b>Obr. 6.9 — Paličkovité prsty človeka s cystickou fibrózou: koncové články sú rozšírené, necht je vyklenutý.</b> <a class="src-link" href="https://commons.wikimedia.org/wiki/File:ClubbingCF.JPG" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3h7v7"></path><path d="M21 3l-9 9"></path><path d="M19 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h6"></path></svg>Jerry Nick, M.D. · Wikimedia Commons · CC BY 3.0</a></figcaption>
+  </figure>
+
+  <p>Opísaných je vyše 2 000 variantov génu. Dajú sa zoradiť podľa kroku, na ktorom sa cesta od génu k prúdu chloridu preruší:</p>
+
+  <table class="table keep" id="tab-6-5" style="margin:6px 0">
+    <thead><tr><th>Krok, ktorý zlyhá</th><th>Triedy</th><th>Čo s tým vie liek</th></tr></thead>
+    <tbody>
+      <tr><td><b>výroba</b></td><td>I (nevyrobí sa), V (vyrobí sa málo)</td><td>pri I nemá čo opraviť</td></tr>
+      <tr><td><b>skladanie</b></td><td>II – <b>F508del</b></td><td><b>korektor</b> pomôže s tvarom</td></tr>
+      <tr><td><b>otvorenie a prietok</b></td><td>III (neotvorí sa), IV (prepúšťa málo)</td><td><b>potenciátor</b> kanál otvorí, najmä pri triede III</td></tr>
+      <tr><td><b>výdrž na povrchu</b></td><td>VI (rýchlo zmizne)</td><td>–</td></tr>
+    </tbody>
+  </table>
+
+  <p><b>F508del</b> tvorí asi dve tretiny chybných kópií génu. Chýba jediná aminokyselina, fenylalanín 508; bielkovina sa zle poskladá (<a class="xref" href="03_bielkoviny_glycidy.html#sec-3-3">→ 3.3</a>) a bunka ju zničí skôr, než sa dostane na povrch (<a class="xref" href="08_er_ribozomy.html#sec-8-6">→ 8.6</a>).</p>
+
+  <div class="box k-klin aside keep">
+    <div class="label">Klinika</div>
+    <div class="body">
+      <p><b>Zdraví rodičia, choré dieťa.</b> Medzi ľuďmi severoeurópskeho pôvodu je zdravým <b>nosičom</b> (heterozygotom) jednej chybnej kópie asi 1 z 25. Obaja rodičia sú nosičmi v 1 páre zo 625 a štvrtina ich detí je chorá: 1/25 · 1/25 · 1/4 = 1/2 500. Pozorovaný výskyt je podobný, 1 z 2 500 až 3 500. Pre každé ďalšie dieťa tohto páru je riziko znova 25 %.</p>
+    </div>
+  </div>
+
+  <div class="box k-klin aside keep">
+    <div class="label">Klinika</div>
+    <div class="body">
+      <p><b>Liek podľa zlyhaného kroku.</b> Korektory tezakaftor a elexakaftor dostanú F508del na povrch, potenciátor ivakaftor kanál otvorí. Trojica účinkuje už pri jednej kópii F508del a chlorid v pote väčšine chorých klesne pod hranicu diagnózy. Gén však ostáva chybný, liek sa užíva stále.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ══ 6.9 ════════════════════════════════════════════════════════════ -->
+<h2 class="sec-h" id="sec-6-9"><span class="n">6.9</span><span>Súhrn a rýchle rozlíšenie</span></h2>
+<div class="sec-body">
+  <p>Súhrn ide po mape kapitoly, od izolantu po poruchu.</p>
+
+  <table class="table keep" id="tab-6-6" style="margin:6px 0">
+    <thead><tr><th>Otázka</th><th>Rýchla odpoveď</th><th>Sekcia</th></tr></thead>
+    <tbody>
+      <tr><td><b>Pasívny × aktívny?</b></td><td>po gradiente zadarmo × proti nemu za energiu</td><td><a class="xref" href="#sec-6-1">6.1</a></td></tr>
+      <tr><td><b>Čo prejde cez lipidy?</b></td><td>malé a nenabité: O₂, CO₂, etanol</td><td><a class="xref" href="#sec-6-2">6.2</a></td></tr>
+      <tr><td><b>Prečo je vnútro záporné?</b></td><td>K⁺ uniká stále otvorenými kanálmi</td><td><a class="xref" href="#sec-6-3">6.3</a></td></tr>
+      <tr><td><b>Primárny × sekundárny aktívny?</b></td><td>ATP priamo × gradient, ktorý nabila pumpa</td><td><a class="xref" href="#sec-6-4">6.4</a>, <a class="xref" href="#sec-6-6">6.6</a></td></tr>
+      <tr><td><b>Kanál × prenášač?</b></td><td>pór, rýchly, len pasívny × preklápa sa, nasýti sa</td><td><a class="xref" href="#sec-6-5">6.5</a>, <a class="xref" href="#sec-6-6">6.6</a></td></tr>
+      <tr><td><b>Symport × antiport?</b></td><td>tým istým smerom × proti sebe</td><td><a class="xref" href="#sec-6-6">6.6</a></td></tr>
+      <tr><td><b>Skupinová translokácia?</b></td><td>baktéria cukor pri prechode fosforyluje</td><td><a class="xref" href="#sec-6-7">6.7</a></td></tr>
+      <tr><td><b>Wilsonova choroba × Menkesova choroba?</b></td><td>meď prebýva (<i>ATP7B</i>, AR) × chýba (<i>ATP7A</i>, XR)</td><td><a class="xref" href="#sec-6-4">6.4</a></td></tr>
+      <tr><td><b>Korektor × potenciátor?</b></td><td>dostane CFTR na povrch × otvorí ho</td><td><a class="xref" href="#sec-6-8">6.8</a></td></tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ══ 6.10 ════════════════════════════════════════════════════════════ -->
+<h2 class="sec-h" id="sec-6-10"><span class="n">6.10</span><span>Otázky na zopakovanie</span></h2>
+<div class="sec-body">
+  <ol class="quiz">
+    <li><details><summary>Prečo O₂ prejde dvojvrstvou ľahko a malý ión Na⁺ takmer vôbec?</summary><div class="ans">Rozhoduje najmä voda, nie veľkosť. Nepolárny O₂ sa medzi hydrofóbne chvosty vnorí bez straty; nabitý ión by sa musel vzdať vody, ktorú k sebe pevne priťahuje. <a class="xref" href="#sec-6-2">→ 6.2</a></div></details></li>
+    <li><details><summary>Ktorá vlastnosť membránových lipidov umožňuje, aby sa na membráne udržal gradient iónov?</summary><div class="ans">Ich amfifilná stavba: hydrofóbne chvosty tvoria súvislú vrstvu, do ktorej sa nabitá častica nevnorí, a dvojvrstva sa sama uzavrie bez okraja. Ióny potom prejdú len bielkovinami. <a class="xref" href="05_biomembrany.html#sec-5-2">→ 5.2</a> · <a class="xref" href="#sec-6-2">→ 6.2</a></div></details></li>
+    <li><details><summary>Prečo pri nedostatku kyslíka bunka opuchne, hoci ju nikto neporanil?</summary><div class="ans">Dôjde ATP a sodíkovo-draslíková pumpa nestačí odstraňovať Na⁺, ktorý stále preteká dnu. S ním vniká chlorid a voda. Pod bodom zvratu sa objem nevráti ani po obnovení pumpy. <a class="xref" href="#sec-6-4">→ 6.4</a><figure class="quiz-fig"><img src="fig/fig-bod-zvratu-pumpy.svg" alt="Kruh pumpy a presakovania; keď výkon pumpy klesne pod bod zvratu, bunka opuchne" loading="lazy"><figcaption><a class="figref" href="#fig-bod-zvratu-pumpy">Obr. 6.3</a> — Kruh pumpy a presakovania; keď výkon pumpy klesne pod bod zvratu, bunka opuchne</figcaption></figure></div></details></li>
+    <li><details><summary>Pokus: enterocyt dostane látku, ktorá zablokuje len Na⁺/K⁺-ATPázu. Prečo po chvíli prestane prijímať aj glukózu, keď SGLT1 je neporušený?</summary><div class="ans">SGLT1 neberie energiu z ATP, ale z gradientu Na⁺. Ten pumpa prestala obnovovať, vnútri Na⁺ pribudne a nemá čo glukózu ťahať. <a class="xref" href="#sec-6-6">→ 6.6</a><figure class="quiz-fig"><img src="fig/fig-enterocyt.svg" alt="Glukóza cez bunku čreva: hore symport so sodíkom, dolu uniport a pumpa" loading="lazy"><figcaption><a class="figref" href="#fig-enterocyt">Obr. 6.7</a> — Glukóza cez bunku čreva: hore symport so sodíkom, dolu uniport a pumpa</figcaption></figure></div></details></li>
+    <li><details><summary>Ako z krivky rýchlosti spoznáš, či látka ide cez lipidy, alebo prenášačom?</summary><div class="ans">Pri jednoduchej difúzii rýchlosť rastie s koncentráciou stále. Pri prenášači sa krivka vyrovná na najvyššej hodnote, lebo všetky prenášače sú obsadené. <a class="xref" href="#sec-6-6">→ 6.6</a><figure class="quiz-fig"><img src="fig/fig-nasytenie.svg" alt="Rýchlosť prechodu a koncentrácia: jednoduchá difúzia rastie stále, prenášač sa nasýti" loading="lazy"><figcaption><a class="figref" href="#fig-nasytenie">Obr. 6.6</a> — Rýchlosť prechodu a koncentrácia: jednoduchá difúzia rastie stále, prenášač sa nasýti</figcaption></figure></div></details></li>
+    <li><details><summary>Prípad: sedemnásťročný chlapec má tras rúk a zvýšené pečeňové testy, pod štrbinovou lampou má hnedastý prstenec na okraji rohovky. Prečo sa jedna chybná pumpa prejaví v pečeni aj v mozgu?</summary><div class="ans">Wilsonova choroba. ATP7B v hepatocyte nevloží meď do ceruloplazmínu ani ju nevylúči do žlče, meď sa hromadí v pečeni. Poškodená pečeň potom púšťa do krvi voľnú meď, ktorá sa usadí v bazálnych gangliách a v rohovke. <a class="xref" href="#sec-6-4">→ 6.4</a></div></details></li>
+    <li><details><summary>Prípad: dojča neprospieva, má objemné mastné stolice a opakované zápaly priedušiek. Matka hovorí, že po pobozkaní dieťaťa cíti na perách soľ. Chlorid v pote je 92 mmol/l. Ako spojíš pľúca, stolicu a pot?</summary><div class="ans">Cystická fibróza, hodnota je nad 60 mmol/l. Chybný CFTR nepustí chlorid von v prieduškách a pankrease: hlien je hustý a enzýmy neprídu do čreva, preto ostáva tuk v stolici. Vo vývode potnej žľazy ten istý kanál chlorid nevráti, preto je pot slaný. <a class="xref" href="#sec-6-8">→ 6.8</a><figure class="quiz-fig"><img src="fig/fig-cftr.svg" alt="Ten istý kanál, dva smery: v prieduške má CFTR pustiť chlorid von, vo vývode potnej žľazy ho má vrátiť do bunky" loading="lazy"><figcaption><a class="figref" href="#fig-cftr">Obr. 6.8</a> — Ten istý kanál, dva smery: v prieduške má CFTR pustiť chlorid von, vo vývode potnej žľazy ho má vrátiť do bunky</figcaption></figure></div></details></li>
+    <li><details><summary>Rodičia tohto dieťaťa sú zdraví a čakajú ďalšie. Aké je riziko a prečo sa nezmenilo?</summary><div class="ans">25 %. Obaja sú nosiči a každé dieťa dostane od každého z nich chybnú kópiu s pravdepodobnosťou 1/2, nezávisle od súrodencov. <a class="xref" href="#sec-6-8">→ 6.8</a></div></details></li>
+    <li><details><summary>Prečo ten istý liek, ktorý pomáha pri F508del, nepomôže človeku s dvoma variantmi triedy I?</summary><div class="ans">Korektor aj potenciátor potrebujú bielkovinu, ktorá sa vyrobila: prvý jej pomôže k správnemu tvaru, druhý ju otvorí. Pri triede I sa bielkovina nevyrobí, nemajú teda na čo pôsobiť. <a class="xref" href="#sec-6-8">→ 6.8</a></div></details></li>
+  </ol>
+</div>
+
+<!-- ══ 6.11 ════════════════════════════════════════════════════════════ -->
+<h2 class="sec-h" id="sec-6-11"><span class="n">6.11</span><span>Zdroje</span></h2>
+<div class="sec-body src">
+  <div class="micro" style="margin-top:8px">Učebnice (kontrola faktov)</div>
+
+  <ul>
+    <li>Alberts B, Johnson A, Lewis J a kol.: <i>Molecular Biology of the Cell</i>, 4. vyd., New York: Garland Science, 2002 – <a href="https://www.ncbi.nlm.nih.gov/books/NBK26815/" target="_blank" rel="noopener noreferrer">Principles of Membrane Transport</a>, <a href="https://www.ncbi.nlm.nih.gov/books/NBK26896/" target="_blank" rel="noopener noreferrer">Carrier Proteins and Active Membrane Transport</a>, <a href="https://www.ncbi.nlm.nih.gov/books/NBK26910/" target="_blank" rel="noopener noreferrer">Ion Channels and the Electrical Properties of Membranes</a>, <a href="https://www.ncbi.nlm.nih.gov/books/n/mboc4/A1986/table/A1987/" target="_blank" rel="noopener noreferrer">Table 11-1</a> (koncentrácie iónov), <a href="https://www.ncbi.nlm.nih.gov/books/NBK26838/" target="_blank" rel="noopener noreferrer">Catalysis and the Use of Energy by Cells</a>, <a href="https://www.ncbi.nlm.nih.gov/books/NBK26894/" target="_blank" rel="noopener noreferrer">The Mitochondrion</a>. NCBI Bookshelf.</li>
+    <li>Cooper GM: <i>The Cell: A Molecular Approach</i>, 2. vyd., Sunderland (MA): Sinauer Associates, 2000 – <a href="https://www.ncbi.nlm.nih.gov/books/NBK9847/" target="_blank" rel="noopener noreferrer">Transport of Small Molecules</a>, <a href="https://www.ncbi.nlm.nih.gov/books/NBK9924/" target="_blank" rel="noopener noreferrer">Signaling Molecules and Their Receptors</a>, <a href="https://www.ncbi.nlm.nih.gov/books/NBK9850/" target="_blank" rel="noopener noreferrer">Transcription in Prokaryotes</a>. NCBI Bookshelf.</li>
+    <li>Purves D, Augustine GJ, Fitzpatrick D a kol.: <i>Neuroscience</i>, 2. vyd., Sunderland (MA): Sinauer Associates, 2001 – <a href="https://www.ncbi.nlm.nih.gov/books/n/neurosci/A137/table/A139/" target="_blank" rel="noopener noreferrer">Table 2.1</a> (koncentrácie iónov), <a href="https://www.ncbi.nlm.nih.gov/books/NBK11037/" target="_blank" rel="noopener noreferrer">Vestibular Hair Cells</a>. NCBI Bookshelf.</li>
+    <li>Gopalan C: <i>Essentials of Physiology for Nurse Anesthetists I</i> – <a href="https://med.libretexts.org/Courses/Southern_Illinois_University_Edwardsville/Essentials_of_Physiology_for_Nurse_Anesthetists_I_%28Gopalan%29/01%3A_Cell_Physiology/1.03%3A_Membrane_Transport/1.3.01%3A_Passive_Transport" target="_blank" rel="noopener noreferrer">Passive Transport</a>. Medicine LibreTexts, 2026.</li>
+  </ul>
+
+  <div class="micro" style="margin-top:8px">Databázy, odporúčania a prehľady</div>
+
+  <ul>
+    <li>Savant A, Bojanowski CM, Upadia J: Cystic Fibrosis. GeneReviews, aktualizácia 2026. <a href="https://www.ncbi.nlm.nih.gov/books/NBK1250/" target="_blank" rel="noopener noreferrer">NBK1250</a>; Kanchustambham V, Sankari A: Cystic Fibrosis. StatPearls, aktualizácia 2026. <a href="https://www.ncbi.nlm.nih.gov/books/NBK493206/" target="_blank" rel="noopener noreferrer">NBK493206</a></li>
+    <li>MedlinePlus Genetics: <a href="https://medlineplus.gov/genetics/gene/cftr/" target="_blank" rel="noopener noreferrer">CFTR gene</a>, <a href="https://medlineplus.gov/genetics/condition/cystic-fibrosis/" target="_blank" rel="noopener noreferrer">Cystic fibrosis</a> (2021), <a href="https://medlineplus.gov/genetics/condition/glucose-galactose-malabsorption/" target="_blank" rel="noopener noreferrer">Glucose-galactose malabsorption</a> (2020); MedlinePlus: <a href="https://medlineplus.gov/ency/article/003630.htm" target="_blank" rel="noopener noreferrer">Sweat electrolytes test</a> (2025); NHLBI: <a href="https://www.nhlbi.nih.gov/health/cystic-fibrosis/causes" target="_blank" rel="noopener noreferrer">Cystic Fibrosis – Causes</a> (2024).</li>
+    <li>Pumpy medi: Wilson Disease. GeneReviews, aktualizácia 2026, <a href="https://www.ncbi.nlm.nih.gov/books/NBK1512/" target="_blank" rel="noopener noreferrer">NBK1512</a>; ATP7A-Related Copper Transport Disorders. GeneReviews, <a href="https://www.ncbi.nlm.nih.gov/books/NBK1413/" target="_blank" rel="noopener noreferrer">NBK1413</a>; Wilson Disease. StatPearls, <a href="https://www.ncbi.nlm.nih.gov/books/NBK441990/" target="_blank" rel="noopener noreferrer">NBK441990</a>; MedlinePlus Genetics: <a href="https://medlineplus.gov/genetics/condition/wilson-disease/" target="_blank" rel="noopener noreferrer">Wilson disease</a>, <a href="https://medlineplus.gov/genetics/gene/atp7b/" target="_blank" rel="noopener noreferrer">ATP7B</a>, <a href="https://medlineplus.gov/genetics/condition/menkes-syndrome/" target="_blank" rel="noopener noreferrer">Menkes syndrome</a>, <a href="https://medlineplus.gov/genetics/gene/atp7a/" target="_blank" rel="noopener noreferrer">ATP7A</a>; Guthrie LM a kol.: <i>Science</i> 2020;368:620–625 (abstrakt); Mondesert E a kol.: <i>Ann Biol Clin (Paris)</i> 2020;78:441–445 (abstrakt); Gale J, Aizenman E: <i>Eur J Neurosci</i> 2024;60:3505–3543 (abstrakt) – enzýmy s meďou; Hoffmann A a kol.: Pili Torti. <i>J Clin Med</i> 2021;10:3901 (abstrakt).</li>
+    <li>MRP1: Siridó ABF a kol.: <i>Arch Biochem Biophys</i> 2026;779:110761 (abstrakt); Roth JS a kol.: <i>Cancer Drug Resist</i> 2026;9:2 (abstrakt).</li>
+    <li>Wang D, Sands T, Tang M a kol.: Glucose Transporter Type 1 Deficiency Syndrome. GeneReviews, aktualizácia 2025. <a href="https://www.ncbi.nlm.nih.gov/books/NBK1430/" target="_blank" rel="noopener noreferrer">NBK1430</a></li>
+    <li>StatPearls: Alagga AA, Pellegrini MV, Gupta V: Drug Absorption, 2024, <a href="https://www.ncbi.nlm.nih.gov/books/NBK557405/" target="_blank" rel="noopener noreferrer">NBK557405</a>; Pirahanchi Y, Jessu R, Aeddula NR: Physiology, Sodium Potassium Pump, 2023, <a href="https://www.ncbi.nlm.nih.gov/books/NBK537088/" target="_blank" rel="noopener noreferrer">NBK537088</a>; Chrysafides SM, Bordes SJ, Sharma S: Physiology, Resting Potential, 2023, <a href="https://www.ncbi.nlm.nih.gov/books/NBK538338/" target="_blank" rel="noopener noreferrer">NBK538338</a>; Grider MH, Jessu R, Kabir R: Physiology, Action Potential, 2023, <a href="https://www.ncbi.nlm.nih.gov/books/NBK538143/" target="_blank" rel="noopener noreferrer">NBK538143</a>; Chen I, Lui F: Physiology, Active Transport, 2022, <a href="https://www.ncbi.nlm.nih.gov/books/NBK547718/" target="_blank" rel="noopener noreferrer">NBK547718</a>.</li>
+    <li>StatPearls (lieky a choroby): David MNV, Shetty M: Digoxin, 2024, <a href="https://www.ncbi.nlm.nih.gov/books/NBK556025/" target="_blank" rel="noopener noreferrer">NBK556025</a>; Beecham GB, Patel P: Lidocaine, 2026, <a href="https://www.ncbi.nlm.nih.gov/books/NBK539881/" target="_blank" rel="noopener noreferrer">NBK539881</a>; Padda IS, Mahtani AU, Parmar M: SGLT2 Inhibitors, 2025, <a href="https://www.ncbi.nlm.nih.gov/books/NBK576405/" target="_blank" rel="noopener noreferrer">NBK576405</a>; Al-Akchar M, Gopal S, Moulton KP, Siddique MS: Long QT Syndrome, 2026, <a href="https://www.ncbi.nlm.nih.gov/books/NBK441860/" target="_blank" rel="noopener noreferrer">NBK441860</a>; Farzam K, Tivakaran VS: QT Prolonging Drugs, 2023, <a href="https://www.ncbi.nlm.nih.gov/books/NBK534864/" target="_blank" rel="noopener noreferrer">NBK534864</a>; Suddock JT, Kent KJ, Regina AC, Cain MD: Barbiturate Toxicity, 2024, <a href="https://www.ncbi.nlm.nih.gov/books/NBK499875/" target="_blank" rel="noopener noreferrer">NBK499875</a>; Folino TB, Muco E, Safadi AO, Parks LJ: Propofol, 2023, <a href="https://www.ncbi.nlm.nih.gov/books/NBK430884/" target="_blank" rel="noopener noreferrer">NBK430884</a>.</li>
+    <li>Kaltsas A: Cystic Fibrosis and Male Infertility. <i>Genes (Basel)</i> 2025;16:994. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12469938/" target="_blank" rel="noopener noreferrer">PMC12469938</a>; Chang EH, Zabner J: Precision Genomic Medicine in Cystic Fibrosis. <i>Clin Transl Sci</i> 2015;8:606–610. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4626267/" target="_blank" rel="noopener noreferrer">PMC4626267</a></li>
+    <li>Hwang TC, Braakman I, van der Sluijs P, Callebaut I: Structure basis of CFTR folding, function and pharmacology. <i>J Cyst Fibros</i> 2023;22(Suppl 1):S5–S11 (abstrakt); Aleksandrov LA, Aleksandrov AA, Jensen TJ a kol.: <i>Int J Mol Sci</i> 2022;23:9248 (abstrakt) – CFTR ako kanál.</li>
+    <li>Peckham D, McDermott MF, Savic S, Mehta A: <i>Genes Immun</i> 2020;21:260–262 (abstrakt); Oliver KE, Carlon MS, Pedemonte N, Lopes-Pacheco M: <i>Expert Opin Pharmacother</i> 2023;24:1545–1565 (abstrakt); Pallenberg ST, Junge S, Ringshausen FC a kol.: <i>J Cyst Fibros</i> 2022;21:442–447 (abstrakt); Hanukoglu I, Boggula VR, Vaknine H a kol.: <i>Histochem Cell Biol</i> 2017;147:733–748 (abstrakt); Serra G, Pensabene M, Notarbartolo V a kol.: <i>Int J Mol Sci</i> 2026;27:10560 (abstrakt; mekóniový ileus).</li>
+    <li>Heneghan M, Southern KW, Murphy J a kol.: Corrector therapies… <i>Cochrane Database Syst Rev</i> 2023;11:CD010966 (abstrakt); Wang X, Tse C, Singh A: <i>J Med Chem</i> 2025;68:2255–2300 (abstrakt) – modulátory CFTR.</li>
+    <li>Mahlen T, Barton L, Roberts D: Impact of highly effective CFTR modulator therapy on digital clubbing. <i>J Cyst Fibros</i> 2022;21:861–865 (abstrakt); Essouma M, Nkeck JR, Agbor VN, Noubiap JJ: <i>J Clin Rheumatol</i> 2022;28:104–110 (abstrakt) – paličkovité prsty.</li>
+    <li>Dijkstra K, Hofmeijer J, van Gils SA, van Putten MJ: A Biophysical Model for Cytotoxic Cell Swelling. <i>J Neurosci</i> 2016;36:11881–11890 (abstrakt); Hellas JA, Andrew RD: <i>Neurocrit Care</i> 2021;35(Suppl 2):112–134 (abstrakt).</li>
+    <li>Jeckelmann JM, Erni B: Carbohydrate Transport by Group Translocation. <i>Subcell Biochem</i> 2019;92:223–274 (abstrakt); Vadeboncoeur C, Pelletier M: <i>FEMS Microbiol Rev</i> 1997;19:187–207 (abstrakt); Pereira CT, Moutran A, Fessel M, Balan A: <i>BMC Genomics</i> 2015;16:524 (abstrakt; ABC prenášač síranu).</li>
+    <li>Drobiova H, Alhamar G, Ahmad R a kol.: <i>Int J Mol Sci</i> 2025;26:7568 (abstrakt); Ramos-Jiménez A, Rubio-Valles M, Guereca-Arvizuo J a kol.: <i>Int J Mol Sci</i> 2026;27:3475 (abstrakt) – GLUT4; Ahmed H, Alsumaili M, Saeed M, Abdelmagid T: <i>J Child Neurol</i> 2026, doi:10.1177/08830738261463079 (abstrakt; GLUT1).</li>
+    <li>Hamilton KL: Robert K. Crane – Na⁺-glucose cotransporter to cure? <i>Front Physiol</i> 2013;4:53 (abstrakt); Guerrant RL, Carneiro-Filho BA, Dillingham RA: <i>Clin Infect Dis</i> 2003;37:398–405 (abstrakt); Sever M, Merzel F: <i>Molecules</i> 2023;28:5295 (abstrakt) – SGLT1 a rehydratácia.</li>
+    <li>Paton A: Alcohol in the body. <i>BMJ</i> 2005;330:85–87; Whitmire D, Cornelius L, Whitmire P: <i>Drug Metabol Drug Interact</i> 2005;21:87–98 (abstrakt); Tanobe K, Nishikawa K, Hinohara H a kol.: <i>Masui</i> 2003;52:840–845 (abstrakt; hematoencefalická bariéra).</li>
+    <li>Šegan S, Mosić M, Pešić M: <i>Future Med Chem</i> 2026;18:3371–3386 (abstrakt; P-glykoproteín); Monisha L, Jayagopal R: <i>Front Chem</i> 2026;14:1896796 (abstrakt; H⁺/K⁺-ATPáza); Russo A, Tellone E, Ficarra S a kol.: <i>Physiol Res</i> 2008;57:49–54 (abstrakt; výmena Cl⁻/HCO₃⁻); Alrohaimi AH: predtlač 2026, doi:10.20944/preprints202601.2147.v1 (abstrakt; fenobarbital).</li>
+    <li>Meurer F, Do HT, Sadowski G, Held C: <i>Biophys Chem</i> 2017;223:30–38 (abstrakt); Nunokawa SY, Anan H, Shimada K a kol.: <i>Plant Cell Physiol</i> 2007;48:1558–1566 (abstrakt); Noji H, Ueno H: <i>Front Microbiol</i> 2022;13:904084 (abstrakt) – energia z ATP; Drozdowski LA, Thomson AB: Intestinal sugar transport. <i>World J Gastroenterol</i> 2006;12:1657–1670 (abstrakt); Giudicelli J, Delque-Bayer P, Sudaka P, Poiree JC: <i>Am J Physiol</i> 1998;274:R1150–R1157 (abstrakt); Wright EM, Martín MG, Turk E: <i>Best Pract Res Clin Gastroenterol</i> 2003;17:943–956 (abstrakt); Casselbrant A, Malinauskas M, Marschall HU a kol.: <i>Scand J Gastroenterol</i> 2015;50:1068–1075 (abstrakt) – disacharidy a GLUT2.</li>
+    <li>Wang Y, Chen L, Wang X a kol.: <i>J Mol Model</i> 2015;21:120 (abstrakt; dusík); Brumer E, Mathew D, Modi P, Cooper JS: Nitrogen Narcosis In Diving. StatPearls, <a href="https://www.ncbi.nlm.nih.gov/books/NBK470304/" target="_blank" rel="noopener noreferrer">NBK470304</a>; Himbert S, Zhang L, Alsop RJ a kol.: <i>Soft Matter</i> 2020;16:9674–9682 (abstrakt; éter); He Q, Chen Y, Wang Z a kol.: <i>Front Biosci (Landmark Ed)</i> 2023;28:10 (abstrakt); Jay AG, Hamilton JA: <i>Prostaglandins Leukot Essent Fatty Acids</i> 2018;138:64–70 (abstrakt) – mastné kyseliny.</li>
+    <li>Gollob MH, Jones DL, Krahn AD a kol.: Somatic mutations in the connexin 40 gene (GJA5) in atrial fibrillation. <i>N Engl J Med</i> 2006;354:2677–2688 (abstrakt); Yan F, Zhou W, Chen J a kol.: Connexin 40 in atrial fibrillation. <i>Ann Med</i> 2025;57:2578728 (abstrakt); Smith ET, Sun P, Yu SK a kol.: <i>Front Mol Neurosci</i> 2023;16:1274822 (abstrakt; vláskové bunky); Choi PJ, Cai L, Frieda K, Xie XS: <i>Science</i> 2008;322:442–446 (abstrakt; permeáza laktózy).</li>
+  </ul>
+
+  <div class="micro" style="margin-top:8px">Obrázky</div>
+
+  <p>Schémy 6.1 až 6.3 a 6.6 až 6.8 sú vlastné. Autor, licencia a odkaz na zdroj sú pri fotografii; súhrn je v registri <code>ZDROJE-OBRAZKOV.md</code>.</p>
+</div>
+
+<p class="next"><b>Pokračuje v:</b>
+  <a class="xref" href="07_osmoza_hemolyza.html">→ 7 Osmóza, tonicita a hemolýza</a>
+</p>
+
+<div class="running-foot">
+  <span>BIOLA — poznámky z lekárskej biológie a genetiky · Kapitola 6</span>
+  <span class="tnum">§ 6.1–6.11</span>
+</div>
+
+</main>
+  </div>
+  <div class="site-spacer" aria-hidden="true"></div>
+</div>
+
+<script src="../assets/js/site.js" defer></script>
+<script src="../assets/js/peek.js" defer></script>
+<script src="../assets/js/toc-collapse.js" defer></script>
+<script>
+/* tlač kapitoly otvorenej v ráme hlavnej stránky (index.html).
+   Rodič pošle "pf:print"; Ctrl/Cmd+P vo vnútri rámu tlačí rám, nie obsah knihy. */
+(function(){
+  var imgs = function(){ return Array.prototype.slice.call(document.querySelectorAll('img[loading="lazy"]')); };
+  // lenivé obrázky sa po načítaní stránky dotiahnu na pozadí, aby v tlači neboli prázdne
+  window.addEventListener("load", function(){ setTimeout(function(){ imgs().forEach(function(i){ i.loading = "eager"; }); }, 800); });
+  // v tlači sú odpovede na otázky vidieť (zatvorený <details> by sa vytlačil bez nich)
+  var shut = [];
+  // predvolený názov súboru pri tlači = kapitola („Kapitola 3 – Zápal …“); title sa po tlači vráti
+  // (po maximalizovanom náhľade je v document.title už iná kapitola, preto sa číta až teraz)
+  var keep = null;
+  // číslo kapitoly môže mať písmeno (1a, 28b) – 9. 12. 2026 to zastavilo ukladanie MIKRY (rozlozenie.js „tlač na iPade“)
+  function printTitle(){ return document.title.replace(/^(\d+[a-z]?) · /, "Kapitola $1 – "); }
+  function titleOn(){ if (keep === null) { keep = document.title; document.title = printTitle(); } }
+  function titleOff(){ if (keep !== null) { document.title = keep; keep = null; } }
+  window.addEventListener("beforeprint", function(){ titleOn(); shut = Array.prototype.filter.call(document.querySelectorAll("ol.quiz details"), function(d){ return !d.open; }); shut.forEach(function(d){ d.open = true; }); });
+  window.addEventListener("afterprint", function(){ titleOff(); shut.forEach(function(d){ d.open = false; }); shut = []; });
+  /* iPad a iPhone (26. 11. 2026, autor: „na iPade aj iPhone nejde sťahovať PDF, nič nespraví, alebo to zle rozhodí“):
+     Safari na iOS rám nevytlačí – print() v ráme vytlačí hlavnú stránku (len pokyn „Takto sa kapitola nevytlačí“)
+     alebo ho bez priameho ťuknutia ignoruje. Hlavná stránka preto kapitolu otvorí samostatne s ?tlac=1 a tlač tu
+     spustí ťuknutie na tlačidlo (print() priamo v obsluhe ťuknutia, nie po čakaní – inak ho iOS zahodí).
+     Stráži tools/rozlozenie.js („tlač na iPade“). */
+  if (window.top === window.self && /[?&]tlac=1(&|$)/.test(location.search)) (function(){
+    var q = location.search.replace(/[?&]tlac=1(?=&|$)/, "").replace(/^&/, "?");
+    try { history.replaceState(history.state, "", location.pathname + q + location.hash); } catch (e) {}
+    var all = Array.prototype.slice.call(document.images);
+    all.forEach(function(i){ i.loading = "eager"; });
+    var t0 = Date.now(), zobral = false, el = document.createElement("div");
+    el.className = "pf-tlac";
+    el.setAttribute("role", "region");
+    el.setAttribute("aria-label", "Tlač kapitoly");
+    el.innerHTML = '<b>Tlač kapitoly</b><span class="pf-tlac-st"></span>' +
+      '<button type="button" class="pf-tlac-go" disabled>Tlačiť / uložiť PDF</button><button type="button" class="pf-tlac-x">← Späť</button>' +
+      '<p>PDF: v okne tlače ťukni na ikonu <b>Zdieľať</b> a vyber <b>Uložiť do Súborov</b>.</p><p class="pf-tlac-help" hidden></p>';
+    document.body.appendChild(el);
+    var go = el.querySelector(".pf-tlac-go"), st = el.querySelector(".pf-tlac-st"), help = el.querySelector(".pf-tlac-help");
+    (function wait(){
+      var n = all.filter(function(i){ return i.complete; }).length;
+      if (n >= all.length || Date.now() - t0 > 8000) { go.disabled = false; st.textContent = ""; }
+      else { st.textContent = "Načítavam obrázky " + n + "/" + all.length + "…"; setTimeout(wait, 200); }
+    })();
+    window.addEventListener("beforeprint", function(){ zobral = true; });
+    go.addEventListener("click", function(){
+      zobral = false;
+      help.hidden = true;
+      titleOn();
+      Array.prototype.forEach.call(document.querySelectorAll("ol.quiz details"), function(d){ d.open = true; });
+      keep = null;   // názov a otvorené odpovede ostávajú – iOS tlačí aj po návrate z print()
+      try { window.print(); } catch (e) {}
+      setTimeout(function(){
+        if (zobral || document.visibilityState !== "visible") return;
+        help.innerHTML = "Ak sa okno tlače neotvorilo: v Safari ťukni na <b>Zdieľať</b> → <b>Tlačiť</b>. V appke z plochy to iOS niekedy nedovolí – otvor knihu v Safari.";
+        help.hidden = false;
+      }, 2500);
+    });
+    el.querySelector(".pf-tlac-x").addEventListener("click", function(){
+      location.replace("../index.html#" + location.pathname.split("/").pop().replace(/\.html$/, ""));
+    });
+  })();
+  if (window.top === window.self) return;
+  // v ráme berie prehliadač názov súboru z hlavnej stránky → pošli jej názov kapitoly
+  window.addEventListener("afterprint", function(){ try { window.parent.postMessage({ pf: "title", title: null }, "*"); } catch (e) {} });
+  function printMe(){
+    var all = Array.prototype.slice.call(document.images);
+    all.forEach(function(i){ i.loading = "eager"; });
+    try { window.parent.postMessage({ pf: "title", title: printTitle() }, "*"); } catch (e) {}
+    var t0 = Date.now();
+    (function wait(){
+      if (Date.now() - t0 > 150 && (all.every(function(i){ return i.complete; }) || Date.now() - t0 > 4000)) { try { window.focus(); window.print(); } catch (e) {} }
+      else setTimeout(wait, 100);
+    })();
+  }
+  window.addEventListener("message", function(e){ if (e.data === "pf:print") printMe(); });
+  document.addEventListener("keydown", function(e){
+    if ((e.ctrlKey || e.metaKey) && !e.altKey && (e.key === "p" || e.key === "P")) { e.preventDefault(); printMe(); }
+  });
+})();
+</script>
+<script src="../assets/glossary/01-bunka.js" defer></script>
+<script src="../assets/glossary/02-mikroskopia.js" defer></script>
+<script src="../assets/glossary/03-bielkoviny-glycidy.js" defer></script>
+<script src="../assets/glossary/04-nukleove-kyseliny.js" defer></script>
+<script src="../assets/glossary/05-biomembrany.js" defer></script>
+<script src="../assets/glossary/06-membranovy-transport.js" defer></script>
+<script src="../assets/glossary/07-osmoza-hemolyza.js" defer></script>
+<script src="../assets/glossary/08-er-ribozomy.js" defer></script>
+<script src="../assets/glossary/09-golgi-exocytoza.js" defer></script>
+<script src="../assets/glossary/10-endocytoza-lyzozomy.js" defer></script>
+<script src="../assets/glossary/11-mitochondrie.js" defer></script>
+<script src="../assets/glossary/12-jadro-jadierko.js" defer></script>
+<script src="../assets/glossary/13-chromatin-chromozom.js" defer></script>
+<script src="../assets/glossary/14-signalizacia.js" defer></script>
+<script src="../assets/glossary/15-cytoskelet.js" defer></script>
+<script src="../assets/glossary/16-bunkovy-cyklus-mitoza.js" defer></script>
+<script src="../assets/glossary/17-regulacia-cyklu.js" defer></script>
+<script src="../assets/glossary/18-meioza-gametogeneza.js" defer></script>
+<script src="../assets/glossary/19-vonkajsie-prostredie.js" defer></script>
+<script src="../assets/glossary/20-variabilita-statistika.js" defer></script>
+<script src="../assets/glossary/21-replikacia.js" defer></script>
+<script src="../assets/glossary/22-transkripcia.js" defer></script>
+<script src="../assets/glossary/23-translacia.js" defer></script>
+<script src="../assets/glossary/24-epigenetika.js" defer></script>
+<script src="../assets/glossary/25-nekodujuce-rna.js" defer></script>
+<script src="../assets/glossary/26-mendelizmus.js" defer></script>
+<script src="../assets/glossary/27-krvne-skupiny.js" defer></script>
+<script src="../assets/glossary/28-interakcie-genov.js" defer></script>
+<script src="../assets/glossary/29-vazba-genov.js" defer></script>
+<script src="../assets/glossary/30-dedicnost-pohlavie.js" defer></script>
+<script src="../assets/glossary/31-rodokmene.js" defer></script>
+<script src="../assets/glossary/32-populacna-genetika.js" defer></script>
+<script src="../assets/glossary/33-polygenna-dermatoglyfika.js" defer></script>
+<script src="../assets/glossary/34-mutacie-mutageny.js" defer></script>
+<script src="../assets/glossary/35-genove-mutacie.js" defer></script>
+<script src="../assets/glossary/36-reparacia.js" defer></script>
+<script src="../assets/glossary/37-hemoglobinopatie.js" defer></script>
+<script src="../assets/glossary/38-enzymopatie-farmakogenetika.js" defer></script>
+<script src="../assets/glossary/39-karyotyp.js" defer></script>
+<script src="../assets/glossary/40-chromozomove-aberacie.js" defer></script>
+<script src="../assets/glossary/41-aneuploidie.js" defer></script>
+<script src="../assets/glossary/42-genetika-virusov.js" defer></script>
+<script src="../assets/glossary/43-mobilna-dna.js" defer></script>
+<script src="../assets/glossary/44-onkogeny-supresory.js" defer></script>
+<script src="../assets/glossary/45-onkogenne-virusy.js" defer></script>
+<script src="../assets/glossary/46-apoptoza-nekroza.js" defer></script>
+<script src="../assets/glossary/47-ontogeneza-teratologia.js" defer></script>
+<script src="../assets/glossary/48-kmenove-bunky-regeneracia.js" defer></script>
+<script src="../assets/glossary/49-imunogenetika.js" defer></script>
+<script src="../assets/glossary/50-hybridizacia-restrikcia.js" defer></script>
+<script src="../assets/glossary/51-pcr-klonovanie-sekvenovanie.js" defer></script>
+<script src="../assets/glossary/52-fuzia-monoklonalne.js" defer></script>
+<script src="../assets/glossary/53-metody-prenatalna-dg.js" defer></script>
+<script src="../assets/glossary/54-genova-terapia.js" defer></script>
+<script src="../assets/glossary/55-crispr.js" defer></script>
+<script src="../assets/glossary/96-obrazky.js" defer></script>
+<script src="../assets/glossary/98-kde.js" defer></script>
+<script src="../assets/js/pf-match.js" defer></script>
+<script src="../assets/js/glossary.js" defer></script>
+<script src="../assets/js/view-toggle.js" defer></script>
+</body>
+</html>

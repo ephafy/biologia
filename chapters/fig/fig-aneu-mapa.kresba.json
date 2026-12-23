@@ -1,0 +1,20 @@
+{
+  "titul": "Mapa kapitoly o genómových mutáciách. Genómová mutácia mení počet chromozómov, nie ich stavbu. Prvé delenie podľa toho, o čo sa počet zmení: o celú sadu (polyploidia, triploidia 69 a tetraploidia 92 chromozómov; polyploidné tkanivo je normálne, polyploidný človek neprežije) alebo o jeden chromozóm (aneuploidia, 2n ± 1 alebo ± 2), pri ktorej rozhoduje aj čas chyby: v gaméte, po oplodnení, alebo vyrovnanie s uniparentálnou dizómiou. Aneuploidia sa ďalej delí podľa páru: autozóm (narodia sa len trizómie 21, 18 a 13, monozómia neprežije) alebo gonozóm (45,X, 47,XXY, 47,XXX, 47,XYY). Na konci rodina a klinika: translokácia, zdravý nosič a karyotyp rodičov.",
+  "sirka": 720,
+  "rady": [
+    [ { "id": "g", "nazov": "GENÓMOVÁ MUTÁCIA · 41.1", "text": ["mení počet chromozómov, nie stavbu"], "trieda": "bx-k", "odkaz": "#sec-41-1" } ],
+    [ { "id": "p", "nazov": "CELÁ SADA · 41.2", "text": ["polyploidia: 3n = 69, 4n = 92", "tkanivo áno, človek nie"], "trieda": "bx-k", "odkaz": "#sec-41-2" },
+      { "id": "a", "nazov": "JEDEN CHROMOZÓM · 41.3", "text": ["aneuploidia: 2n ± 1 alebo ± 2", "v gaméte · po oplodnení · UPD"], "trieda": "bx-m", "odkaz": "#sec-41-3" } ],
+    [ { "id": "au", "nazov": "AUTOZÓM · 41.4", "text": ["narodí sa trizómia 21, 18, 13", "monozómia neprežije"], "trieda": "bx-c", "odkaz": "#sec-41-4" },
+      { "id": "go", "nazov": "GONOZÓM · 41.5", "text": ["45,X · 47,XXY", "47,XXX · 47,XYY"], "trieda": "bx-c", "odkaz": "#sec-41-5" } ],
+    [ { "id": "r", "nazov": "RODINA A KLINIKA · 41.6–41.7", "text": ["translokácia: zdravý nosič, karyotyp rodičov"], "trieda": "bx-k", "odkaz": "#sec-41-6" } ]
+  ],
+  "sipky": [
+    { "od": "g", "do": "p", "popis": "o sadu" },
+    { "od": "g", "do": "a", "popis": "o jeden kus" },
+    { "od": "a", "do": "au", "popis": "ktorý pár" },
+    { "od": "a", "do": "go" },
+    { "od": "au", "do": "r" },
+    { "od": "go", "do": "r" }
+  ]
+}

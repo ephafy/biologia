@@ -1,0 +1,21 @@
+{
+  "titul": "Jedna adresa, rôzne nožnice. Vodiaca RNA (sgRNA) navedie Cas9 na cieľ vedľa motívu PAM. Cas9 má dve nukleázové domény: HNH strihá vlákno spárované s RNA, RuvC druhé vlákno. Keď sú činné obe, vznikne zlom oboch vlákien a výsledok určí oprava – NHEJ vyradí gén (knock-out), HDR s donorovou DNA vloží sekvenciu (knock-in). Nikáza (nCas9) má jednu doménu vypnutú (D10A alebo H840A) a nareže jedno vlákno; s deaminázou tvorí base editor, s reverznou transkriptázou prime editor a dve nikázy na protiľahlých vláknach urobia párový zlom. dCas9 má vypnuté obe domény a len sa naviaže; s doménou KRAB tlmí prepis (CRISPRi), s VP64 ho zapína (CRISPRa), s DNMT3A, TET1 alebo p300 mení značky chromatínu a so svietiacou bielkovinou ukáže polohu lokusu.",
+  "sirka": 720,
+  "rady": [
+    [ { "id": "c", "nazov": "ADRESA: sgRNA + PAM · 55.2", "text": ["HNH strihá vlákno spárované s RNA,", "RuvC druhé vlákno"], "trieda": "bx-m", "odkaz": "#sub-55-2-2" } ],
+    [ { "id": "k", "nazov": "Cas9", "text": ["obe domény činné", "→ zlom oboch vlákien"], "trieda": "bx-c" },
+      { "id": "n", "nazov": "nCas9 (nikáza)", "text": ["jedna doména vypnutá", "D10A alebo H840A → zárez"], "trieda": "bx" },
+      { "id": "d", "nazov": "dCas9", "text": ["obe domény vypnuté", "→ len väzba"], "trieda": "bx-k" } ],
+    [ { "id": "k2", "nazov": "OPRAVA · 55.3", "text": ["NHEJ → knock-out", "donor + HDR → knock-in"], "trieda": "bx-c", "odkaz": "#sec-55-3" },
+      { "id": "n2", "nazov": "S PARTNEROM · 55.5, 55.7", "text": ["+ deamináza = base editor", "+ reverzná transkriptáza = prime editor", "dve nikázy = párový zlom"], "trieda": "bx", "odkaz": "#sec-55-5" },
+      { "id": "d2", "nazov": "S DOMÉNOU · 55.4", "text": ["+ KRAB = CRISPRi", "+ VP64 = CRISPRa", "+ DNMT3A, TET1, p300 = epigenóm", "+ svietiaca bielkovina = obraz"], "trieda": "bx-k", "odkaz": "#sec-55-4" } ]
+  ],
+  "sipky": [
+    { "od": "c", "do": "k" },
+    { "od": "c", "do": "n" },
+    { "od": "c", "do": "d" },
+    { "od": "k", "do": "k2" },
+    { "od": "n", "do": "n2" },
+    { "od": "d", "do": "d2" }
+  ]
+}

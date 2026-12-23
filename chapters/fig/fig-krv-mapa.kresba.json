@@ -1,0 +1,20 @@
+{
+  "titul": "Mapa kapitoly 27. Krvná skupina je zdedený variant molekuly na erytrocyte. Delí sa podľa produktu génu: gén kóduje enzým, ktorý pripojí cukor (AB0, H, sekretor, Lewis), alebo samotnú bielkovinu membrány (Rh, MNSs, Duffy, Kell, Kidd, Diego). Antigén sa stretne s protilátkou pri transfúzii a v tehotenstve; skupiny slúžia aj ako genetický znak.",
+  "sirka": 720,
+  "rady": [
+    [ { "id": "skup", "nazov": "KRVNÁ SKUPINA · 27.1", "text": ["zdedený variant molekuly na erytrocyte,", "ktorý spozná protilátka iného človeka"], "trieda": "bx-k", "odkaz": "#sec-27-1" } ],
+    [ { "id": "enz", "nazov": "GÉN KÓDUJE ENZÝM → CUKOR", "text": ["AB0 a H · 27.2", "sekretor a Lewis · 27.3"], "trieda": "bx-c", "odkaz": "#sec-27-2" },
+      { "id": "bie", "nazov": "GÉN KÓDUJE BIELKOVINU", "text": ["Rh · 27.4", "MNSs, Duffy, Kell, Kidd, Diego · 27.5"], "trieda": "bx-m", "odkaz": "#sec-27-4" } ],
+    [ { "id": "tra", "nazov": "TRANSFÚZIA · 27.6", "text": ["protilátka príjemcu", "× antigén darcu"], "trieda": "bx-k", "odkaz": "#sec-27-6" },
+      { "id": "plod", "nazov": "MATKA A PLOD · 27.7", "text": ["IgG matky × antigén,", "ktorý plod zdedil po otcovi"], "trieda": "bx-k", "odkaz": "#sec-27-7" },
+      { "id": "znak", "nazov": "GENETICKÝ ZNAK · 27.8", "text": ["vylúčenie otcovstva,", "skupina a riziko chorôb"], "trieda": "bx-k", "odkaz": "#sec-27-8" } ]
+  ],
+  "sipky": [
+    { "od": "skup", "do": "enz" },
+    { "od": "skup", "do": "bie" },
+    { "od": "enz", "do": "tra", "popis": "AB0: akútna reakcia" },
+    { "od": "bie", "do": "plod", "popis": "anti-D, anti-K" },
+    { "od": "bie", "do": "znak", "styl": "arwd" }
+  ],
+  "pata": "Prirodzené protilátky (anti-A, anti-B) má človek bez transfúzie; imunitné (anti-D, anti-K) vzniknú až po stretnutí s cudzími erytrocytmi."
+}

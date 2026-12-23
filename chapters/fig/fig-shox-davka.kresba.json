@@ -1,0 +1,15 @@
+{
+  "titul": "Dávka génu SHOX a vzrast pri gonozómových aneuploidiách. SHOX leží v pseudoautozómovej oblasti X a Y a vypnutiu X uniká, preto sa číta z každej kópie. Jedna kópia (45,X, Turnerov syndróm) dá nízky vzrast, neliečené ženy merajú 143–144 cm. Dve kópie (46,XX a 46,XY) dajú priemerný vzrast. Tri kópie (47,XXY, 47,XXX, 47,XYY) dajú vyšší vzrast než priemer.",
+  "sirka": 720,
+  "rady": [
+    [ { "id": "s", "nazov": "SHOX · PSEUDOAUTOZÓMOVÁ OBLASŤ", "text": ["uniká vypnutiu X", "číta sa z každej kópie"], "trieda": "bx-k", "odkaz": "#sec-41-5" } ],
+    [ { "id": "k1", "nazov": "1 KÓPIA", "text": ["45,X", "nízky vzrast (143–144 cm)"], "trieda": "bx-m", "odkaz": "#sub-41-5-1" },
+      { "id": "k2", "nazov": "2 KÓPIE", "text": ["46,XX · 46,XY", "priemerný vzrast"], "trieda": "bx-k" },
+      { "id": "k3", "nazov": "3 KÓPIE", "text": ["47,XXY · 47,XXX · 47,XYY", "vyšší vzrast"], "trieda": "bx-c", "odkaz": "#sub-41-5-2" } ]
+  ],
+  "sipky": [
+    { "od": "s", "do": "k1" },
+    { "od": "s", "do": "k2" },
+    { "od": "s", "do": "k3" }
+  ]
+}

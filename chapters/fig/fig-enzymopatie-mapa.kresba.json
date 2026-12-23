@@ -1,0 +1,156 @@
+{
+  "titul": "Mapa kapitoly 38. Hore mutácia, ktorá zmení enzým a zablokuje jeden krok: substrát pribúda, produkt chýba. Pod ňou štyri zdroje látky, ktorú chybný enzým nespracuje: fenylalanín (fenylketonúria, albinizmus, alkaptonúria) a galaktóza z vlastnej dráhy a potravy, oxidant pri deficite G6PD a liek vo farmakogenetike. Fenylalanín a galaktóza vedú k vrodenej poruche metabolizmu, ktorej príznaky spúšťa substrát z dráhy a potravy. Oxidant vedie k hemolýze len pri záťaži. Liek vedie k prejavu len s liekom; ten sa delí na farmakokinetiku (koľko lieku a ako dlho pôsobí) a farmakodynamiku (ako tkanivo odpovie).",
+  "sirka": 720,
+  "rady": [
+    [
+      {
+        "id": "gen",
+        "nazov": "MUTÁCIA → CHYBNÝ ENZÝM · 38.2",
+        "text": [
+          "blok jedného kroku:",
+          "substrát ↑, produkt ↓"
+        ],
+        "trieda": "bx-k",
+        "odkaz": "#sec-38-2"
+      }
+    ],
+    [
+      {
+        "id": "phe",
+        "nazov": "FENYLALANÍN · 38.3",
+        "text": [
+          "fenylketonúria, albinizmus,",
+          "alkaptonúria"
+        ],
+        "trieda": "bx-c",
+        "odkaz": "#sec-38-3"
+      },
+      {
+        "id": "gal",
+        "nazov": "GALAKTÓZA · 38.4",
+        "text": [
+          "tri typy",
+          "galaktozémie"
+        ],
+        "trieda": "bx-c",
+        "odkaz": "#sec-38-4"
+      },
+      {
+        "id": "ox",
+        "nazov": "OXIDANT · 38.5",
+        "text": [
+          "deficit G6PD,",
+          "hemolýza"
+        ],
+        "trieda": "bx-m",
+        "odkaz": "#sec-38-5"
+      },
+      {
+        "id": "liek",
+        "nazov": "LIEK · 38.6",
+        "text": [
+          "farmakogenetika,",
+          "polymorfizmus"
+        ],
+        "trieda": "bx-m",
+        "odkaz": "#sec-38-6"
+      }
+    ],
+    [
+      {
+        "id": "vrod",
+        "nazov": "VRODENÁ PORUCHA METABOLIZMU",
+        "text": [
+          "príznaky spúšťa substrát",
+          "z dráhy a potravy"
+        ],
+        "trieda": "bx-c",
+        "odkaz": "#sec-38-3"
+      },
+      {
+        "id": "oxz",
+        "nazov": "HEMOLÝZA PRI ZÁŤAŽI",
+        "text": [
+          "zdravý, kým nepríde",
+          "oxidant"
+        ],
+        "trieda": "bx-m",
+        "odkaz": "#sec-38-5"
+      },
+      {
+        "id": "liekz",
+        "nazov": "PREJAV LEN S LIEKOM",
+        "text": [
+          "zdravý, kým nedostane",
+          "liek"
+        ],
+        "trieda": "bx-m",
+        "odkaz": "#sec-38-6"
+      }
+    ],
+    [
+      {
+        "id": "pk",
+        "nazov": "FARMAKOKINETIKA · 38.7",
+        "text": [
+          "koľko lieku pôsobí",
+          "a ako dlho"
+        ],
+        "trieda": "bx-m",
+        "odkaz": "#sec-38-7"
+      },
+      {
+        "id": "pd",
+        "nazov": "FARMAKODYNAMIKA · 38.8",
+        "text": [
+          "ako tkanivo",
+          "na liek odpovie"
+        ],
+        "trieda": "bx-m",
+        "odkaz": "#sec-38-8"
+      }
+    ]
+  ],
+  "sipky": [
+    {
+      "od": "gen",
+      "do": "phe"
+    },
+    {
+      "od": "gen",
+      "do": "gal"
+    },
+    {
+      "od": "gen",
+      "do": "ox"
+    },
+    {
+      "od": "gen",
+      "do": "liek"
+    },
+    {
+      "od": "phe",
+      "do": "vrod"
+    },
+    {
+      "od": "gal",
+      "do": "vrod"
+    },
+    {
+      "od": "ox",
+      "do": "oxz"
+    },
+    {
+      "od": "liek",
+      "do": "liekz"
+    },
+    {
+      "od": "liekz",
+      "do": "pk"
+    },
+    {
+      "od": "liekz",
+      "do": "pd"
+    }
+  ]
+}

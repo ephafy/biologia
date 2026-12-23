@@ -1,0 +1,118 @@
+{
+  "titul": "Cukrové antigény krvných skupín vznikajú prácou enzýmov. Z prekurzorového reťazca s koncovou galaktózou urobí FUT1 na erytrocyte antigén H a FUT2 v epiteloch H v sekrétoch; FUT3 urobí z prekurzora antigén Lewis a. Z H na erytrocyte vznikne transferázou A antigén A (pridá N-acetylgalaktozamín), transferázou B antigén B (pridá galaktózu); pri alele 0 enzým nepracuje a ostane H. Z H v sekrétoch urobí FUT3 antigén Lewis b.",
+  "sirka": 720,
+  "nadpis": "GÉN → ENZÝM → CUKOR",
+  "rady": [
+    [
+      {
+        "id": "pre",
+        "nazov": "PREKURZOR",
+        "text": [
+          "reťazec s koncovou galaktózou"
+        ],
+        "trieda": "bx-k"
+      }
+    ],
+    [
+      {
+        "id": "hery",
+        "nazov": "H NA ERYTROCYTE",
+        "text": [
+          "fukóza α1-2 na galaktóze"
+        ],
+        "trieda": "bx-c",
+        "odkaz": "#sub-27-2-1"
+      },
+      {
+        "id": "lea",
+        "nazov": "LEWIS a",
+        "text": [
+          "fukóza inou väzbou"
+        ],
+        "trieda": "bx-m",
+        "odkaz": "#sec-27-3"
+      },
+      {
+        "id": "hsek",
+        "nazov": "H V SEKRÉTOCH",
+        "text": [
+          "len u sekretora (Se)"
+        ],
+        "trieda": "bx-m",
+        "odkaz": "#sec-27-3"
+      }
+    ],
+    [
+      {
+        "id": "a",
+        "nazov": "A",
+        "text": [
+          "transferáza A",
+          "+ N-acetylgalaktozamín"
+        ],
+        "trieda": "bx-c"
+      },
+      {
+        "id": "b",
+        "nazov": "B",
+        "text": [
+          "transferáza B",
+          "+ galaktóza"
+        ],
+        "trieda": "bx-c"
+      },
+      {
+        "id": "o",
+        "nazov": "0",
+        "text": [
+          "alela 0: enzým nepracuje,",
+          "ostane len H"
+        ],
+        "trieda": "bx-k"
+      },
+      {
+        "id": "leb",
+        "nazov": "LEWIS b",
+        "text": [
+          "FUT3 na H v sekrétoch"
+        ],
+        "trieda": "bx-m"
+      }
+    ]
+  ],
+  "sipky": [
+    {
+      "od": "pre",
+      "do": "hery",
+      "popis": "FUT1"
+    },
+    {
+      "od": "pre",
+      "do": "hsek",
+      "popis": "FUT2"
+    },
+    {
+      "od": "pre",
+      "do": "lea",
+      "popis": "FUT3"
+    },
+    {
+      "od": "hery",
+      "do": "a"
+    },
+    {
+      "od": "hery",
+      "do": "b"
+    },
+    {
+      "od": "hery",
+      "do": "o",
+      "styl": "arwd"
+    },
+    {
+      "od": "hsek",
+      "do": "leb"
+    }
+  ],
+  "pata": "Bez FUT1 (genotyp h/h) nevznikne H, a preto ani A a B – bombajský fenotyp. Antigény Lewis prijme erytrocyt z plazmy."
+}

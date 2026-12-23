@@ -1,0 +1,132 @@
+{
+  "titul": "Mapa kapitoly 36. Hore lézia v DNA, ktorú treba opraviť skôr, než ju skopíruje replikácia. V strednom rade päť ciest podľa toho, odkiaľ sa berie správna sekvencia: priama oprava bez predlohy (fotolyáza, MGMT), excízia podľa druhého vlákna (BER, NER), oprava zlomu oboch vlákien podľa sesterskej chromatídy alebo bez predlohy (NHEJ, HR, zosieťovanie), oprava chybného párovania podľa starého vlákna (MMR) a tolerancia, ktorá léziu len obíde (polymeráza η, SOS). V spodnom rade choroby podľa počtu chýbajúcich alel: obe alely – väčšinou autozómovo recesívne syndrómy od detstva (xeroderma pigmentosum, Fanconiho anémia, ataxia-teleangiektázia, Bloomov syndróm); jedna alela – autozómovo dominantný sklon k nádorom (Lynchov syndróm, BRCA1 a BRCA2). V rámčeku tolerancie: bez polymerázy η vzniká variant xeroderma pigmentosum, ktorý patrí k chorobám oboch alel.",
+  "sirka": 720,
+  "rady": [
+    [
+      {
+        "id": "lez",
+        "nazov": "LÉZIA · 36.1",
+        "text": [
+          "poškodená DNA",
+          "opraviť skôr než replikácia"
+        ],
+        "trieda": "bx-k",
+        "odkaz": "#sec-36-1"
+      }
+    ],
+    [
+      {
+        "id": "pri",
+        "nazov": "PRIAMA · 36.2",
+        "text": [
+          "bez predlohy",
+          "fotolyáza, MGMT"
+        ],
+        "trieda": "bx-c",
+        "odkaz": "#sec-36-2"
+      },
+      {
+        "id": "exc",
+        "nazov": "EXCÍZIA · 36.3",
+        "text": [
+          "druhé vlákno",
+          "BER, NER"
+        ],
+        "trieda": "bx-c",
+        "odkaz": "#sec-36-3"
+      },
+      {
+        "id": "zlo",
+        "nazov": "ZLOM · 36.5",
+        "text": [
+          "sestra alebo nič",
+          "NHEJ, HR, ICL"
+        ],
+        "trieda": "bx-c",
+        "odkaz": "#sec-36-5"
+      },
+      {
+        "id": "mmr",
+        "nazov": "MMR · 36.4",
+        "text": [
+          "staré vlákno",
+          "chybný pár"
+        ],
+        "trieda": "bx-c",
+        "odkaz": "#sec-36-4"
+      },
+      {
+        "id": "tol",
+        "nazov": "OBÍSŤ · 36.6",
+        "text": [
+          "bez opravy",
+          "polymeráza η, SOS",
+          "bez η: XP-V (36.7)"
+        ],
+        "trieda": "bx-k",
+        "odkaz": "#sec-36-6"
+      }
+    ],
+    [
+      {
+        "id": "obe",
+        "nazov": "OBE ALELY · 36.7",
+        "text": [
+          "AR, od detstva",
+          "XP, FA, A-T, Bloom"
+        ],
+        "trieda": "bx-m",
+        "odkaz": "#sec-36-7"
+      },
+      {
+        "id": "jed",
+        "nazov": "JEDNA ALELA · 36.8",
+        "text": [
+          "AD sklon k nádorom",
+          "Lynch, BRCA1/2"
+        ],
+        "trieda": "bx-m",
+        "odkaz": "#sec-36-8"
+      }
+    ]
+  ],
+  "sipky": [
+    {
+      "od": "lez",
+      "do": "pri"
+    },
+    {
+      "od": "lez",
+      "do": "exc"
+    },
+    {
+      "od": "lez",
+      "do": "mmr"
+    },
+    {
+      "od": "lez",
+      "do": "zlo"
+    },
+    {
+      "od": "lez",
+      "do": "tol"
+    },
+    {
+      "od": "exc",
+      "do": "obe"
+    },
+    {
+      "od": "zlo",
+      "do": "obe"
+    },
+    {
+      "od": "mmr",
+      "do": "jed"
+    },
+    {
+      "od": "zlo",
+      "do": "jed"
+    }
+  ],
+  "pata": "Os knihy: molekula → bunka → dedičnosť → porucha → dôkaz a zásah."
+}

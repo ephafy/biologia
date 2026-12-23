@@ -1,0 +1,142 @@
+{
+  "titul": "Rozhodovanie o type dedičnosti z rodokmeňa tromi otázkami. Prvá: má chorý zdravých rodičov? Ak nie a choroba je v každej generácii, ide o dominantnú dedičnosť; ak áno a preskakuje generácie, o recesívnu. Druhá otázka rozdelí podľa chromozómu: pri dominantnej prenos otec na syna znamená AD, chorý otec so všetkými dcérami chorými a synmi zdravými XD; pri recesívnej chorá dcéra zdravého otca znamená AR, chorí muži cez zdravé ženy bez prenosu otec na syn XR. Tretia otázka zachytí znaky, ktoré idú len jednou líniou, a tie stoja na okrajoch: len muži a od otca všetci synovia znamená Y, len od matky a obe pohlavia mitochondriálnu dedičnosť.",
+  "sirka": 720,
+  "nadpis": "TRI OTÁZKY K RODOKMEŇU",
+  "rady": [
+    [
+      {
+        "id": "q",
+        "nazov": "VYLUČOVANIE",
+        "text": [
+          "1 má chorý zdravých rodičov?",
+          "2 prejde znak z otca na syna?",
+          "3 ide len cez mužov alebo len od matky?"
+        ],
+        "trieda": "bx"
+      }
+    ],
+    [
+      {
+        "id": "y",
+        "nazov": "Y",
+        "text": [
+          "3 len muži, od otca",
+          "všetci synovia"
+        ],
+        "trieda": "bx-k",
+        "odkaz": "30_dedicnost_pohlavie#sec-30-5"
+      },
+      {
+        "id": "dom",
+        "nazov": "1 DOMINANTNÁ",
+        "text": [
+          "chorý má chorého rodiča,",
+          "každá generácia"
+        ],
+        "trieda": "bx-c",
+        "odkaz": "26_mendelizmus#sec-26-9"
+      },
+      {
+        "id": "rec",
+        "nazov": "1 RECESÍVNA",
+        "text": [
+          "chorý má zdravých rodičov,",
+          "preskakuje generácie"
+        ],
+        "trieda": "bx-c",
+        "odkaz": "26_mendelizmus#sec-26-9"
+      },
+      {
+        "id": "mt",
+        "nazov": "MITOCHONDRIE",
+        "text": [
+          "3 len od matky,",
+          "obe pohlavia"
+        ],
+        "trieda": "bx-k",
+        "odkaz": "11_mitochondrie#sec-11-6"
+      }
+    ],
+    [
+      {
+        "id": "ad",
+        "nazov": "AD",
+        "text": [
+          "2 otec → syn",
+          "áno"
+        ],
+        "trieda": "bx-m"
+      },
+      {
+        "id": "xd",
+        "nazov": "XD",
+        "text": [
+          "2 chorý otec →",
+          "dcéry všetky,",
+          "synovia nikto"
+        ],
+        "trieda": "bx-m",
+        "odkaz": "30_dedicnost_pohlavie#sec-30-5"
+      },
+      {
+        "id": "ar",
+        "nazov": "AR",
+        "text": [
+          "2 chorá dcéra",
+          "zdravého otca"
+        ],
+        "trieda": "bx-m"
+      },
+      {
+        "id": "xr",
+        "nazov": "XR",
+        "text": [
+          "2 chorí muži cez",
+          "zdravé ženy,",
+          "nikdy otec → syn"
+        ],
+        "trieda": "bx-m",
+        "odkaz": "30_dedicnost_pohlavie#sec-30-5"
+      }
+    ]
+  ],
+  "sipky": [
+    {
+      "od": "q",
+      "do": "y",
+      "popis": "3"
+    },
+    {
+      "od": "q",
+      "do": "dom",
+      "popis": "1 nie"
+    },
+    {
+      "od": "q",
+      "do": "rec",
+      "popis": "1 áno"
+    },
+    {
+      "od": "dom",
+      "do": "ad"
+    },
+    {
+      "od": "dom",
+      "do": "xd"
+    },
+    {
+      "od": "rec",
+      "do": "ar"
+    },
+    {
+      "od": "rec",
+      "do": "xr"
+    },
+    {
+      "od": "q",
+      "do": "mt",
+      "popis": "3"
+    }
+  ],
+  "pata": "Číslo pred textom = otázka, ktorá rozhodla. Typ, ktorému odporuje jeden pár rodič – dieťa, vypadne; ak ostanú dva, riziko sa počíta pre oba."
+}

@@ -1,0 +1,19 @@
+{
+  "titul": "Tri cesty horizontálneho prenosu génov u baktérií. Darca nesie gény v chromozóme alebo v plazmide. Pri transformácii príde k príjemcovi voľná DNA z prostredia, dlhá aspoň 500 nukleotidov, a príjemca musí byť kompetentný. Pri transdukcii DNA baktérie prenesie fág: všeobecná transdukcia hocijaký úsek, špecializovaná len gény pri mieste att. Pri konjugácii prejde DNA mostíkom medzi bunkami, ktoré spojí F pilus: z bunky F+ plazmid F, z kmeňa Hfr aj chromozóm. Príjemca má potom nový gén v chromozóme alebo v plazmide.",
+  "sirka": 720,
+  "rady": [
+    [ { "id": "d", "nazov": "DARCA", "text": ["gény v chromozóme", "alebo v plazmide"], "trieda": "bx-k" } ],
+    [ { "id": "v", "nazov": "VOĽNÁ DNA", "text": ["v prostredí, ≥ 500 nt;", "DNáza ju zničí"], "trieda": "bx-m" },
+      { "id": "f", "nazov": "DNA VO FÁGU", "text": ["fág zabalí", "DNA baktérie"], "trieda": "bx-m" },
+      { "id": "m", "nazov": "MOSTÍK", "text": ["F pilus spojí", "dve bunky"], "trieda": "bx-m" } ],
+    [ { "id": "tf", "nazov": "TRANSFORMÁCIA", "text": ["príjemca musí byť", "kompetentný"], "trieda": "bx-c", "odkaz": "#sec-43-4" },
+      { "id": "td", "nazov": "TRANSDUKCIA", "text": ["všeobecná: hocijaký úsek", "špecializovaná: gény pri att"], "trieda": "bx-c", "odkaz": "#sec-43-4" },
+      { "id": "kj", "nazov": "KONJUGÁCIA", "text": ["F+ → F−: plazmid F", "Hfr: aj chromozóm"], "trieda": "bx-c", "odkaz": "#sec-43-4" } ],
+    [ { "id": "p", "nazov": "PRÍJEMCA", "text": ["nový gén v chromozóme", "alebo v plazmide"], "trieda": "bx-k" } ]
+  ],
+  "sipky": [
+    { "od": "d", "do": "v" }, { "od": "d", "do": "f" }, { "od": "d", "do": "m" },
+    { "od": "v", "do": "tf" }, { "od": "f", "do": "td" }, { "od": "m", "do": "kj" },
+    { "od": "tf", "do": "p" }, { "od": "td", "do": "p" }, { "od": "kj", "do": "p" }
+  ]
+}

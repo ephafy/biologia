@@ -1,0 +1,25 @@
+{
+  "titul": "Mapa kapitoly 51. Hore málo molekúl hľadaného úseku DNA alebo RNA. Z nich vedú tri cesty: v skúmavke PCR s polymerázou Taq v cykloch troch teplôt (2 na n kópií), z RNA cDNA cez reverznú transkriptázu a v baktérii klonovanie s vektorom, selekciou, klonom a knižnicou. cDNA vstupuje do PCR ako RT-PCR a do klonovania na expresiu bielkoviny. Z PCR vedú varianty RT-PCR, qPCR, dPCR a ARMS; kópie z PCR aj z klonovania sa dajú prečítať Sangerovou metódou alebo sekvenovaním novej generácie (panel, exóm, genóm). Varianty aj sekvenovanie ústia do kliniky: je pôvodca tam, koľko ho je, ktorý variant pacient nesie a komu vzorka patrí.",
+  "sirka": 720,
+  "rady": [
+    [ { "id": "u", "nazov": "MÁLO MOLEKÚL · 51.1", "text": ["hľadaný úsek DNA alebo RNA"], "trieda": "bx-k", "odkaz": "#sec-51-1" } ],
+    [ { "id": "pcr", "nazov": "V SKÚMAVKE · 51.2", "text": ["PCR: Taq, tri teploty, 2ⁿ"], "trieda": "bx-c", "odkaz": "#sec-51-2" },
+      { "id": "cdna", "nazov": "Z RNA · 51.3", "text": ["reverzná transkriptáza", "→ cDNA bez intrónov"], "trieda": "bx-m", "odkaz": "#sec-51-3" },
+      { "id": "klon", "nazov": "V BAKTÉRII · 51.5", "text": ["vektor, selekcia,", "klon, knižnica"], "trieda": "bx-c", "odkaz": "#sec-51-5" } ],
+    [ { "id": "var", "nazov": "VARIANTY · 51.4", "text": ["RT-PCR, qPCR, dPCR,", "ARMS, multiplex"], "trieda": "bx-k", "odkaz": "#sec-51-4" },
+      { "id": "seq", "nazov": "PREČÍTAŤ · 51.6", "text": ["Sanger, NGS:", "panel, exóm, genóm"], "trieda": "bx-m", "odkaz": "#sec-51-6" } ],
+    [ { "id": "kl", "nazov": "KLINIKA · 51.7", "text": ["je tam? koľko? ktorý variant? kto?"], "trieda": "bx-k", "odkaz": "#sec-51-7" } ]
+  ],
+  "sipky": [
+    { "od": "u", "do": "pcr", "popis": "DNA" },
+    { "od": "u", "do": "cdna", "popis": "RNA" },
+    { "od": "u", "do": "klon" },
+    { "od": "cdna", "do": "pcr" },
+    { "od": "cdna", "do": "klon" },
+    { "od": "pcr", "do": "var" },
+    { "od": "pcr", "do": "seq", "popis": "kópie" },
+    { "od": "klon", "do": "seq" },
+    { "od": "var", "do": "kl" },
+    { "od": "seq", "do": "kl" }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "titul": "Začiatok prepisu u baktérie a u eukaryota. Vľavo baktéria: podjednotka σ s jadrom polymerázy tvorí holoenzým, ten nasadne na úsek −35 a pri úseku −10 otvorí DNA bez ATP; asi po desiatich nukleotidoch RNA σ odíde. Vpravo eukaryot: TFIID s podjednotkou TBP sadne na TATA box, TFIIB je most pre Pol II s TFIIF, potom prídu TFIIE a TFIIH; TFIIH spotrebuje ATP na otvorenie DNA a fosforyluje CTD, Pol II opustí promótor.",
+  "sirka": 720,
+  "nadpis": "KTO UKÁŽE POLYMERÁZE PROMÓTOR",
+  "rady": [
+    [ { "id": "b1", "nazov": "BAKTÉRIA: HOLOENZÝM", "text": ["jadro (2 α, β, β′, ω) + σ"], "trieda": "bx-c", "odkaz": "#sub-22-2-1" },
+      { "id": "e1", "nazov": "EUKARYOT: TFIID NA TATA", "text": ["podjednotka TBP ohne DNA"], "trieda": "bx-m", "odkaz": "#sub-22-2-2" } ],
+    [ { "id": "b2", "nazov": "σ ČÍTA −35 A −10", "text": ["holoenzým sadne na −35"], "trieda": "bx-c" },
+      { "id": "e2", "nazov": "TFIIB → Pol II + TFIIF", "text": ["TFIIB ako most"], "trieda": "bx-m" } ],
+    [ { "id": "b3", "nazov": "OTVORENIE PRI −10", "text": ["páry A–T, bez ATP"], "trieda": "bx-c" },
+      { "id": "e3", "nazov": "TFIIE A TFIIH", "text": ["XPB štiepi ATP a otvorí DNA"], "trieda": "bx-m" } ],
+    [ { "id": "b4", "nazov": "σ ODÍDE", "text": ["asi po 10 nukleotidoch RNA"], "trieda": "bx-k", "odkaz": "#sub-22-3-1" },
+      { "id": "e4", "nazov": "CTD FOSFORYLOVANÝ", "text": ["Pol II opustí promótor"], "trieda": "bx-k", "odkaz": "#sec-22-4" } ]
+  ],
+  "sipky": [
+    { "od": "b1", "do": "b2" },
+    { "od": "e1", "do": "e2" },
+    { "od": "b2", "do": "b3", "popis": "zatvorený → otvorený" },
+    { "od": "e2", "do": "e3" },
+    { "od": "b3", "do": "b4", "popis": "abortívna iniciácia" },
+    { "od": "e3", "do": "e4", "popis": "kináza TFIIH" }
+  ],
+  "pata": "Vľavo baktéria (σ), vpravo eukaryotická Pol II (všeobecné faktory); sivé = odchod z promótora."
+}

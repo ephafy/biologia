@@ -1,0 +1,15 @@
+{
+  "titul": "Mapa kapitoly o génovej terapii a genetických úpravách v medicíne. Hore genetická informácia ako liek: DNA, RNA, upravená bunka alebo vírus. Pod ňou tri vetvy podľa cieľa zásahu. Prvá, vlastný chybný gén pacienta (sekcie 54.2 až 54.5): čo sa v bunke zmení – doplniť, utlmiť, upraviť alebo pridať gén –, čím sa gén dopraví (vektor), kde sa bunka upraví (ex vivo alebo in vivo) a RNA lieky, ktoré DNA nemenia. Druhá, cudzí cieľ (54.6 a 54.7): vakcína nesie antigén alebo jeho gén, proti nádoru pôsobí onkolytický vírus a CAR-T lymfocyt. Tretia, plod (54.8): liek matke cez placentu, transfúzia či operácia plodu a génová terapia in utero, zatiaľ len vo výskume. Všetky vetvy ústia do spoločného rámčeka: nič z toho nemení pohlavné bunky, zmena sa na deti neprenesie.",
+  "sirka": 720,
+  "rady": [
+    [ { "id": "g", "nazov": "GENETICKÁ INFORMÁCIA AKO LIEK", "text": ["DNA, RNA, upravená bunka alebo vírus"], "trieda": "bx-k" } ],
+    [ { "id": "v", "nazov": "VLASTNÝ GÉN · 54.2–54.5", "text": ["čo: doplniť, utlmiť, upraviť, pridať", "čím: vektor", "kde: ex vivo, in vivo", "RNA lieky: DNA ostáva"], "trieda": "bx-c", "odkaz": "#sec-54-2" },
+      { "id": "c", "nazov": "CUDZÍ CIEĽ · 54.6–54.7", "text": ["vakcína: antigén alebo jeho gén", "nádor: onkolytický vírus,", "CAR-T lymfocyt"], "trieda": "bx-m", "odkaz": "#sec-54-6" },
+      { "id": "p", "nazov": "PLOD · 54.8", "text": ["liek matke cez placentu", "transfúzia, operácia plodu", "génová in utero: výskum"], "trieda": "bx-k", "odkaz": "#sec-54-8" } ],
+    [ { "id": "s", "nazov": "LEN SOMATICKÉ BUNKY", "text": ["nič z toho nemení pohlavné bunky,", "zmena sa na deti neprenesie"], "trieda": "bx-k", "odkaz": "#sec-54-2" } ]
+  ],
+  "sipky": [
+    { "od": "g", "do": "v" }, { "od": "g", "do": "c" }, { "od": "g", "do": "p" },
+    { "od": "v", "do": "s" }, { "od": "c", "do": "s" }, { "od": "p", "do": "s" }
+  ]
+}

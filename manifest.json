@@ -1,0 +1,17 @@
+{
+  "name": "BIOLA — lekárska biológia a genetika",
+  "short_name": "BIOLA",
+  "description": "Poznámky z lekárskej biológie a genetiky pre študentov medicíny: bunka, dedičnosť, mutácie, genetika človeka a molekulové metódy. Funguje aj offline.",
+  "lang": "sk",
+  "start_url": "index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f3f2f2",
+  "theme_color": "#a1306e",
+  "icons": [
+    { "src": "assets/img/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/img/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "titul": "Mapa kapitoly 8. Endoplazmatické retikulum má membránu s enzýmami a uzavretý lúmen. Membrána slúži lipidom, steroidom a premene liekov, lúmen ukladá vápnik. Ribozóm s bielkovinou, ktorá nesie signálnu sekvenciu, sa pripojí k membráne a bielkovina sa v lúmene zloží a skontroluje.",
+  "sirka": 720,
+  "nadpis": "ČO KTORÁ PRÁCA POTREBUJE",
+  "rady": [
+    [ { "id": "mem", "nazov": "MEMBRÁNA ER · 8.2", "text": ["lipidy, steroidy, premena liekov"], "trieda": "bx-k", "odkaz": "#sec-8-2" },
+      { "id": "rib", "nazov": "RIBOZÓM · 8.4", "text": ["spája aminokyseliny"], "trieda": "bx-m", "odkaz": "#sec-8-4" } ],
+    [ { "id": "lum", "nazov": "LÚMEN ER · 8.3", "text": ["sklad vápnika"], "trieda": "bx-k", "odkaz": "#sec-8-3" },
+      { "id": "adr", "nazov": "ADRESA · 8.5", "text": ["signálna sekvencia a SRP"], "trieda": "bx-m", "odkaz": "#sec-8-5" } ],
+    [ { "id": "kon", "nazov": "SKLADANIE A KONTROLA · 8.6", "text": ["cukor, tvar, rozklad chybných"], "trieda": "bx-c", "odkaz": "#sec-8-6" } ]
+  ],
+  "sipky": [
+    { "od": "mem", "do": "lum", "popis": "uzatvára" },
+    { "od": "rib", "do": "adr" },
+    { "od": "lum", "do": "kon", "popis": "priestor" },
+    { "od": "adr", "do": "kon", "popis": "bielkovina" }
+  ],
+  "pata": "Vľavo to, čo má každé ER, vpravo to, čo pridá ribozóm."
+}

@@ -1,0 +1,20 @@
+{
+  "titul": "Mapa kapitoly 30. Hore dvojica gonozómov: X s 900 až 1 400 génmi, ktorý má muž len raz, a menší Y s génom SRY a heterochromatínom Yq12. Z nej vychádzajú tri úlohy: určiť pohlavie (SRY spustí SOX9 a semenník, poruchy sú DSD), vyrovnať dávku (žena náhodne vypne jeden X a je mozaikou) a dediť sa podľa pohlavia (X-viazaná recesívna a dominantná, Y-viazaná). Vyrovnanie dávky vidno v mikroskope ako Barrovo teliesko, dedičnosť v chorobách: hemofília, farbocit, Alportov syndróm.",
+  "sirka": 720,
+  "rady": [
+    [ { "id": "xy", "nazov": "GONOZÓMY X A Y · 30.1", "text": ["X: veľa génov, muž ho má raz", "Y: SRY, heterochromatín Yq12"], "trieda": "bx-k", "odkaz": "#sec-30-1" } ],
+    [ { "id": "poh", "nazov": "URČIŤ POHLAVIE · 30.2", "text": ["SRY → SOX9 → semenník", "poruchy: DSD"], "trieda": "bx-c", "odkaz": "#sec-30-2" },
+      { "id": "dav", "nazov": "VYROVNAŤ DÁVKU · 30.3", "text": ["žena vypne jeden X", "náhodne → mozaika"], "trieda": "bx-m", "odkaz": "#sec-30-3" },
+      { "id": "ded", "nazov": "DEDIŤ SA · 30.5", "text": ["XR, XD, Y-viazaná", "otec → X dcéram, Y synom"], "trieda": "bx-c", "odkaz": "#sec-30-5" } ],
+    [ { "id": "bar", "nazov": "V MIKROSKOPE · 30.4", "text": ["Barrovo teliesko", "počet X − 1"], "trieda": "bx-m", "odkaz": "#sec-30-4" },
+      { "id": "chor", "nazov": "V CHOROBÁCH · 30.6", "text": ["hemofília, farbocit", "Alportov syndróm"], "trieda": "bx-k", "odkaz": "#sec-30-6" } ]
+  ],
+  "sipky": [
+    { "od": "xy", "do": "poh" },
+    { "od": "xy", "do": "dav" },
+    { "od": "xy", "do": "ded" },
+    { "od": "dav", "do": "bar", "popis": "vidno" },
+    { "od": "ded", "do": "chor" }
+  ],
+  "pata": "Os knihy: molekula → bunka → dedičnosť → porucha → dôkaz a zásah."
+}

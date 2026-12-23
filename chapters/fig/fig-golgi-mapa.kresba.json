@@ -1,0 +1,24 @@
+{
+  "titul": "Mapa kapitoly 9. Vezikula prinesie náklad z endoplazmatického retikula do Golgiho komplexu. Ten ho cestou od cis strany k trans strane upraví a v trans sieti roztriedi do troch smerov: do lyzozómu, na stálu sekréciu a do zásoby na riadenú sekréciu. Membrána, ktorá pri sekrécii pribudla na povrchu, sa vracia späť.",
+  "sirka": 720,
+  "nadpis": "CESTA NÁKLADU OD ER K CIEĽU",
+  "rady": [
+    [ { "id": "vez", "nazov": "VEZIKULA · 9.2", "text": ["obal vyberie náklad", "Rab a SNARE nájdu cieľ"], "trieda": "bx-m", "odkaz": "#sec-9-2" } ],
+    [ { "id": "gk", "nazov": "GOLGIHO KOMPLEX · 9.3", "text": ["stĺpec cisterien", "cis strana → trans strana"], "trieda": "bx-c", "odkaz": "#sec-9-3" },
+      { "id": "upr", "nazov": "ÚPRAVY · 9.4", "text": ["cukry, sulfát, štiepenie", "značka M6P"], "trieda": "bx-c", "odkaz": "#sec-9-4" } ],
+    [ { "id": "lyz", "nazov": "DO LYZOZÓMU · 9.5", "text": ["náklad so značkou M6P"], "trieda": "bx-k", "odkaz": "#sec-9-5" },
+      { "id": "kon", "nazov": "STÁLA SEKRÉCIA · 9.5", "text": ["bez signálu, bez prestávky"], "trieda": "bx-k", "odkaz": "#sec-9-5" },
+      { "id": "reg", "nazov": "RIADENÁ SEKRÉCIA · 9.5", "text": ["zásoba čaká na Ca²⁺"], "trieda": "bx-k", "odkaz": "#sec-9-5" } ],
+    [ { "id": "nav", "nazov": "NÁVRAT MEMBRÁNY · 9.6", "text": ["endocytóza vyrovná exocytózu"], "trieda": "bx-m", "odkaz": "#sec-9-6" } ]
+  ],
+  "sipky": [
+    { "od": "vez", "do": "gk", "popis": "náklad z ER" },
+    { "od": "gk", "do": "upr", "popis": "v cisternách" },
+    { "od": "gk", "do": "lyz" },
+    { "od": "gk", "do": "kon", "popis": "trans sieť triedi" },
+    { "od": "gk", "do": "reg" },
+    { "od": "kon", "do": "nav" },
+    { "od": "reg", "do": "nav", "popis": "membrána navyše" }
+  ],
+  "pata": "Poradie sekcií sleduje jednu bielkovinu: prenos, stanica, úprava, triedenie, návrat membrány."
+}

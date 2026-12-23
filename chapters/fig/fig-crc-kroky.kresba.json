@@ -1,0 +1,18 @@
+{
+  "titul": "Kroky od epitelu ku karcinómu hrubého čreva. Normálny epitel krýpt sa po strate APC zmení na malý adenóm (polyp) s klonom, ktorý sa delí viac; mutácia KRAS sprevádza rast adenómu; strata úseku 18q (kandidáti SMAD4 a DCC) a napokon TP53 vedie ku karcinómu, ktorý prerazí bazálnu laminu a cez lymfu a krv založí metastázy. Päta: popri krokoch genóm skoro stráca metyl a metylácia promótorov postupne pribúda; poradie je model – serátna dráha ide cez BRAF a umlčaný MLH1.",
+  "sirka": 720,
+  "rady": [
+    [ { "id": "e", "nazov": "NORMÁLNY EPITEL", "text": ["krypty hrubého čreva"], "trieda": "bx-k" },
+      { "id": "a1", "nazov": "MALÝ ADENÓM", "text": ["polyp, klon sa delí viac"], "trieda": "bx-m" },
+      { "id": "a2", "nazov": "VÄČŠÍ ADENÓM", "text": ["klon rastie rýchlejšie"], "trieda": "bx-m" } ],
+    [ { "id": "k", "nazov": "KARCINÓM", "text": ["prerazí bazálnu laminu"], "trieda": "bx-c" },
+      { "id": "m", "nazov": "METASTÁZY", "text": ["lymfou a krvou"], "trieda": "bx-c" } ]
+  ],
+  "sipky": [
+    { "od": "e", "do": "a1", "popis": "strata APC" },
+    { "od": "a1", "do": "a2", "popis": "mutácia KRAS" },
+    { "od": "a2", "do": "k", "popis": "strata 18q (SMAD4, DCC), TP53" },
+    { "od": "k", "do": "m" }
+  ],
+  "pata": "Popri krokoch genóm skoro stráca metyl a metylácia promótorov pribúda; poradie je model – serátna dráha ide cez BRAF a umlčaný MLH1."
+}

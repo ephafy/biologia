@@ -1,0 +1,25 @@
+{
+  "titul": "Mapa kapitoly 39. Horný rad: štyri úlohy laboratória v poradí, v akom sa robia – získať metafázy (fytohemaglutinín, kolcemid, hypotonický KCl), rozoznať chromozómy (dĺžka, centroméra, pruhy G, Q, R, C a NOR), zapísať nález podľa ISCN a poznať hranicu metódy (pod 5–10 Mb karyotyp nevidí). Dolný rad: pod každou úlohou prípad, keď sama nestačí – bez živých buniek nastúpi mikročip, neznámy malý fragment určí viacfarebný karyotyp SKY, dve bunkové línie mozaiky zapíše lomka s počtom buniek a vyváženú prestavbu mikročip nevidí, preto ju hľadá karyotyp.",
+  "sirka": 720,
+  "nadpis": "ZO VZORKY K NÁLEZU",
+  "rady": [
+    [ { "id": "zis", "nazov": "ZÍSKAŤ · 39.2", "text": ["fytohemaglutinín,", "kolcemid, KCl"], "trieda": "bx-m", "odkaz": "#sec-39-2" },
+      { "id": "roz", "nazov": "ROZOZNAŤ · 39.3", "text": ["dĺžka, centroméra,", "pruhy"], "trieda": "bx-m", "odkaz": "#sec-39-3" },
+      { "id": "zap", "nazov": "ZAPÍSAŤ · 39.4", "text": ["ISCN: 47,XX,+21,", "miesto 7q31.2"], "trieda": "bx-m", "odkaz": "#sec-39-4" },
+      { "id": "hra", "nazov": "HRANICA · 39.5", "text": ["pod 5–10 Mb", "karyotyp nevidí"], "trieda": "bx-m", "odkaz": "#sec-39-5" } ],
+    [ { "id": "zlz", "nazov": "BEZ ŽIVÝCH BUNIEK", "text": ["kultúra nevyrastie:", "mikročip"], "trieda": "bx-k", "odkaz": "#sec-39-5" },
+      { "id": "zlr", "nazov": "NEZNÁMY FRAGMENT", "text": ["pruhy nestačia:", "SKY"], "trieda": "bx-k", "odkaz": "#sec-39-5" },
+      { "id": "zlp", "nazov": "DVE LÍNIE BUNIEK", "text": ["mozaika: lomka", "a počet buniek"], "trieda": "bx-k", "odkaz": "#sec-39-4" },
+      { "id": "zlh", "nazov": "VYVÁŽENÁ PRESTAVBA", "text": ["mikročip ju nevidí:", "karyotyp"], "trieda": "bx-k", "odkaz": "#sec-39-6" } ]
+  ],
+  "sipky": [
+    { "od": "zis", "do": "roz" },
+    { "od": "roz", "do": "zap" },
+    { "od": "zap", "do": "hra" },
+    { "od": "zis", "do": "zlz", "popis": "nestačí", "styl": "arwd" },
+    { "od": "roz", "do": "zlr", "popis": "nestačí", "styl": "arwd" },
+    { "od": "zap", "do": "zlp", "popis": "zložitejší", "styl": "arwd" },
+    { "od": "hra", "do": "zlh", "popis": "aj čip má hranicu", "styl": "arwd" }
+  ],
+  "pata": "Kedy ktorú metódu zvoliť, zhŕňa 39.6."
+}

@@ -1,0 +1,22 @@
+{
+  "titul": "Mapa kapitoly 21. Hore princíp: každá nová dvojzávitnica má jedno staré a jedno nové vlákno. Pod ním štyri úlohy, ktoré musí kopírovanie vyriešiť: kde začať (počiatky a licencovanie, 21.2), ako predĺžiť reťazec (primer, smer 5′→3′, korektúra, 21.3), ako skopírovať dve opačné vlákna (vedúce a oneskorené, 21.4) a čo s koncami (telomeráza, 21.5). Dole lieky, ktoré kopírovanie zastavia: vezmú stavebné látky alebo zasiahnu reťazec, matricu či topoizomerázu (21.6).",
+  "sirka": 720,
+  "nadpis": "ČO MUSÍ KOPÍROVANIE DNA VYRIEŠIŤ?",
+  "rady": [
+    [ { "id": "semi", "nazov": "PRINCÍP · 21.1", "text": ["semikonzervatívne:", "jedno staré + jedno nové vlákno"], "trieda": "bx-k", "odkaz": "#sec-21-1" } ],
+    [ { "id": "zac", "nazov": "ZAČAŤ · 21.2", "text": ["počiatky, licencovanie,", "každý raz za cyklus"], "trieda": "bx-c", "odkaz": "#sec-21-2" },
+      { "id": "pred", "nazov": "PREDĹŽIŤ · 21.3", "text": ["primer, smer 5′→3′,", "korektúra"], "trieda": "bx-c", "odkaz": "#sec-21-3" },
+      { "id": "vla", "nazov": "DVE VLÁKNA · 21.4", "text": ["vedúce plynulo,", "oneskorené po kúskoch"], "trieda": "bx-c", "odkaz": "#sec-21-4" },
+      { "id": "kon", "nazov": "KONCE · 21.5", "text": ["telomeráza", "predĺži teloméru"], "trieda": "bx-c", "odkaz": "#sec-21-5" } ],
+    [ { "id": "lie", "nazov": "LIEK ZASTAVÍ KOPÍROVANIE · 21.6", "text": ["vezme stavebné látky alebo zasiahne", "reťazec, matricu či topoizomerázu"], "trieda": "bx-m", "odkaz": "#sec-21-6" } ]
+  ],
+  "sipky": [
+    { "od": "semi", "do": "zac" },
+    { "od": "semi", "do": "pred" },
+    { "od": "semi", "do": "vla" },
+    { "od": "semi", "do": "kon" },
+    { "od": "pred", "do": "lie", "styl": "arwd" },
+    { "od": "vla", "do": "lie", "styl": "arwd" }
+  ],
+  "pata": "Čo zlyhá v úlohe, je porucha; kde zasiahne liek, je liečba."
+}

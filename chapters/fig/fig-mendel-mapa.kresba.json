@@ -1,0 +1,21 @@
+{
+  "titul": "Mapa kapitoly 26. Horný rad sú tri kroky predpovede: čo rodič nesie (dve alely na lokuse, 26.2), čo dá do gaméty (jednu alelu, segregácia a nezávislá kombinovateľnosť, 26.3) a ako sa genotyp prejaví ako znak (vzťah aliel, penetrancia a expresivita, 26.4 a 26.7). Dolný rad: ako sa genotyp skrytý za dominantným znakom zistí testovacím krížením (26.6), kedy pomery nevyjdú – väzba, letálna alela, polygénový znak (26.5) – a ako sa z krokov vypočíta riziko pre dieťa pri dominantnej a recesívnej chorobe (26.8, 26.9).",
+  "sirka": 720,
+  "nadpis": "OD RODIČOV K ZNAKU DIEŤAŤA",
+  "rady": [
+    [ { "id": "nesie", "nazov": "ČO RODIČ NESIE · 26.2", "text": ["dve alely na lokuse:", "AA, Aa alebo aa"], "trieda": "bx-m", "odkaz": "#sec-26-2" },
+      { "id": "gameta", "nazov": "ČO DÁ DO GAMÉTY · 26.3", "text": ["jednu alelu z páru;", "gény nezávisle"], "trieda": "bx-m", "odkaz": "#sec-26-3" },
+      { "id": "znak", "nazov": "AKO SA PREJAVÍ · 26.4, 26.7", "text": ["vzťah aliel,", "penetrancia, expresivita"], "trieda": "bx-m", "odkaz": "#sec-26-4" } ],
+    [ { "id": "test", "nazov": "ZISTIŤ GENOTYP · 26.6", "text": ["testovacie kríženie,", "rodokmeň, DNA"], "trieda": "bx-k", "odkaz": "#sec-26-6" },
+      { "id": "odchylka", "nazov": "KEDY POMER NEVYJDE · 26.5", "text": ["väzba, letálna alela,", "polygénový znak"], "trieda": "bx-k", "odkaz": "#sec-26-5" },
+      { "id": "riziko", "nazov": "RIZIKO PRE DIEŤA · 26.8, 26.9", "text": ["súčin a súčet;", "AD 50 %, AR 25 %"], "trieda": "bx-c", "odkaz": "#sec-26-9" } ]
+  ],
+  "sipky": [
+    { "od": "nesie", "do": "gameta", "popis": "meióza" },
+    { "od": "gameta", "do": "znak", "popis": "oplodnenie" },
+    { "od": "nesie", "do": "test", "popis": "skrytá alela?" },
+    { "od": "gameta", "do": "odchylka", "popis": "pomer sa zmení" },
+    { "od": "znak", "do": "riziko", "popis": "pravdepodobnosť" }
+  ],
+  "pata": "Genotypy sa štiepia podľa meiózy; fenotyp a riziko z nich vypočíta pravdepodobnosť."
+}

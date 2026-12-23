@@ -1,0 +1,128 @@
+{
+  "titul": "Štyri genetické vakcíny podľa toho, kto vyrobí antigén; štvrtá, DNA vakcína, sa zatiaľ skúša. Rekombinantná podjednotková vakcína: gén antigénu sa vloží do kvasinky, ktorá antigén vyrobí vo výrobe; vpichne sa len vyčistená bielkovina, napríklad povrchový antigén vírusu hepatitídy B alebo VLP z bielkoviny L1 papilomavírusu, a vakcína sama nie je geneticky modifikovaný organizmus. Vektorová vakcína: vpichne sa adenovírus, ktorý sa nemnoží, s génom antigénu, napríklad ChAdOx1 alebo Ad26 s génom bielkoviny spike; antigén vyrobí bunka očkovaného. mRNA vakcína: vpichne sa mRNA s kódom antigénu v lipidovej nanočastici, s upravenou bázou N1-metylpseudouridínom; antigén podľa nej prechodne vyrába bunka očkovaného a mRNA sa rozloží. DNA vakcína: vpichne sa plazmid s génom antigénu, najlepšie do kostrového svalu, často s elektroporáciou; antigén vyrobí bunka očkovaného podľa génu z plazmidu. Vo všetkých štyroch prípadoch imunitný systém uvidí antigén bez choroby.",
+  "sirka": 900,
+  "rady": [
+    [
+      {
+        "id": "r",
+        "nazov": "REKOMBINANTNÁ",
+        "text": [
+          "vpichne sa bielkovina:",
+          "HBsAg, VLP z L1 (HPV)"
+        ],
+        "trieda": "bx-k"
+      },
+      {
+        "id": "v",
+        "nazov": "VEKTOROVÁ",
+        "text": [
+          "adenovírus, ktorý sa nemnoží,",
+          "s génom antigénu",
+          "(ChAdOx1, Ad26: spike)"
+        ],
+        "trieda": "bx-m"
+      },
+      {
+        "id": "m",
+        "nazov": "mRNA",
+        "text": [
+          "mRNA s kódom antigénu v LNP",
+          "(N1-metylpseudouridín)"
+        ],
+        "trieda": "bx-c"
+      },
+      {
+        "id": "d",
+        "nazov": "DNA (SKÚŠA SA)",
+        "text": [
+          "plazmid s génom antigénu,",
+          "vpich do svalu, elektroporácia"
+        ],
+        "trieda": "bx"
+      }
+    ],
+    [
+      {
+        "id": "r2",
+        "nazov": "ANTIGÉN VYROBÍ",
+        "text": [
+          "kvasinka vo výrobe;",
+          "vakcína nie je GMO"
+        ],
+        "trieda": "bx-k"
+      },
+      {
+        "id": "v2",
+        "nazov": "ANTIGÉN VYROBÍ",
+        "text": [
+          "bunka očkovaného",
+          "podľa génu z vektora"
+        ],
+        "trieda": "bx-m"
+      },
+      {
+        "id": "m2",
+        "nazov": "ANTIGÉN VYROBÍ",
+        "text": [
+          "bunka očkovaného, prechodne;",
+          "mRNA sa rozloží"
+        ],
+        "trieda": "bx-c"
+      },
+      {
+        "id": "d2",
+        "nazov": "ANTIGÉN VYROBÍ",
+        "text": [
+          "bunka očkovaného",
+          "podľa génu z plazmidu"
+        ],
+        "trieda": "bx"
+      }
+    ],
+    [
+      {
+        "id": "i",
+        "nazov": "IMUNITA VIDÍ ANTIGÉN BEZ CHOROBY",
+        "text": [
+          "vakcína nenesie patogén schopný vyvolať chorobu"
+        ],
+        "trieda": "bx-k",
+        "odkaz": "#sec-54-6"
+      }
+    ]
+  ],
+  "sipky": [
+    {
+      "od": "r",
+      "do": "r2"
+    },
+    {
+      "od": "v",
+      "do": "v2"
+    },
+    {
+      "od": "m",
+      "do": "m2"
+    },
+    {
+      "od": "d",
+      "do": "d2"
+    },
+    {
+      "od": "r2",
+      "do": "i"
+    },
+    {
+      "od": "v2",
+      "do": "i"
+    },
+    {
+      "od": "m2",
+      "do": "i"
+    },
+    {
+      "od": "d2",
+      "do": "i"
+    }
+  ]
+}

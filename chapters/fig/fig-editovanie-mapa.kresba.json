@@ -1,0 +1,22 @@
+{
+  "titul": "Mapa kapitoly 55. Každý editor genómu má adresu, ktorá nájde miesto – bielkovinu (ZFN, TALEN) alebo vodiacu RNA (Cas9, Cas13) –, a efektor, ktorý tam niečo urobí. Podľa toho, čo efektor urobí s cieľom, sa kapitola delí na štyri vetvy: zlom oboch vlákien, po ktorom výsledok určí oprava (knock-out cez NHEJ, knock-in cez HDR s donorom); väzba bez strihu, ktorá mení prepis (CRISPRi, CRISPRa, epigenómové editovanie); zámena bázy bez zlomu (base a prime editing); a zásah do RNA namiesto DNA (Cas13). Pod všetkými vetvami je spoločné riziko: necielené zásahy a spôsoby, ako ich zmenšiť.",
+  "sirka": 720,
+  "rady": [
+    [ { "id": "a", "nazov": "ADRESA · 55.2", "text": ["bielkovina: ZFN, TALEN", "vodiaca RNA: Cas9, Cas13"], "trieda": "bx-m", "odkaz": "#sec-55-2" } ],
+    [ { "id": "z", "nazov": "ZLOM · 55.3", "text": ["oprava rozhodne:", "knock-out, knock-in"], "trieda": "bx-c", "odkaz": "#sec-55-3" },
+      { "id": "v", "nazov": "VÄZBA · 55.4", "text": ["prepis ↓ alebo ↑,", "značky chromatínu"], "trieda": "bx", "odkaz": "#sec-55-4" },
+      { "id": "b", "nazov": "BÁZA · 55.5", "text": ["base a prime editing", "bez zlomu"], "trieda": "bx", "odkaz": "#sec-55-5" },
+      { "id": "r", "nazov": "RNA · 55.6", "text": ["Cas13 štiepi RNA,", "DNA ostáva"], "trieda": "bx", "odkaz": "#sec-55-6" } ],
+    [ { "id": "n", "nazov": "NECIELENÉ ZÁSAHY · 55.7", "text": ["off-target, veľké delécie", "presnejší enzým, párové nikázy, krátke pôsobenie"], "trieda": "bx-k", "odkaz": "#sec-55-7" } ]
+  ],
+  "sipky": [
+    { "od": "a", "do": "z" },
+    { "od": "a", "do": "v" },
+    { "od": "a", "do": "b" },
+    { "od": "a", "do": "r" },
+    { "od": "z", "do": "n", "styl": "arwd" },
+    { "od": "v", "do": "n", "styl": "arwd" },
+    { "od": "b", "do": "n", "styl": "arwd" },
+    { "od": "r", "do": "n", "styl": "arwd" }
+  ]
+}

@@ -1,0 +1,1910 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>24 · Epigenetika: metylácia DNA, históny a imprinting</title>
+<script>/* stránka v náhľade (assets/js/peek.js) — skryť hlavičku skôr, než sa vykreslí */if(/[?&]embed=/.test(location.search))document.documentElement.classList.add("pk-embed")</script>
+<script>/* pri F5/Späť ukázať stránku až na obnovenej pozícii (peek.js odkryje; poistka 2 s) */(function(){try{var h=document.documentElement,n=performance.getEntriesByType("navigation")[0],t=n&&n.type,s=location.search;if(/[?&]y=[1-9]/.test(s)||(!/[?&]embed=/.test(s)&&(t==="reload"||t==="back_forward")&&parseInt(sessionStorage.getItem("pk-y:"+location.pathname),10)>0)){h.classList.add("pk-restoring");setTimeout(function f(){if(/(^|\s)pf-wait-/.test(h.className)&&performance.now()<6000)return setTimeout(f,100);h.classList.remove("pk-restoring")},2000)}}catch(e){}})()</script>
+<script>/* úvodné načítanie (assets/js/peek.js): pf-intro vždy (okrem náhľadu, maximalizácie z náhľadu ?ni=1 a zníženého pohybu); pf-mid, keď sa kapitola otvára uprostred (F5/Späť na uloženej pozícii, ?y=, odkaz na sekciu) */(function(){try{var h=document.documentElement,s=location.search,n=performance.getEntriesByType("navigation")[0],t=n&&n.type;if(/[?&](embed|ni)=/.test(s)||(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches))return;h.classList.add("pf-intro");if(/[?&]y=[1-9]/.test(s)||location.hash.length>1||((t==="reload"||t==="back_forward")&&parseInt(sessionStorage.getItem("pk-y:"+location.pathname),10)>0))h.classList.add("pf-mid");setTimeout(function(){h.classList.remove("pf-intro","pf-hero","pf-go","pf-mid")},8000)}catch(e){}})()</script>
+<script>/* skrytý bočný obsah (assets/js/toc-collapse.js) — zapnúť pred vykreslením, nech stránka neblikne */try{if(localStorage.getItem("pf-toc-collapsed")==="1")document.documentElement.classList.add("toc-collapsed")}catch(e){}</script>
+
+<script src="../assets/js/view-early.js"></script>
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/SourceSerif4Variable-Roman.ttf.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/SourceSerif4Variable-Italic.ttf.woff2">
+<link rel="stylesheet" href="../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../assets/styles/site.css">
+<link rel="stylesheet" href="../assets/styles/glossary.css">
+<link rel="stylesheet" href="../assets/styles/view-toggle.css">
+<style>
+/* ══ Broadsheet — design-system tokens ══════════════════════════════════ */
+:root{
+  /* plocha stránky · okno nad stránkou · písmo na akcentovej ploche (tmavé hodnoty: tools/tmavy.js) */
+  --paper:#fff; --raised:#fff; --on-accent:#fff;
+  --color-bg:#f3f2f2;
+  --color-surface:#eae9e9;
+  --color-text:#201e1d;
+  --color-accent:#0088b0;
+  --color-accent-2:#d6006c;
+  --color-divider:color-mix(in srgb,var(--color-text) 16%,transparent);
+
+  --color-neutral-100:#f8f4f4; --color-neutral-200:#eae7e7; --color-neutral-300:#d7d3d3;
+  --color-neutral-400:#bab6b6; --color-neutral-500:#9b9797; --color-neutral-600:#7d7979;
+  --color-neutral-700:#605d5d; --color-neutral-800:#444141; --color-neutral-900:#2d2b2b;
+
+  --color-accent-100:#e9f8ff; --color-accent-200:#cbeeff; --color-accent-300:#99e0ff;
+  --color-accent-400:#62c5ee; --color-accent-500:#38a6cf; --color-accent-600:#1186ac;
+  --color-accent-700:#006786; --color-accent-800:#004961; --color-accent-900:#0a303e;
+
+  --color-accent-2-100:#fff1f4; --color-accent-2-200:#ffdee6; --color-accent-2-300:#ffc0d0;
+  --color-accent-2-400:#ff90b1; --color-accent-2-500:#ff458e; --color-accent-2-600:#d82071;
+  --color-accent-2-700:#aa0b56; --color-accent-2-800:#790e3d; --color-accent-2-900:#4b1528;
+
+  --color-process-yellow:#edbb00;
+
+  --font-heading:"Source Serif 4",system-ui,serif;
+  --font-heading-weight:600;
+  --font-body:"Source Serif 4",system-ui,serif;
+  --font-mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+
+  --space-1:5px; --space-2:10px; --space-3:15px; --space-4:20px; --space-6:30px; --space-8:40px;
+  --radius-sm:1px; --radius-md:2px; --radius-lg:4px;
+
+  --shadow-sm:0 1px 2px color-mix(in srgb,rgb(45,43,43) 14%,transparent);
+  --shadow-md:0 3px 10px color-mix(in srgb,rgb(45,43,43) 16%,transparent);
+  --shadow-lg:0 12px 32px color-mix(in srgb,rgb(45,43,43) 22%,transparent);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--color-text);font-family:var(--font-body);
+  font-size:calc(15px*var(--z,1));line-height:1.55;font-weight:400;padding:0}
+h1,h2,h3,h4,h5,h6{font-family:var(--font-heading);font-weight:var(--font-heading-weight);
+  line-height:1.12;letter-spacing:-0.015em;margin:0 0 var(--space-2)}
+p{margin:0 0 var(--space-3)}
+a{color:var(--color-accent);text-underline-offset:3px}
+img{display:block;max-width:100%}
+figure{margin:0}
+figcaption{font-size:calc(11px*var(--z,1));margin-top:var(--space-1);
+  color:color-mix(in srgb,var(--color-text) 55%,transparent)}
+.text-muted{color:color-mix(in srgb,var(--color-text) 55%,transparent)}
+:focus{outline:none}
+:focus-visible{outline:2px solid var(--color-accent);outline-offset:2px}
+::selection{background:color-mix(in srgb,var(--color-accent) 30%,transparent)}
+.hr{height:1px;border:0;margin:var(--space-4) 0;background:var(--color-divider)}
+
+/* — tables — */
+.table{width:100%;border-collapse:collapse;font-size:calc(14px*var(--z,1))}
+.table th{text-align:left;font-size:calc(11px*var(--z,1));letter-spacing:0.08em;text-transform:uppercase;
+  color:color-mix(in srgb,var(--color-text) 60%,transparent);
+  padding:var(--space-2);border-bottom:1px solid var(--color-divider)}
+.table td{padding:var(--space-2);
+  border-bottom:1px solid color-mix(in srgb,var(--color-text) 8%,transparent)}
+.table tbody tr:hover{background:color-mix(in srgb,var(--color-text) 4%,transparent)}
+
+/* — tags — */
+.tag{display:inline-flex;align-items:center;font-size:calc(11px*var(--z,1));letter-spacing:0.02em;
+  padding:3px 10px;border-radius:calc(var(--radius-md)*0.75)}
+.tag-accent{background:var(--color-accent-100);color:var(--color-accent-800)}
+.tag-accent-2{background:var(--color-accent-2-100);color:var(--color-accent-2-800)}
+.tag-neutral{background:var(--color-neutral-100);color:var(--color-neutral-800)}
+
+/* — the plate numeral: three process inks, no black plate — */
+.cmyk-num{--cmyk-num-ground:var(--color-bg);position:relative;width:fit-content;
+  line-height:0.9;font-feature-settings:"pnum" 1;
+  padding:0.12em;margin:-0.12em}
+.cmyk-num .paper{color:var(--color-bg);
+  text-shadow:0.036em 0.025em 0 var(--color-bg),-0.031em -0.023em 0 var(--color-bg)}
+.cmyk-num .plate{position:absolute;inset:0.12em;mix-blend-mode:multiply}
+.cmyk-num .plate-c{color:var(--color-accent)}
+.cmyk-num .plate-m{color:var(--color-accent-2);translate:0.036em 0.025em}
+.cmyk-num .plate-y{color:var(--color-process-yellow);translate:-0.031em -0.023em}
+
+/* ══ doc-page — the printed sheet ═══════════════════════════════════════ */
+.page{--color-bg:var(--paper);margin:0 auto;background:var(--paper);
+  padding:50px;box-shadow:none;border:0;
+  font-size:calc(13.5px*var(--z,1));line-height:1.42;text-wrap:pretty}
+.page p{margin:0 0 6px;orphans:3;widows:3}
+.page ul,.page ol{margin:0 0 6px;padding-left:15px}
+.page li{margin:0 0 2px;orphans:3;widows:3}
+.page table.table{font-size:calc(12px*var(--z,1));line-height:1.3}
+.page table.table th,.page table.table td{padding:3px 8px 3px 0;vertical-align:top}
+.keep{break-inside:avoid}
+.page sup{font-size:calc(9px*var(--z,1));line-height:0}
+
+.running-head{display:flex;justify-content:space-between;align-items:baseline;
+  font-size:calc(10px*var(--z,1));letter-spacing:0.1em;text-transform:uppercase;color:var(--color-neutral-600);
+  padding-bottom:4px;border-bottom:1px solid var(--color-neutral-300);margin-bottom:14px}
+.running-foot{display:flex;justify-content:space-between;align-items:baseline;
+  font-size:calc(10px*var(--z,1));color:var(--color-neutral-600);
+  padding-top:4px;border-top:1px solid var(--color-neutral-300);margin-top:22px}
+
+/* — chapter opener — */
+.opener{display:flex;align-items:flex-start;gap:18px;margin-bottom:10px}
+.opener .num{font-family:var(--font-heading);font-size:calc(64px*var(--z,1));font-weight:600;
+  letter-spacing:-0.03em;--cmyk-num-ground:var(--paper)}
+.eyebrow{font-size:calc(10px*var(--z,1));letter-spacing:0.14em;text-transform:uppercase;
+  color:var(--color-accent-2);margin-bottom:4px}
+.opener h1{font-size:calc(29px*var(--z,1));line-height:1.05;font-weight:600;letter-spacing:-0.015em}
+.standfirst{margin:6px 0 0;font-size:calc(13px*var(--z,1));font-style:italic;
+  color:var(--color-neutral-700);max-width:46em}
+
+/* — contents block — */
+.contents{column-count:3;column-gap:22px;font-size:calc(11.5px*var(--z,1));line-height:1.35;padding:8px 0;
+  border-top:2px solid var(--color-text);border-bottom:1px solid var(--color-neutral-300);
+  margin-bottom:16px}
+.contents .label{column-span:all;font-size:calc(10px*var(--z,1));letter-spacing:0.12em;text-transform:uppercase;
+  color:var(--color-neutral-600);margin-bottom:5px}
+.contents .row{display:flex;gap:6px;break-inside:avoid}
+.contents .row span:first-child{color:var(--color-accent);font-variant-numeric:tabular-nums}
+
+/* — numbered sections — */
+.sec-h{display:flex;gap:10px;font-size:calc(16px*var(--z,1));font-weight:600;margin:0 0 5px}
+.sec-h .n{color:var(--color-accent);font-variant-numeric:tabular-nums}
+.sec-body{padding-left:calc(2.6em + 10px);margin-bottom:14px}
+.sub-h{font-size:calc(15.5px*var(--z,1));font-weight:600;margin:16px 0 5px -1.7em}
+.sub-h .n{color:var(--color-accent-700);font-variant-numeric:tabular-nums;margin-right:8px}
+.micro{font-size:calc(11px*var(--z,1));letter-spacing:0.1em;text-transform:uppercase;
+  color:var(--color-neutral-600);margin-bottom:4px}
+
+/* — callouts — */
+.flag{margin:10px 0;padding:8px 10px;background:var(--color-accent-2-100);
+  border-left:3px solid var(--color-accent-2)}
+.flag .label{font-size:calc(10px*var(--z,1));letter-spacing:0.12em;text-transform:uppercase;
+  color:var(--color-accent-2-800);margin-bottom:3px}
+.flag .body{font-size:calc(12px*var(--z,1));line-height:1.38;color:var(--color-accent-2-900)}
+.flag .body p{margin:0 0 5px}.flag .body p:last-child{margin:0}
+
+.note{margin:10px 0;padding:8px 10px;background:var(--color-accent-100);
+  border-left:3px solid var(--color-accent)}
+.note .label{font-size:calc(10px*var(--z,1));letter-spacing:0.12em;text-transform:uppercase;
+  color:var(--color-accent-800);margin-bottom:3px}
+.note .body{font-size:calc(12px*var(--z,1));line-height:1.38;color:var(--color-accent-900)}
+.note .body p{margin:0 0 5px}.note .body p:last-child{margin:0}
+
+.plain{margin:10px 0;padding:8px 10px;background:var(--color-neutral-100);
+  border-left:3px solid var(--color-neutral-400)}
+.plain .label{font-size:calc(10px*var(--z,1));letter-spacing:0.12em;text-transform:uppercase;
+  color:var(--color-neutral-700);margin-bottom:3px}
+.plain .body{font-size:calc(12px*var(--z,1));line-height:1.38;color:var(--color-neutral-900)}
+.plain .body p{margin:0 0 5px}.plain .body p:last-child{margin:0}
+
+/* — REVÍZIA block (CLAUDE.md §1.3, značka [R]) ————————————————————————
+   Zámerne NIE .note/.flag/.plain: site.js tie tri triedy vyplaví do
+   bočného stĺpca ako poznámky na okraji, a revízia patrí do hlavného
+   toku textu — je to obsah, nie komentár. Preto vlastná trieda.        */
+.rev{margin:11px 0;padding:9px 12px;break-inside:avoid;
+  background:linear-gradient(180deg,var(--rev-bg,#fffaf0),var(--paper));
+  border:1px solid color-mix(in srgb,var(--color-process-yellow) 55%,transparent);
+  border-left:4px solid var(--color-process-yellow)}
+/* štítok je blok, nie flex: v flexe by bol každý pojem glosára samostatná položka bez zalomenia (bočný posuv na mobile) */
+.rev .label{display:block;
+  font-size:calc(9.5px*var(--z,1));letter-spacing:0.12em;text-transform:uppercase;
+  color:var(--rev-lab,#7a5c00);margin-bottom:4px;font-weight:600}
+.rev .label .r{display:inline-flex;align-items:center;justify-content:center;vertical-align:-3px;margin-right:6px;
+  width:15px;height:15px;border-radius:50%;background:var(--color-process-yellow);
+  color:#3d2e00/* aj v tmavom: na žltom krúžku */;font-size:calc(9px*var(--z,1));font-weight:700;letter-spacing:0}
+.rev .body{font-size:calc(12px*var(--z,1));line-height:1.4}
+.rev .body p{margin:0 0 5px}.rev .body p:last-child{margin:0}
+.rev table.table{margin:6px 0 5px}
+
+/* — mechanism diagram in the press's own monospace — */
+.diagram{font-family:var(--font-mono);font-size:calc(10px*var(--z,1));line-height:1.35;
+  background:var(--color-surface);border-left:2px solid var(--color-neutral-400);
+  padding:9px 11px;margin:9px 0;overflow-x:auto;white-space:pre;
+  color:var(--color-neutral-900);border-radius:var(--radius-sm)}
+
+/* — kaskáda v riadku a rozvetvenie (CLAUDE.md §2.5) — */
+.chain{font-size:calc(12.5px*var(--z,1));line-height:1.5;margin:8px 0;padding:7px 10px;
+  background:var(--color-accent-100);border-left:3px solid var(--color-accent-400)}
+.chain b{color:var(--color-accent-800)}
+.fork{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;
+  margin:9px 0;font-size:calc(12px*var(--z,1));line-height:1.38}
+.fork>div{padding:7px 9px;background:var(--color-neutral-100);
+  border-top:2px solid var(--color-neutral-400)}
+.fork>div b{display:block;margin-bottom:2px;color:var(--color-neutral-900)}
+
+/* — charts — */
+.chart{margin:12px 0;break-inside:avoid;max-width:700px}
+.chart svg{width:100%;height:auto;display:block;font-family:var(--font-body)}
+.chart figcaption{font-size:calc(10.5px*var(--z,1));line-height:1.35;margin-top:4px;color:var(--color-neutral-700)}
+.chart figcaption b{color:var(--color-text)}
+.chart .ax{stroke:var(--color-neutral-400);stroke-width:1}
+.chart .grid{stroke:var(--color-neutral-300);stroke-width:1;stroke-dasharray:2 3}
+.chart .ser{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.chart .s-c{stroke:var(--color-accent)}
+.chart .s-m{stroke:var(--color-accent-2)}
+.chart .s-k{stroke:var(--color-neutral-700)}
+.chart .f-c{fill:var(--color-accent);opacity:.13}
+.chart .f-m{fill:var(--color-accent-2);opacity:.13}
+.chart .band-c{fill:var(--color-accent-100)}
+.chart .band-m{fill:var(--color-accent-2-100)}
+.chart .tick{font-size:9.5px;fill:var(--color-neutral-600);font-variant-numeric:tabular-nums}
+.chart .lbl{font-size:10.5px;fill:var(--color-neutral-800)}
+.chart .lbl-c{font-size:10.5px;fill:var(--color-accent-700)}
+.chart .lbl-m{font-size:10.5px;fill:var(--color-accent-2-700)}
+.chart .cap{font-size:9.5px;fill:var(--color-neutral-600);letter-spacing:.08em;text-transform:uppercase}
+.chart .mark{stroke:var(--color-neutral-800);stroke-width:1;stroke-dasharray:3 3}
+.chart .bar-c{fill:var(--color-accent-500)}
+.chart .bar-m{fill:var(--color-accent-2-500)}
+
+/* — krížové odkazy (CLAUDE.md §3.1) ————————————————————————————————————
+   a.xref  = odkaz na kapitolu, ktorá už existuje. Ostáva skutočným
+             <a href>, takže funguje aj bez JS a bez shellu; keď pribudne
+             split.js, otvorí sa vedľa v druhom paneli.
+   .xref-soon = tá istá informácia pre kapitolu, ktorá ešte nie je
+             napísaná. Zámerne NIE <a>: mŕtvy odkaz je horší než žiadny.
+             Text nesie číslo aj názov, takže dáva zmysel aj v tlači.   */
+.xref{color:var(--color-accent-700);text-decoration:none;
+  border-bottom:1px solid color-mix(in srgb,var(--color-accent) 45%,transparent);
+  white-space:nowrap}
+.xref:hover{background:var(--color-accent-100);border-bottom-color:var(--color-accent)}
+.xref-soon{color:var(--color-neutral-600);
+  border-bottom:1px dotted var(--color-neutral-400);white-space:nowrap;cursor:help}
+
+.deps,.next{font-size:calc(11.5px*var(--z,1));line-height:1.5;margin:0 0 10px;padding:7px 10px;
+  background:var(--color-neutral-100);border-top:2px solid var(--color-neutral-400)}
+.deps b,.next b{font-size:calc(10px*var(--z,1));letter-spacing:.1em;text-transform:uppercase;
+  color:var(--color-neutral-700);margin-right:6px}
+.next{border-top-color:var(--color-accent);background:var(--color-accent-100);margin:16px 0 0}
+.next b{color:var(--color-accent-800)}
+
+/* — two/three column content blocks — */
+.cols-2{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;
+  font-size:calc(12.5px*var(--z,1));line-height:1.35}
+.cols-3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;
+  font-size:calc(12.5px*var(--z,1));line-height:1.35}
+.flow-2{column-count:2;column-gap:22px;font-size:calc(12.5px*var(--z,1));line-height:1.38}
+
+.lede{font-size:calc(12.5px*var(--z,1));color:var(--color-neutral-700)}
+b,strong{font-weight:600}
+.tnum{font-variant-numeric:tabular-nums}
+
+@media screen and (min-width:981px){
+  .sec-h,.sub-h,.micro,.hr,.diagram,.chart,.table,.running-foot,
+  .cols-2,.cols-3,.flow-2,.note,.flag,.plain,.rev,.fork,.chain{clear:both}
+  .sec-body::after{content:"";display:block;clear:both}
+}
+
+@media (max-width:820px){
+  body{padding:0}
+  .page{padding:20px 16px}
+  .contents{column-count:2}
+  .cols-3,.cols-2,.flow-2{grid-template-columns:1fr;column-count:1;display:block}
+  .cols-3>div,.cols-2>div{margin-bottom:12px}
+  .sec-body{padding-left:0}
+  .sub-h{margin-left:0}
+  .opener{gap:12px}
+  .opener .num{font-size:calc(46px*var(--z,1))}
+  .table{display:block;overflow-x:auto}
+  .chart{overflow-x:auto}
+  .chart svg{max-width:none;min-width:100%}
+  .xref,.xref-soon{white-space:normal}
+}
+@media print{
+  body{background:#fff;padding:0}
+  .page{max-width:none;padding:0.7in}
+  .diagram{overflow:visible}
+  .cols-2,.cols-3{display:block}
+  .cols-2>div,.cols-3>div{margin-bottom:8px}
+  .flow-2{column-count:1}
+  .contents{column-count:1}
+  .xref{color:#000;border-bottom:0}
+  .xref-soon{color:#444;border-bottom:0}
+  .rev{background:#fff;border:1px solid #999;border-left:4px solid #999}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+/* — doplnky pre generované kapitoly (tools/build.js) — */
+.src p,.src li{font-size:calc(11.5px*var(--z,1));line-height:1.4}
+.src ul{padding-left:16px}
+.src .micro{font-size:calc(10px*var(--z,1))}
+figure.keep>.diagram{margin:9px 0 3px}
+figure.keep>figcaption{font-size:calc(10.5px*var(--z,1));line-height:1.35;color:var(--color-neutral-700);margin:0 0 9px}
+figure.keep>figcaption b{color:var(--color-text)}
+.page code{font-family:var(--font-mono);font-size:.92em}
+.chart .bx{fill:var(--color-neutral-200)}
+.chart .bx-c{fill:var(--color-accent-200)}
+.chart .bx-m{fill:var(--color-accent-2-200)}
+.chart .bx-k{fill:var(--color-neutral-100);stroke:var(--color-neutral-400)}
+
+/* ══ farebné boxy = vrstvy výkladu (CLAUDE.md §1.1, §5.1); každá kniha používa svoju podmnožinu (book.json → boxes) ══
+   Vlastné triedy (.box), NIE .note/.flag/.plain — tie site.js vyplavuje do
+   okraja ako poznámky, kým boxy sú jadro textu.  --c = farba pásika,
+   --cl = tmavší odtieň pre štítok (kontrast na tónovanom pozadí).        */
+.box{--c:var(--color-neutral-500);--cl:var(--color-neutral-800);
+  margin:10px 0;padding:8px 10px;break-inside:avoid;
+  background:color-mix(in srgb,var(--c) var(--bx,8%),var(--paper));border-left:3px solid var(--c)}
+.box .label{font-size:calc(10px*var(--z,1));letter-spacing:.12em;text-transform:uppercase;font-weight:600;
+  color:var(--cl);margin-bottom:3px}
+/* jednotka v nadpise veľkými písmenami (build.js → jednotky()): µm nesmie byť MM */
+.jedn{text-transform:none}
+.box .body{font-size:calc(12px*var(--z,1));line-height:1.38}
+.box .body>*:last-child{margin-bottom:0}
+.box .body p{margin:0 0 5px}
+.box .body ul,.box .body ol{margin:0 0 5px}
+.box .body table.table{margin:5px 0}
+/* reťaz vnútri boxu alebo revízie: ľavú čiaru už má box – druhá by bola „dvojitá ľavá čiara“ (pripomienka autora 31. 10. 2026) */
+.box .chain,.rev .chain,.box .fork,.rev .fork{border-left:0}
+.box .chain,.rev .chain{padding-left:9px}
+.k-mech{--c:var(--color-accent);--cl:var(--color-accent-800)}
+.k-morf,.k-reg{--c:var(--color-accent-2);--cl:var(--color-accent-2-800)}
+.k-detek,.k-lab,.k-kvant{--c:var(--color-neutral-500);--cl:var(--color-neutral-800)}
+.k-klin{--c:var(--color-accent-800);--cl:var(--color-accent-900)}
+.k-pozor{--c:#d9601a;--cl:#8a3b08}
+.k-zap{--c:#1f8a8a;--cl:#0f5555}
+.k-fyz,.k-chem{--c:#3f8a55;--cl:#24582f}
+/* „Môžeš počuť“ – pojem alebo údaj z osnovy, ktorý sa nepodarilo doložiť: bez farebnej plochy, prerušovaný pásik */
+.k-pocut{--c:var(--color-neutral-500);--cl:var(--color-neutral-700);background:none;border-left:2px dashed var(--color-neutral-500)}
+.box.k-pocut .body{color:var(--color-neutral-800)}
+
+/* ══ okraj stránky (CLAUDE.md §5.3) ═══════════════════════════════
+   Jadro (hlavná myšlienka sekcie) a Skratky nie sú vrstva výkladu → bez farebnej
+   plochy a bez ľavého pásika. Šírka pásika 0 zároveň znamená, že site.js k nim
+   nekreslí čiaru cez text (čiara má hrúbku ľavého okraja poznámky).           */
+.k-jadro{--cl:var(--color-neutral-900);background:none;border-left:0;
+  border-top:2px solid var(--color-neutral-900);padding:5px 0 1px}
+.k-jadro .body{line-height:1.42}
+.k-skr{background:var(--color-neutral-100);border-left:0;padding:4px 8px;margin:3px 0 9px}
+.box.k-skr .body{font-size:calc(10.5px*var(--z,1));line-height:1.4;color:var(--color-neutral-700)}
+.k-skr .sk b{font-weight:600;color:var(--color-text)}
+.k-skr .sk+.sk::before{content:"· "}
+@media screen and (min-width:981px){
+  /* na okraji jedna skratka na riadok; v texte (mobil, tlač) idú za sebou */
+  .k-skr.side-note .sk{display:block;margin:0 0 2px}
+  .k-skr.side-note .sk+.sk::before{content:none}
+}
+/* mobil: skratky rastú s ostatným písmom (blok na konci súboru ich pre vyššiu špecifickosť nezachytí) */
+@media screen and (max-width:820px){.box.k-skr .body{font-size:calc(11.5px*var(--z,1))}}
+
+/* ══ obrázky (rovnaké pravidlá vo všetkých knihách) ═
+   --fw = najväčšia rozumná šírka zobrazenia; malý obrázok sa nerozmaže.   */
+.fig{margin:11px auto;break-inside:avoid;max-width:min(100%,var(--fw,100%))}
+.fig img{display:block;width:100%;height:auto;background:transparent;border:0;cursor:zoom-in}
+.fig figcaption{font-size:calc(10.5px*var(--z,1));line-height:1.35;margin-top:4px;color:var(--color-neutral-700)}
+.fig figcaption b{color:var(--color-text)}
+.fig figcaption .src-link{display:inline-flex;align-items:center;gap:3px;
+  color:var(--color-neutral-500);text-decoration:none}
+.fig figcaption .src-link:hover{color:var(--color-accent);text-decoration:underline}
+.fig figcaption .src-link svg{width:10px;height:10px;flex:none;
+  fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.fig-row{display:flex;flex-wrap:wrap;align-items:flex-start;gap:14px;margin:11px 0}
+.fig-row .fig{flex:var(--ar,1) 1 0;min-width:0;margin:0;max-width:none}
+/* stĺpce z editora (md: :::stlpce 60 40 … :::stlpec … :::, smú sa vnárať; 12. 11. 2026) – pomer šírok nesie inline grid-template-columns */
+.stlpce{display:grid;gap:12px 18px;align-items:start;margin:10px 0;clear:both}
+.stlpce .stlpce{gap:10px 12px;margin:8px 0 0}
+/* zvislé zarovnanie kratšieho stĺpca (md: :::stlpce 60 40 stred | dole; 16. 11. 2026) */
+.stlpce[data-zvislo="stred"]{align-items:center}
+.stlpce[data-zvislo="dole"]{align-items:end}
+/* mriežka (md: :::mriezka 30 30 40 … :::bunka 2x1 … :::; 16. 11. 2026) – tie isté bunky ako stĺpce, zlúčenie nesie inline grid-column / grid-row */
+.mriezka>.stlpec:empty{min-height:1px}
+.stlpec{min-width:0}
+.stlpec>:first-child{margin-top:0}
+.stlpec>:last-child{margin-bottom:0}
+.stlpec .fig{max-width:none;margin:0 0 10px}
+.stlpec .fig.side{float:none;width:auto;margin:0 0 10px}
+.stlpec .fig:last-child{margin-bottom:0}
+.stlpec>ul,.stlpec>ol{margin-top:0}
+/* vnorené stĺpce bývajú úzke (aj < 100 px) – popis obrázka delí slová a v tretej úrovni má menšie písmo */
+.stlpce .stlpce figcaption{-webkit-hyphens:auto;hyphens:auto;overflow-wrap:break-word}
+/* odkaz na zdroj (inline-flex) by sa v úzkom stĺpci nezalomil – dlhé DOI vytlačilo stránku do strany (mobil, 12. 11. 2026) */
+.stlpec figcaption{overflow-wrap:anywhere}
+.stlpec figcaption .src-link{display:inline;overflow-wrap:anywhere}
+.stlpec figcaption .src-link svg{display:inline;vertical-align:-1px;margin-right:2px}
+.stlpce .stlpce .stlpce figcaption{font-size:calc(9.5px*var(--z,1));line-height:1.3}
+@media screen and (max-width:820px){
+  /* na mobile vonkajšie stĺpce pod seba (len obrazovka – tlačová strana je tiež užšia než 820 px, tam ostávajú vedľa seba); vnorené (obrázky v stĺpci) ostávajú vedľa seba */
+  .stlpce{display:block}
+  .stlpce>.stlpec+.stlpec{margin-top:12px}
+  .stlpce .stlpce{display:grid}
+  .stlpce .stlpce>.stlpec+.stlpec{margin-top:0}
+  /* mriežka na mobile: bunky pod seba, prázdne (držia miesto v rozložení) sa vynechajú */
+  .mriezka>.stlpec:empty{display:none}
+}
+@media screen and (min-width:981px){
+  .box,.fig,.fig-row{clear:both}
+  .fig-row .fig{clear:none}
+  /* obrázok obtekaný textom (md: titulok obrázka … | side [right] fw=340): vľavo alebo vpravo vedľa odseku;
+     tabuľky, schémy, nadpisy a boxy ho neobtekajú */
+  .fig.side{float:left;clear:both;width:min(38%,var(--fw,340px));margin:2px 22px 10px 0}
+  .fig.side.right{float:right;margin:2px 0 10px 22px}
+  .sec-h,.sub-h,.micro,.diagram,.chart,.table,.cols,.fork,.chain,.flow-2,.quiz,.contents{clear:both}
+  .sec-body::after{content:"";display:block;clear:both}
+}
+@media (max-width:820px){
+  .fig-row{display:block}
+  .fig-row .fig{margin-bottom:12px;max-width:min(100%,var(--fw,100%))}
+  /* rad s 3 a viac obrázkami (12. 11. 2026, PATOLA 12.4.1 – štyri nálezy vedľa seba): na mobile po dvoch, nie každý na celú šírku */
+  .fig-row:has(>.fig:nth-child(3)){display:grid;grid-template-columns:1fr 1fr;gap:12px 10px;align-items:start}
+  .fig-row:has(>.fig:nth-child(3)) .fig{margin:0;max-width:none}
+}
+@media print{
+  .box{background:#fff;border:1px solid #999;border-left:4px solid var(--c)}
+  .box.k-jadro{border:0;border-top:1.5px solid #000}
+  .box.k-skr{border:0}
+  .fig figcaption .src-link{display:inline;color:#555}
+  .fig figcaption .src-link svg{display:none}
+  .fig figcaption .src-link[href]::after{content:" (" attr(href) ")";font-size:calc(8px*var(--z,1));word-break:break-all}
+  .fig-row{display:block;overflow:hidden}
+  /* po dvoch v riadku: nepárny vľavo, párny vpravo (pri 3 a viac obrázkoch sa tretí predtým postavil pod druhý vpravo) */
+  .fig-row .fig{float:left;clear:left;width:calc(50% - 8px);margin:0 0 10px}
+  .fig-row .fig:nth-child(even){float:right;clear:right}
+  /* tlačová strana je užšia než 981 px, obtekanie sa preto zapína zvlášť */
+  .fig.side{float:left;clear:both;width:38%;margin:0 16px 8px 0}
+  .fig.side.right{float:right;margin:0 0 8px 16px}
+  .sec-body::after{content:"";display:block;clear:both}
+}
+
+/* ══ náhľad inej kapitoly (assets/js/peek.js) ═════════════════════
+   Panel prekryje stred a pravý stĺpec; hlavička a ľavý obsah ostávajú.
+   --pk-left / --pk-top dopočíta skript z polohy bočného panela a hlavičky.
+   Maximalizácia = --pk-m → 0 (prechod na left/top/right/bottom, 0,5 s).   */
+.pk-backdrop{position:fixed;z-index:44;left:var(--pk-left,0px);top:var(--pk-top,52px);right:0;bottom:0;
+  background:rgba(32,28,40,.30);-webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px);
+  opacity:0;transition:opacity .22s ease}
+.pk-backdrop.pk-in{opacity:1}
+.pk-backdrop.pk-max-on{opacity:0;transition:opacity .5s ease}
+.pk{--pk-m:16px;--pk-ease:cubic-bezier(.4,0,.2,1);
+  position:fixed;z-index:45;
+  left:calc(var(--pk-left,0px) + var(--pk-m));top:calc(var(--pk-top,52px) + var(--pk-m));
+  right:var(--pk-m);bottom:var(--pk-m);
+  display:flex;flex-direction:column;overflow:hidden;
+  background:var(--paper);border:1px solid var(--color-neutral-300);border-radius:12px;
+  box-shadow:0 22px 56px rgba(20,16,32,.30),0 2px 8px rgba(20,16,32,.12);
+  opacity:0;transform:translateY(12px) scale(.985);
+  transition:opacity .22s ease,transform .28s cubic-bezier(.2,.7,.2,1)}
+.pk.pk-in{opacity:1;transform:none}
+.pk.pk-max-on{--pk-m:0px;border-radius:0;border-color:transparent;box-shadow:0 0 0 rgba(0,0,0,0);
+  transition:left .5s var(--pk-ease),top .5s var(--pk-ease),right .5s var(--pk-ease),bottom .5s var(--pk-ease),
+    border-radius .5s var(--pk-ease),box-shadow .5s ease,border-color .5s ease}
+.pk-bar{flex:none;display:flex;align-items:center;gap:4px;height:44px;padding:0 8px 0 14px;overflow:hidden;
+  border-bottom:1px solid var(--color-neutral-200);background:var(--color-neutral-50,#faf9fb);
+  font-family:var(--site-font,system-ui,sans-serif);font-size:calc(12.5px*var(--z,1));color:var(--color-text);
+  transition:height .5s var(--pk-ease),opacity .3s ease,border-color .5s ease}
+.pk.pk-max-on .pk-bar{height:0;opacity:0;border-color:transparent}
+.pk-kind{flex:none;font-size:calc(10px*var(--z,1));letter-spacing:.12em;text-transform:uppercase;font-weight:600;
+  color:var(--color-accent-700);padding:3px 7px;border-radius:4px;
+  background:color-mix(in srgb,var(--color-accent) 10%,transparent);margin-right:6px}
+.pk-title{flex:1;min-width:0;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pk-btn{flex:none;display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;
+  border:0;border-radius:7px;background:transparent;color:var(--color-neutral-600);cursor:pointer;
+  transition:background .15s ease,color .15s ease}
+.pk-btn svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.pk-btn-max:hover{background:color-mix(in srgb,var(--color-accent) 12%,transparent);color:var(--color-accent-700)}
+.pk-btn-close:hover{background:color-mix(in srgb,var(--color-accent-2) 14%,transparent);color:var(--color-accent-2-700)}
+.pk-btn:focus-visible{outline:2px solid var(--color-accent);outline-offset:1px}
+.pk-btn:active{transform:scale(.94)}
+.pk-frame{flex:1;display:block;width:100%;min-height:0;border:0;background:var(--paper)}
+/* rám je skrytý, kým sa vnútri kapitola nenačíta a nenastaví na cieľový odsek – inak by bolo vidieť skok zo začiatku */
+.pk:not(.pk-ready) .pk-frame{opacity:0}
+.pk:not(.pk-ready),.pk:not(.pk-ready) *{cursor:progress}
+.pk-load{position:relative;flex:none;height:0;overflow:visible;pointer-events:none}
+.pk-load i{position:absolute;left:0;top:0;height:3px;width:40%;opacity:0;transform:translateX(-100%);
+  background:linear-gradient(90deg,var(--color-accent),var(--color-accent-2))}
+.pk-load.on i{opacity:1;animation:pk-slide 1.1s ease-in-out infinite}
+@keyframes pk-slide{0%{transform:translateX(-100%)}100%{transform:translateX(250%)}}
+@media (max-width:980px){.pk{--pk-m:8px}}
+
+/* kým je náhľad otvorený: stránka pod ním stojí, posuvník nahradí odsadenie */
+html.pk-lock{overflow:hidden}
+html.pk-lock body{padding-right:var(--pk-sbw,0px)}
+
+/* bočný obsah pri maximalizácii (skript presunie body a animuje posun) */
+.pk-nav-gap{height:18px;margin:6px 8px 0;border-bottom:1px dashed var(--color-neutral-300)}
+.site-header .crumb{transition:opacity .25s ease}
+.site-header .crumb.pk-fade{opacity:0}
+
+/* ── úvodné načítanie kapitoly (assets/js/peek.js, skorá trieda v tools/build.js) ──────────────
+   Pri otvorení od začiatku (pf-intro): 
+   biela plocha s kolieskom → hlavička kapitoly (po načítaní písma) sa zjaví za .2 s →
+   po načítaní všetkého zvyšok „odmaskuje“ zhora nadol (prvá obrazovka 0,6 s, ostatok ďalších 0,3 s; popri tom sa obsah zo zmenšenia a rozmazania zaostrí).
+   Pri otvorení uprostred (F5/Späť, odkaz na sekciu; pf-mid) sa hlavička nezjavuje zvlášť: po obnovení pozície sa odmaskuje viditeľná časť zhora nadol a zväčšuje sa od stredu obrazovky. Horná lišta ostáva stále. Všetko je pod html.pf-intro, ktorú skript po animácii (alebo po 8 s) zloží. */
+@property --pf-p{syntax:"<length>";inherits:false;initial-value:0px}
+@property --pf-t{syntax:"<number>";inherits:true;initial-value:0}
+@property --pf-hb{syntax:"<length>";inherits:false;initial-value:0px}
+@keyframes pf-spin{to{transform:rotate(360deg)}}
+@media screen{
+  html.pf-intro{background:var(--paper)}
+  html.pf-intro::after{opacity:1;transition:opacity .2s ease;
+    content:"";position:fixed;z-index:5;left:50%;top:50%;width:34px;height:34px;margin:-17px 0 0 -17px;
+    box-sizing:border-box;border:3px solid color-mix(in srgb,var(--color-accent) 18%,transparent);
+    border-top-color:var(--color-accent);border-radius:50%;animation:pf-spin .8s linear infinite;pointer-events:none}
+  html.pf-intro.pf-hero::after{opacity:0}
+  html.pf-intro .site-shell{
+    --pf-edge:240px;
+    -webkit-mask-image:linear-gradient(180deg,#000 calc(var(--pf-p) - var(--pf-edge)),transparent var(--pf-p)),linear-gradient(180deg,#000 var(--pf-hb),transparent var(--pf-hb));
+    mask-image:linear-gradient(180deg,#000 calc(var(--pf-p) - var(--pf-edge)),transparent var(--pf-p)),linear-gradient(180deg,#000 var(--pf-hb),transparent var(--pf-hb))}
+  .pf-veil{position:fixed;left:0;right:0;bottom:0;top:var(--site-header-h,52px);z-index:30;pointer-events:none;
+    -webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px)}
+  /* zväčšenie celej stránky (vrátane okrajových poznámok a ich čiar); hlavička sa vyrovná opačným pohybom */
+  html.pf-intro.pf-go .page{transform:translateY(calc((1 - var(--pf-t))*36px)) scale(calc(.93 + .07*var(--pf-t)))}
+  html.pf-intro.pf-go:not(.pf-mid) .chapter-hero{transform:translateY(calc(-36px*(1 - var(--pf-t))/(.93 + .07*var(--pf-t)))) scale(calc(1/(.93 + .07*var(--pf-t))))}
+  html.pf-intro:not(.pf-mid) .chapter-hero{opacity:0}
+  html.pf-intro.pf-hero .chapter-hero{opacity:1;transition:opacity .2s ease}
+  html.pf-intro .site-sidebar,html.pf-intro .toc-expand{opacity:0}
+  html.pf-intro.pf-go .site-sidebar,html.pf-intro.pf-go .toc-expand{opacity:1;transition:opacity .5s ease}
+}
+@media (prefers-reduced-motion:reduce){html.pf-intro::after{animation:none}}
+
+/* stránka vnútri náhľadu: len obsah, bez hlavičky a bočného panela */
+html.pk-restoring body{visibility:hidden}
+/* fork: na samostatnom riadku je len nadpis stĺpca; tučné slová v texte ostávajú vo vete */
+.fork>div>b:not(:first-child){display:inline;margin:0}
+.pk-embed .site-header,.pk-embed .site-sidebar,.pk-embed .reading-progress,
+.pk-embed .reading-pct,.pk-embed .skip-link{display:none!important}
+
+/* návrat tlačidlom Späť */
+.pk-back-in .site-main{animation:pk-back .35s cubic-bezier(.2,.7,.2,1)}
+.pk-back-in .site-sidebar nav{animation:pk-fadein .35s ease}
+@keyframes pk-back{from{opacity:0;transform:translateX(-32px)}to{opacity:1;transform:none}}
+@keyframes pk-fadein{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){
+  .pk,.pk.pk-max-on,.pk-bar,.pk-backdrop{transition:none}
+  .pk-back-in .site-main,.pk-back-in .site-sidebar nav{animation:none}
+}
+@media print{.pk,.pk-backdrop{display:none!important}}
+
+/* ══ tlač ═════════════════════════════════════════════════════════
+   Strana A4 má ~700 px, takže sa v tlači zapínajú mobilné pravidlá
+   z chapter.css (@media max-width:820px): graf s posuvníkom, tabuľka ako blok.
+   Tu ich vraciame a riešime zlom strán.                                    */
+@page{size:A4;margin:14mm 15mm 16mm}
+@media print{
+  .page{padding:0!important}
+  .chart{overflow:visible!important;max-width:100%}
+  .chart svg{min-width:0!important;max-width:100%!important}
+  .table{display:table!important;overflow:visible!important;width:100%}
+  .diagram{white-space:pre-wrap}
+  /* fotografia nezaberie celú stranu – inak ostávajú polovičné prázdne strany */
+  .fig{max-width:100%!important}
+  .fig img{width:auto;max-width:100%;max-height:6.5cm;margin:0 auto}
+  .fig-row .fig img{max-height:5.2cm}
+  .chart svg{max-height:9.5cm}
+  /* úspornejšia tlač (4. 10. 2026): obsah kapitoly v dvoch stĺpcoch, zdroje drobnejším písmom v dvoch stĺpcoch */
+  .contents{column-count:2;column-gap:24px}
+  .sec-body.src{font-size:calc(9.5px*var(--z,1));line-height:1.35}
+  .sec-body.src ul{column-count:2;column-gap:22px;margin-top:3px}
+  .sec-body.src li{break-inside:avoid;margin-bottom:2px}
+  /* nadpis nikdy sám na spodku strany */
+  .sec-h,.sub-h,h2,h3,.box .label{break-after:avoid;page-break-after:avoid}
+  /* dlhé boxy sa smú zlomiť (inak nechajú prázdnu pol stranu); tabuľky a riadky nie */
+  .box.keep{break-inside:auto}
+  tr,.fig,.chart,figure.keep{break-inside:avoid}
+  p,li{orphans:3;widows:3}
+  .reader-ctl,#pt-zoom{display:none!important}
+}
+
+/* lupa (assets/js/zoom.js) */
+#pt-zoom{position:fixed;inset:0;z-index:90;display:none;align-items:center;justify-content:center;
+  padding:24px;background:rgba(20,18,26,.82);-webkit-backdrop-filter:blur(5px);backdrop-filter:blur(5px);cursor:zoom-out}
+#pt-zoom.on{display:flex}
+#pt-zoom img{max-width:100%;max-height:100%;background:#fff/* aj v tmavom: priehľadný obrázok */;box-shadow:var(--shadow-lg)}
+
+/* okrajové poznámky (site.js): na pôvodnom mieste v texte ostane čiara vo farbe a hrúbke
+   ľavého okraja poznámky, ktorá vedie až k nej; poznámka na čiare sedí spodkom.
+   Dlhé odkazy sa musia zalamovať, inak presiahnu úzky stĺpec (204–254 px, --side-w v site.css) a stránka dostane vodorovný posuv */
+.side-anchor{display:block;height:0;margin:10px 0;padding:0;position:relative;z-index:4;pointer-events:none}
+/* zalomenie čiary k poznámke, ktorú iná odtlačila nižšie (zvislý + vodorovný úsek, site.js) */
+.side-anchor i{display:none;position:absolute;background-color:inherit}
+/* prerušovaná čiara od nadpisu sekcie k Jadru na okraji (site.js: drawLead) */
+.jadro-lead{position:absolute;z-index:4;pointer-events:none;overflow:visible}
+.jadro-lead path{fill:none;stroke:var(--color-neutral-500);stroke-width:1;stroke-dasharray:3 4}
+@media (max-width:980px){.side-anchor,.jadro-lead{display:none!important}}
+@media print{.jadro-lead{display:none!important}}
+@media (min-width:981px){.box.side-note{margin:0}}
+@media print{.side-anchor{display:none}}
+@media screen and (min-width:981px){.side-note{transform:none!important;overflow-wrap:anywhere}}
+.xref,.xref-soon{white-space:normal}
+/* dlhé slovo alebo adresa (DOI, URL v Zdrojoch) sa zalomí, keď by sa do riadku nezmestila – inak na mobile vznikne
+   bočný posuv celej stránky (kap. 6 BIOCHEM, 30. 10. 2026; stráži tools/rozlozenie.js). break-word nemení
+   min. šírku stĺpcov tabuliek ani bežné delenie textu. */
+.page{overflow-wrap:break-word}
+/* tabuľka širšia než stĺpec (site.js → markWideTables) sa posúva vo vnútri, nie celá stránka */
+@media screen{.page table.table.t-siroka{display:block;overflow-x:auto;max-width:100%}}
+
+/* ══ vlastné schémy (chapters/fig/*.svg) ═════════════════════════ */
+.chart .mk{fill:var(--color-neutral-700)}
+.chart .arw{fill:none;stroke:var(--color-neutral-700);stroke-width:1.5}
+.chart .arwd{fill:none;stroke:var(--color-neutral-600);stroke-width:1.3;stroke-dasharray:5 4}
+.chart .cell{fill:var(--color-accent-100);stroke:var(--color-accent-600);stroke-width:1.5}
+.chart .nuc{fill:var(--color-accent-400);stroke:var(--color-accent-800);stroke-width:1}
+.chart .cellm{fill:var(--color-accent-2-100);stroke:var(--color-accent-2-600);stroke-width:1.5}
+.chart .nucm{fill:var(--color-accent-2-500);stroke:var(--color-accent-2-800);stroke-width:1}
+.chart .dot{fill:var(--color-neutral-700)}
+.chart .dotm{fill:var(--color-accent-2-600)}
+.chart .lblb{font-size:11px;font-weight:600;fill:var(--color-neutral-900)}
+.chart .sub{font-size:9.5px;fill:var(--color-neutral-700)}
+.chart .zone-r{fill:var(--color-accent-2-100)}
+.chart .zone-i{fill:var(--color-accent-100)}
+.chart .s-d{stroke:var(--color-neutral-700);stroke-dasharray:6 4}
+.chart .s-t{stroke:var(--color-neutral-700);stroke-dasharray:2 4}
+.chart .fill-acc{fill:var(--color-accent-500)}
+.chart .fill-acc2{fill:var(--color-accent-2-500)}
+.chart .stk-acc{fill:none;stroke:var(--color-accent-600);stroke-width:2}
+.chart .stk-acc2{fill:none;stroke:var(--color-accent-2-600);stroke-width:2}
+.chart .stk-n{fill:none;stroke:var(--color-neutral-600);stroke-width:1.3}
+
+/* ══ štruktúrne vzorce a schémy dráh (CLAUDE.md §5.2) ═════════════
+   Vzorce kreslí tools/vzorce.js z opisov v chapters/fig/mol/, schémy skladá
+   tools/schema.js. Farebný kód je v celej knihe rovnaký:
+     žltá     = koenzým, kosubstrát          modrá (akcent) = enzým a skupina, o ktorú v reakcii ide
+     zelená ↑ = aktivuje                     červená ↓      = inhibuje (čiara končí priečkou)
+     plná čiara = premena látky              prerušovaná    = vplyv (regulácia, signál)
+     hrubá šípka = nevratný (riadiaci) krok
+   Veľkosti písma .at/.ix/.nm musia sedieť s konštantami FS/IX/NUM v tools/vzorce.js. */
+.chart{--sch-koe:#fae28c;--sch-koe-s:#c2940a;--sch-koe-t:#3a2d00;--sch-akt:#1f7d38;--sch-inh:#cd2b26}
+/* vzorec */
+.chart .bd{fill:none;stroke:var(--color-neutral-900);stroke-width:1.25;stroke-linecap:round}
+.chart .bd.bb{stroke-width:3.6;stroke-linecap:butt}
+.chart .wg{fill:var(--color-neutral-900);stroke:var(--color-neutral-900);stroke-width:.5;stroke-linejoin:round}
+.chart .at{font-size:10.5px;fill:var(--color-neutral-900)}
+.chart .at .ix{font-size:7.4px}
+.chart .pc{fill:var(--paper);stroke:var(--color-neutral-900);stroke-width:1.1}
+.chart .at.pt{font-size:9px;font-weight:600}
+.chart .nm{font-size:7px;fill:var(--color-neutral-600)}
+.chart .bd.hl{stroke:var(--color-accent-600);stroke-width:1.7}
+.chart .bd.bb.hl{stroke-width:3.6}
+.chart .wg.hl{fill:var(--color-accent-600);stroke:var(--color-accent-600)}
+.chart .at.hl{fill:var(--color-accent-700);font-weight:600}
+.chart .pc.hl{fill:var(--color-accent-100);stroke:var(--color-accent-600);stroke-width:1.5}
+/* druhá sledovaná skupina (zv2) – karmínová; len v schéme, ktorá sleduje dve skupiny naraz a nemá reguláciu */
+.chart .bd.hl2{stroke:var(--color-accent-2-600);stroke-width:1.7}
+.chart .bd.bb.hl2{stroke-width:3.6}
+.chart .wg.hl2{fill:var(--color-accent-2-600);stroke:var(--color-accent-2-600)}
+.chart .at.hl2{fill:var(--color-accent-2-700);font-weight:600}
+.chart .pc.hl2{fill:var(--color-accent-2-100);stroke:var(--color-accent-2-600);stroke-width:1.5}
+.chart .t-zv{font-size:10.5px;font-weight:700;fill:var(--color-accent-700)}
+.chart .t-zv2{font-size:10.5px;font-weight:700;fill:var(--color-accent-2-700)}
+.chart .mk-zv{fill:var(--color-accent-500)}
+/* prenos sledovanej skupiny: tenká farebná čiara POD čiernymi šípkami reakcie; .halo = podklad čiernej šípky
+   vo farbe pozadia, aby ju farebná čiara neprerušila (kreslí sa: farebné → .halo → .rx) */
+.chart .zv-s{fill:none;stroke:var(--color-accent-500);stroke-width:1.2}
+.chart .zv2-s{fill:none;stroke:var(--color-accent-2-500);stroke-width:1.2}
+.chart .halo{fill:none;stroke:var(--paper);stroke-width:5.5;stroke-linecap:butt}
+/* popis nad tenkou čiarou (mriežka, deliaca čiara fáz): biely lem preruší čiaru pod textom – text sa musí
+   kresliť ZA čiarou (tools/schemy.js to uzná len vtedy; 2. 11. 2026) */
+.chart text.lem,.chart .lem text{paint-order:stroke;stroke:var(--paper);stroke-width:4px;stroke-linejoin:round}
+.chart .br-zv{fill:none;stroke:var(--color-accent-600);stroke-width:1.3}
+.chart .br-zv2{fill:none;stroke:var(--color-accent-2-600);stroke-width:1.3}
+.chart .mk-zv2{fill:var(--color-accent-2-500)}
+.chart .mn{font-size:10.5px;font-weight:600;fill:var(--color-neutral-900)}
+.chart .ms{font-size:9px;fill:var(--color-neutral-700)}
+/* reakcia: šípka, enzým, koenzýmy */
+.chart .rx{fill:none;stroke:var(--color-neutral-800);stroke-width:1.5}
+.chart .rx.nv{stroke:var(--color-neutral-900);stroke-width:2.8}
+.chart .enz{font-size:10px;font-style:italic;fill:var(--color-accent-700)}
+.chart .enz .kr{font-style:normal;font-weight:600;fill:var(--color-neutral-900)}
+.chart .koe{fill:var(--sch-koe);stroke:var(--sch-koe-s);stroke-width:.8}
+.chart .koet{font-size:9.5px;font-weight:600;fill:var(--sch-koe-t)}
+.chart .koa{fill:none;stroke:var(--sch-koe-s);stroke-width:1.3}
+/* regulácia a iné vzťahy */
+.chart .akt{fill:none;stroke:var(--sch-akt);stroke-width:1.4;stroke-dasharray:5 3.5}
+.chart .inh{fill:none;stroke:var(--sch-inh);stroke-width:1.4;stroke-dasharray:5 3.5}
+.chart .vz{fill:none;stroke:var(--color-neutral-600);stroke-width:1.3;stroke-dasharray:5 3.5}
+.chart .akt.plna,.chart .inh.plna,.chart .vz.plna{stroke-dasharray:none}
+.chart .t-akt{font-size:10px;font-weight:600;fill:var(--sch-akt)}
+.chart .t-inh{font-size:10px;font-weight:600;fill:var(--sch-inh)}
+/* hroty */
+.chart .mk-nv{fill:var(--color-neutral-900)}
+.chart .mk-n{fill:var(--color-neutral-600)}
+.chart .mk-akt{fill:var(--sch-akt)}
+.chart .mk-koe{fill:var(--sch-koe-s)}
+.chart .mk-inh{fill:none;stroke:var(--sch-inh);stroke-width:2.2}
+/* kompartment (cytosol, mitochondria…) a jeho popis */
+.chart .komp{fill:var(--color-neutral-100);stroke:var(--color-neutral-400);stroke-width:1;stroke-dasharray:2 3}
+.chart .komp-m{fill:var(--color-accent-100);stroke:var(--color-accent-400);stroke-width:1.2}
+@media print{.chart .koe,.chart .pc,.chart .komp,.chart .komp-m{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+/* rozkliknutie (CLAUDE.md §5.2, bod 7): krúžok ⊕ rozbalí výrez pod schémou, krúžok → skočí na podrobnú
+   schému. Správanie: assets/js/schema.js; značky rk=, href=, <vyrez>: tools/schema.js. */
+.chart .rk,.chart .rk-a{cursor:pointer;outline:none}
+.chart .rk-hit{fill:transparent;stroke:transparent;stroke-width:14;pointer-events:all}
+.chart .rk-b circle{fill:var(--color-accent-600);stroke:var(--paper);stroke-width:1.3}
+.chart .rk-b path{fill:none;stroke:var(--on-accent);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.chart .rk-b.rk-l circle{fill:var(--color-neutral-700)}
+.chart .rk.is-open>.rk-b .rk-v{display:none}
+.chart .rk.is-open>.rk-b circle{fill:var(--color-accent-800)}
+.chart .rk:hover>.rk-b circle,.chart .rk:focus-visible>.rk-b circle{fill:var(--color-accent-800)}
+.chart .rk-a:hover>.rk-b circle,.chart .rk-a:focus-visible>.rk-b circle{fill:var(--color-neutral-900)}
+.chart .rk:hover>rect:not(.rk-hit),.chart .rk-a:hover>rect:not(.rk-hit),
+.chart .rk:focus-visible>rect:not(.rk-hit),.chart .rk-a:focus-visible>rect:not(.rk-hit),
+.chart .rk.is-open>rect:not(.rk-hit){stroke:var(--color-accent-600);stroke-width:1.4}
+.chart .rk:hover>.rk-hit,.chart .rk-a:hover>.rk-hit,.chart .rk:focus-visible>.rk-hit,.chart .rk-a:focus-visible>.rk-hit{fill:var(--color-accent-100)}
+.chart .rk-panel{display:none}
+.chart .rk-panel.is-open{display:inline}
+.chart .rk-bg{fill:var(--color-neutral-100)}
+.chart .rk-line{fill:none;stroke:var(--color-accent-600);stroke-width:1.5}
+.chart .rk-t{font-size:10.5px;font-weight:600;letter-spacing:.02em;fill:var(--color-accent-800)}
+.chart .rk-x circle{fill:var(--paper);stroke:var(--color-neutral-400);stroke-width:1}
+.chart .rk-x path{fill:none;stroke:var(--color-neutral-700);stroke-width:1.5;stroke-linecap:round}
+.chart .rk-x:hover circle,.chart .rk-x:focus-visible circle{stroke:var(--color-accent-600);fill:var(--color-accent-100)}
+.chart .rk-n{font-size:9.5px;fill:var(--color-neutral-800)}
+.chart .rk-n b,.chart .rk-n .b{font-weight:600}
+.rk-bar{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;margin:3px 0 2px;font-size:10.5px;line-height:1.3;color:var(--color-neutral-600)}
+.rk-bar button{font:inherit;font-weight:600;color:var(--color-accent-800);background:var(--color-accent-100);border:1px solid var(--color-accent-400);border-radius:2px;padding:2px 8px;cursor:pointer}
+.rk-bar button:hover,.rk-bar button:focus-visible{background:var(--color-accent-200);border-color:var(--color-accent-600)}
+.rk-bar i{font-style:normal;display:inline-block;width:12px;height:12px;line-height:12px;text-align:center;border-radius:50%;background:var(--color-accent-600);color:var(--on-accent);font-weight:600;font-size:10px;vertical-align:1px}
+.rk-bar i.l{background:var(--color-neutral-700)}
+@media print{
+  .rk-bar,.chart .rk-b,.chart .rk-x{display:none}
+  .chart .rk-bg{fill:none;stroke:var(--color-neutral-400);stroke-width:1}
+  figure.chart.has-rk-open svg{max-height:none}
+}
+/* ══ Odborná kontrola a otázky na zopakovanie (CLAUDE.md §1.3, §2.2) ═══════
+   Rovnaké vo všetkých knihách (KNIHY-CORE). */
+.reviewed{font-size:calc(10.5px*var(--z,1));line-height:1.4;margin:-4px 0 12px;padding:0 10px;color:var(--color-neutral-700)}
+.reviewed b{font-size:calc(9.5px*var(--z,1));letter-spacing:.1em;text-transform:uppercase;font-weight:600}
+.reviewed a{color:var(--color-accent-800)}
+ol.quiz{margin:8px 0 4px;padding-left:26px}
+ol.quiz li{margin:0 0 6px}
+ol.quiz li::marker{color:var(--color-accent-800);font-weight:600}
+/* vlastná šípka za číslom — natívny trojuholník <summary> by sa prekrýval s číslom otázky */
+ol.quiz summary{display:block;list-style:none;cursor:pointer;font-weight:600;line-height:1.45;padding-left:14px;position:relative}
+ol.quiz summary::-webkit-details-marker{display:none}
+ol.quiz summary::before{content:"▸";position:absolute;left:0;top:0;color:var(--color-accent);transition:transform .15s ease}
+ol.quiz details[open]>summary::before{transform:rotate(90deg)}
+ol.quiz summary:hover{color:var(--color-accent-800)}
+ol.quiz .ans{margin:4px 0 2px 14px;padding:6px 10px;font-size:calc(12.5px*var(--z,1));line-height:1.45;
+  background:var(--color-accent-100);border-left:3px solid var(--color-accent)}
+@media print{
+  ol.quiz summary::before{content:none}
+  ol.quiz summary{padding-left:0}
+  ol.quiz .ans{margin-left:0}
+  ol.quiz .ans{background:none;border-left:1px solid var(--color-neutral-400);font-size:calc(10px*var(--z,1))}
+}
+
+/* stĺpce vedľa seba (blok ```cols) – vodorovné členenie rovnocenných vetiev */
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px 14px;margin:9px 0 11px}
+.cols.n4{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.cols>div{padding:7px 11px 5px;background:var(--color-neutral-100);border-top:2px solid var(--color-accent-400);break-inside:avoid}
+.cols>div>p{margin:0 0 4px}
+.cols>div>ul,.cols>div>ol{margin:0 0 3px}
+@media print{.cols>div{background:none;border:1px solid var(--color-neutral-400);border-top-width:2px}}
+
+/* otázky na zopakovanie: reflektor pojmov okolo kurzora by napovedal a klik na pojem by namiesto
+   odpovede otvoril vysvetlivku → pojmy tu svietia a dajú sa otvoriť len pri zapnutom prepínači „Pojmy“ */
+html:not(.pf-terms-always) ol.quiz .pf-term{pointer-events:none;cursor:inherit}
+html:not(.pf-terms-always) ol.quiz .pf-term.is-lit{background-color:transparent;box-shadow:0 0 0 1.5px transparent}
+/* text otázky sa pri rýchlom otváraní a zatváraní (dvojklik) nemá označovať */
+ol.quiz summary{-webkit-user-select:none;user-select:none}
+/* schéma pri odpovedi otázky („@ fig-meno“ v bloku quiz) */
+ol.quiz .quiz-fig{margin:8px 0 2px}
+ol.quiz .quiz-fig img{display:block;max-width:100%;height:auto;background:#fff/* aj v tmavom: schému otočí filter, tools/tmavy.css */;border-radius:3px}
+ol.quiz .quiz-fig figcaption{margin-top:3px;font-size:calc(11.5px*var(--z,1));color:var(--color-neutral-600)}
+
+/* ══ mobil — o stupeň väčšie písmo (≈ +7 %) ══════════════════════
+   Veľkosti v chapter.css sú v px (sadzba na tlačenú stranu), takže sa na
+   úzkej obrazovke zväčšujú po jednej, každá o rovnaký krok. `screen`, lebo
+   strana A4 je užšia než 820 px a tlač by pravidlo chytila tiež.
+   Musí ostať na konci súboru — prebíja pravidlá vyššie.
+   Od 8. 10. 2026 sa každá veľkosť ešte násobí mierkou --z (site.css): nová veľkosť = calc(Npx*var(--z,1)).                    */
+@media screen and (max-width:820px){
+  .page{font-size:calc(14.5px*var(--z,1))}
+  .sec-h{font-size:calc(17px*var(--z,1))}
+  .sub-h{font-size:calc(16.5px*var(--z,1))}
+  .standfirst{font-size:calc(14px*var(--z,1))}
+  .chain,.cols-2,.cols-3,.flow-2,.lede,ol.quiz .ans{font-size:calc(13.5px*var(--z,1))}
+  .page table.table,.box .body,.rev .body,.note .body,.flag .body,.plain .body,.fork{font-size:calc(13px*var(--z,1))}
+  .contents,.deps,.next,.src p,.src li{font-size:calc(12.5px*var(--z,1))}
+  .micro{font-size:calc(12px*var(--z,1))}
+  .fig figcaption,.chart figcaption,figure.keep>figcaption,.reviewed{font-size:calc(11.5px*var(--z,1))}
+  .box .label,.rev .label,.note .label,.flag .label,.plain .label,
+  .contents .label,.deps b,.next b,.eyebrow,.src .micro{font-size:calc(10.5px*var(--z,1))}
+  /* vysvetlivky a popis v lupe (glossary.css je zdieľaný, preto tu) */
+  .pf-tip{font-size:calc(14px*var(--z,1))}
+  .pf-tip h4{font-size:calc(19px*var(--z,1))}
+  .pf-tip .kicker{font-size:calc(15px*var(--z,1))}
+  .pf-tip-body .fork > div{font-size:calc(13px*var(--z,1))}
+  .pf-tip-body .chain,.pf-tip-body .why,.pf-lb-cap{font-size:calc(13.5px*var(--z,1))}
+  .pf-tip figcaption{font-size:calc(12px*var(--z,1))}
+}
+
+/* „V tejto kapitole“: riadky sú odkazy na sekcie; vzhľad sa nemení, podčiarknutie až pri prejdení myšou */
+.contents a.row,.contents a.row:visited{color:inherit;text-decoration:none;border:0;background:none}
+.contents a.row:hover span:last-child,.contents a.row:focus-visible span:last-child{text-decoration:underline}
+
+/* okraj stránky (.page) sa odvíja od šírky okna: na užšom okne menej prázdneho miesta, na širokom viac
+   (chapter.css má pevných 50 px; mobil ≤ 820 px a tlač majú vlastné pravidlá) */
+@media screen and (min-width:821px){
+  .page{--pg-x:clamp(20px,3.6vw,84px);padding:clamp(22px,3.4vw,72px) var(--pg-x)}
+  /* hlavička kapitoly presahuje text do strán o 40 px (site.css) – najviac však o okraj stránky, inak na
+     tablete (821–980 px, kde vedľa stránky nie je stĺpec na poznámky) vytŕča z okna a stránka sa posúva do strán */
+  .chapter-hero{margin-left:calc(-1*min(40px,var(--pg-x)));margin-right:calc(-1*min(40px,var(--pg-x)))}
+}
+
+/* ══ tabuľky: hlavička stĺpcov ako zreteľný pás kategórií, jemne oddelené stĺpce a odstup od
+   okolitých odsekov – tabuľka za „…delia sa na:“ sa nesmie zlievať s textom (pripomienka autora 16. 10. 2026) */
+.page table.table{margin:12px 0 14px!important;border-top:2px solid color-mix(in srgb,var(--color-accent) 55%,var(--paper));
+  border-bottom:1px solid color-mix(in srgb,var(--color-text) 22%,transparent)}
+.page table.table thead th{background:color-mix(in srgb,var(--color-accent) 9%,var(--paper));
+  color:var(--color-accent-800);font-weight:700;letter-spacing:.07em;padding:6px 8px 5px;
+  border-bottom:1.5px solid color-mix(in srgb,var(--color-accent) 35%,var(--paper));vertical-align:bottom}
+.page table.table td{padding:4px 8px}
+.page table.table td+td,.page table.table th+th{border-left:1px solid color-mix(in srgb,var(--color-text) 9%,transparent)}
+.page table.table tbody tr:last-child td{border-bottom:0}
+.box .body table.table,.rev table.table{margin:7px 0 8px!important}
+@media print{.page table.table thead th{background:none}}
+
+/* farebné stĺpce tabuľky (hlavička v .md končí {zel} | {fial} | {ruz} | {tyrk}) – keď sú stĺpce
+   rovnocenné kategórie, ktoré si má čitateľ zapamätať ako trojicu.
+   {fial} = akcent knihy, {ruz} = akcent-2 knihy */
+.c-zel{--tc:#3f8a55}.c-fial{--tc:var(--color-accent)}.c-ruz{--tc:var(--color-accent-2)}.c-tyrk{--tc:#1f8a8a}
+.page table.table th[class^="c-"]{color:var(--tc);font-weight:700;border-top:3px solid var(--tc);
+  background:color-mix(in srgb,var(--tc) 13%,var(--paper));padding:4px 8px}
+.page table.table td[class^="c-"]{background:color-mix(in srgb,var(--tc) 5%,var(--paper));padding-left:8px}
+@media print{.page table.table th[class^="c-"],.page table.table td[class^="c-"]{background:none}}
+
+/* vlastné schémy (SVG) idú na celú šírku textu, ale nikdy nie väčšie, než aby hlavné písmo schémy
+   (10,5 jednotky viewBoxu) prerástlo písmo odseku: šírka plátna / 10,5 em, kde em je písmo odseku (.page).
+   Šírku plátna (--vb) zapisuje build.js z viewBoxu každej schémy (plátno 700 → 66,67 em, plátno 524 → 49,9 em).
+   Písmo v schéme sa nemení – mení sa len šírka schémy; užšia schéma je vycentrovaná. Stráži tools/schemy.js („písmo“). */
+figure.chart{max-width:min(100%,calc(var(--vb,700)/10.5*1em));margin-left:auto;margin-right:auto}
+
+/* ══ skrytie bočného obsahu (assets/js/toc-collapse.js) ═════════════
+   ← v paneli obsah skryje, → pod hornou lištou ho vráti; len počítač (≥ 981 px), tablet a mobile majú šuplík. */
+.site-sidebar .toc-title{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.toc-collapse,.toc-expand{
+  display:none;align-items:center;justify-content:center;flex:none;
+  width:calc(30px*var(--z,1));height:calc(30px*var(--z,1));padding:0;
+  border:1px solid var(--site-border);border-radius:6px;
+  background:var(--site-bg);color:var(--site-text);
+  font:inherit;font-size:calc(15px*var(--z,1));line-height:1;text-transform:none;letter-spacing:0;cursor:pointer;
+}
+.toc-collapse:hover,.toc-expand:hover{background:color-mix(in srgb,var(--site-text) 10%,var(--site-bg))}
+.toc-expand{position:fixed;top:calc(var(--site-header-h) + 12px);left:12px;z-index:37}
+@media (min-width:981px){
+  .toc-collapse{display:inline-flex}
+  html.toc-collapsed .site-sidebar{display:none}
+  html.toc-collapsed .toc-expand{display:inline-flex}
+}
+@media print{.toc-collapse,.toc-expand{display:none!important}}
+.pk-embed .toc-expand{display:none!important}
+
+/* ══ odhad času na kapitolu (tools/build.js, timeHtml) ═════════════
+   „Prejsť“ = prvé prečítanie, „Naučiť sa“ = naučiť sa na skúšku; rozklikne sa na predpoklady výpočtu.
+   Nová veľkosť písma = aj riadok v bloku @media max-width:820 nižšie.                                */
+.cas{margin:12px 0 0;font-family:var(--site-font,system-ui,sans-serif);font-size:calc(12px*var(--z,1));
+  color:color-mix(in srgb,var(--color-text) 78%,transparent)}
+.cas summary{display:inline-flex;flex-wrap:wrap;align-items:center;gap:4px 8px;cursor:pointer;list-style:none;
+  padding:5px 10px;border:1px solid var(--color-divider);border-radius:var(--radius-lg);background:var(--paper)}
+.cas summary::-webkit-details-marker{display:none}
+.cas summary:hover,.cas[open] summary{border-color:var(--color-accent)}
+.cas summary svg{width:14px;height:14px;flex:none;fill:none;stroke:var(--color-accent);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.cas summary b{font-weight:600;color:var(--color-text)}
+.cas summary i{font-style:normal;opacity:.45}
+.cas summary em{font-style:normal;font-size:calc(10px*var(--z,1));letter-spacing:.08em;text-transform:uppercase;opacity:.6}
+.cas p{margin:6px 0 0;max-width:46em;line-height:1.45;font-size:calc(11.5px*var(--z,1))}
+@media screen and (max-width:820px){.cas{font-size:calc(12.5px*var(--z,1))}.cas p{font-size:calc(12px*var(--z,1))}.cas summary em{font-size:calc(10.5px*var(--z,1))}}
+@media print{.cas summary{border:0;padding:0}}
+
+/* glosár: riadky „Patrí do skupiny“ / „Ďalší v skupine“ na konci okna vysvetlivky (assets/glossary/99-skupiny.js) */
+.pf-tip-body .sib{margin:10px 0 0;padding:7px 0 0;border-top:1px solid color-mix(in srgb,currentColor 18%,transparent);font-size:calc(12.5px*var(--z,1));line-height:1.7}
+.pf-tip-body .sib p{margin:0 0 3px}
+.pf-tip-body .sib p:last-child{margin-bottom:0}
+.pf-tip-body .sib b{font-weight:650;opacity:.7}
+/* zástupcovia skupiny pod sebou; .sib-h = jednovýrazový doplnok za názvom (neoznačuje sa ako pojem) */
+.pf-tip-body .sib-l{list-style:none;margin:0;padding:0}
+.pf-tip-body .sib-l li{margin:0;padding:1px 0}
+/* zoznam zástupcov nemá odrážky: bodka z `.pf-tip-body li::before` by ležala na prvom písmene názvu */
+.pf-tip-body .sib-l li::before{display:none}
+.pf-tip-body .sib-h{opacity:.65;font-size:.92em}
+.pf-tip-body .sib-h::before{content:"— "}
+
+/* ── odkaz na obrázok v texte („Obr. 7.4“) a jeho rozbalenie pod odsekom ── */
+a.figref{
+  color:inherit;text-decoration:underline dotted;text-decoration-thickness:1.5px;text-underline-offset:3px;
+  text-decoration-color:var(--color-accent,#5f42a8);cursor:zoom-in;white-space:nowrap;
+}
+a.figref:hover,a.figref[aria-expanded="true"]{color:var(--color-accent,#5f42a8)}
+a.figref[aria-expanded="true"]{cursor:pointer}
+.figref-peek{
+  position:relative;margin:10px 0 14px;overflow:hidden;
+  border:1px solid var(--color-neutral-300,#d8d6d4);background:var(--color-bg,#fff);padding:8px 10px 6px;
+  transition:height .2s ease,opacity .2s ease;
+}
+.figref-peek > figure{margin:0 auto}
+.figref-peek img,.figref-peek svg{max-width:100%;height:auto;cursor:zoom-in}
+.figref-peek img{display:block;margin:0 auto;max-height:70vh;width:auto}
+.figref-peek .figref-close{
+  position:absolute;top:4px;right:4px;z-index:2;width:26px;height:26px;padding:0;
+  display:inline-flex;align-items:center;justify-content:center;
+  border:0;border-radius:50%;background:color-mix(in srgb,var(--color-text,#201e1d) 8%,transparent);
+  color:inherit;font:inherit;line-height:1;cursor:pointer;
+}
+.figref-peek .figref-close:hover{background:color-mix(in srgb,var(--color-text,#201e1d) 16%,transparent)}
+@media (prefers-reduced-motion:reduce){.figref-peek{transition:none}}
+@media print{.figref-peek,.figref-close{display:none!important}a.figref{text-decoration:none}}
+
+/* boxy schémy ako odkazy na sekcie (napr. mapa kapitoly: <a href="#sec-8-3"> okolo boxu) */
+.chart a[href]{cursor:pointer}
+.chart a[href] rect{transition:stroke-width .15s, filter .15s}
+.chart a[href]:hover rect,.chart a[href]:focus-visible rect{stroke-width:2.2;filter:brightness(.96)}
+.chart a[href]:focus-visible{outline:none}
+
+/* ══ rozšírená verzia kapitoly (10. 11. 2026; tools/build.js → :::rozsirenie, správanie site.js) ═══════
+   Rozšírenie = text navyše pre toho, kto základ už vie. Bežne skryté, prepínač „Rozšírená verzia“ hore
+   v kapitole zapne html.pf-rozsir. Všetky rozšírenia vyzerajú rovnako (štítok „+ Rozšírenie“, pásik vľavo,
+   jemný podklad), aby bolo hneď vidno, čo je navyše. Tlač sa riadi tým, čo je práve zapnuté.
+   Nová veľkosť písma = aj riadok v bloku @media max-width:820 nižšie.                                 */
+.rozsir{display:none}
+.pf-rozsir .rozsir{display:block;position:relative;margin:14px 0 16px;padding:9px 14px 11px 16px;
+  background:var(--paper);border:1px dashed var(--color-accent-300);border-left:3px solid var(--color-accent-500);
+  animation:rozsirIn .35s ease-out both}
+@keyframes rozsirIn{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.pf-rozsir .rozsir{animation:none}}
+/* hlavička: krúžok s plusom, ROZŠÍRENIE a názov na jednej strednej osi (13. 11. 2026, opravy.docx „centruj pekne“ –
+   pri align-items:baseline sedel krúžok na účiarí a znak „+“ z písma nebol v krúžku v strede). Plus je kreslený dvoma
+   pruhmi pozadia, takže je v strede pri každom písme a zväčšení; znak „+“ v HTML ostáva pre čítačku a kopírovanie. */
+.rozsir-tag{display:flex;flex-wrap:wrap;align-items:center;gap:2px 8px;margin:0 0 6px;
+  font-family:var(--site-font,system-ui,sans-serif);font-size:calc(10.5px*var(--z,1));font-weight:600;line-height:1.3;
+  letter-spacing:.1em;text-transform:uppercase;color:var(--color-accent-700)}
+.rozsir-tag .pl{flex:none;width:calc(16px*var(--z,1));height:calc(16px*var(--z,1));margin-right:-1px;border-radius:50%;
+  font-size:0;color:transparent;overflow:hidden;
+  background:linear-gradient(var(--on-accent),var(--on-accent)) center/50% 2px no-repeat,linear-gradient(var(--on-accent),var(--on-accent)) center/2px 50% no-repeat,var(--color-accent-500)}
+.rozsir-tag .t{letter-spacing:0;text-transform:none;font-weight:600;font-size:calc(12.5px*var(--z,1));color:var(--color-text)}
+.rozsir-body>:first-child{margin-top:0}
+.rozsir-body>:last-child{margin-bottom:0}
+.rozsir-toggle{display:inline-flex;flex-wrap:wrap;align-items:center;gap:4px 9px;margin:10px 0 0;padding:5px 12px 5px 8px;
+  font:inherit;font-family:var(--site-font,system-ui,sans-serif);font-size:calc(12px*var(--z,1));cursor:pointer;
+  color:color-mix(in srgb,var(--color-text) 80%,transparent);background:var(--paper);
+  border:1px solid var(--color-divider);border-radius:var(--radius-lg)}
+.rozsir-toggle:hover,.rozsir-toggle:focus-visible{border-color:var(--color-accent)}
+.rozsir-toggle .sw{position:relative;flex:none;width:28px;height:16px;border-radius:8px;background:var(--color-neutral-300,#ccc);transition:background .2s}
+.rozsir-toggle .sw::after{content:"";position:absolute;top:2px;left:2px;width:12px;height:12px;border-radius:50%;background:#fff/* aj v tmavom: gombík prepínača */;transition:transform .2s}
+.rozsir-toggle .t{font-weight:600;color:var(--color-text)}
+.rozsir-toggle .n{font-size:calc(10.5px*var(--z,1));letter-spacing:.06em;text-transform:uppercase;opacity:.65}
+.pf-rozsir .rozsir-toggle{border-color:var(--color-accent-400);background:color-mix(in srgb,var(--color-accent-100) 70%,var(--paper))}
+.pf-rozsir .rozsir-toggle .sw{background:var(--color-accent-400)}
+.pf-rozsir .rozsir-toggle .sw::after{transform:translateX(12px)}
+@media screen and (max-width:820px){.rozsir-tag{font-size:calc(11px*var(--z,1))}.rozsir-tag .t{font-size:calc(13px*var(--z,1))}
+  .rozsir-toggle{font-size:calc(12.5px*var(--z,1))}.rozsir-toggle .n{font-size:calc(11px*var(--z,1))}}
+@media print{.rozsir-toggle{display:none}.pf-rozsir .rozsir{border:1px dashed #999;border-left:2px solid #666;animation:none}}
+
+/* ══ tlač na iPade a iPhone (26. 11. 2026, tools/build.js → ?tlac=1) ═══════
+   Safari na iOS kapitolu v ráme hlavnej stránky nevytlačí; otvorí sa preto samostatne s touto lištou
+   a tlač spustí ťuknutie na „Tlačiť / uložiť PDF“. Lišta sa netlačí. */
+.pf-tlac{position:fixed;left:50%;top:calc(var(--site-header-h,52px) + 10px);transform:translateX(-50%);z-index:95;
+  box-sizing:border-box;width:min(520px,calc(100vw - 24px));padding:11px 14px 12px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;
+  background:var(--raised);border:1px solid var(--color-accent-400);border-top:3px solid var(--color-accent);border-radius:var(--radius,3px);
+  box-shadow:0 10px 28px rgba(0,0,0,.18);font-family:var(--font-body);font-size:calc(13px*var(--z,1));line-height:1.4;color:var(--color-text)}
+.pf-tlac>b{flex:1 0 auto;font-weight:600}
+.pf-tlac-st{flex:1 0 100%;order:5;color:var(--color-neutral-700);font-size:calc(12px*var(--z,1))}
+.pf-tlac-st:empty{display:none}
+.pf-tlac button{font:inherit;font-size:calc(13px*var(--z,1));line-height:1;padding:9px 14px;border-radius:999px;cursor:pointer;
+  border:1px solid var(--color-neutral-300);background:var(--color-neutral-50,#fafafa);color:var(--color-text);-webkit-tap-highlight-color:transparent}
+.pf-tlac .pf-tlac-go{background:var(--color-accent);border-color:var(--color-accent);color:var(--on-accent);font-weight:600}
+.pf-tlac .pf-tlac-go[disabled]{opacity:.5;cursor:default}
+.pf-tlac p{flex:1 0 100%;order:6;margin:0;color:var(--color-neutral-700);font-size:calc(12px*var(--z,1))}
+.pf-tlac p[hidden]{display:none}
+.pf-tlac p.pf-tlac-help{color:var(--color-text)}
+@media screen and (max-width:820px){.pf-tlac{font-size:calc(14px*var(--z,1))}.pf-tlac button{font-size:calc(14px*var(--z,1))}
+  .pf-tlac-st,.pf-tlac p{font-size:calc(12.5px*var(--z,1))}}
+@media print{.pf-tlac{display:none!important}}
+</style>
+<link rel="stylesheet" href="../assets/styles/palette.css">
+<link rel="stylesheet" href="../assets/styles/tmavy.css">
+<link rel="manifest" href="../manifest.json">
+<meta name="theme-color" content="#a1306e">
+<meta name="pf-book" content="biola">
+<meta name="pf-subject" content="lekárskej biológie a genetiky">
+<meta name="pf-admin-port" content="8793">
+<link rel="icon" href="../assets/img/icon-32.png">
+<link rel="apple-touch-icon" href="../assets/img/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="BIOLA">
+<script src="../assets/js/pwa.js" defer></script>
+</head>
+<body>
+<!-- Súbor je GENEROVANÝ z 24_epigenetika.md nástrojom tools/build.js — uprav .md, nie tento súbor. -->
+<a class="skip-link" href="#sec-24-1">Preskočiť na obsah</a>
+<header class="site-header">
+  <a class="brand" href="../index.html"><span class="mark" aria-hidden="true"></span>BIOLA</a>
+  <span class="crumb">Tok genetickej informácie — <b>Epigenetika</b></span>
+  <span class="spacer"></span>
+  <button class="site-toc-toggle" type="button" aria-label="Obsah kapitoly" aria-expanded="false">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+  </button>
+</header>
+
+<div class="reading-progress" role="progressbar" aria-label="Priebeh čítania kapitoly" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="bar"></div></div>
+<div class="reading-pct" aria-hidden="true">0 %</div>
+
+<button class="toc-expand" type="button" aria-label="Zobraziť obsah kapitoly" title="Zobraziť obsah">→</button>
+<div class="site-shell">
+  <aside class="site-sidebar">
+    <div class="toc-title"><span>Obsah kapitoly</span><button class="toc-collapse" type="button" aria-label="Skryť obsah kapitoly" title="Skryť obsah">←</button></div>
+    <nav></nav>
+  </aside>
+
+  <div class="site-main">
+<main class="page">
+
+<div class="chapter-hero">
+<div class="running-head">
+  <span>24 · Epigenetika: metylácia DNA, históny a imprinting</span>
+  <span style="color:var(--color-accent-700)">Tok genetickej informácie</span>
+</div>
+
+<div class="opener">
+  <div class="cmyk-num num">
+    <span class="paper">24</span>
+    <span class="plate plate-c" aria-hidden="true">24</span>
+    <span class="plate plate-m" aria-hidden="true">24</span>
+    <span class="plate plate-y" aria-hidden="true">24</span>
+  </div>
+  <div style="padding-top:2px">
+    <div class="eyebrow">Tok genetickej informácie · pamäť génov</div>
+    <h1>Epigenetika: metylácia DNA, históny a imprinting</h1>
+    <p class="standfirst">Kapitola prejde celú os molekula → bunka → dedičnosť → porucha → dôkaz a zásah: chemická značka na DNA alebo históne určí, ktoré gény bunka číta, a bunka ju odovzdá potomstvu. Delí sa podľa toho, čo sa so značkou deje – zapíše sa na cytozín alebo na histón, zmaže sa a nastaví nanovo, nesie pôvod od rodiča –, potom podľa poruchy v nádore a nakoniec podľa toho, ako sa značka zmeria a zvráti.</p>
+    <details class="cas"><summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><b>Prejsť</b> ≈ 45 min</span><i aria-hidden="true">·</i><span><b>Naučiť sa</b> ≈ 2 h 35 min</span><em>odhad</em></summary><p>Orientačný odhad z rozsahu kapitoly (3 765 slov, 4 schém, 9 otázok), nie meranie. <b>Prejsť</b> = prvé prečítanie s porozumením (≈ 100 slov za minútu, schéma ≈ 1,5 min). <b>Naučiť sa</b> = prvé čítanie ×2,5 (druhé čítanie s poznámkami, kreslenie dráh z pamäti) plus 5 min na každú otázku na zopakovanie. Platí pre študenta, ktorý látku ešte nepozná; rozlož to na viac dní, Anki karty sú navyše.</p></details>
+  </div>
+</div>
+</div>
+
+<p class="deps"><b>Predpoklady:</b>
+  <a class="xref" href="13_chromatin_chromozom.html#sec-13-4">→ 13.4 Nukleozóm drží náboj</a> ·
+  <a class="xref" href="13_chromatin_chromozom.html#sec-13-6">→ 13.6 Otvorený a zatvorený chromatín</a> ·
+  <a class="xref" href="21_replikacia.html#sec-21-4">→ 21.4 Vidlica</a> ·
+  <a class="xref" href="22_transkripcia.html#sec-22-6">→ 22.6 Eukaryot: kombinácia faktorov</a>
+</p>
+<p class="reviewed"><b>Odborná kontrola:</b> zatiaľ neprebehla — fakty sú overené len podľa zdrojov uvedených na konci kapitoly · <a href="https://github.com/ephafy/biologia/issues/new?title=Kap.%2024%3A%20" target="_blank" rel="noopener noreferrer">Nahlásiť chybu</a></p>
+
+<div class="contents keep">
+  <div class="label">V tejto kapitole</div>
+  <a class="row" href="#sec-24-1"><span>24.1</span><span>Pamäť nad sekvenciou</span></a>
+  <a class="row" href="#sec-24-2"><span>24.2</span><span>Metyl na cytozíne: zapísať a skopírovať</span></a>
+  <a class="row" href="#sec-24-3"><span>24.3</span><span>Značky na chvostoch histónov</span></a>
+  <a class="row" href="#sec-24-4"><span>24.4</span><span>Zmazať a nastaviť nanovo</span></a>
+  <a class="row" href="#sec-24-5"><span>24.5</span><span>Imprinting: značka rodiča pôvodu</span></a>
+  <a class="row" href="#sec-24-6"><span>24.6</span><span>Nádor: priveľa a primálo metylu</span></a>
+  <a class="row" href="#sec-24-7"><span>24.7</span><span>Dôkaz a zásah: zmerať a zvrátiť</span></a>
+  <a class="row" href="#sec-24-8"><span>24.8</span><span>Súhrn a rýchle rozlíšenie</span></a>
+  <a class="row" href="#sec-24-9"><span>24.9</span><span>Otázky na zopakovanie</span></a>
+  <a class="row" href="#sec-24-10"><span>24.10</span><span>Zdroje</span></a>
+</div>
+
+<!-- ══ 24.1 ════════════════════════════════════════════════════════════ -->
+<h2 class="sec-h" id="sec-24-1"><span class="n">24.1</span><span>Pamäť nad sekvenciou</span></h2>
+<div class="sec-body">
+  <p>Hepatocyt a neurón nesú tú istú DNA, no každý prepisuje iné gény (<a class="xref" href="22_transkripcia.html#sec-22-6">→ 22.6</a>) a po delení ostane tým, čím bol. Výber génov teda bunka odovzdáva spolu s DNA; hovorí sa tomu <b>bunková pamäť</b>. Čo bunka pri delení dedí mimo samotnej sekvencie, je <b>epigenetická informácia</b>. Slovo použil C. H. Waddington v roku 1942 pre vývinové deje od genotypu k fenotypu; dnešný význam je užší.</p>
+
+  <div class="box k-skr aside keep">
+    <div class="body"><span class="sk"><b>DNA</b> deoxyribonukleová kyselina</span></div>
+  </div>
+
+  <div class="box k-jadro aside keep">
+    <div class="label">Jadro</div>
+    <div class="body">
+      <p><b>Epigenetická značka</b> = chemická úprava DNA alebo histónu bez zmeny sekvencie → mení, ktoré gény sa čítajú → pri mitóze sa dedí, pred ďalšou generáciou sa väčšinou zmaže, dá sa zvrátiť.</p>
+    </div>
+  </div>
+
+  <p>Pamäť nesú metylácia DNA, úpravy histónov, nekódujúce RNA (<a class="xref" href="25_nekodujuce_rna.html#sec-25-1">→ 25.1</a>) a remodelácia nukleozómov (<a class="xref" href="13_chromatin_chromozom.html#sec-13-6">→ 13.6</a>). Sedí priamo v chromatíne pri géne, ktorý ovláda, mení sa s prostredím a stravou a v každom tkanive je iná: časť cytozínov pred guanínom je metylovaná len v niektorých tkanivách (<a class="xref" href="#sec-24-2">→ 24.2</a>). Na potomka prejde len výnimočne, lebo gaméty väčšinu značiek zmažú. Kapitola ide za značkou od zápisu po liek (<a class="figref" href="#fig-epigenetika-mapa">Obr. 24.1</a>).</p>
+
+  <div class="box k-skr aside keep">
+    <div class="body"><span class="sk"><b>RNA</b> ribonukleová kyselina</span></div>
+  </div>
+
+  <figure class="chart keep" id="fig-epigenetika-mapa" style="--vb:720">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 288.3" role="img" aria-labelledby="tfigepigenetikamapa">
+<!-- vygenerované nástrojom tools/kresli.js z fig-epigenetika-mapa.kresba.json – NEUPRAVUJ, uprav .json (prepíše sa pri ďalšom builde) -->
+<title id="tfigepigenetikamapa">Mapa kapitoly 24. Hore zápis značky: na DNA metyl na CpG, ktorý DNMT3 zapíše a DNMT1 kopíruje, a na histón acetyl, metyl či fosfát, ktoré pridá zapisovač, rozpozná čítač a odstráni mazač; obe značky sa navzájom posilňujú. V strede zmazanie a nové nastavenie v pohlavných bunkách a v zygote a imprint, ktorý zmazanie v zygote prežije a nesie pôvod od rodiča. Dole porucha v nádore a dôkaz a zásah: bisulfit a ChIP, azacitidín a inhibítory HDAC.</title>
+<defs><marker id="mfigepigenetikamapa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="mk"/></marker></defs>
+<a href="#sec-24-2" class="map-link">
+<rect class="bx-c" x="12" y="12" width="311.9" height="59.6" rx="3"/>
+<text class="lblb" x="168" y="29.9" text-anchor="middle">ZAPÍSAŤ NA DNA · 24.2</text>
+<text class="sub" x="168" y="46" text-anchor="middle">metyl na CpG</text>
+<text class="sub" x="168" y="59.7" text-anchor="middle">DNMT3 zapíše, DNMT1 kopíruje</text>
+</a>
+<a href="#sec-24-3" class="map-link">
+<rect class="bx-c" x="396.1" y="12" width="311.9" height="59.6" rx="3"/>
+<text class="lblb" x="552" y="29.9" text-anchor="middle">ZAPÍSAŤ NA HISTÓN · 24.3</text>
+<text class="sub" x="552" y="46" text-anchor="middle">acetyl, metyl, fosfát…</text>
+<text class="sub" x="552" y="59.7" text-anchor="middle">zapisovač, čítač, mazač</text>
+</a>
+<a href="#sec-24-4" class="map-link">
+<rect class="bx-m" x="12" y="101.6" width="323.7" height="59.6" rx="3"/>
+<text class="lblb" x="173.8" y="119.5" text-anchor="middle">ZMAZAŤ A NASTAVIŤ · 24.4</text>
+<text class="sub" x="173.8" y="135.6" text-anchor="middle">pasívne riedenie a TET</text>
+<text class="sub" x="173.8" y="149.3" text-anchor="middle">pohlavné bunky a zygota</text>
+</a>
+<a href="#sec-24-5" class="map-link">
+<rect class="bx-m" x="384.3" y="101.6" width="323.7" height="59.6" rx="3"/>
+<text class="lblb" x="546.2" y="119.5" text-anchor="middle">PÔVOD OD RODIČA · 24.5</text>
+<text class="sub" x="546.2" y="135.6" text-anchor="middle">imprint prežije zygotu</text>
+<text class="sub" x="546.2" y="149.3" text-anchor="middle">jedna kópia sa číta</text>
+</a>
+<a href="#sec-24-6" class="map-link">
+<rect class="bx-k" x="12" y="195.9" width="337" height="59.6" rx="3"/>
+<text class="lblb" x="180.5" y="213.9" text-anchor="middle">PORUCHA: NÁDOR · 24.6</text>
+<text class="sub" x="180.5" y="229.9" text-anchor="middle">umlčaný supresor</text>
+<text class="sub" x="180.5" y="243.6" text-anchor="middle">hypometylovaný genóm</text>
+</a>
+<a href="#sec-24-7" class="map-link">
+<rect class="bx-k" x="371" y="195.9" width="337" height="59.6" rx="3"/>
+<text class="lblb" x="539.5" y="213.9" text-anchor="middle">DÔKAZ A ZÁSAH · 24.7</text>
+<text class="sub" x="539.5" y="229.9" text-anchor="middle">bisulfit, ChIP</text>
+<text class="sub" x="539.5" y="243.6" text-anchor="middle">azacitidín, inhibítory HDAC</text>
+</a>
+<path class="arwd" d="M323.9,41.8 L394.1,41.8" marker-end="url(#mfigepigenetikamapa)"/>
+<path class="arw" d="M168,71.6 L168,99.6" marker-end="url(#mfigepigenetikamapa)"/>
+<path class="arw" d="M335.7,131.4 L382.3,131.4" marker-end="url(#mfigepigenetikamapa)"/>
+<path class="arw" d="M173.8,161.2 L173.8,193.9" marker-end="url(#mfigepigenetikamapa)"/>
+<path class="arw" d="M546.2,161.2 L546.2,193.9" marker-end="url(#mfigepigenetikamapa)"/>
+<path class="arw" d="M349,225.7 L369,225.7" marker-end="url(#mfigepigenetikamapa)"/>
+<text class="sub" x="359" y="32.9" text-anchor="middle">posilňujú sa</text>
+<text class="sub" x="359" y="122.5" text-anchor="middle">unikne</text>
+<text class="sub" x="180.8" y="181">zlý vzor</text>
+<text class="sub" x="360" y="274.4" text-anchor="middle">Os knihy: molekula → bunka → dedičnosť → porucha → dôkaz a zásah.</text>
+</svg>
+    <figcaption><b>Obr. 24.1 — Mapa kapitoly: zapísať, zmazať, zdediť od rodiča; porucha v nádore, dôkaz a zásah.</b></figcaption>
+  </figure>
+</div>
+
+<!-- ══ 24.2 ════════════════════════════════════════════════════════════ -->
+<h2 class="sec-h" id="sec-24-2"><span class="n">24.2</span><span>Metyl na cytozíne: zapísať a skopírovať</span></h2>
+<div class="sec-body">
+  <p>Sekcia ide od reakcie k miestam v genóme; enzýmy delí podľa toho, či vzor zakladajú, alebo len kopírujú.</p>
+
+  <div class="box k-jadro aside keep">
+    <div class="label">Jadro</div>
+    <div class="body">
+      <p><b>DNMT</b> prenesie metyl zo <b>SAM</b> na cytozín v <b>CpG</b> → <b>5-metylcytozín</b>. <b>DNMT3A/3B</b> zapíšu nový vzor, <b>DNMT1</b> s <b>UHRF1</b> ho po replikácii skopíruje. Metylovaný ostrov promótora → gén mlčí.</p>
+    </div>
+  </div>
+
+  <p><b>Reakcia.</b> DNA-metyltransferáza (DNMT) prenesie metylovú skupinu zo S-adenozylmetionínu (SAM) na uhlík 5 pyrimidínového kruhu cytozínu a vznikne <b>5-metylcytozín</b> (5mC). Enzým sa pri tom dočasne kovalentne naviaže na cytozín, čo využijú lieky (<a class="xref" href="#sec-24-7">→ 24.7</a>). Zo SAM ostane S-adenozylhomocysteín (SAH), ktorý so SAM o enzým súťaží; pri hyperhomocysteinémii SAH stúpa a SAM klesá.</p>
+
+  <div class="box k-skr aside keep">
+    <div class="body"><span class="sk"><b>DNMT</b> DNA-metyltransferáza – enzým, ktorý metyluje cytozín v DNA</span> <span class="sk"><b>SAM</b> S-adenozylmetionín – darca metylovej skupiny</span> <span class="sk"><b>5mC</b> 5-metylcytozín</span> <span class="sk"><b>SAH</b> S-adenozylhomocysteín – zvyšok SAM po odovzdaní metylu</span></div>
+  </div>
+
+  <p><b>Kde metyl sedí.</b> U cicavcov prevažne na <b>CpG</b>, cytozíne pred guanínom („p“ je fosfát medzi nimi). Protiľahlé vlákno má tiež CG, preto sa metylujú oba cytozíny súmerne. Metylovaných je asi 70 % CpG, najviac v centromérach, telomérach, na neaktívnom X (<a class="xref" href="30_dedicnost_pohlavie.html#sec-30-3">→ 30.3 Dávka</a>) a v opakovaniach; tak mlčia aj transpozóny, napríklad LINE-1, ktoré tvoria asi 17 % genómu (<a class="xref" href="04_nukleove_kyseliny_geny.html#sec-4-5">→ 4.5</a>). CpG je v genóme menej, než by dala náhoda: 5mC sa samovoľne deaminuje na tymín, ktorý oprava ako bežnú bázu nemusí rozpoznať, a zámena sa ustáli.</p>
+
+  <div class="box k-skr aside keep">
+    <div class="body"><span class="sk"><b>CpG</b> cytozín, za ktorým v tom istom vlákne ide guanín; miesto metylácie DNA</span> <span class="sk"><b>LINE</b> dlhé rozptýlené opakovanie (<i>long interspersed nuclear element</i>)</span></div>
+  </div>
+
+  <p>Výnimkou sú <b>CpG ostrovy</b>, úseky husté na CpG dlhé zvyčajne stovky nukleotidov, ktoré pri promótoroch zvyčajne ostávajú bez metylu. Má ich viac než polovica ľudských promótorov, hlavne génov potrebných v každej bunke (angl. <i>housekeeping</i>); tkanivovo špecifické gény ich mávajú zriedka. Niektoré ostrovy ležia mimo známych promótorov a samy spúšťajú prepis. Okraje ostrovov (angl. <i>shores</i>) majú metylu málo a v nádoroch sa menia najviac. Metylácia ostrova promótora gén zvyčajne umlčí: metyl prečíta bielkovina viažuca metylované CpG, napríklad <b>MeCP2</b>, a privolá komplex s HDAC (<a class="xref" href="#sec-24-3">→ 24.3</a>), ktorý chromatín zatvorí.</p>
+
+  <div class="box k-skr aside keep">
+    <div class="body"><span class="sk"><b>MeCP2</b> bielkovina viažuca metylované CpG 2 (<i>methyl-CpG-binding protein 2</i>)</span> <span class="sk"><b>HDAC</b> históndeacetyláza</span></div>
+  </div>
+
+  <p><b>Zapísať nanovo.</b> <b>DNMT3A</b> a <b>DNMT3B</b> zakladajú vzor tam, kde nebol: v zárodočných bunkách a v embryu po vymazaní (<a class="xref" href="#sec-24-4">→ 24.4</a>). Kam sadnú, určujú regulačné domény na N-konci, metyl prenesie katalytická doména na C-konci. Doména <b>ADD</b> sa viaže len na nemodifikovaný chvost H3 (bez metylu na lyzíne 4) (<a class="xref" href="#sec-24-3">→ 24.3</a>), preto promótor s H3K4me3 obídu; doména <b>PWWP</b> na H3K36me2/3, preto je metylované aj telo prepisovaného génu. <b>DNMT3L</b> sám metyl nepridá, no s DNMT3A v zárodočných bunkách, najmä v oocyte, smeruje metyláciu do prepisovaných úsekov.</p>
+
+  <div class="box k-skr aside keep">
+    <div class="body"><span class="sk"><b>ADD</b> doména DNMT3A/3B, ktorá číta chvost H3 bez metylu na K4 (<i>ATRX–DNMT3–DNMT3L</i>)</span> <span class="sk"><b>PWWP</b> doména DNMT3A/3B, ktorá číta H3K36me2/3 (podľa motívu prolín–tryptofán–tryptofán–prolín)</span></div>
+  </div>
+
+  <p><b>Skopírovať.</b> Po replikácii (<a class="xref" href="21_replikacia.html#sec-21-4">→ 21.4</a>) nesie metyl len staré vlákno: CpG je <b>hemimetylované</b>. <b>UHRF1</b> rozpozná hemimetylovanú DNA a pripojí ubikvitín na H3K18 a H3K23, ktorý privolá <b>DNMT1</b>; UHRF1 ju drží pri replikačnom aparáte, takže DNMT1 doplní metyl na nové vlákno ešte v S fáze. Je to slučka (⟳, <a class="figref" href="#fig-kruh-udrziavanie">Obr. 24.2</a>).</p>
+
+  <figure class="chart keep" id="fig-kruh-udrziavanie" style="--vb:684">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="18 28 684 330" role="img" aria-labelledby="tfigkruhudrziavanie">
+<title id="tfigkruhudrziavanie">Udržiavacia metylácia ako slučka. Plne metylované CpG prejdú replikáciou, vidlica oddelí vlákna a CpG ostanú hemimetylované, s metylom len na starom vlákne. UHRF1 také miesto rozpozná a DNMT1 doplní metyl zo SAM na nové vlákno, takže vzor sa dedí. Bod zvratu je hemimetylované CpG: bez DNMT1 alebo s liekom, ktorý DNMT1 zachytí, ostane nové vlákno bez metylu a každé delenie metyl zriedi – pasívna demetylácia.</title>
+<defs><marker id="mfigkruhudrziavanie" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="mk"/></marker></defs>
+<rect class="bx-c" x="30" y="40" width="220" height="56" rx="3"/>
+<text class="lblb" x="140" y="64.5" text-anchor="middle">PLNE METYLOVANÉ CpG</text>
+<text class="sub" x="140" y="79.5" text-anchor="middle">metyl na oboch vláknach</text>
+<rect class="bx-c" x="470" y="40" width="220" height="56" rx="3"/>
+<text class="lblb" x="580" y="64.5" text-anchor="middle">REPLIKÁCIA</text>
+<text class="sub" x="580" y="79.5" text-anchor="middle">vidlica oddelí vlákna (21.4)</text>
+<rect class="bx-m" x="470" y="190" width="220" height="60" rx="3"/>
+<text class="lblb" x="580" y="216.5" text-anchor="middle">HEMIMETYLOVANÉ CpG</text>
+<text class="sub" x="580" y="231.5" text-anchor="middle">metyl len na starom vlákne</text>
+<rect class="bx-c" x="30" y="190" width="220" height="60" rx="3"/>
+<text class="lblb" x="140" y="209" text-anchor="middle">UHRF1 + DNMT1</text>
+<text class="sub" x="140" y="224" text-anchor="middle">UHRF1 miesto rozpozná,</text>
+<text class="sub" x="140" y="239" text-anchor="middle">DNMT1 doplní metyl zo SAM</text>
+<path class="arw" d="M252,68 H468" marker-end="url(#mfigkruhudrziavanie)"/>
+<path class="arw" d="M580,98 V188" marker-end="url(#mfigkruhudrziavanie)"/>
+<path class="arw" d="M468,220 H252" marker-end="url(#mfigkruhudrziavanie)"/>
+<path class="arw" d="M140,188 V98" marker-end="url(#mfigkruhudrziavanie)"/>
+<text class="t-zv2" x="360" y="140" text-anchor="middle">⟳</text>
+<text class="sub" x="360" y="160" text-anchor="middle">vzor sa dedí</text>
+<text class="t-zv2" x="592" y="172" text-anchor="start">BOD ZVRATU</text>
+<rect class="bx-k" x="470" y="290" width="220" height="56" rx="3"/>
+<text class="lblb" x="580" y="314.5" text-anchor="middle">BEZ DNMT1 ALEBO S LIEKOM</text>
+<text class="sub" x="580" y="329.5" text-anchor="middle">nové vlákno ostane bez metylu</text>
+<path class="arwd" d="M580,252 V288" marker-end="url(#mfigkruhudrziavanie)"/>
+<rect class="bx-k" x="30" y="290" width="220" height="56" rx="3"/>
+<text class="lblb" x="140" y="314.5" text-anchor="middle">PASÍVNA DEMETYLÁCIA</text>
+<text class="sub" x="140" y="329.5" text-anchor="middle">každé delenie metyl zriedi (24.4)</text>
+<path class="arwd" d="M468,318 H252" marker-end="url(#mfigkruhudrziavanie)"/>
+
+</svg>
+    <figcaption><b>Obr. 24.2 — Udržiavacia metylácia ako slučka: replikácia vytvorí hemimetylované CpG, UHRF1 a DNMT1 vrátia metyl na nové vlákno.</b> Bod zvratu je hemimetylované miesto za vidlicou.</figcaption>
+  </figure>
+
+  <p><b>Bod zvratu =</b> hemimetylované CpG za vidlicou. S UHRF1 a DNMT1 sa vzor obnoví; bez nich alebo s liekom, ktorý DNMT1 zachytí, ostane nové vlákno holé a každé delenie podiel metylu zriedi na polovicu. Myš bez DNMT1 alebo UHRF1 neprežije vývin: metyl z genómu takmer zmizne a bez DNMT1 sa prebudia retrovírusom podobné prvky IAP.</p>
+
+  <div class="box k-skr aside keep">
+    <div class="body"><span class="sk"><b>IAP</b> retrovírusom podobné prvky myšieho genómu (<i>intracisternal A-particles</i>)</span></div>
+  </div>
+
+  <p>Delba práce nie je ostrá: v opakovaniach metyl dopĺňajú aj DNMT3A a DNMT3B a DNMT1 s UHRF1 vie metylovať nanovo, hlavne retrotranspozóny.</p>
+
+  <div class="box k-klin aside keep">
+    <div class="label">Klinika</div>
+    <div class="body">
+      <p><b>Rettov syndróm: porucha čítača metylu.</b> Dievča sa 6–18 mesiacov vyvíja zdanlivo normálne, potom stráca reč a účelné používanie rúk. Príčinou je heterozygotný, takmer vždy nový variant <i>MECP2</i> na X; náhodná inaktivácia X (<a class="xref" href="30_dedicnost_pohlavie.html#sec-30-3">→ 30.3</a>) urobí z mozgu mozaiku buniek s MeCP2 a bez neho (XD, <a class="xref" href="30_dedicnost_pohlavie.html#sub-30-5-2">→ 30.5.2</a>).</p>
+    </div>
+  </div>
+
+  <div class="box k-pocut aside keep">
+    <div class="label">Môžeš počuť</div>
+    <div class="body">
+      <p><b>Môžeš počuť</b> o izoformách DNMT3A1/3A2 a DNMT3B1/3B2 a cielení DNMT3B do pericentromerického heterochromatínu.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ══ 24.3 ════════════════════════════════════════════════════════════ -->
+<h2 class="sec-h" id="sec-24-3"><span class="n">24.3</span><span>Značky na chvostoch histónov</span></h2>
+<div class="sec-body">
+  <p>Chvosty histónov trčia z nukleozómu (<a class="xref" href="13_chromatin_chromozom.html#sec-13-4">→ 13.4</a>) a enzýmy na ich lyzín, arginín, serín či treonín pripájajú malé skupiny; opísaných je vyše 150 úprav. Značka sa zapisuje ako histón, písmeno aminokyseliny, jej poloha a úprava: H3K4me3 sú tri metyly na lyzíne 4 histónu H3. Delia sa podľa pripojenej skupiny; od nej závisí, či chvost zmení náboj, a tým väzbu s DNA, alebo len vytvorí miesto pre ďalšiu bielkovinu.</p>
+
+  <div class="box k-jadro aside keep">
+    <div class="label">Jadro</div>
+    <div class="body">
+      <p><b>Zapisovač</b> pridá, <b>čítač</b> rozpozná, <b>mazač</b> odstráni. <b>Acetylácia</b> zruší kladný náboj lyzínu → chromatín sa otvorí. <b>Metylácia</b> náboj nemení, rozhodne čítač: H3K4me3 = prepis, H3K9me3 a H3K27me3 = ticho.</p>
+    </div>
+  </div>
+
+  <p>Skupiny pre zapisovače dodáva metabolizmus: acetyl-CoA, SAM, ATP a pri sirtuínoch NAD⁺.</p>
+
+  <div class="box k-skr aside keep">
+    <div class="body"><span class="sk"><b>ATP</b> adenozíntrifosfát – hlavný prenášač energie v bunke</span> <span class="sk"><b>NAD</b> nikotínamidadeníndinukleotid – koenzým, ktorý prenáša elektróny</span></div>
+  </div>
+
+  <p><b>Acetylácia lyzínu</b> je najlepšie preskúmaná a mení sa za minúty. Histónacetyltransferáza (HAT) prenesie acetyl z acetyl-CoA na lyzín, zruší jeho kladný náboj a chvost drží zápornú DNA slabšie; acetyl-lyzín navyše rozpozná <b>bromodoména</b> čítačov. HAT <b>typu A</b> sú jadrové (napríklad CBP a p300), <b>typu B</b> cytoplazmatické a acetylujú čerstvo vyrobené históny. Históndeacetylázy (HDAC) tvoria triedy I, IIa, IIb a IV závislé od zinku a triedu III, <b>sirtuíny</b>, závislú od NAD⁺. Deacetylácia chromatín zatvorí. Sirtuíny odoberajú aj H4K16ac, znak voľného chromatínu, a H3K56ac.</p>
+
+  <div class="box k-skr aside keep">
+    <div class="body"><span class="sk"><b>HAT</b> histónacetyltransferáza</span></div>
+  </div>
+
+  <p><b>Metylácia</b> nesie na lyzíne jeden až tri metyly, na arginíne jeden alebo dva (súmerne či nesúmerne). Píšu ju lyzínové metyltransferázy (KMT, často so <b>SET doménou</b>) a arginínové (PRMT), metyl dáva SAM. Mazače sú dvojaké: <b>LSD1</b> s FAD zoberie jeden alebo dva metyly z H3K4 či H3K9, demetylázy s doménou <b>JmjC</b> potrebujú Fe²⁺ a α-ketoglutarát ako TET (<a class="xref" href="#sec-24-4">→ 24.4</a>). Význam značky dáva miesto:</p>
+
+  <div class="box k-skr aside keep">
+    <div class="body"><span class="sk"><b>KMT</b> lyzínová metyltransferáza histónov</span> <span class="sk"><b>PRMT</b> arginínová metyltransferáza</span> <span class="sk"><b>LSD1</b> lyzínová demetyláza 1 histónov</span> <span class="sk"><b>FAD</b> flavínadeníndinukleotid – koenzým oxidoreduktáz</span> <span class="sk"><b>TET</b> dioxygenázy, ktoré oxidujú 5mC (<i>ten-eleven translocation</i>)</span></div>
+  </div>
+
+  <table class="table keep" id="tab-24-1" style="margin:6px 0">
+    <thead><tr><th></th><th class="c-zel">Gén sa číta</th><th class="c-fial">Gén mlčí</th></tr></thead>
+    <tbody>
+      <tr><td><b>Promótor</b></td><td class="c-zel">H3K4me3 okolo začiatku prepisu (SET, Trithorax)</td><td class="c-fial">H3K27me3 od <b>PRC2</b> (EZH1 alebo EZH2) – fakultatívny heterochromatín</td></tr>
+      <tr><td><b>Ďalej po géne</b></td><td class="c-zel">H3K36me3 v tele (SETD2), H3K79me na 5′ konci (Dot1)</td><td class="c-fial">—</td></tr>
+      <tr><td><b>Opakovania pri centromére</b></td><td class="c-zel">—</td><td class="c-fial">H3K9me3 → HP1 → H4K20me3</td></tr>
+    </tbody>
+  </table>
+
+  <div class="box k-skr aside keep">
+    <div class="body"><span class="sk"><b>H3K27me3</b> tri metylové skupiny na lyzíne 27 histónu H3</span> <span class="sk"><b>PRC2</b> represívny komplex Polycomb 2 – zapisuje H3K27me3</span> <span class="sk"><b>EZH2</b> enzým PRC2, ktorý metyluje H3K27</span> <span class="sk"><b>H3K9me3</b> tri metylové skupiny na lyzíne 9 histónu H3</span> <span class="sk"><b>HP1</b> bielkovina heterochromatínu (<i>heterochromatin protein 1</i>)</span></div>
+  </div>
+
+  <p>Pri génoch vývinových transkripčných faktorov sedí H3K4me3 aj H3K27me3 naraz: <b>bivalentný</b> chromatín čaká medzi zapnutím a vypnutím.</p>
+
+  <p><b>Fosforylácia</b> pridá záporný náboj na serín alebo treonín. Kináza <b>aurora B</b> fosforyluje H3S10 v mitóze (<a class="xref" href="16_bunkovy_cyklus_mitoza.html#sec-16-7">→ 16.7</a>); spolu s acetylom na K14 ho čítajú bielkoviny 14-3-3. Čítanie značiek v kombinácii sa volá <b>histónový kód</b>; kombinácií na jednom chvoste je veľmi veľa. <b>γH2AX</b>, variant H2AX fosforylovaný na seríne 139, vznikne hneď pri dvojvláknovom zlome a je potrebný na opravu. Fosfát na H3S10 navyše bráni metylácii susedného H3K9; pri apoptóze (<a class="xref" href="46_apoptoza_nekroza.html#sec-46-2">→ 46.2</a>) kináza Mst1 fosforyluje H2BS14 a chromatín sa zhustí.</p>
+
+  <p><b>Ubikvitinácia</b>: ubikvitín aktivuje enzým E1, prevezme konjugačný E2 a na lyzín pripojí ligáza E3, ktorá vyberá cieľ (<a class="xref" href="03_bielkoviny_glycidy.html#sec-3-3">→ 3.3</a>). Reťazec ubikvitínov (polyubikvitinácia) posiela bielkovinu do proteazómu; histón dostane zvyčajne jediný (monoubikvitinácia), ktorý ho nerozloží, len zmení väzby: H2AK119ub od PRC1 drží spolu s H3K27me3 Polycomb ticho a odstraňujú ho deubikvitinázy. <b>Sumoylácia</b> pripojí rovnakou kaskádou bielkovinu <b>SUMO</b> príbuznú ubikvitínu; transkripčnému faktoru mení aktivitu a umiestnenie, na históne privolá HDAC a HP1. <b>ADP-ribozylácia</b>: PARP1 a PARP2 skladajú z NAD⁺ reťazce poly(ADP-ribózy); PARP1 sa pri poškodení DNA silno aktivuje a inhibítory PARP sa používajú pri nádoroch s nefunkčným <i>BRCA</i>. <b>Citrulinácia</b>: PADI4 zmení arginín H3 na citrulín bez kladného náboja a chromatín sa otvorí.</p>
+
+  <div class="box k-skr aside keep">
+    <div class="body"><span class="sk"><b>SUMO</b> malá bielkovina príbuzná ubikvitínu (<i>small ubiquitin-like modifier</i>)</span> <span class="sk"><b>ADP</b> adenozíndifosfát – vzniká, keď sa ATP minie</span> <span class="sk"><b>PARP</b> poly(ADP-ribóza)-polymeráza</span></div>
+  </div>
+
+  <p><b>Prolín.</b> U kvasiniek mení izomerizácia prolínu chvosta H3 (Fpr4, <i>cis</i> na <i>trans</i>) metyláciu H3K36 (Set2); ktorý prolín rozhoduje, je sporné.</p>
+
+  <p><b>Spolupráca s DNA.</b> Metylácia H3K9 privolá metyláciu DNA a metylované CpG uľahčia H3K9me; metylovaný ostrov nepustí Polycomb.</p>
+
+  <div class="box k-pocut aside keep">
+    <div class="label">Môžeš počuť</div>
+    <div class="body">
+      <p><b>Môžeš počuť</b> fosforyláciu tyrozínu a H3S28, mono-ADP-ribozyláciu, PADI2 a citrulináciu p53, PADI4 a JMJD6 ako demetylázy arginínu, DOT1L bez SET domény, bivalenciu ako podmienku pluripotencie a podporu H3K4me fosfátom na H3S10.</p>
+    </div>
+  </div>
+
+  <div class="box k-skr aside keep">
+    <div class="body"><span class="sk"><b>p53</b> bielkovina génu <i>TP53</i>, ktorá pri strese zastaví delenie bunky</span></div>
+  </div>
+</div>
+
+<!-- ══ 24.4 ════════════════════════════════════════════════════════════ -->
+<h2 class="sec-h" id="sec-24-4"><span class="n">24.4</span><span>Zmazať a nastaviť nanovo</span></h2>
+<div class="sec-body">
+  <p>Metylácia DNA sa počas vývinu jedinca dva razy zmaže takmer v celom genóme a zapíše nanovo. Cesty zmazania sa delia podľa toho, či metyl odstráni enzým (aktívna demetylácia), alebo sa len prestane kopírovať (pasívna).</p>
+
+  <div class="box k-jadro aside keep">
+    <div class="label">Jadro</div>
+    <div class="body">
+      <p><b>Pasívna</b>: DNMT1 chýba → delenie 5mC zriedi. <b>Aktívna</b>: <b>TET</b> oxiduje 5mC → <b>TDG</b> vyreže → oprava vráti cytozín. Dve vlny: <b>primordiálne pohlavné bunky</b> (zmažú aj imprinty) a <b>zygota</b> (imprinty prežijú).</p>
+    </div>
+  </div>
+
+  <p><b>Pasívna demetylácia</b> je bod zvratu z <a class="figref" href="#fig-kruh-udrziavanie" data-fig="fig-kruh-udrziavanie">Obr. 24.2</a>: DNMT1 za vidlicou chýba alebo je zablokovaná. <b>Aktívnu</b> vedú dioxygenázy <b>TET</b> (TET1–3), ktoré s Fe²⁺, α-ketoglutarátom a kyslíkom postupne oxidujú metyl:</p>
+
+  <p class="chain">5mC → TET → 5-hydroxymetylcytozín (5hmC) → TET → 5-formylcytozín (5fC) → TET → 5-karboxylcytozín (5caC) → glykozyláza TDG vyreže bázu → bázová excízna oprava → <b>cytozín bez metylu</b></p>
+
+  <div class="box k-skr aside keep">
+    <div class="body"><span class="sk"><b>5hmC</b> 5-hydroxymetylcytozín (ďalej 5fC formyl-, 5caC karboxylcytozín)</span> <span class="sk"><b>TDG</b> tymín-DNA-glykozyláza – vyreže 5fC a 5caC</span></div>
+  </div>
+
+  <p>Druhá, u cicavcov sporná cesta začína deamináciou: AID/APOBEC zmenia 5mC na tymín a 5hmC na 5-hydroxymetyluracil; prvý vyreže TDG, druhý hlavne SMUG1 a medzeru doplní bázová excízna oprava. Dokázala sa aj priama dekarboxylácia 5caC na cytozín, jej enzým však nie je známy. Oxidované formy sa môžu strácať aj riedením pri delení, v T-lymfocytoch hlavne tak; mechanizmus nie je ustálený.</p>
+
+  <div class="box k-skr aside keep">
+    <div class="body"><span class="sk"><b>AID</b> cytidíndeamináza indukovaná aktiváciou (<i>activation-induced cytidine deaminase</i>)</span> <span class="sk"><b>APOBEC</b> rodina cytidíndeamináz (<i>apolipoprotein B mRNA editing catalytic polypeptide</i>)</span> <span class="sk"><b>SMUG1</b> DNA-glykozyláza pre uracil a 5-hydroxymetyluracil (<i>single-strand-selective monofunctional uracil-DNA glycosylase 1</i>)</span></div>
+  </div>
+
+  <p><b>Vlna v zárodočnej línii.</b> <b>Primordiálne pohlavné bunky</b> (<a class="xref" href="18_meioza_gametogeneza.html#sec-18-6">→ 18.6</a>) vznikajú z epiblastu a u človeka v 5.–7. týždni stratia metyl na základnú úroveň. Zmažú sa somatické značky aj imprinty a neaktívny X sa znova zapne; vznikne totipotentný epigenóm. Bunky pritom potlačia DNMT3A, DNMT3B aj UHRF1, takže metyl nemá kto zapísať ani skopírovať; či imprinty miznú hlavne týmto riedením pri rýchlom delení, alebo aj aktívne, je sporné. Potom sa vzor zapíše podľa pohlavia jedinca. Niektoré úseky, aj pri génoch metabolických a neurologických chorôb, demetylácii unikajú; tak by značka mohla prejsť na potomka.</p>
+
+  <p><b>Vlna po oplodnení.</b> V zygote TET3 oxiduje 5mC genómu spermie na 5hmC, takže prvojadrá (<a class="xref" href="18_meioza_gametogeneza.html#sec-18-9">→ 18.9</a>) sa líšia značkou. Materský genóm chráni pred TET3 hlavne materský faktor STELLA, preto metyl stráca prevažne pri štiepení. Metyl sa pri štiepení kopíruje zle aj preto, že oocytová izoforma <b>DNMT1o</b> ostáva v cytoplazme a do jadra vstúpi len prechodne v štádiu ôsmich buniek. Minimum metylu má blastocysta; nový vzor zapíšu DNMT3A a DNMT3B až pri implantácii v epiblaste (u myši za dva dni). Imprinty vlnu prežijú (<a class="xref" href="#sec-24-5">→ 24.5</a>).</p>
+
+  <div class="rev keep">
+    <div class="label"><span class="r">R</span>Revízia — otec aktívne, matka pasívne</div>
+    <div class="body">
+      <p>Kedysi: genóm spermie sa v zygote demetyluje aktívne, materský len pasívne pri štiepení. Dnes: oba genómy strácajú metyl v zygote aktívne aj pasívne ešte pred prvým delením; delenie na otca a matku je zjednodušenie.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ══ 24.5 ════════════════════════════════════════════════════════════ -->
+<h2 class="sec-h" id="sec-24-5"><span class="n">24.5</span><span>Imprinting: značka rodiča pôvodu</span></h2>
+<div class="sec-body">
+  <p>Pri väčšine génov sa čítajú obe kópie. Pri <b>imprintovaných</b> génoch sa číta len kópia od jedného rodiča, lebo druhú umlčala metylácia zapísaná už v jeho gaméte: <b>genómový imprinting</b>. U myši je známych asi 150 takých génov, u človeka desiatky až stovky kandidátov.</p>
+
+  <div class="box k-jadro aside keep">
+    <div class="label">Jadro</div>
+    <div class="body">
+      <p><b>Imprint</b> = metylácia <b>ICR</b> zapísaná v gaméte jedného rodiča → prežije zygotu (ZFP57, DNMT1) → zmaže sa v pohlavných bunkách potomka. Chýba čítaná kópia → Praderov–Williho, Angelmanov, Beckwithov–Wiedemannov či Silverov–Russellov syndróm.</p>
+    </div>
+  </div>
+
+  <p>Imprintované gény ležia v zhlukoch s aspoň jedným materským a jedným otcovským génom. Zhluk riadi <b>kontrolná oblasť imprintu</b> (ICR), metylovaná len na alele jedného rodiča; z 25 dobre preskúmaných takých oblastí nesie 22 metyl od matky (vo väčšom zozname kandidátov je pomer vyrovnanejší).</p>
+
+  <div class="box k-skr aside keep">
+    <div class="body"><span class="sk"><b>ICR</b> kontrolná oblasť imprintu (<i>imprinting control region</i>)</span></div>
+  </div>
+
+  <p class="chain">zápis v gaméte (v oocyte DNMT3A s DNMT3L) → zygota: <b>ZFP57</b> sedne na metylované TGCCGC a cez KAP1 privolá DNMT1 → <b>imprint prežije demetyláciu</b> → DNMT1 ho kopíruje v každom delení → v pohlavných bunkách potomka zmazanie a zápis podľa jeho pohlavia</p>
+
+  <p><b>Príklad: <i>H19</i> a <i>IGF2</i> na 11p15.5</b> (<a class="figref" href="#fig-imprint-h19">Obr. 24.3</a>). Materská ICR (IC1) je bez metylu a viaže CTCF (<a class="xref" href="22_transkripcia.html#sec-22-6">→ 22.6</a>), ktorý ako izolátor oddelí zosilňovače od <i>IGF2</i>, a tie preto zapnú <i>H19</i>. Na otcovskej alele je ICR metylovaná, CTCF nesadne a zosilňovače zapnú <i>IGF2</i>. Susedná IC2 riadi gény <i>CDKN1C</i>, <i>KCNQ1OT1</i> a <i>KCNQ1</i>.</p>
+
+  <div class="box k-skr aside keep">
+    <div class="body"><span class="sk"><b>CTCF</b> bielkovina na DNA, ktorá zastaví kohezín (<i>CCCTC-binding factor</i>)</span></div>
+  </div>
+
+  <figure class="chart keep" id="fig-imprint-h19" style="--vb:720">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" role="img" aria-labelledby="tfigimprinth19">
+<title id="tfigimprinth19">Imprinting H19 a IGF2 na 11p15.5. Hore materská alela: kontrolná oblasť imprintu (ICR) je bez metylu, sedí na nej CTCF ako izolátor, ktorý zablokuje dosah zosilňovačov na IGF2; zosilňovače zapnú H19, IGF2 mlčí. Dole otcovská alela: ICR je metylovaná, CTCF nesadne a zosilňovače zapnú IGF2, H19 mlčí. Legenda: číta sa, mlčí, ICR s metylom, CTCF, zablokovaný dosah.</title>
+<defs><marker id="mfigimprinth19" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="mk"/></marker></defs>
+<text class="lblb" x="20" y="40" text-anchor="start">MATERSKÁ ALELA</text>
+<path class="stk-n" d="M20,80 H50"/>
+<path class="stk-n" d="M170,80 H270"/>
+<path class="stk-n" d="M350,80 H420"/>
+<path class="stk-n" d="M530,80 H586"/>
+<path class="stk-n" d="M654,80 H700"/>
+<rect class="bx-k" x="50" y="65" width="120" height="30" rx="3"/>
+<text class="lblb" x="110" y="84" text-anchor="middle">IGF2</text>
+<text class="sub" x="110" y="112" text-anchor="middle">mlčí</text>
+<rect class="bx" x="270" y="68" width="80" height="24" rx="3"/>
+<text class="lblb" x="310" y="84" text-anchor="middle">ICR</text>
+<text class="sub" x="310" y="112" text-anchor="middle">bez metylu</text>
+<rect class="bx-c" x="420" y="65" width="110" height="30" rx="3"/>
+<text class="lblb" x="475" y="84" text-anchor="middle">H19</text>
+<text class="sub" x="475" y="112" text-anchor="middle">číta sa</text>
+<ellipse class="fill-acc2" cx="600" cy="80" rx="14" ry="8"/>
+<ellipse class="fill-acc2" cx="640" cy="80" rx="14" ry="8"/>
+<text class="sub" x="620" y="112" text-anchor="middle">zosilňovače</text>
+<circle class="fill-acc2" cx="310" cy="54" r="10"/>
+<text class="t-zv2" x="326" y="58" text-anchor="start">CTCF – izolátor</text>
+<path class="arw" d="M592,70 C570,40 520,40 490,62" marker-end="url(#mfigimprinth19)"/>
+<path class="stk-acc2" d="M584,68 C540,8 380,12 326,36"/>
+<path class="stk-acc2" d="M318,28 L332,44"/>
+<text class="lblb" x="20" y="180" text-anchor="start">OTCOVSKÁ ALELA</text>
+<path class="stk-n" d="M20,220 H50"/>
+<path class="stk-n" d="M170,220 H270"/>
+<path class="stk-n" d="M350,220 H420"/>
+<path class="stk-n" d="M530,220 H586"/>
+<path class="stk-n" d="M654,220 H700"/>
+<rect class="bx-c" x="50" y="205" width="120" height="30" rx="3"/>
+<text class="lblb" x="110" y="224" text-anchor="middle">IGF2</text>
+<text class="sub" x="110" y="252" text-anchor="middle">číta sa</text>
+<rect class="fill-acc" x="270" y="208" width="80" height="24" rx="3"/>
+<text class="lblb" x="310" y="224" text-anchor="middle">ICR</text>
+<text class="sub" x="310" y="252" text-anchor="middle">metylovaná</text>
+<rect class="bx-k" x="420" y="205" width="110" height="30" rx="3"/>
+<text class="lblb" x="475" y="224" text-anchor="middle">H19</text>
+<text class="sub" x="475" y="252" text-anchor="middle">mlčí</text>
+<ellipse class="fill-acc2" cx="600" cy="220" rx="14" ry="8"/>
+<ellipse class="fill-acc2" cx="640" cy="220" rx="14" ry="8"/>
+<text class="sub" x="620" y="252" text-anchor="middle">zosilňovače</text>
+<text class="sub" x="326" y="198" text-anchor="start">CTCF nesadne</text>
+<path class="arw" d="M600,210 C540,150 200,150 120,202" marker-end="url(#mfigimprinth19)"/>
+<rect class="bx-c" x="20" y="290" width="26" height="16" rx="3"/>
+<text class="sub" x="52" y="302" text-anchor="start">číta sa</text>
+<rect class="bx-k" x="120" y="290" width="26" height="16" rx="3"/>
+<text class="sub" x="152" y="302" text-anchor="start">mlčí</text>
+<rect class="fill-acc" x="210" y="290" width="26" height="16" rx="3"/>
+<text class="sub" x="242" y="302" text-anchor="start">ICR s metylom</text>
+<circle class="fill-acc2" cx="372" cy="298" r="8"/>
+<text class="sub" x="386" y="302" text-anchor="start">CTCF</text>
+<path class="stk-acc2" d="M440,298 H470"/>
+<text class="sub" x="476" y="302" text-anchor="start">zablokovaný dosah zosilňovačov</text>
+
+</svg>
+    <figcaption><b>Obr. 24.3 — Imprinting H19 a IGF2: na materskej alele CTCF na nemetylovanej ICR oddelí zosilňovače od IGF2, na otcovskej metylovaná ICR CTCF nepustí a zosilňovače zapnú IGF2.</b></figcaption>
+  </figure>
+
+  <div class="box k-klin aside keep">
+    <div class="label">Klinika</div>
+    <div class="body">
+      <p><b>Rast na 11p15.5.</b> <b>Beckwithov–Wiedemannov syndróm</b>: makrozómia, makroglosia, omfalokéla, asymetrické zväčšenie tela, hypoglykémia novorodenca, embryonálne nádory (Wilmsov, hepatoblastóm). Príčina: strata metylu na materskej IC2 (<i>CDKN1C</i> stíchne) 50 %, otcovská dizómia 11p15.5 20 %, zisk metylu na materskej IC1 5 %. <b>Silverov–Russellov syndróm</b> je zrkadlo: rast obmedzený už v maternici, asymetria; IC1 hypometylovaná u 35–67 %, materská dizómia 7 u 7–10 %. Lieči sa rastovým hormónom.</p>
+    </div>
+  </div>
+
+  <p><b>Praderov–Williho</b> a <b>Angelmanov syndróm</b> vznikajú v tom istom úseku 15q11.2–q13, no z opačnej strany (<a class="figref" href="#fig-imprint-15q">Obr. 24.4</a>). Z otcovskej kópie sa čítajú <i>SNURF-SNRPN</i>, <i>MKRN3</i>, <i>MAGEL2</i>, <i>NDN</i>, <i>NPAP1</i> a zhluk <i>SNORD116</i>; v neurónoch mozgu a miechy sa <i>UBE3A</i> číta len z materskej. Rovnakú stratu spôsobí delécia, <b>uniparentálna dizómia</b> (obe kópie od jedného rodiča, <a class="xref" href="41_aneuploidie.html#sub-41-3-3">→ 41.3.3</a>) aj porucha centra imprintu.</p>
+
+  <figure class="chart keep" id="fig-imprint-15q" style="--vb:704">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="8 15.4 704 304.6" role="img" aria-labelledby="tfigimprint15q">
+<title id="tfigimprint15q">Úsek 15q11.2–q13. Na otcovskom chromozóme 15 sa čítajú SNRPN, SNORD116 a ďalšie otcovské gény, UBE3A v neurónoch mlčí. Na materskom tieto gény mlčia pre imprint a v neurónoch sa číta UBE3A. Kto stratí otcovskú kópiu – deléciou na otcovskom 15, materskou dizómiou 15 alebo poruchou centra imprintu –, má Praderov–Williho syndróm. Kto stratí materský UBE3A – deléciou na materskom 15, otcovskou dizómiou, poruchou imprintu alebo variantom UBE3A –, má Angelmanov syndróm.</title>
+<defs><marker id="mfigimprint15q" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="mk"/></marker></defs>
+<text class="lblb" x="20" y="36" text-anchor="start">OTCOVSKÝ CHROMOZÓM 15</text>
+<rect class="zone-i" x="120" y="48" width="300" height="44"/>
+<path class="stk-n" d="M20,70 H132"/>
+<path class="stk-n" d="M292,70 H304"/>
+<path class="stk-n" d="M408,70 H440"/>
+<rect class="bx-c" x="132" y="54" width="160" height="32" rx="3"/>
+<text class="lblb" x="212" y="74" text-anchor="middle">SNRPN, SNORD116 …</text>
+<rect class="bx-k" x="304" y="54" width="104" height="32" rx="3"/>
+<text class="lblb" x="356" y="74" text-anchor="middle">UBE3A</text>
+<text class="sub" x="212" y="106" text-anchor="middle">čítajú sa</text>
+<text class="sub" x="356" y="106" text-anchor="middle">mlčí v neurónoch</text>
+<text class="lblb" x="20" y="176" text-anchor="start">MATERSKÝ CHROMOZÓM 15</text>
+<rect class="zone-i" x="120" y="188" width="300" height="44"/>
+<path class="stk-n" d="M20,210 H132"/>
+<path class="stk-n" d="M292,210 H304"/>
+<path class="stk-n" d="M408,210 H440"/>
+<rect class="bx-k" x="132" y="194" width="160" height="32" rx="3"/>
+<text class="lblb" x="212" y="214" text-anchor="middle">SNRPN, SNORD116 …</text>
+<rect class="bx-m" x="304" y="194" width="104" height="32" rx="3"/>
+<text class="lblb" x="356" y="214" text-anchor="middle">UBE3A</text>
+<text class="sub" x="212" y="246" text-anchor="middle">mlčia (imprint)</text>
+<text class="sub" x="356" y="246" text-anchor="middle">číta sa v neurónoch</text>
+<text class="at" x="270" y="140" text-anchor="middle">úsek 15q11.2–q13</text>
+<rect class="bx-c" x="490" y="40" width="210" height="92" rx="3"/>
+<text class="lblb" x="595" y="60" text-anchor="middle">PRADEROV–WILLIHO SY.</text>
+<text class="sub" x="595" y="75" text-anchor="middle">chýba otcovská kópia:</text>
+<text class="sub" x="595" y="90" text-anchor="middle">delécia na otcovskom 15,</text>
+<text class="sub" x="595" y="105" text-anchor="middle">materská dizómia 15,</text>
+<text class="sub" x="595" y="120" text-anchor="middle">porucha centra imprintu</text>
+<rect class="bx-m" x="490" y="178" width="210" height="92" rx="3"/>
+<text class="lblb" x="595" y="198" text-anchor="middle">ANGELMANOV SY.</text>
+<text class="sub" x="595" y="213" text-anchor="middle">chýba materský UBE3A:</text>
+<text class="sub" x="595" y="228" text-anchor="middle">delécia na materskom 15,</text>
+<text class="sub" x="595" y="243" text-anchor="middle">otcovská dizómia 15,</text>
+<text class="sub" x="595" y="258" text-anchor="middle">porucha imprintu, variant UBE3A</text>
+<path class="arwd" d="M442,70 H488" marker-end="url(#mfigimprint15q)"/>
+<path class="arwd" d="M442,210 H488" marker-end="url(#mfigimprint15q)"/>
+<rect class="bx-c" x="20" y="292" width="26" height="16" rx="3"/>
+<text class="sub" x="52" y="304" text-anchor="start">číta sa (otcovské gény)</text>
+<rect class="bx-m" x="210" y="292" width="26" height="16" rx="3"/>
+<text class="sub" x="242" y="304" text-anchor="start">číta sa (materský UBE3A)</text>
+<rect class="bx-k" x="420" y="292" width="26" height="16" rx="3"/>
+<text class="sub" x="452" y="304" text-anchor="start">mlčí</text>
+
+</svg>
+    <figcaption><b>Obr. 24.4 — Úsek 15q11.2–q13: otcovská kópia číta SNRPN a ďalšie gény, materská UBE3A v neurónoch.</b> Strata otcovskej kópie vedie k Praderovmu–Williho syndrómu, strata materskej k Angelmanovmu.</figcaption>
+  </figure>
+
+  <table class="table keep" id="tab-24-2" style="margin:6px 0">
+    <thead><tr><th></th><th class="c-zel">Praderov–Williho syndróm</th><th class="c-fial">Angelmanov syndróm</th></tr></thead>
+    <tbody>
+      <tr><td><b>Chýba</b></td><td class="c-zel">otcovské gény</td><td class="c-fial">materský <i>UBE3A</i> v neurónoch</td></tr>
+      <tr><td><b>Delécia</b></td><td class="c-zel">otcovská, 60–70 %</td><td class="c-fial">materská, 65–75 %</td></tr>
+      <tr><td><b>Dizómia 15</b></td><td class="c-zel">materská, asi 30–40 %</td><td class="c-fial">otcovská, 3–7 %</td></tr>
+      <tr><td><b>Porucha imprintu</b></td><td class="c-zel">2–4 %, delécia centra pod 0,5 %</td><td class="c-fial">asi 3 %</td></tr>
+      <tr><td><b>Variant <i>UBE3A</i></b></td><td class="c-zel">—</td><td class="c-fial">asi 11 %</td></tr>
+      <tr><td><b>Prejav</b></td><td class="c-zel">ťažká hypotónia a zlé pitie dojčaťa, potom prejedanie, obezita, hypogonadizmus</td><td class="c-fial">ťažké oneskorenie vývinu, takmer bez reči, ataxia, časté smiatie, mikrocefália, kŕče</td></tr>
+    </tbody>
+  </table>
+
+  <div class="box k-klin aside keep">
+    <div class="label">Klinika</div>
+    <div class="body">
+      <p><b>Od nálezu k príčine.</b> Metylačný test 15q11.2–q13 potvrdí Praderov–Williho syndróm a zachytí asi 80 % Angelmanovho. Samotný metylačný test (MSP) nerozlíši deléciu, dizómiu a poruchu imprintu; MS-MLPA deléciu zachytí a určí jej typ, dizómiu od poruchy imprintu rozlíši až analýza polymorfizmov. Od mechanizmu závisí riziko pre súrodenca: väčšinou pod 1 %, niekedy až 50 %. Samotný nález delécie (FISH, čip) nezachytí dizómiu ani poruchu imprintu, takže diagnózu nevylúči. Hyperfágiu mierni diazoxid-cholín.</p>
+    </div>
+  </div>
+
+  <div class="box k-skr aside keep">
+    <div class="body"><span class="sk"><b>MSP</b> PCR špecifická pre metyláciu (<i>methylation-specific PCR</i>)</span> <span class="sk"><b>MS-MLPA</b> multiplexová amplifikácia sond citlivá na metyláciu</span> <span class="sk"><b>MLPA</b> multiplexová amplifikácia sond závislá od ligácie – zistí počet kópií úsekov DNA</span> <span class="sk"><b>FISH</b> fluorescenčná in situ hybridizácia – sonda so svetielkujúcou značkou nájde úsek DNA priamo v bunke</span></div>
+  </div>
+</div>
+
+<!-- ══ 24.6 ════════════════════════════════════════════════════════════ -->
+<h2 class="sec-h" id="sec-24-6"><span class="n">24.6</span><span>Nádor: priveľa a primálo metylu</span></h2>
+<div class="sec-body">
+  <p>V nádorovej bunke sa metylácia pokazí oboma smermi naraz: genóm ako celok metyl stráca, CpG ostrovy vybraných promótorov ho pridávajú. Zmeny sa delia podľa zásahu: jeden gén, celý genóm, aparát značiek.</p>
+
+  <div class="box k-jadro aside keep">
+    <div class="label">Jadro</div>
+    <div class="body">
+      <p><b>Hypermetylácia</b> ostrova promótora → supresor mlčí bez mutácie. <b>Globálna hypometylácia</b> → nestabilné chromozómy, prebudené transpozóny. Asi polovica novoobjavených nádorových génov kóduje <b>epigenetický aparát</b>.</p>
+    </div>
+  </div>
+
+  <p><b>Umlčanie supresora.</b> Pri hypermetylácii ostrova promótora nesadnú transkripčné faktory a gén sa neprepisuje. Supresorový gén (<a class="xref" href="44_onkogeny_supresory.html#sec-44-4">→ 44.4</a>) tak vypadne bez mutácie: umlčanie zastúpi mutáciu alebo stratu alely ako jeden z dvoch zásahov. V nádoroch hrubého čreva s mnohými metylovanými ostrovmi (fenotyp CIMP) býva umlčaný <i>MLH1</i>: chýba oprava chybného párovania (MMR) a vzniká mikrosatelitová nestabilita. Tabuľka triedi supresory s doloženou hypermetyláciou podľa úlohy génu.</p>
+
+  <div class="box k-skr aside keep">
+    <div class="body"><span class="sk"><b>CIMP</b> fenotyp nádoru s metyláciou mnohých CpG ostrovov (<i>CpG island methylator phenotype</i>)</span> <span class="sk"><b>MMR</b> oprava chybného párovania (<i>mismatch repair</i>)</span></div>
+  </div>
+
+  <table class="table keep" id="tab-24-3" style="margin:6px 0">
+    <thead><tr><th>Úloha génu</th><th>Gény</th><th>Nádor s doloženou hypermetyláciou</th><th>Význam pre lekára</th></tr></thead>
+    <tbody>
+      <tr><td><b>Oprava DNA</b></td><td><i>MLH1</i>, <i>MGMT</i>, <i>BRCA1</i></td><td>hrubé črevo (<i>MLH1</i>, <i>MGMT</i>), prsník (<i>BRCA1</i>, <i>MGMT</i>), hlava a krk (<i>MGMT</i>)</td><td>metylovaný <i>MGMT</i> predpovedá odpoveď na alkylačný liek (<a class="xref" href="#sec-24-7">→ 24.7</a>)</td></tr>
+      <tr><td><b>Brzda bunkového cyklu</b></td><td><i>CDKN2A</i> (p16)</td><td>prsník, hlava a krk</td><td>prognóza</td></tr>
+      <tr><td><b>Bunková adhézia</b></td><td><i>CDH1</i> (E-kadherín), <i>CDH13</i> (kadherín 13)</td><td>prsník (<i>CDH1</i>, <i>CDH13</i>), hrubé črevo (<i>CDH13</i>)</td><td>prognóza (<i>CDH1</i>)</td></tr>
+      <tr><td><b>Signalizácia a apoptóza</b></td><td><i>APC</i>, <i>PTEN</i>, <i>DAPK</i>, <i>RASSF1A</i></td><td>hrubé črevo (<i>APC</i>), prsník (<i>PTEN</i>, <i>RASSF1A</i>), hlava a krk (<i>DAPK</i>, <i>RASSF1A</i>)</td><td>prognóza (<i>PTEN</i>, <i>DAPK</i>)</td></tr>
+      <tr><td><b>Detoxikácia</b></td><td><i>GSTP1</i></td><td>prostata, prsník</td><td>v prostate najstálejšie doložená zmena; samostatný diagnostický test z nej nevznikol</td></tr>
+      <tr><td><b>Odpoveď na estrogén</b></td><td><i>ESR1</i> (receptor estrogénu α)</td><td>prsník</td><td>prognóza</td></tr>
+    </tbody>
+  </table>
+
+  <div class="box k-skr aside keep">
+    <div class="body"><span class="sk"><b>APC</b> bunka prezentujúca antigén (<i>antigen-presenting cell</i>)</span> <span class="sk"><b>PTEN</b> fosfatáza, ktorá odoberá fosfát z PIP₃ (<i>phosphatase and tensin homolog</i>)</span></div>
+  </div>
+
+  <p>Hypermetylovaná DNA nádoru je tak aj biomarker: časť sa dá zachytiť v sére (<i>CDKN2A</i>, <i>DAPK</i>, <i>RASSF1A</i>) a pri trojito negatívnom karcinóme prsníka predpovedá hypermetylácia <i>BRCA1</i>, <i>CDH1</i>, <i>CDKN2A</i>, <i>ESR1</i>, <i>GSTP1</i>, <i>MGMT</i> a <i>PTEN</i> horšie prežitie.</p>
+
+  <div class="box k-klin aside keep">
+    <div class="label">Klinika</div>
+    <div class="body">
+      <p><b>Sporadický nádor, či Lynchov syndróm?</b> Keď v nádore chýba bielkovina MLH1, vyšetrí sa metylácia jeho promótora. Metylovaný promótor svedčí pre sporadické umlčanie; nemetylovaný vedie k hľadaniu zárodočnej mutácie génov MMR (<b>Lynchov syndróm</b>), ktorá sa týka aj príbuzných.</p>
+    </div>
+  </div>
+
+  <p><b>Uvoľnený genóm.</b> Globálna hypometylácia robí chromozómy nestabilnými a prebúdza transpozóny ako LINE-1. Strata metylu na promótore zapne gén, ktorý mal mlčať; doložené je to pri jednotlivých protoonkogénoch, nie ako pravidlo, a pri génoch imunitných kontrolných bodov: nemetylovaný promótor <i>CTLA4</i> sprevádza vyššia expresia a pri karcinóme obličky či hlavy a krku lepšia odpoveď na ich inhibítory.</p>
+
+  <p><b>Pokazený aparát.</b> Supresor stíchne aj pri nerovnováhe zapisovačov a mazačov: HDAC sa naviaže, kam nepatrí, HAT oslabne, zmení sa množstvo metyltransferáz (KMT) či demetyláz (KDM) lyzínu. Nádory majú zmenené rozloženie H3K27ac na zosilňovačoch a H3K27me na promótoroch a mnohé už skoro stratia H4K16ac a H4K20me3; celkové hladiny značiek pri karcinóme prostaty predpovedali recidívu. Asi polovica novoobjavených génov opakovane mutovaných v nádoroch kóduje zapisovače, mazače, čítače či remodelačné komplexy. Zmeny, ktoré nádor poháňajú, sa volajú <b>epigenetické drivery</b> (angl. <i>epidrivers</i>), sprievodné sú „pasažieri“. Hladiny DNMT a TET menia aj miRNA (<a class="xref" href="25_nekodujuce_rna.html#sec-25-5">→ 25.5</a>).</p>
+
+  <div class="box k-skr aside keep">
+    <div class="body"><span class="sk"><b>KDM</b> lyzínová demetyláza histónov</span> <span class="sk"><b>miRNA</b> mikroRNA – krátka RNA, ktorá tlmí gény</span></div>
+  </div>
+
+  <div class="box k-klin aside keep">
+    <div class="label">Klinika</div>
+    <div class="body">
+      <p><b>Odolnosť a karcinogény.</b> Epigenetické zmeny sa podieľajú aj na odolnosti nádoru voči chemoterapii: pomáhajú bunke uniknúť apoptóze, opraviť poškodenú DNA a udržať nádorové kmeňové bunky. Niektoré karcinogény menia len epigenetické značky a DNA nepoškodzujú (negenotoxické); krátkodobé testy mutagenity ich preto nezachytia.</p>
+    </div>
+  </div>
+
+  <p>Epigenetiku skúmajú aj pri ateroskleróze, epilepsii a pri autoimunitných, neurodegeneratívnych a duševných chorobách; uvoľnený chromatín jedného génu vysvetľuje <b>facioskapulohumerálnu dystrofiu</b> (<a class="xref" href="13_chromatin_chromozom.html#sec-13-6">→ 13.6</a>).</p>
+</div>
+
+<!-- ══ 24.7 ════════════════════════════════════════════════════════════ -->
+<h2 class="sec-h" id="sec-24-7"><span class="n">24.7</span><span>Dôkaz a zásah: zmerať a zvrátiť</span></h2>
+<div class="sec-body">
+  <p>Epigenetickú zmenu od mutácie odlišuje, že sa dá liekom zvrátiť; dá sa aj zmerať ako ukazovateľ choroby. Metódy sa delia podľa toho, čo sa s DNA stane pred čítaním (bisulfit, štiepenie enzýmom, záchyt, imunoprecipitácia, žiadna úprava), lieky podľa enzýmu, ktorý brzdia.</p>
+
+  <div class="box k-jadro aside keep">
+    <div class="label">Jadro</div>
+    <div class="body">
+      <p><b>Bisulfit</b> zmení nemetylovaný C na U, 5mC nechá → metylácia = rozdiel C/T v sekvencii. Históny: <b>ChIP</b>. Lieky: <b>azacitidín</b>, <b>decitabín</b> (DNMT1), <b>inhibítory HDAC</b>, <b>tazemetostat</b> (EZH2).</p>
+    </div>
+  </div>
+
+  <h3 class="sub-h" id="sub-24-7-1"><span class="n">24.7.1</span>Zmerať</h3>
+  <p>Väčšina metód stojí na <b>bisulfitovej konverzii</b>: hydrogénsiričitan deaminuje nemetylovaný cytozín na uracil, ktorý PCR (<a class="xref" href="51_pcr_klonovanie_sekvenovanie.html#sec-51-2">→ 51.2</a>) prečíta ako tymín; 5mC ostane cytozínom. Rozdiel metylácie sa tak stane rozdielom sekvencie. Bisulfit však DNA štiepi a časť jej stratí, čo vadí hlavne pri malom množstve, napríklad pri voľnej DNA z plazmy (tekutá biopsia). Šetrnejšia enzymatická konverzia vystačí s 50–100 ng DNA.</p>
+
+  <div class="box k-skr aside keep">
+    <div class="body"><span class="sk"><b>PCR</b> polymerázová reťazová reakcia – namnoženie vybraného úseku DNA</span></div>
+  </div>
+
+  <table class="table keep" id="tab-24-4" style="margin:6px 0">
+    <thead><tr><th>Čo sa s DNA stane pred čítaním</th><th>Metóda</th><th>Čo výsledok povie</th><th>Použitie</th></tr></thead>
+    <tbody>
+      <tr><td><b>bisulfit → PCR jedného úseku</b></td><td><b>MSP</b> (PCR špecifická pre metyláciu): jeden pár primerov na metylovanú, druhý na nemetylovanú verziu</td><td>áno alebo nie na géli; býva falošne pozitívna aj negatívna</td><td>rýchly dôkaz úseku</td></tr>
+      <tr><td><b></b></td><td><b>qMS-PCR</b></td><td>to isté kvantitatívne</td><td>podiel metylácie</td></tr>
+      <tr><td><b></b></td><td><b>MS-HRM</b></td><td>podiel metylácie z krivky topenia produktu</td><td>lacný skríning</td></tr>
+      <tr><td><b></b></td><td><b>Pyrosekvenovanie</b>: zabudovaný nukleotid uvoľní pyrofosfát, sulfuryláza z neho urobí ATP a luciferáza svetlo</td><td>podiel metylácie pri každom CpG zvlášť</td><td><i>MGMT</i></td></tr>
+      <tr><td><b></b></td><td><b>MS-ddPCR</b></td><td>spočíta metylované molekuly v tisícoch kvapôčok</td><td>málo DNA, mozaika; nádorová DNA v krvi (ctDNA), <i>MGMT</i></td></tr>
+      <tr><td><b>bisulfit → celý genóm</b></td><td><b>WGBS</b> (bisulfitové sekvenovanie celého genómu); <b>RRBS</b> (štiepenie enzýmom MspI obohatí CpG ostrovy); čipy <b>Infinium 450K/EPIC</b> s vopred vybranými CpG; z jednej bunky <b>scBS-seq</b>, <b>scRRBS</b></td><td>metylácia po bázach, aj rozdiely medzi bunkami</td><td>výskum</td></tr>
+      <tr><td><b></b></td><td><b>TAB-seq</b>, <b>oxBS-seq</b></td><td>oddelia 5hmC od 5mC</td><td>výskum</td></tr>
+      <tr><td><b>štiepenie enzýmom citlivým na metyl, bez bisulfitu</b></td><td><b>MS-MLPA</b>: enzým HhaI, až 55 úsekov z asi 50 ng DNA</td><td>metylácia aj počet kópií naraz</td><td>Praderov–Williho a Angelmanov syndróm vrátane typu delécie</td></tr>
+      <tr><td><b></b></td><td><b>MRE-seq</b>, <b>CHARM</b></td><td>nemetylované CpG v celom genóme</td><td>výskum</td></tr>
+      <tr><td><b>záchyt metylovanej DNA</b></td><td><b>MeDIP</b> (protilátka proti 5mC), <b>MBD-seq</b> (bielkovina viažuca metylované CpG)</td><td>metylované oblasti, nie jednotlivé bázy</td><td>výskum</td></tr>
+      <tr><td><b>imunoprecipitácia chromatínu</b></td><td><b>ChIP</b>: protilátka proti značke vytiahne chromatín, DNA sa určí qPCR, čipom (ChIP-chip) alebo sekvenovaním (ChIP-seq)</td><td>kde v genóme značka histónu sedí; dve značky na úseku nemusia sedieť na jednom nukleozóme – to overí <b>re-ChIP</b>, dve imunoprecipitácie po sebe</td><td>značky histónov; potrebuje milióny buniek</td></tr>
+      <tr><td><b>bez konverzie</b></td><td><b>sekvenovanie tretej generácie</b>: nanopór, SMRT</td><td>5mC priamo pri čítaní natívnej molekuly</td><td>výskum</td></tr>
+      <tr><td><b>priame meranie bielkovín</b></td><td><b>Hmotnostná spektrometria</b>, <b>ELISA</b>, Western blot, imunohistochémia</td><td>celkové množstvo upravených histónov</td><td>—</td></tr>
+    </tbody>
+  </table>
+
+  <div class="box k-skr aside keep">
+    <div class="body"><span class="sk"><b>qMS-PCR</b> kvantitatívna PCR špecifická pre metyláciu</span> <span class="sk"><b>MS-HRM</b> topenie s vysokým rozlíšením po bisulfite (<i>methylation-sensitive high-resolution melting</i>)</span> <span class="sk"><b>MS-ddPCR</b> digitálna kvapôčková PCR citlivá na metyláciu</span> <span class="sk"><b>ctDNA</b> cirkulujúca nádorová DNA v krvi</span> <span class="sk"><b>WGBS</b> bisulfitové sekvenovanie celého genómu (<i>whole-genome bisulfite sequencing</i>)</span> <span class="sk"><b>RRBS</b> bisulfitové sekvenovanie zúženej časti genómu (<i>reduced representation bisulfite sequencing</i>)</span> <span class="sk"><b>scBS-seq</b> bisulfitové sekvenovanie DNA jednej bunky (<i>single-cell bisulfite sequencing</i>)</span> <span class="sk"><b>scRRBS</b> RRBS z jednej bunky (<i>single-cell reduced representation bisulfite sequencing</i>)</span> <span class="sk"><b>MRE-seq</b> sekvenovanie po štiepení enzýmami citlivými na metyl (<i>methylation-sensitive restriction enzyme sequencing</i>)</span> <span class="sk"><b>CHARM</b> čipové meranie relatívnej metylácie (<i>comprehensive high-throughput arrays for relative methylation</i>)</span> <span class="sk"><b>MeDIP</b> imunoprecipitácia metylovanej DNA (<i>methylated DNA immunoprecipitation</i>)</span> <span class="sk"><b>MBD</b> doména viažuca metylované CpG (<i>methyl-CpG-binding domain</i>)</span> <span class="sk"><b>ChIP</b> imunoprecipitácia chromatínu</span> <span class="sk"><b>SMRT</b> sekvenovanie jednej molekuly v reálnom čase (<i>single-molecule real-time</i>)</span> <span class="sk"><b>ELISA</b> imunoenzymatický test na doštičke (<i>enzyme-linked immunosorbent assay</i>)</span></div>
+  </div>
+
+  <p>Samotná MLPA zisťuje počet kópií úsekov: pri uveálnom melanóme monozómia 3 a amplifikácia 8q predpovedajú kratšie prežívanie bez relapsu.</p>
+
+  <p>Markery v praxi sa líšia orgánom a vzorkou.</p>
+
+  <table class="table keep" id="tab-24-5" style="margin:6px 0">
+    <thead><tr><th>Orgán</th><th>Vzorka</th><th>Metylovaný gén</th><th>Na čo</th></tr></thead>
+    <tbody>
+      <tr><td><b>hrubé črevo</b></td><td>plazma</td><td><i>SEPT9</i>; <i>AKR1B1</i></td><td>skríning (<i>AKR1B1</i> sa overuje)</td></tr>
+      <tr><td><b>hrubé črevo</b></td><td>stolica</td><td><i>NDRG4</i> a <i>BMP3</i>; <i>SDC2</i></td><td>skríning; <i>SDC2</i> zachytí asi 70 % pokročilých neoplázií</td></tr>
+      <tr><td><b>pľúca (nemalobunkový karcinóm)</b></td><td>nádorové tkanivo</td><td><i>SHOX2</i>, <i>PITX2</i></td><td>predpoveď prežitia</td></tr>
+      <tr><td><b>pľúca</b></td><td>plazma, moč, spútum</td><td><i>CDO1</i>, <i>TAC1</i>, <i>SOX17</i>, <i>HOXA9</i></td><td>včasný záchyt, overuje sa</td></tr>
+      <tr><td><b>prsník, prostata</b></td><td>nádor</td><td><i>PITX2</i></td><td>prsník: odpoveď na antracyklíny; prostata: riziko recidívy po operácii</td></tr>
+    </tbody>
+  </table>
+
+  <div class="box k-klin aside keep">
+    <div class="label">Klinika</div>
+    <div class="body">
+      <p><b>Metylácia ako výsledok.</b> Metylovaný promótor <i>MGMT</i> v glioblastóme znamená, že nádor nevie opraviť poškodenie alkylačným liekom, a predpovedá lepšiu odpoveď naň. Krvný test <i>SEPT9</i> (FDA) je určený dospelým od 50 rokov, ktorí neabsolvujú odporúčaný skríning kolorektálneho karcinómu.</p>
+    </div>
+  </div>
+
+  <div class="box k-skr aside keep">
+    <div class="body"><span class="sk"><b>FDA</b> americký úrad pre potraviny a liečivá (<i>Food and Drug Administration</i>)</span></div>
+  </div>
+
+  <h3 class="sub-h" id="sub-24-7-2"><span class="n">24.7.2</span>Zvrátiť</h3>
+  <p>Lieky sa delia podľa enzýmu, ktorý brzdia; schválené boli hlavne pri nádoroch krvi.</p>
+
+  <table class="table keep" id="tab-24-6" style="margin:6px 0">
+    <thead><tr><th>Cieľ</th><th>Liek</th><th>Ako pôsobí</th><th>Stav</th></tr></thead>
+    <tbody>
+      <tr><td><b>DNMT, nukleozidové inhibítory</b></td><td><b>azacitidín</b>, <b>decitabín</b> (analógy cytidínu)</td><td>pri replikácii sa zabudujú do DNA, DNMT1 sa na ne kovalentne naviaže a rozloží sa; vzor sa ďalej nekopíruje a umlčané gény sa znova čítajú</td><td>schválené 2004 a 2006 pri myelodysplázii, decitabín v EÚ aj pri akútnej myeloidnej leukémii</td></tr>
+      <tr><td><b>DNMT, nenukleozidové inhibítory</b></td><td>RG108, prokaínamid, hydralazín</td><td>viažu enzým priamo, do DNA sa nezabudujú</td><td>experimentálne; prokaínamid a hydralazín môžu vyvolať lupus – umlčané gény sa v T-lymfocytoch CD4⁺ znova čítajú</td></tr>
+      <tr><td><b>HDAC</b></td><td><b>vorinostat</b>, <b>romidepsín</b>, <b>belinostat</b>, <b>panobinostat</b>; butyrát, trichostatín A</td><td>hyperacetylácia → diferenciácia, zástava rastu a apoptóza nádorovej bunky</td><td>vorinostat (2006) a romidepsín (2009) pri kožnom T-lymfóme, romidepsín (2011) a belinostat pri periférnom T-lymfóme, panobinostat (2015) v kombinácii pri mnohopočetnom myelóme; butyrát a trichostatín A výskum</td></tr>
+      <tr><td><b>HAT</b></td><td>garcinol, kyselina anakardová</td><td>prírodné inhibítory acetylácie</td><td>výskum</td></tr>
+      <tr><td><b>EZH2</b></td><td><b>tazemetostat</b></td><td>brzdí zápis H3K27me3</td><td>2020: epiteloidný sarkóm, folikulárny lymfóm s mutáciou <i>EZH2</i></td></tr>
+      <tr><td><b>DOT1L, G9a</b></td><td>pinometostat (DOT1L)</td><td>brzdí metyláciu H3K79</td><td>klinická odpoveď skromná</td></tr>
+      <tr><td><b>demetylázy</b></td><td>deriváty tranylcypromínu (LSD1); GSK-J4, z ktorého vzniká GSK-J1 (KDM6)</td><td>LSD1 zoberie metyl z H3K4me1/2 a H3K9me1/2, KDM6 z H3K27me3</td><td>skúmajú sa</td></tr>
+    </tbody>
+  </table>
+
+  <div class="box k-skr aside keep">
+    <div class="body"><span class="sk"><b>CD4</b> povrchová bielkovina T-lymfocytov, primárny receptor HIV</span></div>
+  </div>
+
+  <p>Rozhoduje aj dávka: decitabín sa podáva v nízkej dávke; pri vyšších dávkach jeho i nenukleozidových inhibítorov môže metylácia paradoxne stúpnuť. Lieky cez miRNA patria do <a class="xref" href="25_nekodujuce_rna.html#sec-25-7">→ 25.7</a>.</p>
+
+  <div class="box k-pocut aside keep">
+    <div class="label">Môžeš počuť</div>
+    <div class="body">
+      <p><b>Môžeš počuť</b> aj to, čo sme nepotvrdili: smer zmien jednotlivých histónových značiek podľa orgánu nádoru a gény <i>HOXA5</i>, <i>TWIST</i> a <i>BCL2</i> v nádoroch; retrotranspozóny, ktoré unikajú preprogramovaniu, a presné načasovanie vĺn demetylácie; koľko DNA bisulfit rozloží a ako úplne premení cytozín; princíp qMS-PCR a pokrytie CpG ostrovov pri RRBS; inhibítory DNMT zebularín, psammaplín a EGCG, cytotoxicitu vysokej dávky a riziko celkovej hypometylácie; kurkumín ako inhibítor HAT a inhibítory LSD1 ORY-1001 a GSK2879552.</p>
+    </div>
+  </div>
+
+  <div class="box k-skr aside keep">
+    <div class="body"><span class="sk"><b>BCL2</b> antiapoptotická bielkovina (<i>B-cell lymphoma 2</i>)</span></div>
+  </div>
+</div>
+
+<!-- ══ 24.8 ════════════════════════════════════════════════════════════ -->
+<h2 class="sec-h" id="sec-24-8"><span class="n">24.8</span><span>Súhrn a rýchle rozlíšenie</span></h2>
+<div class="sec-body">
+  <p>Súhrn ide po mape z <a class="xref" href="#sec-24-1">24.1</a>.</p>
+
+  <table class="table keep" id="tab-24-7" style="margin:6px 0">
+    <thead><tr><th>Značka</th><th>Zapíše</th><th>Zmaže</th><th>Účinok</th><th>Dôkaz</th></tr></thead>
+    <tbody>
+      <tr><td><b>5mC v CpG</b></td><td>DNMT3A/3B; kopíruje DNMT1 s UHRF1</td><td>riedenie delením; TET → TDG</td><td>gén a transpozón mlčí</td><td>bisulfit</td></tr>
+      <tr><td><b>acetyl na lyzíne</b></td><td>HAT</td><td>HDAC, sirtuíny</td><td>chromatín sa otvorí</td><td>ChIP</td></tr>
+      <tr><td><b>metyl na lyzíne</b></td><td>KMT (SET), PRC2</td><td>LSD1, JmjC</td><td>H3K4me3 prepis; H3K9me3, H3K27me3 ticho</td><td>ChIP</td></tr>
+      <tr><td><b>imprint</b></td><td>gaméta jedného rodiča</td><td>pohlavné bunky potomka</td><td>číta sa jedna kópia</td><td>metylačný test</td></tr>
+      <tr><td><b>nádor</b></td><td>hypermetylácia ostrova, hypometylácia</td><td>azacitidín, decitabín</td><td>supresor mlčí</td><td>MSP</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ══ 24.9 ════════════════════════════════════════════════════════════ -->
+<h2 class="sec-h" id="sec-24-9"><span class="n">24.9</span><span>Otázky na zopakovanie</span></h2>
+<div class="sec-body">
+  <ol class="quiz">
+    <li><details><summary>Prečo sa vzor metylácie pri delení zachová, hoci DNMT1 nový vzor nezakladá?</summary><div class="ans">Replikácia nechá metyl na starom vlákne. UHRF1 rozpozná hemimetylované CpG a DNMT1 doplní metyl naproti; kopíruje sa len to, čo už bolo. <a class="xref" href="#sec-24-2">→ 24.2</a> @ fig-kruh-udrziavanie</div></details></li>
+    <li><details><summary>Prečo azacitidín zníži metyláciu až po niekoľkých deleniach, nie hneď?</summary><div class="ans">Pôsobí pasívne: zabuduje sa pri replikácii a zachytí DNMT1, takže nové vlákna ostanú bez metylu a každé delenie podiel zriedi. <a class="xref" href="#sec-24-7">→ 24.7</a></div></details></li>
+    <li><details><summary>Prečo acetylácia chromatín otvorí, kým metylácia lyzínu gén zapne aj vypne?</summary><div class="ans">Acetyl zruší kladný náboj lyzínu, ktorý drží zápornú DNA (<a class="xref" href="13_chromatin_chromozom.html#sec-13-4">→ 13.4</a>). Metyl náboj nemení; o účinku rozhodne čítač, ktorý sa na dané miesto naviaže. <a class="xref" href="#sec-24-3">→ 24.3</a></div></details></li>
+    <li><details><summary>Prečo imprint prežije demetyláciu v zygote, ale nie v primordiálnych pohlavných bunkách?</summary><div class="ans">V zygote ho chráni ZFP57 s KAP1, ktoré privolajú DNMT1. V pohlavných bunkách sa zmaže všetko, aby potomok zapísal vzor podľa vlastného pohlavia. <a class="xref" href="#sec-24-4">→ 24.4</a></div></details></li>
+    <li><details><summary>Prípad: dojča je ochabnuté a zle pije, metylačný test 15q11.2–q13 ukáže len materský vzor. O aký syndróm ide a prečo test nestačí na poradenstvo rodine?</summary><div class="ans">Praderov–Williho syndróm: chýbajú čítané otcovské gény. Samotný metylačný test (MSP) nerozlíši deléciu, materskú dizómiu a poruchu imprintu, a riziko pre súrodenca sa medzi nimi líši od menej ako 1 % po 50 %. <a class="xref" href="#sec-24-5">→ 24.5</a> @ fig-imprint-15q</div></details></li>
+    <li><details><summary>Prečo môže metylácia zastúpiť mutáciu ako jeden z dvoch zásahov do supresorového génu?</summary><div class="ans">Na metylovaný ostrov promótora nesadnú transkripčné faktory, gén sa neprepisuje a bielkovina chýba ako pri mutácii. Typickým supresorom je Rb (<a class="xref" href="17_regulacia_cyklu.html#sec-17-3">→ 17.3</a>), dva zásahy vysvetľuje <a class="xref" href="44_onkogeny_supresory.html#sec-44-5">→ 44.5</a>. <a class="xref" href="#sec-24-6">→ 24.6</a></div></details></li>
+    <li><details><summary>Prípad: v karcinóme hrubého čreva chýba MLH1. Prečo sa ďalej vyšetruje metylácia jeho promótora?</summary><div class="ans">Metylovaný promótor svedčí pre sporadické umlčanie; nemetylovaný vedie k hľadaniu zárodočnej mutácie (Lynchov syndróm), ktorá sa týka aj príbuzných. <a class="xref" href="#sec-24-6">→ 24.6</a></div></details></li>
+    <li><details><summary>Prečo tabuľka v <a class="xref" href="#sec-24-6">24.6</a> radí <i>MLH1</i>, <i>MGMT</i> a <i>BRCA1</i> do jednej skupiny a čo z toho plynie pre liečbu glioblastómu?</summary><div class="ans">Všetky tri kódujú bielkoviny opravy DNA. Nádor s metylovaným <i>MGMT</i> nevie opraviť poškodenie alkylačným liekom, a preto naň odpovedá lepšie. <a class="xref" href="#sec-24-6">→ 24.6</a></div></details></li>
+    <li><details><summary>Prečo je CpG v genóme zriedkavejšie, než by zodpovedalo náhode?</summary><div class="ans">5mC sa deaminuje na tymín, bežnú bázu DNA; oprava ho nemusí rozpoznať a zámena sa ustáli. <a class="xref" href="#sec-24-2">→ 24.2</a></div></details></li>
+  </ol>
+</div>
+
+<!-- ══ 24.10 ════════════════════════════════════════════════════════════ -->
+<h2 class="sec-h" id="sec-24-10"><span class="n">24.10</span><span>Zdroje</span></h2>
+<div class="sec-body src">
+  <p><b>Učebnice (kontrola faktov)</b> — len prečítané (CLAUDE.md §1.3)</p>
+
+  <ul>
+    <li>Paro R, Grossniklaus U, Santoro R, Wutz A: <i>Introduction to Epigenetics</i>. Cham: Springer, 2021 (CC BY). Kap. 1 – <a href="https://www.ncbi.nlm.nih.gov/books/NBK585710/" target="_blank" rel="noopener noreferrer">Chromatin Basics and DNA Methylation</a>; kap. 3 – <a href="https://www.ncbi.nlm.nih.gov/books/NBK585716/" target="_blank" rel="noopener noreferrer">Cellular Memory</a>; kap. 5 – <a href="https://www.ncbi.nlm.nih.gov/books/NBK585708/" target="_blank" rel="noopener noreferrer">Genomic Imprinting</a>; kap. 7 – <a href="https://www.ncbi.nlm.nih.gov/books/NBK585715/" target="_blank" rel="noopener noreferrer">Epigenetic Reprogramming</a>; kap. 8 – <a href="https://www.ncbi.nlm.nih.gov/books/NBK585717/" target="_blank" rel="noopener noreferrer">Epigenetics and Cancer</a>; kap. 9 – <a href="https://www.ncbi.nlm.nih.gov/books/NBK585707/" target="_blank" rel="noopener noreferrer">Epigenetics and Metabolism</a></li>
+    <li>Noebels JL a kol. (ed.): <i>Jasper's Basic Mechanisms of the Epilepsies</i>, 5. vyd. Oxford University Press, 2024. <a href="https://www.ncbi.nlm.nih.gov/books/NBK609901/" target="_blank" rel="noopener noreferrer">On the Epigenetic Origin of Epilepsy</a></li>
+    <li>von Eckardstein A, Binder CJ (ed.): <i>Prevention and Treatment of Atherosclerosis</i>. Cham: Springer, 2021. Kap. 2 – <a href="https://www.ncbi.nlm.nih.gov/books/NBK584296/" target="_blank" rel="noopener noreferrer">Epigenetics</a></li>
+    <li>Mattick J, Amaral P: <i>RNA, the Epicenter of Genetic Information</i>. CRC Press, 2022. Kap. 14 – <a href="https://www.ncbi.nlm.nih.gov/books/NBK595933/" target="_blank" rel="noopener noreferrer">The Epigenome</a>; kap. 12 – <a href="https://www.ncbi.nlm.nih.gov/books/NBK595927/" target="_blank" rel="noopener noreferrer">RNA a chromatín</a></li>
+    <li>Alberts B a kol.: <i>Molecular Biology of the Cell</i>, 4. vyd. New York: Garland Science, 2002. <a href="https://www.ncbi.nlm.nih.gov/books/NBK26834/" target="_blank" rel="noopener noreferrer">Chromosomal DNA and Its Packaging</a></li>
+    <li>Cooper GM: <i>The Cell: A Molecular Approach</i>, 2. vyd. Sunderland: Sinauer, 2000. <a href="https://www.ncbi.nlm.nih.gov/books/NBK9957/" target="_blank" rel="noopener noreferrer">Protein Degradation</a></li>
+  </ul>
+
+  <div class="micro" style="margin-top:8px">Databázy, odporúčania a prehľady</div>
+
+  <ul>
+    <li>IARC: <i>World Cancer Report</i> 2020, kap. 3.8 – <a href="https://www.ncbi.nlm.nih.gov/books/NBK606496/" target="_blank" rel="noopener noreferrer">Epigenetics</a>; NTP: <a href="https://www.ncbi.nlm.nih.gov/books/NBK616458/" target="_blank" rel="noopener noreferrer">Handbook for Report on Carcinogens Evaluations</a>, 2025</li>
+    <li>GeneReviews (NCBI Bookshelf): <a href="https://www.ncbi.nlm.nih.gov/books/NBK1497/" target="_blank" rel="noopener noreferrer">MECP2 Disorders</a>; <a href="https://www.ncbi.nlm.nih.gov/books/NBK1330/" target="_blank" rel="noopener noreferrer">Prader-Willi Syndrome</a>; <a href="https://www.ncbi.nlm.nih.gov/books/NBK1144/" target="_blank" rel="noopener noreferrer">Angelman Syndrome</a>; <a href="https://www.ncbi.nlm.nih.gov/books/NBK1394/" target="_blank" rel="noopener noreferrer">Beckwith-Wiedemann Syndrome</a>; <a href="https://www.ncbi.nlm.nih.gov/books/NBK1324/" target="_blank" rel="noopener noreferrer">Silver-Russell Syndrome</a></li>
+    <li>MedlinePlus Genetics: <a href="https://medlineplus.gov/genetics/condition/rett-syndrome/" target="_blank" rel="noopener noreferrer">Rett syndrome</a>; <a href="https://medlineplus.gov/genetics/gene/mecp2/" target="_blank" rel="noopener noreferrer">MECP2 gene</a>; <a href="https://medlineplus.gov/genetics/gene/ube3a/" target="_blank" rel="noopener noreferrer">UBE3A gene</a>; <a href="https://medlineplus.gov/genetics/gene/brca1/" target="_blank" rel="noopener noreferrer">BRCA1</a>; <a href="https://medlineplus.gov/genetics/gene/mlh1/" target="_blank" rel="noopener noreferrer">MLH1</a>; <a href="https://medlineplus.gov/genetics/gene/cdkn2a/" target="_blank" rel="noopener noreferrer">CDKN2A</a>; <a href="https://medlineplus.gov/genetics/gene/cdh1/" target="_blank" rel="noopener noreferrer">CDH1</a></li>
+    <li>LiverTox (NCBI): <a href="https://www.ncbi.nlm.nih.gov/books/NBK548668/" target="_blank" rel="noopener noreferrer">Decitabine</a>; <a href="https://www.ncbi.nlm.nih.gov/books/NBK548004/" target="_blank" rel="noopener noreferrer">Vorinostat</a>; <a href="https://www.ncbi.nlm.nih.gov/books/NBK548380/" target="_blank" rel="noopener noreferrer">Romidepsin</a>; <a href="https://www.ncbi.nlm.nih.gov/books/NBK548331/" target="_blank" rel="noopener noreferrer">Panobinostat</a>; <a href="https://www.ncbi.nlm.nih.gov/books/NBK594408/" target="_blank" rel="noopener noreferrer">Tazemetostat</a>; Medical Genetics Summaries: <a href="https://www.ncbi.nlm.nih.gov/books/NBK593302/" target="_blank" rel="noopener noreferrer">Belinostat</a></li>
+    <li>Metylácia DNA a CpG ostrovy (abstrakty): Steinhaus R a kol. <i>Nucleic Acids Res</i> 2020 (PMID 32338759); Koerner MV a kol. <i>Epigenomes</i> 2019 (PMID 31354981); Edgar R a kol. <i>Epigenetics Chromatin</i> 2014 (PMID 25493099); Brovkina MV a kol. <i>BMC Biol</i> 2023 (PMID 37612705); Illingworth R a kol. <i>PLoS Biol</i> 2008 (PMID 18232738); Szilák L a kol. <i>Eur J Biochem</i> 1992 (PMID 1396713); Bhattacharya SK, Dubey AK. <i>J Biol Chem</i> 1999 (PMID 10329670); Jiang Y a kol. <i>Acta Biochim Biophys Sin</i> 2007 (PMID 17805460); Baba a kol. <i>Cancer Sci</i> 2024 (PMID 38013627); Li a kol. <i>Asian J Androl</i> 2026 (PMID 43036172); González-Recio O a kol. 2015 (PMID 26442117); Xavier MJ a kol. <i>Hum Reprod Update</i> 2019 (PMID 31374565); Zhang a kol. <i>BBA</i> 2017 (PMID 28501566); Parnell LD a kol. <i>Curr Opin Lipidol</i> 2018 (PMID 29135687)</li>
+    <li>DNMT (abstrakty): Veland N a kol. <i>Nucleic Acids Res</i> 2019 (PMID 30321403); Kubo N a kol. <i>Nat Commun</i> 2024 (PMID 38627502); Zeng Y a kol. <i>Genes Dev</i> 2020 (PMID 33004415); Yan a kol. <i>Nat Struct Mol Biol</i> 2026 (PMID 41174279); Matoushaya a kol. <i>Development</i> 2026 (PMID 42929458)</li>
+    <li>Demetylácia a preprogramovanie (abstrakty): Guo F a kol. <i>Cell Stem Cell</i> 2014 (PMID 25220291); Ma a kol. <i>Genet Mol Res</i> 2014 (PMID 25366752); Tang WW a kol. <i>Cell</i> 2015 (PMID 26046444); Kagiwada S a kol. <i>EMBO J</i> 2013 (PMID 23241950); Kawasaki Y a kol. <i>Sci Rep</i> 2014 (PMID 24413819); Hackett JA a kol. <i>Science</i> 2013 (PMID 23223451); Suzuki T a kol. <i>Int Immunol</i> 2025 (PMID 39921704); Schnable a kol. <i>Nat Commun</i> 2024 (PMID 39455577); Zhang a kol. <i>Signal Transduct Target Ther</i> 2023 (PMID 37563110); Onodera A a kol. <i>Genome Biol</i> 2021 (PMID 34158086); Feng a kol. <i>Chem Sci</i> 2021 (PMID 34567494); Montgomery T a kol. <i>Front Cell Dev Biol</i> 2024 (PMID 39149518); Guz J a kol. <i>Postepy Hig Med Dosw</i> 2012 (PMID 22706113); Wyatt MD. <i>Adv Cancer Res</i> 2013 (PMID 23870509)</li>
+    <li>Históny (abstrakty): Kee HJ a kol. <i>Biochem Pharmacol</i> 2022 (PMID 35640713); Yoon, Oon. <i>Anticancer Agents Med Chem</i> 2016 (PMID 26961318); Bosch-Presegué L, Vaquero A. <i>FEBS J</i> 2015 (PMID 25223884); Kumar a kol. <i>J Cell Physiol</i> 2024 (PMID 38284481); Wu a kol. <i>Sci Adv</i> 2024 (PMID 39630902); Sattarifard a kol. <i>Int J Mol Sci</i> 2026 (PMID 42589252); Jain K a kol. <i>J Biol Chem</i> 2021 (PMID 33187982); Yu a kol. <i>Arch Toxicol</i> 2021 (PMID 33818655); Tang J a kol. <i>J Vis Exp</i> 2010 (PMID 20613712); Mah LJ a kol. <i>Epigenetics</i> 2010 (PMID 20150765); Alavian, Hajimohammadi. <i>Cell Mol Neurobiol</i> 2026 (PMID 43056030); Zhang a kol. <i>Adv Sci</i> 2026 (PMID 42921915); Tong J a kol. <i>Nucl Med Biol</i> 2026 (PMID 42933287)</li>
+    <li>Imprinting (abstrakty): Monteagudo-Sánchez A a kol. <i>Nucleic Acids Res</i> 2020 (PMID 33053156); Kaut O a kol. <i>Neurol Res</i> 2017 (PMID 28081695); Noguer-Dance M a kol. <i>Hum Mol Genet</i> 2010 (PMID 20610438); Liao a kol. <i>Sci Adv</i> 2023 (PMID 37672574); Freschi A a kol. <i>Hum Mol Genet</i> 2021 (PMID 34132339); Jirtle RL. <i>Essays Biochem</i> 2025 (PMID 40613785); Jima DD a kol. <i>Epigenetics</i> 2022 (PMID 35786392)</li>
+    <li>Nádor, metódy a lieky (abstrakty): Ward R a kol. bioRxiv 2026, preprint (<a href="https://doi.org/10.64898/2026.04.09.717165" target="_blank" rel="noopener noreferrer">doi:10.64898/2026.04.09.717165</a>); Mremi A a kol. <i>Ecancermedicalscience</i> 2026 (PMID 42909324); Skarin N a kol. <i>J Neurooncol</i> 2026 (PMID 42159893); Oladapo OB, Moussa MR. <i>Genes</i> 2025 (PMID 40565513); Kmeid M a kol. <i>Appl Immunohistochem Mol Morphol</i> 2023 (PMID 36867734); Cheong JJ. <i>Methods Mol Biol</i> 2026 (PMID 41051665); Yang B a kol. <i>Oncol Lett</i> 2022 (PMID 34820010); Huang Z a kol. <i>Methods Mol Biol</i> 2021 (PMID 32822042); Peng J a kol. <i>Sci China Life Sci</i> 2016 (PMID 26825949); Meyer D a kol. <i>Bioinformatics</i> 2026 (PMID 41570063); Loureiro de Araújo L a kol. <i>Expert Rev Mol Diagn</i> 2026 (PMID 42171599); Susami K a kol. <i>Sci Rep</i> 2022 (PMID 35821505); Zhu D a kol. <i>New Phytol</i> 2024 (PMID 39279041); Penteado AB a kol. <i>Eur J Med Chem</i> 2026 (PMID 42546588); Huang S a kol. <i>Biogerontology</i> 2025 (PMID 40278906); Coiffier B a kol. <i>J Clin Oncol</i> 2012 (PMID 22271479); Orleni M, Beumer JH. <i>Cancer Chemother Pharmacol</i> 2024 (PMID 38520556); Mohanad M a kol. <i>Sci Rep</i> 2025 (PMID 40011499); Kundu S a kol. <i>Biochem Pharmacol</i> 2025 (PMID 40925466); Chindea T a kol. <i>Biomedicines</i> 2026 (PMID 41751166); Joo JE a kol. <i>Clin Epigenetics</i> 2023 (PMID 37270516); Hellquist H a kol. <i>Virchows Arch</i> 2026 (PMID 42053816); Kumari S a kol. <i>Pathol Res Pract</i> 2023 (PMID 37150134); Joo JL a kol. <i>Mol Biol Rep</i> 2026 (PMID 42905185); Jiang L a kol. <i>Front Cell Dev Biol</i> 2026 (PMID 42052571); Kanode R a kol. <i>Toxicol Mech Methods</i> 2017 (PMID 28325086); Moelans CB a kol. <i>Methods Mol Biol</i> 2018 (PMID 29224162); Xing X a kol. <i>Methods Mol Biol</i> 2018 (PMID 29224147); Royo JL, Galán JJ. <i>Methods Mol Biol</i> 2009 (PMID 19768590); Asgharzadeh A a kol. <i>J Blood Med</i> 2026 (PMID 42666991); Iannuccelli N a kol. <i>FEBS Open Bio</i> 2025 (PMID 40808238); Emantoko Dwi Putra S a kol. <i>Clin Chim Acta</i> 2024 (PMID 38490340); Radu R a kol. <i>Int J Mol Sci</i> 2026 (PMID 41596752); Dietrich D a kol. <i>Diagn Mol Pathol</i> 2012 (PMID 22555092); Seo J a kol. <i>BMC Gastroenterol</i> 2026 (PMID 43145340); Shirley M. <i>Mol Diagn Ther</i> 2020 (PMID 32557236); Shih CC a kol. <i>PLoS One</i> 2016 (PMID 26918767); Richardson B. <i>Cells</i> 2019 (PMID 30764520); Luo W a kol. <i>Biomed Pharmacother</i> 2026 (PMID 41916135); Russo S a kol. <i>Mol Ther Oncol</i> 2024 (PMID 38596301); Gupta DG a kol. <i>Cells</i> 2026 (PMID 42587807); Sheikh KA a kol. <i>Eur J Med Chem</i> 2025 (PMID 40812066); Damara A a kol. <i>Cell Commun Signal</i> 2026 (PMID 42732058); Tomasiak P a kol. <i>Molecules</i> 2023 (PMID 37513165); Dresel FC a kol. <i>Int J Cell Biol</i> 2026 (PMID 42662266); Feng D a kol. <i>Curr Mol Med</i> 2012 (PMID 22229477); Attenni B a kol. <i>Bioorg Med Chem Lett</i> 2009 (PMID 19410459); Xiang a kol. <i>Discov Oncol</i> 2024 (PMID 39611998); Balkrishna a kol. <i>Med Oncol</i> 2025 (PMID 40730932); do Canto a kol. <i>Mol Oncol</i> 2026 (PMID 41239188); Lauridsen a kol. <i>Int J Colorectal Dis</i> 2026 (PMID 41484474); Abarna a kol. <i>J Clin Pathol</i> 2023 (PMID 37709490); Del Carpio a kol. <i>Eur J Cancer</i> 2025 (PMID 40628177); Shao a kol. <i>Ophthalmol Retina</i> 2019 (PMID 31014770)</li>
+  </ul>
+
+  <ul>
+    <li>Doplnok z auditu snímok 23. 12. 2026 (abstrakty): de novo metylácia a preimplantačné embryo – Sen M a kol. <i>Nat Commun</i> 2021 (PMID 33627650); Auclair G a kol. <i>Genome Biol</i> 2014 (PMID 25476147); Borgel J a kol. <i>Nat Genet</i> 2010 (PMID 21057502); Doherty AS a kol. <i>Dev Biol</i> 2002 (PMID 11820819); Ding F, Chaillet JR. <i>PNAS</i> 2002 (PMID 12397175); Jeong YS a kol. <i>Dev Dyn</i> 2009 (PMID 19449302); Ohno R a kol. <i>Development</i> 2013 (PMID 23760957); DNMT a UHRF1 – Tajima S a kol. <i>Adv Exp Med Biol</i> 2022 (PMID 36350506); Dolen EK a kol. <i>Biochemistry</i> 2019 (PMID 31804802); Bröhm A a kol. <i>Commun Biol</i> 2022 (PMID 35236925); Liang G a kol. <i>Mol Cell Biol</i> 2002 (PMID 11756544); Haggerty C a kol. <i>Nat Struct Mol Biol</i> 2021 (PMID 34140676); Arand J a kol. <i>PLoS Genet</i> 2012 (PMID 22761581); Bostick M a kol. <i>Science</i> 2007 (PMID 17673620); Liu Y a kol. <i>Epigenetics</i> 2017 (PMID 28402695); Tittle RK a kol. <i>Dev Biol</i> 2011 (PMID 21126517); MeCP2 – Cheng J a kol. <i>J Neurochem</i> 2014 (PMID 24188180); Kaludov NK, Wolffe AP. <i>Nucleic Acids Res</i> 2000 (PMID 10756192); Guy J a kol. <i>Science</i> 2007 (PMID 17289941); demetylácia – Bordin DL a kol. <i>Nucleic Acids Res</i> 2025 (PMID 40716776); Alsøe L a kol. <i>Sci Rep</i> 2017 (PMID 28775312); Kreppel A, Ochsenfeld C. <i>J Chem Theory Comput</i> 2021 (PMID 33356236); Xu S a kol. <i>Cell Res</i> 2013 (PMID 23917530); históny – Shiio Y, Eisenman RN. <i>PNAS</i> 2003 (PMID 14578449); Cao TLD a kol. <i>Cancer Sci</i> 2026 (PMID 41316921); Kiriyama Y a kol. <i>Biochem Res Int</i> 2025 (PMID 40746844); Cole AJ a kol. <i>Endocr Relat Cancer</i> 2015 (PMID 24891457); Song Y a kol. <i>Cell Mol Immunol</i> 2021 (PMID 31729464); Shukla PK a kol. <i>Biochem J</i> 2026 (PMID 42095445); Duan Q a kol. <i>J Biol Chem</i> 2008 (PMID 18835819); Adhvaryu KK a kol. <i>PLoS Genet</i> 2011 (PMID 22242002); Lu C a kol. <i>Sci China Life Sci</i> 2010 (PMID 20602268); Anand R a kol. <i>Biochemistry</i> 2008 (PMID 18510339); Nelson CJ a kol. <i>Cell</i> 2006 (PMID 16959570); Monneau YR a kol. <i>J Biol Chem</i> 2013 (PMID 23888048); nádor – Fraga MF a kol. <i>Nat Genet</i> 2005 (PMID 15765097); Seligson DB a kol. <i>Nature</i> 2005 (PMID 15988529); Reddy D a kol. <i>Clin Epigenetics</i> 2017 (PMID 28360947); Lavoro A a kol. <i>J Transl Med</i> 2024 (PMID 39358721); Zhou Y a kol. <i>Cell Death Dis</i> 2026 (PMID 41620398); Klümper N a kol. <i>J Immunother Cancer</i> 2021 (PMID 34446578); Hoffmann F a kol. <i>Clin Epigenetics</i> 2023 (PMID 37415208); markery a metódy – Liu B a kol. <i>Clin Cancer Res</i> 2020 (PMID 32430478); Chen C a kol. <i>Clin Epigenetics</i> 2020 (PMID 32138766); Wei J a kol. <i>Dis Markers</i> 2016 (PMID 27493446); Jamialahmadi K a kol. <i>Cancer Genet</i> 2021 (PMID 33387936); Schmitt M a kol. <i>Breast Care</i> 2018 (PMID 30800037); Bertozzi S a kol. <i>BMC Cancer</i> 2021 (PMID 34663249); Uhl B a kol. <i>J Mol Diagn</i> 2017 (PMID 27939865); Genner R a kol. <i>Genome Res</i> 2025 (PMID 40054862); Ferreira MR a kol. <i>Forensic Sci Int Genet</i> 2025 (PMID 39427416); Zohreh R a kol. <i>Epigenomics</i> 2026 (PMID 42275231); Tsutsui H, Grossniklaus U. <i>Methods Mol Biol</i> 2025 (PMID 39576593); Gilfillan GD a kol. <i>BMC Genomics</i> 2012 (PMID 23171294); Seneviratne JA a kol. <i>Epigenetics Chromatin</i> 2024 (PMID 38336688); Sen S a kol. <i>BMC Med Genomics</i> 2016 (PMID 27634286)</li>
+  </ul>
+
+  <div class="micro" style="margin-top:8px">Obrázky</div>
+
+  <p>Schémy 24.1–24.4 sú vlastné (CC BY-NC-SA 4.0); súhrn je v registri <code>ZDROJE-OBRAZKOV.md</code>.</p>
+</div>
+
+<p class="next"><b>Pokračuje v:</b>
+  <a class="xref" href="25_nekodujuce_rna.html">→ 25 Nekódujúce RNA a RNA interferencia</a>
+</p>
+
+<div class="running-foot">
+  <span>BIOLA — poznámky z lekárskej biológie a genetiky · Kapitola 24</span>
+  <span class="tnum">§ 24.1–24.10</span>
+</div>
+
+</main>
+  </div>
+  <div class="site-spacer" aria-hidden="true"></div>
+</div>
+
+<script src="../assets/js/site.js" defer></script>
+<script src="../assets/js/peek.js" defer></script>
+<script src="../assets/js/toc-collapse.js" defer></script>
+<script>
+/* tlač kapitoly otvorenej v ráme hlavnej stránky (index.html).
+   Rodič pošle "pf:print"; Ctrl/Cmd+P vo vnútri rámu tlačí rám, nie obsah knihy. */
+(function(){
+  var imgs = function(){ return Array.prototype.slice.call(document.querySelectorAll('img[loading="lazy"]')); };
+  // lenivé obrázky sa po načítaní stránky dotiahnu na pozadí, aby v tlači neboli prázdne
+  window.addEventListener("load", function(){ setTimeout(function(){ imgs().forEach(function(i){ i.loading = "eager"; }); }, 800); });
+  // v tlači sú odpovede na otázky vidieť (zatvorený <details> by sa vytlačil bez nich)
+  var shut = [];
+  // predvolený názov súboru pri tlači = kapitola („Kapitola 3 – Zápal …“); title sa po tlači vráti
+  // (po maximalizovanom náhľade je v document.title už iná kapitola, preto sa číta až teraz)
+  var keep = null;
+  // číslo kapitoly môže mať písmeno (1a, 28b) – 9. 12. 2026 to zastavilo ukladanie MIKRY (rozlozenie.js „tlač na iPade“)
+  function printTitle(){ return document.title.replace(/^(\d+[a-z]?) · /, "Kapitola $1 – "); }
+  function titleOn(){ if (keep === null) { keep = document.title; document.title = printTitle(); } }
+  function titleOff(){ if (keep !== null) { document.title = keep; keep = null; } }
+  window.addEventListener("beforeprint", function(){ titleOn(); shut = Array.prototype.filter.call(document.querySelectorAll("ol.quiz details"), function(d){ return !d.open; }); shut.forEach(function(d){ d.open = true; }); });
+  window.addEventListener("afterprint", function(){ titleOff(); shut.forEach(function(d){ d.open = false; }); shut = []; });
+  /* iPad a iPhone (26. 11. 2026, autor: „na iPade aj iPhone nejde sťahovať PDF, nič nespraví, alebo to zle rozhodí“):
+     Safari na iOS rám nevytlačí – print() v ráme vytlačí hlavnú stránku (len pokyn „Takto sa kapitola nevytlačí“)
+     alebo ho bez priameho ťuknutia ignoruje. Hlavná stránka preto kapitolu otvorí samostatne s ?tlac=1 a tlač tu
+     spustí ťuknutie na tlačidlo (print() priamo v obsluhe ťuknutia, nie po čakaní – inak ho iOS zahodí).
+     Stráži tools/rozlozenie.js („tlač na iPade“). */
+  if (window.top === window.self && /[?&]tlac=1(&|$)/.test(location.search)) (function(){
+    var q = location.search.replace(/[?&]tlac=1(?=&|$)/, "").replace(/^&/, "?");
+    try { history.replaceState(history.state, "", location.pathname + q + location.hash); } catch (e) {}
+    var all = Array.prototype.slice.call(document.images);
+    all.forEach(function(i){ i.loading = "eager"; });
+    var t0 = Date.now(), zobral = false, el = document.createElement("div");
+    el.className = "pf-tlac";
+    el.setAttribute("role", "region");
+    el.setAttribute("aria-label", "Tlač kapitoly");
+    el.innerHTML = '<b>Tlač kapitoly</b><span class="pf-tlac-st"></span>' +
+      '<button type="button" class="pf-tlac-go" disabled>Tlačiť / uložiť PDF</button><button type="button" class="pf-tlac-x">← Späť</button>' +
+      '<p>PDF: v okne tlače ťukni na ikonu <b>Zdieľať</b> a vyber <b>Uložiť do Súborov</b>.</p><p class="pf-tlac-help" hidden></p>';
+    document.body.appendChild(el);
+    var go = el.querySelector(".pf-tlac-go"), st = el.querySelector(".pf-tlac-st"), help = el.querySelector(".pf-tlac-help");
+    (function wait(){
+      var n = all.filter(function(i){ return i.complete; }).length;
+      if (n >= all.length || Date.now() - t0 > 8000) { go.disabled = false; st.textContent = ""; }
+      else { st.textContent = "Načítavam obrázky " + n + "/" + all.length + "…"; setTimeout(wait, 200); }
+    })();
+    window.addEventListener("beforeprint", function(){ zobral = true; });
+    go.addEventListener("click", function(){
+      zobral = false;
+      help.hidden = true;
+      titleOn();
+      Array.prototype.forEach.call(document.querySelectorAll("ol.quiz details"), function(d){ d.open = true; });
+      keep = null;   // názov a otvorené odpovede ostávajú – iOS tlačí aj po návrate z print()
+      try { window.print(); } catch (e) {}
+      setTimeout(function(){
+        if (zobral || document.visibilityState !== "visible") return;
+        help.innerHTML = "Ak sa okno tlače neotvorilo: v Safari ťukni na <b>Zdieľať</b> → <b>Tlačiť</b>. V appke z plochy to iOS niekedy nedovolí – otvor knihu v Safari.";
+        help.hidden = false;
+      }, 2500);
+    });
+    el.querySelector(".pf-tlac-x").addEventListener("click", function(){
+      location.replace("../index.html#" + location.pathname.split("/").pop().replace(/\.html$/, ""));
+    });
+  })();
+  if (window.top === window.self) return;
+  // v ráme berie prehliadač názov súboru z hlavnej stránky → pošli jej názov kapitoly
+  window.addEventListener("afterprint", function(){ try { window.parent.postMessage({ pf: "title", title: null }, "*"); } catch (e) {} });
+  function printMe(){
+    var all = Array.prototype.slice.call(document.images);
+    all.forEach(function(i){ i.loading = "eager"; });
+    try { window.parent.postMessage({ pf: "title", title: printTitle() }, "*"); } catch (e) {}
+    var t0 = Date.now();
+    (function wait(){
+      if (Date.now() - t0 > 150 && (all.every(function(i){ return i.complete; }) || Date.now() - t0 > 4000)) { try { window.focus(); window.print(); } catch (e) {} }
+      else setTimeout(wait, 100);
+    })();
+  }
+  window.addEventListener("message", function(e){ if (e.data === "pf:print") printMe(); });
+  document.addEventListener("keydown", function(e){
+    if ((e.ctrlKey || e.metaKey) && !e.altKey && (e.key === "p" || e.key === "P")) { e.preventDefault(); printMe(); }
+  });
+})();
+</script>
+<script src="../assets/glossary/01-bunka.js" defer></script>
+<script src="../assets/glossary/02-mikroskopia.js" defer></script>
+<script src="../assets/glossary/03-bielkoviny-glycidy.js" defer></script>
+<script src="../assets/glossary/04-nukleove-kyseliny.js" defer></script>
+<script src="../assets/glossary/05-biomembrany.js" defer></script>
+<script src="../assets/glossary/06-membranovy-transport.js" defer></script>
+<script src="../assets/glossary/07-osmoza-hemolyza.js" defer></script>
+<script src="../assets/glossary/08-er-ribozomy.js" defer></script>
+<script src="../assets/glossary/09-golgi-exocytoza.js" defer></script>
+<script src="../assets/glossary/10-endocytoza-lyzozomy.js" defer></script>
+<script src="../assets/glossary/11-mitochondrie.js" defer></script>
+<script src="../assets/glossary/12-jadro-jadierko.js" defer></script>
+<script src="../assets/glossary/13-chromatin-chromozom.js" defer></script>
+<script src="../assets/glossary/14-signalizacia.js" defer></script>
+<script src="../assets/glossary/15-cytoskelet.js" defer></script>
+<script src="../assets/glossary/16-bunkovy-cyklus-mitoza.js" defer></script>
+<script src="../assets/glossary/17-regulacia-cyklu.js" defer></script>
+<script src="../assets/glossary/18-meioza-gametogeneza.js" defer></script>
+<script src="../assets/glossary/19-vonkajsie-prostredie.js" defer></script>
+<script src="../assets/glossary/20-variabilita-statistika.js" defer></script>
+<script src="../assets/glossary/21-replikacia.js" defer></script>
+<script src="../assets/glossary/22-transkripcia.js" defer></script>
+<script src="../assets/glossary/23-translacia.js" defer></script>
+<script src="../assets/glossary/24-epigenetika.js" defer></script>
+<script src="../assets/glossary/25-nekodujuce-rna.js" defer></script>
+<script src="../assets/glossary/26-mendelizmus.js" defer></script>
+<script src="../assets/glossary/27-krvne-skupiny.js" defer></script>
+<script src="../assets/glossary/28-interakcie-genov.js" defer></script>
+<script src="../assets/glossary/29-vazba-genov.js" defer></script>
+<script src="../assets/glossary/30-dedicnost-pohlavie.js" defer></script>
+<script src="../assets/glossary/31-rodokmene.js" defer></script>
+<script src="../assets/glossary/32-populacna-genetika.js" defer></script>
+<script src="../assets/glossary/33-polygenna-dermatoglyfika.js" defer></script>
+<script src="../assets/glossary/34-mutacie-mutageny.js" defer></script>
+<script src="../assets/glossary/35-genove-mutacie.js" defer></script>
+<script src="../assets/glossary/36-reparacia.js" defer></script>
+<script src="../assets/glossary/37-hemoglobinopatie.js" defer></script>
+<script src="../assets/glossary/38-enzymopatie-farmakogenetika.js" defer></script>
+<script src="../assets/glossary/39-karyotyp.js" defer></script>
+<script src="../assets/glossary/40-chromozomove-aberacie.js" defer></script>
+<script src="../assets/glossary/41-aneuploidie.js" defer></script>
+<script src="../assets/glossary/42-genetika-virusov.js" defer></script>
+<script src="../assets/glossary/43-mobilna-dna.js" defer></script>
+<script src="../assets/glossary/44-onkogeny-supresory.js" defer></script>
+<script src="../assets/glossary/45-onkogenne-virusy.js" defer></script>
+<script src="../assets/glossary/46-apoptoza-nekroza.js" defer></script>
+<script src="../assets/glossary/47-ontogeneza-teratologia.js" defer></script>
+<script src="../assets/glossary/48-kmenove-bunky-regeneracia.js" defer></script>
+<script src="../assets/glossary/49-imunogenetika.js" defer></script>
+<script src="../assets/glossary/50-hybridizacia-restrikcia.js" defer></script>
+<script src="../assets/glossary/51-pcr-klonovanie-sekvenovanie.js" defer></script>
+<script src="../assets/glossary/52-fuzia-monoklonalne.js" defer></script>
+<script src="../assets/glossary/53-metody-prenatalna-dg.js" defer></script>
+<script src="../assets/glossary/54-genova-terapia.js" defer></script>
+<script src="../assets/glossary/55-crispr.js" defer></script>
+<script src="../assets/glossary/96-obrazky.js" defer></script>
+<script src="../assets/glossary/98-kde.js" defer></script>
+<script src="../assets/js/pf-match.js" defer></script>
+<script src="../assets/js/glossary.js" defer></script>
+<script src="../assets/js/view-toggle.js" defer></script>
+</body>
+</html>

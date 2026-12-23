@@ -1,0 +1,18 @@
+{
+  "titul": "Mapa kapitoly 25. Hore tri skupiny nekódujúcich RNA podľa partnera, ktorého privedú na cieľ: malé RNA (miRNA, siRNA, piRNA) vedú Argonaut na mRNA, snoRNA vedie enzým na inú RNA, dlhé RNA (lncRNA, circRNA, Xist) vedú komplexy na chromatín alebo vychytávajú miRNA. Malé a dlhé RNA sa stretnú v slučkách s epigenetikou a z nich vedie cesta k chorobám a k laboratóriu, ktoré RNA meria a mení.",
+  "sirka": 720,
+  "rady": [
+    [ { "id": "male", "nazov": "MALÉ RNA · 25.2", "text": ["miRNA, siRNA, piRNA", "Argonaut → mRNA"], "trieda": "bx-c", "odkaz": "#sec-25-2" },
+      { "id": "sno", "nazov": "snoRNA · 25.3", "text": ["enzým → rRNA, tRNA", "metyl, pseudouridín"], "trieda": "bx-c", "odkaz": "#sec-25-3" },
+      { "id": "dlhe", "nazov": "DLHÉ RNA · 25.4", "text": ["lncRNA, circRNA, Xist", "komplex → chromatín"], "trieda": "bx-c", "odkaz": "#sec-25-4" } ],
+    [ { "id": "slucky", "nazov": "SLUČKY S EPIGENETIKOU · 25.5", "text": ["metylácia ⇄ miRNA", "LIN28 ⊣ let-7 ⊣ LIN28"], "trieda": "bx-m", "odkaz": "#sec-25-5" } ],
+    [ { "id": "porucha", "nazov": "PORUCHA · 25.6", "text": ["onkomiR, supresorová miRNA,", "biomarker"], "trieda": "bx-k", "odkaz": "#sec-25-6" },
+      { "id": "dokaz", "nazov": "DÔKAZ A ZÁSAH · 25.7", "text": ["zmerať, umlčať,", "nahradiť"], "trieda": "bx-k", "odkaz": "#sec-25-7" } ]
+  ],
+  "sipky": [
+    { "od": "male", "do": "slucky" },
+    { "od": "dlhe", "do": "slucky" },
+    { "od": "slucky", "do": "porucha" },
+    { "od": "slucky", "do": "dokaz" }
+  ]
+}

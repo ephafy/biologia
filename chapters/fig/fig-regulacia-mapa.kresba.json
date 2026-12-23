@@ -1,0 +1,22 @@
+{
+  "titul": "Mapa kapitoly 17. Hore povolenie z tkaniva: výbava, signál a miesto. Pod ním tri otázky v poradí cyklu. Začať? Koncom G1 drží bunku bielkovina Rb, kým nepríde mitogén. Pokračovať? Pred S fázou drží bunku p21, pred mitózou Wee1, kým nie je DNA celá. Pustiť chromozómy? V metafáze drží bunku Mad2, kým sa nepripojí posledný kinetochór. Dole následok, keď kontrola zlyhá: delenie bez povolenia, mutácie a zlomy, zlý počet chromozómov.",
+  "sirka": 720,
+  "rady": [
+    [ { "id": "tkanivo", "nazov": "POVOLENIE Z TKANIVA · 17.6", "text": ["výbava, signál, miesto"], "trieda": "bx-m", "odkaz": "#sec-17-6" } ],
+    [ { "id": "zacat", "nazov": "ZAČAŤ? · 17.3", "text": ["koniec G1", "drží Rb, čaká na mitogén"], "trieda": "bx-c", "odkaz": "#sec-17-3" },
+      { "id": "pokr", "nazov": "POKRAČOVAŤ? · 17.4", "text": ["koniec G1 a koniec G2", "drží p21 a Wee1, čaká na celú DNA"], "trieda": "bx-c", "odkaz": "#sec-17-4" },
+      { "id": "pustit", "nazov": "PUSTIŤ CHROMOZÓMY? · 17.5", "text": ["metafáza", "drží Mad2, čaká na posledný kinetochór"], "trieda": "bx-c", "odkaz": "#sec-17-5" } ],
+    [ { "id": "z1", "nazov": "KEĎ ZLYHÁ", "text": ["delenie bez povolenia"], "trieda": "bx-k", "odkaz": "#sec-17-3" },
+      { "id": "z2", "nazov": "KEĎ ZLYHÁ", "text": ["zlomy a mutácie", "v dcérskych bunkách"], "trieda": "bx-k", "odkaz": "#sec-17-4" },
+      { "id": "z3", "nazov": "KEĎ ZLYHÁ", "text": ["zlý počet chromozómov"], "trieda": "bx-k", "odkaz": "#sec-17-5" } ]
+  ],
+  "sipky": [
+    { "od": "tkanivo", "do": "zacat" },
+    { "od": "zacat", "do": "pokr" },
+    { "od": "pokr", "do": "pustit" },
+    { "od": "zacat", "do": "z1", "styl": "arwd" },
+    { "od": "pokr", "do": "z2", "styl": "arwd" },
+    { "od": "pustit", "do": "z3", "styl": "arwd" }
+  ],
+  "pata": "Bunku cez všetky tri miesta ženie cyklín s CDK (17.2)."
+}

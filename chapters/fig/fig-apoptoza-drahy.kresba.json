@@ -1,0 +1,26 @@
+{
+  "titul": "Dve dráhy apoptózy. Vonkajšia sa začne na povrchu: ligand smrti (FasL, TNF, TRAIL) zhlukne receptor smrti a adaptor FADD v komplexe DISC zhromaždí prokaspázy-8, z ktorých vznikne kaspáza-8. Vnútorná sa začne v bunke: pri priveľkej škode na DNA zapne p53 gény PUMA a NOXA, ktoré vyradia ochrancu Bcl-2, Bax a Bak otvoria mitochondriu a cytochróm c s Apaf-1 vytvorí apoptozóm, ktorý zapne kaspázu-9; rovnako pôsobí chýbajúci rastový faktor. Kaspáza-8 rozštiepi Bid a zapojí aj vnútornú dráhu. Obe dráhy zapnú výkonné kaspázy-3 a -7; ich kaskáda sa sama zosilňuje a nedá sa vrátiť. Výkonné kaspázy štiepia lamíny, takže jadro sa rozpadne, inhibítor DNázy, takže DNA sa nastrihá na rebríček po 180–200 bp, a cytoskelet, takže membrána puká a vyduje pľuzgiere; zapnú aj skramblázu Xkr8 a vypnú flipázy, takže fosfatidylserín sa vyklopí von a fagocyt bunku pohltí.",
+  "sirka": 720,
+  "rady": [
+    [ { "id": "v", "nazov": "ZVONKU", "text": ["FasL, TNF, TRAIL", "zhlukne receptor smrti"], "trieda": "bx-k", "odkaz": "#sub-46-2-2" },
+      { "id": "z", "nazov": "ZVNÚTRA", "text": ["priveľa poškodenej DNA → p53;", "chýba rastový faktor"], "trieda": "bx-m", "odkaz": "#sub-46-2-2" } ],
+    [ { "id": "d", "nazov": "DISC", "text": ["FADD zhromaždí prokaspázy-8", "→ kaspáza-8"], "trieda": "bx-k" },
+      { "id": "m", "nazov": "MITOCHONDRIA", "text": ["PUMA, NOXA vyradia Bcl-2", "Bax, Bak → cytochróm c von", "s Apaf-1 apoptozóm → kaspáza-9"], "trieda": "bx-m" } ],
+    [ { "id": "k", "nazov": "VÝKONNÉ KASPÁZY-3, -7", "text": ["kaskáda sa zosilňuje", "a nedá sa vrátiť"], "trieda": "bx-c" } ],
+    [ { "id": "l", "nazov": "LAMÍNY", "text": ["jadro sa rozpadne"], "trieda": "bx-c", "odkaz": "#sec-46-3" },
+      { "id": "i", "nazov": "INHIBÍTOR DNÁZY", "text": ["rebríček DNA", "po 180–200 bp"], "trieda": "bx-c", "odkaz": "#sec-46-3" },
+      { "id": "c", "nazov": "CYTOSKELET", "text": ["membrána puká", "a vyduje pľuzgiere"], "trieda": "bx-c", "odkaz": "#sec-46-3" },
+      { "id": "f", "nazov": "XKR8, FLIPÁZY", "text": ["fosfatidylserín von", "→ fagocyt pohltí"], "trieda": "bx-c", "odkaz": "#sec-46-3" } ]
+  ],
+  "sipky": [
+    { "od": "v", "do": "d" },
+    { "od": "z", "do": "m" },
+    { "od": "d", "do": "m", "popis": "Bid" },
+    { "od": "d", "do": "k" },
+    { "od": "m", "do": "k" },
+    { "od": "k", "do": "l" },
+    { "od": "k", "do": "i" },
+    { "od": "k", "do": "c" },
+    { "od": "k", "do": "f" }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "titul": "Mapa kapitoly 3: dva druhy reťazcov v bunke. Bielkovina: gén určí poradie aminokyselín, z neho vznikne tvar, bunka ho kontroluje a tvar určí prácu (štruktúrna, informačná, enzým). Cukrový reťazec nemá vlastný gén: skladajú ho enzýmy, o úlohe rozhodne väzba (zásoba alebo stavba) a nosič (značka alebo gél).",
+  "sirka": 720,
+  "nadpis": "DVA DRUHY REŤAZCOV: KDE JE ZAPÍSANÝ TVAR?",
+  "rady": [
+    [ { "id": "retazce", "nazov": "REŤAZCE BUNKY · 3.1", "text": ["80–90 % sušiny spolu s nukleovými kyselinami"], "trieda": "bx-k", "odkaz": "#sec-3-1" } ],
+    [ { "id": "tvar", "nazov": "BIELKOVINA: TVAR · 3.2", "text": ["poradie aminokyselín → α, β", "→ tvar → podjednotky"], "trieda": "bx-c", "odkaz": "#sec-3-2" },
+      { "id": "vazba", "nazov": "GLYCID: VÄZBA · 3.5", "text": ["α → zásoba (glykogén, škrob)", "β → stavba (celulóza)"], "trieda": "bx-m", "odkaz": "#sec-3-5" } ],
+    [ { "id": "kontrola", "nazov": "KONTROLA TVARU · 3.3", "text": ["chaperóny × proteazóm", "zlyhá → amyloid, prión"], "trieda": "bx-c", "odkaz": "#sec-3-3" },
+      { "id": "nosic", "nazov": "GLYKOKONJUGÁT: NOSIČ · 3.6", "text": ["glykoproteín, glykolipid → značka", "proteoglykán → gél"], "trieda": "bx-m", "odkaz": "#sec-3-6" } ],
+    [ { "id": "praca", "nazov": "PRÁCA BIELKOVINY · 3.4", "text": ["štruktúrna · informačná · enzým"], "trieda": "bx-c", "odkaz": "#sec-3-4" } ]
+  ],
+  "sipky": [
+    { "od": "retazce", "do": "tvar", "popis": "poradie je v géne" },
+    { "od": "retazce", "do": "vazba", "popis": "gén len pre enzýmy" },
+    { "od": "tvar", "do": "kontrola" },
+    { "od": "vazba", "do": "nosic" },
+    { "od": "kontrola", "do": "praca", "popis": "správny tvar" }
+  ],
+  "pata": "Vľavo bielkovina (tvar z génu), vpravo cukrový reťazec (tvar z práce enzýmov)."
+}

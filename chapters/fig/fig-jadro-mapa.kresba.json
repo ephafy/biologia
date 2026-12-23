@@ -1,0 +1,19 @@
+{
+  "titul": "Mapa kapitoly 12. Jadro má tri úlohy. Obal a lamina držia jeho tvar, póry vyberajú, čo prejde, jadierko vyrába podjednotky ribozómu. Pod každou úlohou stojí to, čo sa stane, keď zlyhá alebo keď ju zastaví liek: laminopatie, selinexor, ribozómopatie.",
+  "sirka": 720,
+  "nadpis": "TRI ÚLOHY JADRA",
+  "rady": [
+    [ { "id": "drzi", "nazov": "DRŽÍ TVAR · 12.2", "text": ["obal z dvoch membrán,", "lamina pod nimi"], "trieda": "bx-m", "odkaz": "#sec-12-2" },
+      { "id": "pusta", "nazov": "VYBERÁ NÁKLAD · 12.4", "text": ["jadrové póry,", "signál a receptor, Ran"], "trieda": "bx-m", "odkaz": "#sec-12-4" },
+      { "id": "robi", "nazov": "VYRÁBA · 12.5", "text": ["jadierko:", "podjednotky ribozómu"], "trieda": "bx-m", "odkaz": "#sec-12-5" } ],
+    [ { "id": "lam", "nazov": "LAMINOPATIE · 12.3", "text": ["chybný lamín:", "sval, srdce, tuk"], "trieda": "bx-k", "odkaz": "#sec-12-3" },
+      { "id": "sel", "nazov": "SELINEXOR · 12.4", "text": ["liek zastaví vývoz", "pri myelóme"], "trieda": "bx-k", "odkaz": "#sec-12-4" },
+      { "id": "rib", "nazov": "RIBOZÓMOPATIE · 12.6", "text": ["chýba súčiastka", "ribozómu"], "trieda": "bx-k", "odkaz": "#sec-12-6" } ]
+  ],
+  "sipky": [
+    { "od": "drzi", "do": "lam", "popis": "porucha" },
+    { "od": "pusta", "do": "sel", "popis": "zásah" },
+    { "od": "robi", "do": "rib", "popis": "porucha" }
+  ],
+  "pata": "Jadierko potrebuje póry dvakrát: bielkoviny ribozómu idú dnu, hotové podjednotky von."
+}

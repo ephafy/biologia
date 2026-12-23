@@ -1,0 +1,19 @@
+{
+  "titul": "Mapa kapitoly 16. Štyri otázky delenia bunky: čo sa zdvojí (interfáza), čo sa rozdelí (jadro a potom cytoplazma) a čo zaručí každej bunke jednu kópiu (vretienko a kinetochór). Pod nimi je štvrtá otázka, čo sa stane, keď krok nenastane alebo zlyhá: bez signálu sa bunka nedelí (G0), bez cytokinézy je dvojjadrová a po zlom pripojení má aneuploidiu.",
+  "sirka": 720,
+  "nadpis": "Z JEDNEJ BUNKY DVE S TOU ISTOU DNA",
+  "rady": [
+    [ { "id": "zdvoj", "nazov": "ČO SA ZDVOJÍ? · 16.2", "text": ["DNA, centrozóm", "a hmota bunky"], "trieda": "bx-m", "odkaz": "#sec-16-2" },
+      { "id": "rozdel", "nazov": "ČO SA ROZDELÍ? · 16.4, 16.5", "text": ["jadro (mitóza),", "potom cytoplazma"], "trieda": "bx-m", "odkaz": "#sec-16-4" },
+      { "id": "jedna", "nazov": "JEDNA KÓPIA KAŽDEJ? · 16.7", "text": ["sestry na opačných", "póloch, napätie"], "trieda": "bx-m", "odkaz": "#sec-16-7" } ],
+    [ { "id": "stop", "nazov": "BUNKA SA NEDELÍ · 16.3", "text": ["G0: dočasne", "alebo natrvalo"], "trieda": "bx-k", "odkaz": "#sec-16-3" },
+      { "id": "poly", "nazov": "DVOJJADROVÁ BUNKA · 16.8", "text": ["po ďalšej kópii DNA", "je polyploidná"], "trieda": "bx-k", "odkaz": "#sec-16-8" },
+      { "id": "aneu", "nazov": "ANEUPLOIDIA · 16.8", "text": ["chromozóm chýba", "alebo je navyše"], "trieda": "bx-k", "odkaz": "#sec-16-8" } ]
+  ],
+  "sipky": [
+    { "od": "zdvoj", "do": "stop", "popis": "signál nepríde" },
+    { "od": "jedna", "do": "aneu", "popis": "zlé pripojenie" },
+    { "od": "rozdel", "do": "poly", "popis": "bez cytokinézy" }
+  ],
+  "pata": "Fázu prezradí mikroskop (16.6): v mitóze podľa polohy chromozómov."
+}

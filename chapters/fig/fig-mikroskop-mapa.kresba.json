@@ -1,0 +1,110 @@
+{
+  "titul": "Mapa kapitoly 2: aby bolo bunku vidieť, musí byť detail rozlíšený (svetelný mikroskop do 0,2 µm, pod touto hranicou elektrónový), viditeľný (kontrast z farbiva, z posunu fázy alebo z fluorescencie) a zachovaný (natívny alebo fixovaný preparát); krvný náter a meranie buniek spájajú všetky tri podmienky.",
+  "sirka": 780,
+  "nadpis": "TRI PODMIENKY MIKROSKOPICKÉHO OBRAZU",
+  "rady": [
+    [
+      {
+        "id": "objekt",
+        "nazov": "BUNKA · 2.1",
+        "text": [
+          "10–20 µm, organely okolo 0,5 µm",
+          "oko rozlíši desatiny milimetra"
+        ],
+        "trieda": "bx-c",
+        "odkaz": "#sec-2-1"
+      }
+    ],
+    {
+      "uzly": [
+        {
+          "id": "rozlis",
+          "nazov": "ROZLÍŠENÝ · 2.2",
+          "text": [
+            "svetlo, vysoká NA",
+            "hranica ≈ 0,2 µm"
+          ],
+          "trieda": "bx-m",
+          "odkaz": "#sec-2-2"
+        },
+        {
+          "id": "em",
+          "nazov": "ELEKTRÓNY · 2.3",
+          "text": [
+            "TEM ≈ 1–2 nm",
+            "SEM ≈ 10 nm"
+          ],
+          "trieda": "bx-k",
+          "odkaz": "#sec-2-3"
+        },
+        {
+          "id": "kontrast",
+          "nazov": "VIDITEĽNÝ · 2.4",
+          "text": [
+            "farbivo, fáza,",
+            "fluorescencia"
+          ],
+          "trieda": "bx-m",
+          "odkaz": "#sec-2-4"
+        },
+        {
+          "id": "preparat",
+          "nazov": "ZACHOVANÝ · 2.5",
+          "text": [
+            "natívny (živý)",
+            "× fixovaný (trvalý)"
+          ],
+          "trieda": "bx-m",
+          "odkaz": "#sec-2-5"
+        }
+      ],
+      "plne": false
+    },
+    [
+      {
+        "id": "nater",
+        "nazov": "KRVNÝ NÁTER A MERANIE · 2.6",
+        "text": [
+          "všetky tri podmienky na jednom vyšetrení"
+        ],
+        "trieda": "bx-c",
+        "odkaz": "#sec-2-6"
+      }
+    ]
+  ],
+  "sipky": [
+    {
+      "od": "objekt",
+      "do": "rozlis"
+    },
+    {
+      "od": "objekt",
+      "do": "kontrast"
+    },
+    {
+      "od": "objekt",
+      "do": "preparat"
+    },
+    {
+      "od": "rozlis",
+      "do": "em",
+      "popis": "pod 0,2 µm"
+    },
+    {
+      "od": "rozlis",
+      "do": "nater",
+      "styl": "arwd"
+    },
+    {
+      "od": "kontrast",
+      "do": "nater",
+      "styl": "arwd"
+    },
+    {
+      "od": "preparat",
+      "do": "nater",
+      "styl": "arwd"
+    }
+  ],
+  "pata": "Delenie: podľa podmienky, ktorú musí obraz splniť; elektróny riešia rozlíšenie pod hranicou svetla."
+}

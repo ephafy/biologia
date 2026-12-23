@@ -1,0 +1,18 @@
+{
+  "titul": "Mapa kapitoly 14. Signálna molekula buď prejde membránou, a jej receptor v bunke riadi prepis génu, alebo ostane vonku a má receptor na povrchu. Povrchový receptor po väzbe otvorí kanál, zapne G proteín alebo pracuje ako enzým. Pri každej ceste stojí, ako rýchlo príde odpoveď: milisekundy, sekundy, minúty alebo hodiny.",
+  "sirka": 720,
+  "nadpis": "PREJDE SIGNÁL MEMBRÁNOU?",
+  "rady": [
+    [ { "id": "dnu", "nazov": "ÁNO · 14.2", "text": ["receptor v bunke", "mení prepis génu: hodiny"], "trieda": "bx-c", "odkaz": "#sec-14-2" },
+      { "id": "von", "nazov": "NIE", "text": ["receptor je na povrchu:", "čo po väzbe urobí?"], "trieda": "bx-m", "odkaz": "#sec-14-3" } ],
+    [ { "id": "kanal", "nazov": "OTVORÍ SA · 14.3", "text": ["iónový kanál:", "milisekundy"], "trieda": "bx-m", "odkaz": "#sec-14-3" },
+      { "id": "gp", "nazov": "ZAPNE G PROTEÍN · 14.4", "text": ["a ten druhého posla (14.5):", "sekundy"], "trieda": "bx-m", "odkaz": "#sec-14-4" },
+      { "id": "enz", "nazov": "PRIPOJÍ FOSFÁT · 14.6", "text": ["receptor je enzým:", "minúty"], "trieda": "bx-m", "odkaz": "#sec-14-6" } ]
+  ],
+  "sipky": [
+    { "od": "von", "do": "kanal" },
+    { "od": "von", "do": "gp" },
+    { "od": "von", "do": "enz" }
+  ],
+  "pata": "Každú cestu musí bunka aj vypnúť (14.7)."
+}

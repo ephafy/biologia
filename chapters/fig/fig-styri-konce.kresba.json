@@ -1,0 +1,24 @@
+{
+  "titul": "Dva zlomy, štyri konce. Druh prestavby určí, kde zlomy ležali a ktoré konce sa spojili. Oba zlomy v jednom chromozóme: stredný úsek sa stratí (intersticiálna delécia), otočí sa a pripojí späť (inverzia), alebo sa spoja zlomy pri koncoch oboch ramien (kruh). Zlomy v dvoch nehomologických chromozómoch: každý centrický koniec sa spojí s acentrickým koncom druhého chromozómu (recipročná translokácia, vyvážená), alebo sa spoja oba centrické konce (dicentrik a acentrický fragment, nevyvážené). Robertsonovská translokácia má zlomy pri centroméroch dvoch akrocentrikov.",
+  "sirka": 720,
+  "rady": [
+    [ { "id": "z", "nazov": "DVA ZLOMY", "text": ["štyri voľné konce"], "trieda": "bx-k", "odkaz": "#sec-40-1" } ],
+    [ { "id": "j", "nazov": "V JEDNOM CHROMOZÓME", "text": ["oba zlomy na jednom"], "trieda": "bx-m" },
+      { "id": "d", "nazov": "V DVOCH CHROMOZÓMOCH", "text": ["nehomologických"], "trieda": "bx-m" } ],
+    [ { "id": "de", "nazov": "DELÉCIA", "text": ["stred sa stratí"], "trieda": "bx-c", "odkaz": "#sub-40-2-1" },
+      { "id": "in", "nazov": "INVERZIA", "text": ["úsek otočený"], "trieda": "bx", "odkaz": "#sub-40-3-1" },
+      { "id": "kr", "nazov": "KRUH", "text": ["konce ramien", "spojené"], "trieda": "bx-c", "odkaz": "#sub-40-2-2" },
+      { "id": "tr", "nazov": "TRANSLOKÁCIA", "text": ["centrický +", "acentrický koniec"], "trieda": "bx", "odkaz": "#sub-40-3-2" },
+      { "id": "di", "nazov": "DICENTRIK", "text": ["dva centrické", "+ fragment"], "trieda": "bx-c", "odkaz": "#sub-40-2-2" } ]
+  ],
+  "sipky": [
+    { "od": "z", "do": "j" },
+    { "od": "z", "do": "d" },
+    { "od": "j", "do": "de" },
+    { "od": "j", "do": "in" },
+    { "od": "j", "do": "kr" },
+    { "od": "d", "do": "tr" },
+    { "od": "d", "do": "di" }
+  ],
+  "pata": "farebne nevyvážené, sivo vyvážené · robertsonovská translokácia: zlomy pri centroméroch dvoch akrocentrikov (40.3.2)"
+}

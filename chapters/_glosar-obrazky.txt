@@ -1,0 +1,346 @@
+# Obrázky k heslám glosára, ktoré nie sú v hesle samom (tools/build.js → assets/glossary/96-obrazky.js).
+# Riadok: id → súbor | popis – čo na obrázku hľadať. Súbor musí mať riadok v ZDROJE-OBRAZKOV.md (autor, licencia, odkaz).
+# Obrázok sa pridá k vlastnému obrázku hesla.
+# ── kap. 1 (18. 12. 2026) ─────────────────────────────
+bunkova-teoria → hooke-korok-1665.jpg | Hookova kresba korku z knihy Micrographia (1665): pravidelné komôrky (A – priečny, B – pozdĺžny rez), ktoré nazval „cells“; dole vetvička citlivky.
+eukaryot → fig-prokaryot-eukaryot.svg | Eukaryotická bunka (vpravo): jadro s obalom, membránové organely, cytoskelet a ribozómy 80S.
+hela → hela-hoechst.jpg | Bunky HeLa: jadrá s modro zafarbenou DNA, vľavo bunka v mitóze.
+bunkova-linia → hela-hoechst.jpg | HeLa – prvá nesmrteľná ľudská bunková línia (modro zafarbené jadrá).
+chloroplast → plagiomnium-chloroplasty.jpg | Bunky listu machu: v každej bunke desiatky zelených chloroplastov.
+# ── kap. 2 (18. 12. 2026) ─────────────────────────────
+supravitalne → retikulocyty-supravitalne.jpg | Supravitálne farbenie krvi: v retikulocytoch modré zrnká a sieťka zvyškov RNA, zrelé erytrocyty bez nich.
+retikulocyty → retikulocyty-supravitalne.jpg | Retikulocyty: modrá sieťka zvyškov RNA v bunke; zrelé erytrocyty ju nemajú.
+romanowsky → neutrofil-monocyt-mgg.jpg | Náter farbený May-Grünwald-Giemsa: vpravo hore neutrofil, vľavo dole monocyt, okolo nich erytrocyty.
+neutrofil → neutrofil-monocyt-mgg.jpg | Vpravo hore neutrofil: jadro zo segmentov spojených tenkými mostíkmi, bledoružová cytoplazma.
+monocyt → neutrofil-monocyt-mgg.jpg | Vľavo dole monocyt – väčší než neutrofil, s objemným členeným jadrom.
+# ── kap. 3 (18. 12. 2026) ─────────────────────────────
+sekundarna-struktura → fig-urovne-bielkoviny.svg | Druhý panel: α-helix a β-skladaný list, ktoré držia vodíkové väzby kostry.
+terciarna-struktura → fig-urovne-bielkoviny.svg | Tretí panel: tvar celého reťazca, ktorý držia slabé väzby bočných reťazcov.
+kvarterna-struktura → fig-urovne-bielkoviny.svg | Štvrtý panel: štyri podjednotky hemoglobínu.
+chaperon → fig-kruh-chaperony.svg | Kruh kontroly tvaru: stres zvýši počet chybne zložených bielkovín, tie cez HSF1 chaperóny.
+prion → prion-prp-cjd.jpg | Hnedé zrná sú usadená priónová bielkovina v mozgovej kôre pri Creutzfeldtovej–Jakobovej chorobe; jadrá sú modré.
+cjd → cjd-spongiform.jpg | Mozgová kôra pri Creutzfeldtovej–Jakobovej chorobe: medzi neurónmi biele okrúhle vakuoly.
+spongiformna-zmena → cjd-spongiform.jpg | Spongiformná zmena: biele okrúhle vakuoly medzi neurónmi a jadrami glie.
+glykogen → fig-glukoza-vazba.svg | Vľavo glykogén: vetvy dávajú veľa koncov, z ktorých sa odštepuje glukóza.
+proteazom → proteazom-26s.jpg | Model proteazómu z dvoch strán: dole (modro a žlto) valec 20S, v ktorom sa bielkovina strihá, hore (červeno) čiapočka 19S, ktorá rozpozná značku z ubikvitínov.
+amyloid → amyloid-plaky.jpg | Mozgová kôra: hnedé škvrny sú usadený amyloid β (farbenie protilátkou), modré bodky sú jadrá buniek.
+# ── kap. 4 (19. 12. 2026) ─────────────────────────────
+dvojzavitnica → fig-dvojzavitnica.svg | Dve protibežné vlákna: kostra zvonka, vnútri páry A–T s dvoma a G–C s troma vodíkovými väzbami.
+puriny → fig-dvojzavitnica.svg | Vysoké obdĺžniky sú puríny (A, G), nízke pyrimidíny (C, T); v páre je vždy jeden z každého druhu.
+hybridizacia → fig-kruh-hybridizacia.svg | Dole: hlboko pod Tm sa sonda chytí aj na podobné miesto, tesne pod Tm len na presné, nad Tm nikde.
+tm → fig-kruh-hybridizacia.svg | Tm je bod zvratu na osi teploty: pod ním sonda drží, nad ním sa uvoľní.
+fish → fish-22q11-delecia.jpg | FISH na chromozómoch (hore) a v jadre (dole): zelená je kontrolná sonda, červená hľadaný úsek.
+delecia-22q11 → fish-22q11-delecia.jpg | Vpravo delécia: dva zelené kontrolné body, ale len jeden červený – na jednom chromozóme 22 úsek chýba.
+exon → fig-stavba-genu.svg | Hore eukaryotický gén: exóny ostanú v mRNA, intróny medzi nimi sa vystrihnú.
+operon → fig-stavba-genu.svg | Dole: dva susedné gény baktérie s jedným promótorom a spoločnou mRNA.
+genom → karyotyp-muz-nhgri.jpg | Ľudský genóm je rozdelený do chromozómov: 22 párov a pohlavné chromozómy, tu X a Y.
+palindrom → fig-palindrom.svg | GAATTC: obe vlákna sa v smere 5′→3′ čítajú rovnako.
+exom → fig-stavba-genu.svg | Exóm sú všetky exóny genómu (hore ružové); intróny a promótor doň nepatria.
+# ── kap. 5 (19. 12. 2026) ─────────────────────────────
+biomembrana → fig-dvojvrstva.svg | Rez membránou: hlavičky lipidov k vode, chvosty k sebe, bielkoviny medzi nimi.
+lipozom → lipozomy-fluorescencia.jpg | Lipozómy z fosfatidylcholínu: svietiace krúžky sú uzavreté dvojvrstvy, vnútri je voda.
+asymetria-membrany → fig-dvojvrstva.svg | Vonkajšia vrstva (ružová) a vnútorná (fialová) majú iné lipidy; cukry sú len vonku.
+glykokalyx → fig-dvojvrstva.svg | Hore: cukry glykolipidov a glykoproteínu trčia len von z bunky.
+integralna → fig-dvojvrstva.svg | Transmembránová bielkovina prechádza celou dvojvrstvou.
+gpi-kotva → fig-dvojvrstva.svg | Kotvená bielkovina visí na lipide vonkajšej vrstvy.
+pnh → fig-dvojvrstva.svg | Hore vpravo kotvená (GPI) bielkovina; pri tejto chorobe všetky takéto bielkoviny z erytrocytu zmiznú.
+scott → fig-dvojvrstva.svg | Fosfatidylserín je vo vnútornej vrstve (dole); bez skramblázy sa von nedostane.
+spektrin → fig-dvojvrstva.svg | Spektrín leží pod membránou a drží sa bielkoviny, ktorá ňou prechádza.
+teplota-prechodu → fig-kruh-tekutost.svg | Bod na osi teploty: vľavo tuhý gél, vpravo tekutá dvojvrstva.
+fluidita → fig-kruh-tekutost.svg | Kruh, ktorým bunka udržiava tekutosť, a bod, pod ktorým membrána stuhne.
+homeoviskozna → fig-kruh-tekutost.svg | Kruh, ktorým bunka po ochladení vráti membráne tekutosť.
+tesny-spoj → spojovy-komplex-tem.jpg | TJ: tesný spoj leží najbližšie k povrchu s mikroklkami (Mv).
+dezmozom → spojovy-komplex-tem.jpg | DS: dezmozóm, tmavé platničky na oboch susedných bunkách.
+medzerovy-spoj → fig-spoje.svg | Štvrtý zhora: kanály z konexínov spájajú cytoplazmy dvoch buniek.
+hemidezmozom → fig-spoje.svg | Dole: integrín drží bunku na bazálnej lamine, vnútri je keratín.
+pemfigus → pemfigus-imunofluorescencia.jpg | Svietiace protilátky IgG medzi bunkami epidermy; dole sa bunky rozišli a vzniká pľuzgier.
+pemfigoid → pemfigoid-koza.jpg | Odlúpila sa celá epiderma (fialová); pľuzgier s bunkami zápalu leží medzi ňou a dermou.
+gjb2-hluchota → fig-spoje.svg | Medzerový spoj z konexínov; pri variantoch GJB2 chýba vo vnútornom uchu kanál z konexínu 26.
+na-k-atpaza → fig-pumpa.svg | Dva tvary pumpy: vľavo otvorená dnu so sodíkom, vpravo von s draslíkom.
+iontova-pumpa → fig-pumpa.svg | Pumpu preklápa pripojenie a odštiepenie fosfátu z ATP.
+cytotoxicky-edem → fig-bod-zvratu-pumpy.svg | Dole os výkonu pumpy: vľavo od bodu zvratu bunka opuchne.
+nasytenie → fig-nasytenie.svg | Krivka prenášača sa vyrovná, priamka difúzie rastie stále.
+jednoducha-difuzia → fig-nasytenie.svg | Priamka: rýchlosť rastie s koncentráciou bez hranice.
+sglt1 → fig-enterocyt.svg | Hore: sodík a glukóza vchádzajú do bunky spolu.
+symport → fig-enterocyt.svg | SGLT1 v hornej membráne nesie dve látky tým istým smerom.
+uniport → fig-enterocyt.svg | GLUT v dolnej membráne nesie len glukózu.
+enterocyt → fig-enterocyt.svg | Bunka čreva: hore lúmen, dole krv, medzi bunkami tesný spoj.
+glukozo-galaktozova → fig-enterocyt.svg | Pri tejto chorobe nefunguje SGLT1 (hore), cukry ostanú v čreve.
+digoxin → fig-pumpa.svg | Digoxín brzdí túto pumpu, v bunke pribudne sodík.
+cysticka-fibroza → fig-cftr.svg | Ten istý chybný kanál: v prieduške hustý hlien, v pote soľ.
+cftr → fig-cftr.svg | V prieduške púšťa chlorid von, vo vývode potnej žľazy dnu.
+potny-test → fig-cftr.svg | Vpravo: prečo pri chybnom kanáli ostane chlorid v pote.
+palickovite-prsty → palickovite-prsty-cf.jpg | Koncové články sú rozšírené, necht je vyklenutý.
+dlhy-qt → ekg-dlhy-qt.jpg | EKG pri type 1: šípka ukazuje predĺžený úsek QT; vlna T je široká.
+sferocytoza → sferocytoza-nater.jpg | Krvný náter: sférocyty sú malé, tmavé a bez svetlého stredu.
+sferocyt → sferocytoza-nater.jpg | Malá tmavá bunka uprostred; okolo erytrocyty so svetlejším stredom.
+plazmolyza → plazmolyza-cibula.jpg | V strednej bunke sa fialový obsah zaguľatil a odtiahol od steny.
+protoplast → plazmolyza-cibula.jpg | Fialový zaguľatený obsah strednej bunky; hrubá čiara okolo je stena.
+osmoticka-rezistencia → fig-rezistencia.svg | Krivka pri sférocytóze je vpravo (praskne skôr), pri talasémii vľavo.
+talasemia → fig-rezistencia.svg | Modrá krivka vľavo: erytrocyty vydržia aj redší roztok než zdravé.
+osmoticka-hemolyza → fig-rezistencia.svg | Zdravé erytrocyty sa rozpadajú medzi 0,45 % a 0,3 % NaCl.
+splenektomia → fig-kruh-slezina.svg | Odstránenie sleziny preruší tento kruh v dolnom rámčeku.
+# ── kap. 8 (19. 12. 2026) ─────────────────────────────
+drsne-er → drsne-er-tem.jpg | Husté rovnobežné pásy sú cisterny drsného ER; vpravo dole jadro.
+cisterna → drsne-er-tem.jpg | Každý pás je plochý vačok – cisterna – v priereze.
+plazmaticka-bunka → plazmaticke-bunky-he.jpg | Bunky s jadrom pri okraji a modrofialovou cytoplazmou, plnou ribozómov drsného ER; hnedé zrná sú pigment.
+leydigove-bunky → leydigove-bunky-he.jpg | Ostrovček ružových buniek s okrúhlymi jadrami medzi kanálikmi semenníka; vedľa neho cievy.
+zlte-teliesko → zlte-teliesko-vajecnik.jpg | Rozrezaný vaječník: hore zvlnený žltý lem je žlté teliesko, v belavej časti pod ním stopy po starších.
+myelom → myelom-nater.jpg | Náter kostnej drene: veľké bunky s jadrom pri okraji sú nádorové plazmatické bunky, erytrocyty okolo sú menšie.
+miesta-ape → fig-ribozom.svg | Nová tRNA prichádza na A, reťazec drží tRNA na P, prázdna odchádza z E.
+signalna-sekvencia → fig-srp.svg | Krátky hrubý úsek na začiatku reťazca: zachytí ho SRP a v riadku 4 sa odstrihne.
+srp → fig-srp.svg | Guľôčka, ktorá drží signál (riadok 1), pristane na receptore (2) a vráti sa.
+translokon → fig-srp.svg | Dvojica tmavých pásov v membráne v riadkoch 3 a 4, medzi nimi ide reťazec.
+upr → fig-kruh-upr.svg | Hore poplach, dole bod zvratu: keď kapacita nestačí, nasleduje apoptóza.
+aat-deficit → aat-pecen-pas.jpg | Purpurové guľôčky v bunkách pečene sú polyméry uviaznuté v ER.
+# ── kap. 10 (20. 12. 2026) ─────────────────────────────
+klatrin → klatrinova-jamka-tem.jpg | Priehlbina pod povrchom bunky s tmavým štetinatým lemom; ten lem je klatrín.
+klatrinova-jamka → klatrinova-jamka-tem.jpg | Priehlbina pod povrchom bunky s tmavým štetinatým lemom; vedľa už odškrtené vačky.
+receptorova-endocytoza → fig-endozom-triedenie.svg | Vľavo hore: receptor s nákladom vstúpi v klatrínovom vačku.
+endozom → endocytova-draha-tem.jpg | E = skorý endozóm, M = neskorý endozóm s vačkami vnútri, L = lyzozóm. Úsečka 500 nm.
+multivezikularne-teliesko → endocytova-draha-tem.jpg | M: okrúhly oddiel so svetlými vačkami vnútri je multivezikulárne teliesko.
+receptor-egf → endocytova-draha-tem.jpg | Hroty šípok: čierne bodky sú receptory EGF označené zlatom, päť minút po vstupe ležia v skorom endozóme (E).
+transcytoza → fig-endozom-triedenie.svg | Šípka doprava: receptor prenesie náklad na druhú stranu bunky.
+ldl → fig-kruh-ldl.svg | Dole: receptor prijme LDL z krvi, lyzozóm z neho uvoľní cholesterol.
+receptor-ldl → fig-kruh-ldl.svg | Kruh: málo cholesterolu → viac receptorov → viac prijatého LDL.
+srebp → fig-kruh-ldl.svg | Hore bod zvratu: pri nedostatku cholesterolu SREBP odíde z ER do jadra.
+pcsk9 → fig-kruh-ldl.svg | Dole: PCSK9 pošle receptor do lyzozómu, protilátka a inklisiran ju vyradia.
+statin → fig-kruh-ldl.svg | Pod bodom zvratu: statín uberie cholesterol, preto receptorov pribudne.
+familiarna-hypercholesterolemia → xantomy-ruky-fh.jpg | Tuhé hrčky nad kĺbmi prstov sú cholesterol uložený v šľachách.
+xantom → xantomy-ruky-fh.jpg | Hrčky nad kĺbmi prstov oboch rúk.
+arcus-corneae → arcus-corneae.jpg | Belavý prstenec na okraji rohovky; od bielka ho delí úzky číry pásik.
+fagocytoza → makrofag-bakterie-gram.jpg | Makrofág plný fialových baktérií, v strede bledé jadro. Gramovo farbenie.
+makrofag → makrofag-bakterie-gram.jpg | Veľká bunka s bledým jadrom v strede; fialové zrná sú pohltené baktérie.
+fagocyt → neutrofil-antrax-sem.jpg | Neutrofil (žltý) obopína tyčinky antraxu (oranžové).
+panozky → neutrofil-antrax-sem.jpg | Žltý výbežok neutrofilu sa ovíja okolo retiazky baktérií.
+kupfferova-bunka → kupfferova-bunka-zelezo.jpg | Vľavo hore Kupfferova bunka so železom (modré) zo starých erytrocytov, vpravo dole pečeňová bunka s hnedým lipofuscínom.
+fagolyzozom → fig-fagozom.svg | Veľký ovál: kyslíkové látky zľava, obsah lyzozómu sprava.
+nadph-oxidaza → fig-fagozom.svg | Prvý rámček vľavo, v membráne: z kyslíka robí superoxid.
+myeloperoxidaza → fig-fagozom.svg | Posledný krok radu: z peroxidu vodíka a chloridu kyselina chlórna.
+cgd → fig-fagozom.svg | Vľavo dole: bez oxidázy sa celý rad látok nezačne.
+lyzozom → lyzozomy-lamp1-hela.jpg | Červené bodky okolo jadra sú lyzozómy (LAMP1), modré jadrá, zelený vimentín.
+lamp → lyzozomy-lamp1-hela.jpg | Červená značka: protilátka proti LAMP1 v membráne lyzozómov.
+silikoza → silikoza-polarizacia.jpg | Biele iskry v zjazvenom uzle pľúc sú častice kremeňa v polarizovanom svetle.
+lipofuscin → lipofuscin-srdce-he.jpg | Žltohnedé zrnká pri jadre bunky srdcového svalu v strede snímky.
+rezidualne-teliesko → lipofuscin-srdce-he.jpg | Žltohnedé zrnká pri jadre: zvyšky, ktoré lyzozóm nestrávil.
+autofagia → mitofagia-purkyne-tem.jpg | Šípky: autofagické vakuoly v nervovej bunke myši, hviezdičky: mitochondrie v nich.
+autofagozom → mitofagia-purkyne-tem.jpg | Šípky ukazujú vačky, ktoré obopli časť cytoplazmy.
+mitofagia → mitofagia-purkyne-tem.jpg | Hviezdičky: mitochondrie pohltené autofagickou vakuolou (šípky).
+lyzozomove-choroby → gaucher-bunky-he.jpg | Príklad: makrofágy kostnej drene zaplnené nestráveným glukozylceramidom.
+gaucher → gaucher-bunky-he.jpg | Veľké bledé makrofágy v kostnej dreni.
+gaucherova-bunka → gaucher-bunky-he.jpg | Jemne vláknitá bledá cytoplazma, malé jadro pri okraji.
+tay-sachs → cervena-skvrna-tay-sachs.jpg | Očné pozadie: červená škvrna v strede zbelenej sietnice.
+ceresnovocervena-skvrna → cervena-skvrna-tay-sachs.jpg | Červený stred, kde chýbajú bunky s nahromadeným gangliozidom.
+niemann-pick-ab → niemann-pick-slezina-he.jpg | Veľké bledé penité makrofágy v slezine.
+pompe → pompe-sval-he.jpg | Priečny rez svalom: svetlé dierky vo vláknach sú vakuoly s glykogénom.
+fabry → fabry-rohovka.jpg | Vírovité čiary v rohovke, viditeľné štrbinovou lampou.
+peroxizom → fig-peroxizom.svg | Vľavo dovoz bielkovín, vpravo oxidácia a rozklad peroxidu vodíka.
+katalaza → fig-peroxizom.svg | Vpravo dole: peroxid vodíka rozloží na vodu a kyslík.
+pts1 → fig-peroxizom.svg | Vľavo: bielkovinu so signálom PTS1 prenesie PEX5.
+pex5 → fig-peroxizom.svg | PEX5 prenesie bielkovinu dnu, PEX1 a PEX6 ho za ATP vytiahnu späť.
+zellweger → fig-peroxizom.svg | Vľavo dole: dovoz stojí, kataláza ostane v cytosole.
+abcd1 → fig-peroxizom.svg | Hore v membráne: prenášač mastných kyselín nad 22 uhlíkov.
+x-ald → x-ald-mri.jpg | MRI mozgu: súmerne svetlá, poškodená biela hmota vzadu.
+refsum → refsum-sietnica.jpg | Očné pozadie oboch očí: tmavé zhluky pigmentu na okraji sietnice (retinitis pigmentosa).
+dendriticka-bunka → dendriticke-bunky.jpg | Rez kožou, imunohistochémia: hnedé rozvetvené bunky medzi bunkami pokožky sú dendritické bunky.
+fagozom → fig-fagozom.svg | Fagozóm po splynutí s lyzozómom: baktéria vnútri jedného vačku.
+heterolyzozom → fig-fagozom.svg | Fagolyzozóm s baktériou: lyzozóm štiepi cudzí materiál.
+autolyzozom → mitofagia-purkyne-tem.jpg | Šípky: autofagické vakuoly s vlastnými mitochondriami (hviezdičky).
+primarny-lyzozom → endocytova-draha-tem.jpg | L: lyzozóm s jednotným tmavým obsahom; M a E sú endozómy.
+# ── kap. 11 (20. 12. 2026) ─────────────────────────────
+mitochondria → mitochondrie-tem.jpg | Dve mitochondrie v bunke pľúc, TEM: tmavý obal z dvoch membrán a záhyby vnútornej membrány (kristy).
+kristy → mitochondrie-tem.jpg | Kristy: dvojité čiary, ktoré vybiehajú z vnútornej membrány do matrixu (TEM).
+matrix → mitochondrie-tem.jpg | Matrix je zrnitá sivá výplň medzi kristami (TEM).
+medzimembranovy-priestor → mitochondrie-tem.jpg | Medzimembránový priestor je štrbina v obale medzi dvoma membránami; taká úzka, že tu membrány takmer splývajú (TEM).
+fuzia-delenie-mitochondrii → mitochondrie-siet-fluorescencia.jpg | Mitochondrie (červené) tvoria v bunke sieť dlhých vlákien okolo jadra (modré).
+roztrhane-cervene-vlakna → roztrhane-cervene-vlakna.jpg | Vlákno vľavo hore s červeným nepravidelným okrajom je roztrhané červené vlákno; modrozelené vlákna sú zdravé.
+gomoriho-trichrom → roztrhane-cervene-vlakna.jpg | Gömöriho trichróm: svalové vlákna modrozelené, nahromadené mitochondrie a jadrá červené.
+merrf → roztrhane-cervene-vlakna.jpg | Roztrhané červené vlákna vo svale – nález, podľa ktorého sa MERRF volá.
+melas → melas-mri.jpg | Mozog pri MELAS, magnetická rezonancia: svetlý pás v mozgovej kôre je ložisko príhody podobnej mŕtvici.
+respiracna-kontrola → fig-kruh-gradient.svg | Kruh: reťazec čerpá H⁺, syntáza ich vracia; výška gradientu rozhoduje, ako rýchlo reťazec beží.
+protonmotivna-sila → fig-kruh-gradient.svg | Gradient H⁺ (hore) spája dýchací reťazec s ATP-syntázou.
+dychaci-retazec → fig-kruh-gradient.svg | Dýchací reťazec (vľavo) čerpá H⁺ z matrixu a obnovuje gradient.
+atp-syntaza → fig-kruh-gradient.svg | ATP-syntáza (vpravo): H⁺ cez ňu tečú späť a vzniká ATP.
+kyanid → fig-kruh-gradient.svg | Kyanid (dole vľavo) zastaví reťazec, kruh sa neobnoví.
+dinitrofenol → fig-kruh-gradient.svg | Skrat: H⁺ idú späť mimo syntázy, gradient klesne a vzniká teplo.
+ucp1 → fig-kruh-gradient.svg | UCP1 robí skrat riadene: H⁺ späť mimo syntázy, teplo namiesto ATP.
+heteroplazmia → fig-mtdna-rodokmen.svg | Vľavo: zmes zmenených (plné) a normálnych kópií mtDNA, vajíčka dostanú rôzny podiel.
+hrdlo-flase-mtdna → fig-mtdna-rodokmen.svg | Vľavo: zúžený výber kópií; z jednej zmesi vzniknú vajíčka s 20, 50 a 90 % zmenenej mtDNA.
+maternalna-dedicnost → fig-mtdna-rodokmen.svg | Vpravo: syn variant nedá nikomu, dcéra ho dá všetkým deťom.
+prahovy-efekt → fig-mtdna-rodokmen.svg | Vpravo: ochorie len dieťa, ktorého podiel zmenenej mtDNA je nad prahom (dvojitý obrys).
+# ── kap. 12 (20. 12. 2026) ────────────────────────────
+jadrovy-obal → fig-obal-lamina.svg | Rez obalom: vonkajšia membrána prechádza vpravo do ER, obe membrány sa spájajú pri póre.
+perinuklearna-cisterna → fig-obal-lamina.svg | Svetlá plocha medzi oboma membránami; vpravo pokračuje do lúmenu ER.
+lamina → fig-obal-lamina.svg | Mriežka pod vnútornou membránou, na strane jadra.
+lamin → fig-obal-lamina.svg | Lamíny tvoria mriežku pod vnútornou membránou.
+linc → fig-obal-lamina.svg | Vľavo: dve bielkoviny spájajú laminu s cytoskeletom.
+lbr → fig-obal-lamina.svg | LBR vo vnútornej membráne; pri chybe vznikne Pelgerova–Huëtova anomália.
+emerin → fig-obal-lamina.svg | Emerín vo vnútornej membráne, vpravo pod ER.
+jadrovy-por → fig-obal-lamina.svg | V strede: pór s vláknami hore, sitom v kanáli a košíkom dole.
+nukleoporin → fig-obal-lamina.svg | Ohybné konce nukleoporínov tvoria sito v kanáli póru.
+pelger-huet → pelger-huet-nater.jpg | Tri neutrofily z krvného náteru: jadro má len dva hrubé laloky, vľavo spojené mostíkom.
+segmentovane-jadro → neutrofil-monocyt-mgg.jpg | Vpravo hore neutrofil: jadro z lalokov spojených tenkými mostíkmi.
+ran → fig-kruh-ran.svg | Kruh Ran: v jadre nesie GTP, v cytosole GDP.
+rcc1 → fig-kruh-ran.svg | RCC1 v jadre vymení na Ran GDP za GTP.
+rangap → fig-kruh-ran.svg | RanGAP v cytosole spustí štiepenie GTP, to je bod zvratu kruhu.
+importin → fig-kruh-ran.svg | Importín v jadre náklad pustí, v cytosole naloží nový.
+exportin → fig-kruh-ran.svg | Exportín v jadre náklad chytí, v cytosole ho pustí.
+jadierko → jadierka-fibrilarin-hela.jpg | Bunky HeLa: červené jadierka vnútri fialových jadier.
+fibrilarin → jadierka-fibrilarin-hela.jpg | Fibrilarín (červený) označuje jadierka v jadrách buniek HeLa.
+systemova-skleroza → jadierka-fibrilarin-hela.jpg | Fibrilarín v jadierkach (červený) – terč protilátok pri systémovej skleróze.
+nor → fig-jadierko-vyroba.svg | Vľavo: gény rRNA na krátkom ramene akrocentrického chromozómu.
+akrocentricky-chromozom → fig-jadierko-vyroba.svg | Vľavo: chromozóm s veľmi krátkym ramenom, ktoré nesie NOR.
+fibrilarne-centrum → fig-jadierko-vyroba.svg | Prvá zóna zľava: gény rRNA.
+husta-fibrilarna-zlozka → fig-jadierko-vyroba.svg | Druhá zóna: úpravy prekurzora rRNA.
+granularna-zlozka → fig-jadierko-vyroba.svg | Tretia zóna: skladanie podjednotiek 40S a 60S.
+pre-rrna → fig-jadierko-vyroba.svg | Prekurzor 45S prechádza zónami jadierka zľava doprava.
+rrna-5s → fig-jadierko-vyroba.svg | 5S rRNA prichádza do jadierka zvonka.
+rna-polymeraza-i-iii → fig-jadierko-vyroba.svg | Polymeráza I prepisuje 45S pri fibrilárnom centre, 5S rRNA vzniká mimo jadierka.
+# ── kap. 13 (20. 12. 2026) ────────────────────────────
+telomery → telomery-metafaza.jpg | Ľudské chromozómy (sivé): teloméry (biele) svietia na ich koncoch.
+metafazovy-chromozom → telomery-metafaza.jpg | Zbalené ľudské chromozómy (sivé) s telomérami (biele) na koncoch.
+nukleozom → nukleozomy-vlakno-tem.jpg | Korálky na šnúre v elektrónovom mikroskope: čierne šípky ukazujú oktaméry s DNA, biele spojovaciu DNA.
+oktamer → fig-nukleozom.svg | Vľavo osem histónov a okolo nich 1,65 závitu DNA; H1 je tam, kde DNA vstupuje a vystupuje.
+mikrokokova-nukleaza → fig-nukleozom.svg | Vpravo miesta, kde nukleáza strihá, a dĺžka úsekov, ktoré po nej ostanú.
+nukleoid → fig-kruh-ciara.svg | Vľavo chromozóm baktérie: jeden kruh v slučkách, ktoré držia bielkoviny nukleoidu.
+centromera → fig-kruh-ciara.svg | Vpravo chromozóm eukaryota: na centromére sedí kinetochór a ťahajú zaň mikrotubuly vretienka.
+kinetochor → fig-kruh-ciara.svg | Vpravo: kinetochór na centromére a mikrotubuly vretienka.
+t-slucka → fig-kruh-koniec.svg | Vľavo chránený koniec: vlákno je vnorené do T-slučky a nevyzerá ako zlom.
+bfb → anafazovy-most-tradescantia.jpg | Deliaca sa bunka rastliny Tradescantia po ožiarení: vľavo most z chromozómu, ktorý vretienko ťahá k obom pólom.
+dicentricky-chromozom → dicentricky-tradescantia.jpg | Chromozómy rastliny Tradescantia po ožiarení: prostredný má dve zúženia, teda dve centroméry; vľavo dole úlomok bez centroméry.
+kruhovy-chromozom → kruhovy-chromozom-nlm.jpg | Ako vznikne: zlom na oboch koncoch (breaks), strata koncových úsekov a spojenie ramien (fusion) do kruhu.
+plucna-fibroza → plucna-fibroza-uip.jpg | Fibróza pľúc (HE): vľavo ešte vzdušné alveoly, vpravo ich nahradilo husté väzivo.
+kohezin → fig-slucky.svg | Horný rad: kohezín prevlieka vlákno, kým ho nezastaví CTCF.
+ctcf → fig-slucky.svg | Horný rad: CTCF je zarážka, na ktorej sa kohezín zastaví.
+tad → fig-slucky.svg | Vpravo hore: slučka medzi dvoma zarážkami CTCF.
+kondenzin → fig-slucky.svg | Dolný rad: kondenzín II robí veľké slučky, kondenzín I menšie v nich.
+topo-ii → fig-slucky.svg | Vpravo dole: topoizomeráza II rozpletá sesterské chromatídy.
+lesenie-chromozomu → fig-slucky.svg | Vpravo dole: os, z ktorej vychádzajú slučky chromatídy.
+karyotyp → karyotyp-muz-nhgri.jpg | Karyotyp muža: 22 párov autozómov, dole vpravo X a Y.
+autozom → karyotyp-muz-nhgri.jpg | Páry 1 až 22 sú autozómy.
+gonozom → karyotyp-muz-nhgri.jpg | Dole vpravo pohlavné chromozómy muža: väčší X, menší Y.
+ramena-chromozomu → karyotyp-muz-nhgri.jpg | V karyotype je krátke rameno p hore a dlhé q dole.
+metacentricky-chromozom → karyotyp-muz-nhgri.jpg | Porovnaj polohu centroméry: pár 1 má ramená takmer rovnaké, páry 13 až 15, 21 a 22 majú krátke rameno veľmi malé.
+lipom → lipom-he.jpg | Lipóm (HE): zrelé tukové bunky, prázdne po vymytom tuku, s jadrom pri okraji.
+fshd → fshd-sval-he.jpg | Priečny rez svalom (HE): A zdravý sval, vlákna hranaté; B sval pri FSHD, vlákna zaoblené, medzi nimi zápal (sivá šípka) a väzivo (žltá šípka).
+hyperchromne-jadro → hyperchromne-jadra-cis.jpg | Karcinóm in situ výstelky močových ciest (HE): veľké tmavé jadrá nerovnakého tvaru.
+# ── kap. 14 (20. 12. 2026) ────────────────────────────
+vnutrobunkovy-receptor → fig-signal-mapa.svg | Vľavo hore: signál prejde membránou a receptor v bunke mení prepis génu.
+mccune-albright → fig-kruh-gtp.svg | Vľavo dole: variant génu GNAS zastaví štiepenie GTP, prepínač ostane zapnutý.
+gnas → fig-kruh-gtp.svg | Vľavo dole: s variantom GNAS sa GTP neštiepi.
+fibrozna-dysplazia → fibrozna-dysplazia-he.jpg | Fibrózna dysplázia (HE): nepravidelné trámce nezrelej kosti (sýtoružové) vo väzive.
+neurofibrom → neurofibrom-he.jpg | Neurofibróm kože (HE): pod pokožkou je husté pole drobných vretenovitých buniek.
+gravesova-choroba → graves-stitna-zlaza-he.jpg | Štítna žľaza pri Gravesovej chorobe (HE): folikuly s vysokými bunkami, na okraji koloidu svetlé „vyhryznuté“ miesta.
+skvrny-bielej-kavy → nf1-skvrna.jpg | Veľká svetlohnedá škvrna na koži pri neurofibromatóze typu 1.
+# ── kap. 17 (20. 12. 2026) ────────────────────────────
+megakaryocyt → megakaryocyt-kostna-dren.jpg | Megakaryocyt v nátere kostnej drene: jedno veľké laločnaté jadro, okolo oveľa menšie bunky.
+endomitoza → megakaryocyt-kostna-dren.jpg | Megakaryocyt: DNA sa skopírovala viackrát, bunka sa nerozdelila, preto má jedno veľké laločnaté jadro.
+wee1 → fig-cdk1-zapnutie.svg | Dole: Wee1 pripája na dvojicu cyklín B–CDK1 brzdiaci fosfát.
+cdc25 → fig-cdk1-zapnutie.svg | Hore: Cdc25 brzdiaci fosfát odoberie; zlom DNA ju vypne.
+cdk1 → fig-cdk1-zapnutie.svg | Vpravo zapnutá dvojica cyklín B–CDK1, ktorá podporí Cdc25 a vypne Wee1.
+rb → fig-kruh-rb-e2f.svg | V strede hore: Rb s fosfátom faktor E2F neudrží.
+e2f → fig-kruh-rb-e2f.svg | Vpravo: voľný E2F zapne gény S fázy a cyklín E, ktorý kruh poháňa ďalej.
+restrikcny-bod → fig-kruh-rb-e2f.svg | Dole: bod zvratu, za ktorým sa kruh udrží aj bez mitogénu.
+inhibitory-cdk4-6 → fig-kruh-rb-e2f.svg | Vľavo dole: palbociklib zastaví CDK4/6, takže Rb nedostane fosfát.
+p21 → fig-kruh-p53-mdm2.svg | Vpravo hore: p53 zapne gén p21 a CDK2 sa zastaví.
+p53 → fig-kruh-p53-mdm2.svg | p53 zapína gén MDM2 a tá ju odstraňuje; fosfát z ATM kruh preruší.
+mdm2 → fig-kruh-p53-mdm2.svg | Dole: MDM2 pripája na p53 ubikvitín; zadržať ju môže ARF.
+arf → fig-kruh-p53-mdm2.svg | Vľavo dole: ARF pri priveľkom signáli zadrží MDM2.
+atm → fig-kruh-p53-mdm2.svg | Vľavo hore: zlom DNA zapne ATM a tá pripojí fosfát na p53.
+ataxia-teleangiektazia → fig-kruh-p53-mdm2.svg | Vľavo hore: pri tejto chorobe chýba ATM, fosfát na p53 nepribudne a kruh nič nepreruší.
+li-fraumeni → fig-kruh-p53-mdm2.svg | Vpravo: so zdedenou mutáciou TP53 sú obe odpovede, zastavenie aj apoptóza, oslabené.
+kontrolny-bod → fig-regulacia-mapa.svg | Tri otázky cyklu: čo bunku pri každej zastaví a čo sa stane, keď kontrola zlyhá.
+prietokova-cytometria → fig-cytometria.svg | Počet buniek podľa množstva DNA: vrchol pri 2C je G1, pri 4C je G2 a mitóza.
+retinoblastom → retinoblastom-fundus.jpg | Pohľad na očné pozadie: hore biely okrúhly nádor sietnice, k nemu vedú kľukaté cievy.
+hpv → hpv-koilocyt-pap.jpg | Ster z krčka maternice (farbenie podľa Papanicolaoua): ružová bunka infikovaná HPV má zdvojené tmavé jadro so svetlým okolím; okolo sú normálne modré bunky.
+liposarkom → liposarkom-rez.jpg | Rez nádorom: hore žlté časti z tukového tkaniva s väzivovými pruhmi (Fibrous bands), dole tuhšia sivobiela časť, ktorá sa na tuk už nepodobá.
+osteosarkom → osteosarkom-he.jpg | Osteosarkóm (HE): vpravo husté pole nádorových buniek s tmavými jadrami, vľavo dole ružové trámce kosti.
+# ── kap. 15 (20. 12. 2026) ────────────────────────────
+intermediarny-filament → keratin-siet.jpg | Sieť intermediárnych filamentov z keratínu v epitelovej bunke (zelená); tmavý ovál je jadro.
+keratin → keratin-siet.jpg | Keratín v epitelovej bunke (zelený): zväzky obchádzajú jadro a bežia k okraju.
+epidermolysis-bullosa-simplex → ebs-ruky.jpg | Dlane pri epidermolysis bullosa simplex: po pľuzgieroch ostala odlúpená koža.
+sarkom → osteosarkom-he.jpg | Sarkóm kosti (osteosarkóm, HE): vpravo husté pole nádorových buniek s tmavými jadrami, vľavo dole ružové trámce kosti.
+karcinom → karcinom-keratin-ihc.jpg | Metastáza adenokarcinómu maternice v lymfatickej uzline: vľavo HE, kde nádor ľahko prehliadneš; v strede protilátka proti keratínu ukáže nádorové bunky hnedo; vpravo ich detail (HE).
+axonema → fig-axonema.svg | Vľavo rez: deväť dubletov okolo stredného páru.
+dublet → fig-axonema.svg | Vľavo: každá dvojica krúžkov na obvode je jeden dublet.
+nexin → fig-axonema.svg | Vpravo: so spojkami z nexínu sa posun dubletov zmení na ohyb.
+dynein → fig-axonema.svg | Ramená dyneínu stoja na jednom dublete a kráčajú po susednom.
+riasinka → riasinky-priduska-tem.jpg | Riasinky priedušničky cicavca v priečnom reze: deväť dubletov a v strede pár.
+pcd → riasinky-priduska-tem.jpg | Zdravé riasinky v priečnom reze; pri PCD na dubletoch často chýbajú ramená dyneínu, ale rez môže byť aj normálny.
+bazalne-teliesko → bazalne-telieska-tem.jpg | Bunka priedušničky myši: tmavé krúžky a valčeky tesne pod horným okrajom bunky sú bazálne telieska, nad nimi vyrastajú riasinky.
+centriola → centriola-tem.jpg | Centriola v priečnom reze (deliaca sa bunka mozgu zárodku myši): dole kruh z trojíc mikrotubulov, vpravo od neho jednotlivé mikrotubuly ako krúžky. Mierka 100 nm.
+centrozom → centriola-tem.jpg | Jedna z centriol na póle vretienka (zárodok myši): kruh z trojíc mikrotubulov obklopený tmavým materiálom. Mierka 100 nm.
+bronchiektazie → bronchiektazie-ct.jpg | CT hrudníka pri primárnej ciliárnej dyskinéze: biele krúžky s tmavým stredom sú rozšírené priedušky so zhrubnutou stenou.
+kartagener → kartagener-ct.jpg | CT hrudníka pri Kartagenerovom syndróme: srdce leží vpravo (písmeno R označuje pravú stranu pacienta).
+polycysticke-oblicky → polycysticke-oblicky-phil.jpg | Obe obličky sú zväčšené a plné cýst; dole z nich vychádzajú močovody.
+dynamicka-nestabilita → fig-kruh-nestabilita.svg | Kruh rastu a rozpadu plus konca; bod zvratu je strata GTP-čiapočky.
+gtp-ciapocka → fig-kruh-nestabilita.svg | Kým je na konci GTP-čiapočka, vlákno rastie.
+katastrofa-zachrana → fig-kruh-nestabilita.svg | Katastrofa nasleduje po strate čiapočky, záchrana po vzniku novej.
+vinkristin → fig-kruh-nestabilita.svg | Sivý rámček ukazuje, že vinkristín bráni skladaniu.
+paklitaxel → fig-kruh-nestabilita.svg | Sivý rámček ukazuje, že paklitaxel bráni rozpadu.
+tau → tau-klbka-he.jpg | Hipokampus pri Alzheimerovej chorobe (HE): v strede neurón s klbkom v tvare plamienka, ktoré vedľa jadra vypĺňa telo bunky.
+# ── kap. 16 (20. 12. 2026) ────────────────────────────
+bunkovy-cyklus → fig-dna-cyklus.svg | Cyklus na osi času: krivka ukazuje množstvo DNA, dole jeden chromozóm v každej fáze.
+interfaza → fig-dna-cyklus.svg | Interfáza sú fázy G1, S a G2; DNA sa zdvojí v S.
+faza-s → fig-dna-cyklus.svg | V S fáze krivka DNA stúpa z 2C na 4C, počet chromozómov ostáva.
+obsah-dna → fig-dna-cyklus.svg | Krivka hore: 2C pred S fázou, 4C po nej, po cytokinéze opäť 2C.
+mitoza → mitoza-koren-cibule.jpg | Koreňová špička cibule: 2 profáza, 3 metafáza, 4 anafáza, 5 telofáza (1 je bunka v interfáze).
+profaza → mitoza-koren-cibule.jpg | Číslica 2: v okrúhlom jadre vidno jednotlivé vlákna.
+prometafaza → fig-mitoza-priebeh.svg | Druhý stĺpec: obal je preč a vretienko sa pripája na kinetochóry.
+metafaza → mitoza-koren-cibule.jpg | Číslica 3: chromozómy stoja v jednom pruhu.
+anafaza → mitoza-koren-cibule.jpg | Číslica 4: dve skupiny chromatíd idú od seba, ramená vejú za centromérou.
+telofaza → mitoza-koren-cibule.jpg | Číslica 5: dve malé husté jadrá, medzi nimi sa rysuje doštička.
+bunkova-dosticka → mitoza-koren-cibule.jpg | Číslica 5: doštička sa rysuje ako tenká čiara medzi dvoma jadrami.
+meristem → mitoza-koren-cibule.jpg | Meristém koreňa cibule: mnohé bunky sú práve v mitóze.
+deliace-vretienko → vretienko-metafaza-fluorescencia.jpg | Vretienko ľudskej bunky v metafáze: mikrotubuly zelené, DNA modrá, kinetochóry ružové.
+astralne-mikrotubuly → vretienko-metafaza-fluorescencia.jpg | Zelené lúče, ktoré idú od pólov navonok, sú astrálne mikrotubuly.
+kinetochorove-mikrotubuly → fig-vretienko.svg | Stredný riadok: mikrotubuly od pólov ku kinetochórom.
+polarne-mikrotubuly → fig-vretienko.svg | Dolný riadok: mikrotubuly z oboch pólov sa v strede prekrývajú.
+biorientacia → fig-kruh-biorientacia.svg | Vpravo dole: každá chromatída visí na inom póle, preto vznikne napätie.
+aurora-b → fig-kruh-biorientacia.svg | Dole: bez napätia Aurora B pripojenie uvoľní a nasleduje nový pokus.
+cytokineza → zvyskove-teliesko-hela.jpg | Koniec cytokinézy, bunky HeLa: modré jadrá, medzi nimi tenký mostík s červenými mikrotubulmi.
+zvyskove-teliesko → zvyskove-teliesko-hela.jpg | Šípka: zvyškové teliesko na mostíku medzi dvoma dcérskymi bunkami HeLa (mikrotubuly červené, DNA modrá).
+dvojjadrova-bunka → dvojjadrova-bunka-tubulin.jpg | Nádorová bunka s dvoma jadrami: A mikrotubuly, B jadrá (DAPI), C oboje spolu.
+polyploidia → dvojjadrova-bunka-tubulin.jpg | Dvojjadrová nádorová bunka (B a C: dve modré jadrá); po ďalšom kopírovaní DNA by bola polyploidná.
+atypicka-mitoza → trojpolova-mitoza.jpg | Trojpólová mitóza v nádore prsníka: chromozómy stoja v troch ramenách.
+viacpolova-mitoza → trojpolova-mitoza.jpg | Chromozómy stoja v troch ramenách namiesto jednej roviny.
+# ── kap. 18 (20. 12. 2026) ────────────────────────────
+gameta → fig-ploidia-dna.svg | Vľavo dole gaméta: jedna sada chromozómov (1n) a najmenej DNA (1C). Oplodnenie spojí dve do 2n.
+homologicke → fig-chiazma.svg | Purpurový a fialový chromozóm tvoria pár homológov; vľavo ich drží chiazma, vpravo nič.
+polove-teliesko → oocyt-metafaza2-polarizacia.jpg | Ľudský oocyt v metafáze II, polarizačný mikroskop: 1 prvé pólové teliesko, 2 deliace vretienko, 3 zona pellucida.
+biopsia-polov → oocyt-metafaza2-polarizacia.jpg | Pri biopsii sa odoberie pólové teliesko (1); oocyt s vretienkom (2) ostane celý.
+granulozove → vajecnik-makak-folikuly.jpg | Granulózové bunky obklopujú oocyt: v primordiálnom folikule (1) v jednej vrstve, v rastúcom (2) vo viacerých.
+biele-teliesko → biele-teliesko-he.jpg | Ukazovateľ mieri na biele teliesko: bledá jazva s malým počtom jadier v ľudskom vaječníku.
+sertoliho → semennik-kanec-he.jpg | Semenník kanca: 5 Sertoliho bunky pri stene kanálika, 4 spermatogónie, 3 spermatocyty, 2 spermatidy, 7 Leydigove bunky medzi kanálikmi.
+akrozomova-reakcia → fig-blok-polyspermie.svg | Horný rad, druhá vrstva: pri zone akrozóm vyleje enzýmy; tretia vrstva: IZUMO1 sa potom naviaže na JUNO.
+theka → vajecnik-makak-folikuly.jpg | Théka obaľuje rastúci folikul (2) a folikul s dutinou (3) zvonka, hneď za vrstvami granulózových buniek.
+corona-radiata → oocyt-metafaza2-polarizacia.jpg | Na vonkajšej strane zony pellucidy (3) ostalo niekoľko buniek, ktoré oocyt obklopovali.
+# ── kap. 19 (20. 12. 2026) ────────────────────────────
+bunkovy-stres → fig-zataz-mapa.svg | Dole cesta bunky pod záťažou: prispôsobenie, vratné poškodenie a smrť za bodom zlomu.
+vratne-poskodenie → fig-zataz-mapa.svg | Dole v strede: keď príčina zmizne, bunka sa zotaví; za bodom zlomu už nie.
+stresova-odpoved → fig-kruh-hsf1.svg | Kruh, ktorý sa sám utlmí, keď je chaperónov znova dosť.
+hsp90 → fig-kruh-hsf1.svg | Hore pokoj: chaperóny, najmä Hsp90, držia HSF1.
+radiolyza → fig-kyslik-tiol.svg | Vľavo hore: z vody vznikne hydroxylový radikál a ten zasiahne DNA.
+kyslikovy-efekt → fig-kyslik-tiol.svg | Vpravo súťaž o radikál v DNA: kyslík s ním zreaguje a zlom ostane, SH-skupina ho zvráti.
+sh-skupina → fig-kyslik-tiol.svg | Vpravo dole: SH-skupina vráti poškodenej DNA vodík.
+kryoprotektiv → fig-mrazenie.svg | Vpravo: kryoprotektív (bodky) vnútri aj okolo bunky.
+vitrifikacia → fig-mrazenie.svg | Vpravo: voda stuhla bez kryštálov ľadu.
+mikrojadrovy-test → mikrojadro-sliznica-lica.jpg | Šípka ukazuje mikrojadro vedľa veľkého jadra; bunka je zo sliznice líca.
+cysta-prvoka → acanthamoeba-cysta-phil.jpg | Cysta prvoka Acanthamoeba polyphaga vo fázovom kontraste: hrubý svetlý obrys je stena.
+bazaliom → bazaliom-he.jpg | Bazalióm (hematoxylín-eozín): fialové ostrovčeky nádorových buniek, na okraji zoradené vedľa seba, v ružovom väzive.
+aktinicka-keratoza → aktinicka-keratoza-he.jpg | Vľavo zdravá pokožka, vpravo aktinická keratóza: natlačené tmavé jadrá v dolných vrstvách pokožky.
+otrava-muchotravkou → muchotravka-zelena.jpg | Muchotrávka zelená: žltozelený klobúk, biele lupene, prsteň a pošva na spodku hlúbika.
+alfa-amanitin → muchotravka-zelena.jpg | Muchotrávka zelená, huba, ktorá α-amanitín tvorí.
+cortiho-organ → vlaskove-bunky-sem.jpg | Cortiho orgán myši (skenovací elektrónový mikroskop): hore tri rady vonkajších vláskových buniek s výbežkami do písmena V a jeden rad vnútorných, dole detail výbežkov.
+# ── kap. 41 (22. 12. 2026) ─────────────────────────────
+gonadoblastom → gonadoblastom-he.jpg | Gonadoblastóm (H&E, stredné zväčšenie): hniezda zárodočných buniek a buniek pohlavných povrazcov v stróme, uprostred kalcifikácie.
+downov-syndrom → fig-aneu-vznik.svg | Tri osudy chyby rozchodu chromozómov: v gaméte (celé telo), po oplodnení (mozaika) a vyrovnaná stratou chromozómu (UPD).
+turnerov-syndrom → fig-shox-davka.svg | Počet kópií génu SHOX a vzrast: 45,X má jednu kópiu, 47,XXY, 47,XXX a 47,XYY tri.
+# ── kap. 40 (22. 12. 2026) ─────────────────────────────
+izochromozom → izochromozom-x-karyotyp.jpg | Karyotyp s izochromozómom X, i(Xq): v červenom rámčeku dva dlhé ramená spojené jednou centromérou, šípka ukazuje na izochromozóm.
+philadelphsky-chromozom → philadelphia-fish.jpg | A: chromozómy 9 a 22 pred a po t(9;22) s polohou BCR (zelená) a ABL1 (červená); B, V: FISH – fúzia BCR::ABL1 ako spojený žltý signál; popisy na obrázku sú v ruštine.
+burkittov-lymfom → burkitt-ster.jpg | Odtlačok nádoru: stredne veľké bunky s tmavomodrou (bazofilnou) cytoplazmou plnou drobných svetlých vakuol, medzi nimi erytrocyty.
+# ── kap. 45 (23. 12. 2026) ─────────────────────────────
+dysplazia-krcka → hsil-krcok-histologia.jpg | Epitel krčka s HSIL (CIN2): atypické bunky s veľkými tmavými jadrami sú rozložené vo veľkej časti hrúbky epitelu.
+nazofaryngealny-karcinom → nazofaryngealny-karcinom.jpg | Nazofaryngeálny karcinóm (HE): zhluky veľkých buniek so zrnitými jadrami medzi ružovým vazivom.
+kaposiho-sarkom → kaposiho-sarkom-histologia.jpg | Kaposiho sarkóm, štádium plaku (HE): hojné ružové hyalínne guľôčky v bunkách aj medzi nimi; šípky ukazujú cievne štrbiny s erytrocytmi.

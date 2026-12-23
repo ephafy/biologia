@@ -1,0 +1,63 @@
+/* GENEROVANÉ nástrojom tools/tmavy.js z assets/styles/palette.css a tools/tmavy.css – neupravuj ručne. */
+@media screen{
+html.pf-dark{--paper:#171920;--raised:#21232b;--on-accent:#14151b;--site-text:#e7e3df;--site-bg:#2a2d36;--site-border:color-mix(in srgb,#e7e3df 17%,transparent);--site-muted:#aaa49f;--color-bg:#21232b;--color-surface:#21232b;--color-text:#e7e3df;--color-divider:color-mix(in srgb,#e7e3df 19%,transparent);--color-neutral-50:#1c1e25;--color-neutral-100:#21232b;--color-neutral-200:#2c2e37;--color-neutral-300:#3d3f49;--color-neutral-400:#625e5a;--color-neutral-500:#928c87;--color-neutral-600:#aaa49f;--color-neutral-700:#c2bcb7;--color-neutral-800:#d7d2cd;--color-neutral-900:#ebe7e3;--color-accent:#ec8ab8;--color-accent-100:#351b27;--color-accent-200:#492336;--color-accent-300:#67324c;--color-accent-400:#94496e;--color-accent-500:#be5d8e;--color-accent-600:#db74a6;--color-accent-700:#f29cc4;--color-accent-800:#f9bad6;--color-accent-900:#fad8e6;--site-accent:#ec8ab8;--color-accent-2:#a3a3fa;--color-accent-2-100:#212239;--color-accent-2-200:#2d2d4f;--color-accent-2-300:#41406f;--color-accent-2-400:#5e5d9f;--color-accent-2-500:#7977ce;--color-accent-2-600:#908feb;--color-accent-2-700:#b0b2fd;--color-accent-2-800:#c8cafe;--color-accent-2-900:#dee0fd;--site-accent-2:#a3a3fa}
+html.pf-dark .page{--color-bg:var(--paper)}
+html.pf-dark .pf-svetla,html.pf-dark .pf-schema-stage>svg{--paper:#fff;--raised:#fff;--on-accent:#fff;--site-text:#201e1d;--site-bg:#f3f2f2;--site-border:rgba(32,30,29,.14);--site-muted:#6b6764;--color-bg:#f3f2f2;--color-surface:#eae9e9;--color-text:#201e1d;--color-divider:color-mix(in srgb,var(--color-text) 16%,transparent);--color-neutral-100:#f8f4f4;--color-neutral-200:#eae7e7;--color-neutral-300:#d7d3d3;--color-neutral-400:#bab6b6;--color-neutral-500:#9b9797;--color-neutral-600:#7d7979;--color-neutral-700:#605d5d;--color-neutral-800:#444141;--color-neutral-900:#2d2b2b;--color-accent:#a1306e;--color-accent-100:#f7eef3;--color-accent-200:#efdce6;--color-accent-300:#deb7cc;--color-accent-400:#cb8daf;--color-accent-500:#b65e8e;--color-accent-600:#a1306e;--color-accent-700:#84275a;--color-accent-800:#641e44;--color-accent-900:#40132c;--site-accent:#a1306e;--color-accent-2:#4f46a8;--color-accent-2-100:#f1f0f8;--color-accent-2-200:#e1e0f0;--color-accent-2-300:#c1bee1;--color-accent-2-400:#9e99cf;--color-accent-2-500:#766fbb;--color-accent-2-600:#4f46a8;--color-accent-2-700:#41398a;--color-accent-2-800:#312b68;--color-accent-2-900:#201c43;--site-accent-2:#4f46a8;--pf-hl:#fafa7f}
+html.pf-dark{
+  color-scheme:dark;background:var(--paper);
+  --shadow-sm:0 1px 2px rgba(0,0,0,.5);--shadow-md:0 3px 10px rgba(0,0,0,.5);--shadow-lg:0 12px 32px rgba(0,0,0,.6);
+  --bx:13%;                       --color-process-yellow:#e0b93a;
+  --rev-bg:#26210f;--rev-lab:#eccb62;
+  --pf-hl:#4d4716;--pf-hl-ink:#f7f0b4;
+  --pf-bar:#363944;--pf-bar-ink:#fff;
+  --pf-ok:#7fd39b;--pf-bad:#f79a85;
+  --pf-skel:#262832;--pf-skel2:#31343e;
+}
+html.pf-theme-sw *,html.pf-theme-sw *::before,html.pf-theme-sw *::after{transition:none!important}
+
+html.pf-dark iframe{color-scheme:light}
+
+html.pf-dark .k-pozor{--c:#e07b3c;--cl:#f6b994}
+html.pf-dark .k-zap{--c:#35a3a3;--cl:#8edcdc}
+html.pf-dark .k-fyz,html.pf-dark .k-chem{--c:#57ab71;--cl:#a5deb5}
+html.pf-dark .c-zel{--tc:#6cc387}html.pf-dark .c-tyrk{--tc:#4cbcbc}
+html.pf-dark .chart{--sch-koe:#4b3e12;--sch-koe-s:#c9a42f;--sch-koe-t:#f7df93;--sch-akt:#6cc886;--sch-inh:#f5897f}
+
+html.pf-dark .chart .bar-c{fill:var(--color-accent-300);stroke:var(--color-accent-500)}
+html.pf-dark .chart .bar-m{fill:var(--color-accent-2-300);stroke:var(--color-accent-2-500)}
+
+html.pf-dark .cmyk-num .plate{mix-blend-mode:screen}
+
+html.pf-dark .fig img,html.pf-dark .figref-peek img,html.pf-dark .pf-tip figure img{background:#fff;filter:brightness(.9)}
+html.pf-dark .fig img:where([src$=".svg" i],[src$=".png" i]),html.pf-dark .figref-peek img:where([src$=".svg" i],[src$=".png" i]),
+html.pf-dark .pf-tip figure img:where([src$=".svg" i],[src$=".png" i]){filter:brightness(.82)}
+html.pf-dark .pf-tip figure img:is([src$=".jpg" i],[src$=".jpeg" i]){background:none}
+html.pf-dark .fig img[src*="/fig/"],html.pf-dark .figref-peek img[src*="/fig/"],html.pf-dark .quiz-fig img[src*="fig/"][src$=".svg"],
+html.pf-dark .pf-tip figure img[src*="/fig/"][src$=".svg"],html.pf-dark .pf-tip figure img[src*="/images/gl-"][src$=".svg"],
+html.pf-dark .pf-lb-figure img[src*="/fig/"][src$=".svg"],html.pf-dark .pf-lb-figure img[src*="/images/gl-"][src$=".svg"],
+html.pf-dark .pf-svetla,html.pf-dark .pf-schema-stage>svg{filter:invert(.9) hue-rotate(180deg)}
+html.pf-dark .pf-svetla,html.pf-dark .pf-schema-stage>svg{background:#fff}
+
+html.pf-dark .pf-terms-toggle .dot{background:var(--color-process-yellow)}
+
+html.pf-dark .chart :not(.pf-svetla)>a[href]:hover rect,html.pf-dark .chart a[href]:focus-visible rect{filter:brightness(1.18)}
+
+html.pf-dark :is(.pf-tip,.pf-set,.pf-search,.pfai,.pfai-menu,.pf-pop,.pk,.pf-tlac,.app-install-tip,.ask-tools,.ask-toast){border-color:rgba(255,255,255,.17)}
+html.pf-dark :is(.pf-lb-cap,.ask-tools,.ask-toast,.pfai-toast,.pfai-snap-bar){outline:1px solid rgba(255,255,255,.14);outline-offset:-1px}
+html.pf-dark .pk-backdrop{background:rgba(0,0,0,.5)}
+html.pf-dark .pf-lightbox::before{background:rgba(6,6,6,.66)}
+html.pf-dark .pf-term.is-lit a,html.pf-dark .pf-term:hover a{color:inherit}
+
+html.pf-dark .pfai{
+  --pfai-hov:rgba(255,255,255,.08);--pfai-code:rgba(255,255,255,.11);--pfai-soft0:#252831;--pfai-soft:#2d303a;--pfai-soft2:#252831;
+  --pfai-err-bg:#3a2519;--pfai-err-l:#7d4d2f;--pfai-err:#f7cdb0;--pfai-err2:#e3ad8a;
+}
+
+html.pf-dark .cover-karty{background:var(--color-accent-200);color:var(--color-accent-900);box-shadow:inset 0 0 0 1px var(--color-accent-500)}
+html.pf-dark .toc-list li.blok-a{--blok-t:color-mix(in srgb,var(--color-accent-300) 38%,var(--paper))}
+html.pf-dark .toc-list li.blok-b{--blok-t:color-mix(in srgb,var(--color-accent-2-300) 38%,var(--paper))}
+html.pf-dark .toc-list li.blok-c{--blok-t:color-mix(in srgb,#3f7a73 22%,var(--paper))}
+html.pf-dark .toc-list li.blok-d{--blok-t:color-mix(in srgb,#55784c 22%,var(--paper))}
+html.pf-dark .toc-list li[class*="blok-"]{--blok:color-mix(in srgb,var(--blok-t) 80%,transparent);--blok-kraj:transparent}
+html.pf-dark .toc-list li[class*="blok-"] a:hover{background:color-mix(in srgb,var(--blok-t),#fff 7%)}
+}

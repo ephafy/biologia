@@ -1,0 +1,22 @@
+{
+  "titul": "Mapa kapitoly o štruktúrnych chromozómových aberáciách. Na začiatku je zlom: dva zlomy nechajú štyri konce a ich chybné spojenie dá prestavbu. Prvé delenie podľa dávky génov: vyvážená prestavba (dávka ostane dve kópie, zmení sa len poradie – inverzia, translokácia) a nevyvážená (úsek v jednej alebo troch kópiách – delécia, duplikácia, izochromozóm, kruh, dicentrik). Vyvážená sa prejaví v somatickej bunke na mieste spoja (polohový efekt, fúzny gén) a v meióze nosiča (slučka, kvadrivalent, nevyvážené gaméty). Nevyvážená gaméta alebo nevyvážená aberácia dá vrodený syndróm, spoj v géne nádorový marker.",
+  "sirka": 720,
+  "rady": [
+    [ { "id": "z", "nazov": "ZLOM · 40.1", "text": ["dva zlomy → štyri konce", "NHEJ, nerovný crossing-over"], "trieda": "bx-k", "odkaz": "#sec-40-1" } ],
+    [ { "id": "v", "nazov": "VYVÁŽENÉ · 40.3", "text": ["dávka 2, iné poradie", "inverzia, translokácia"], "trieda": "bx-m", "odkaz": "#sec-40-3" },
+      { "id": "n", "nazov": "NEVYVÁŽENÉ · 40.2", "text": ["dávka 1 alebo 3", "delécia, duplikácia, izochromozóm,", "kruh, dicentrik"], "trieda": "bx-c", "odkaz": "#sec-40-2" } ],
+    [ { "id": "s", "nazov": "SPOJ V GÉNE · 40.5", "text": ["polohový efekt", "fúzny gén"], "trieda": "bx-m", "odkaz": "#sec-40-5" },
+      { "id": "m", "nazov": "NOSIČ · 40.4", "text": ["slučka, kvadrivalent", "nevyvážené gaméty"], "trieda": "bx-m", "odkaz": "#sec-40-4" },
+      { "id": "y", "nazov": "VRODENÝ SYNDRÓM · 40.6.1", "text": ["5p−, 4p−", "7q11.23, 22q11.2"], "trieda": "bx-c", "odkaz": "#sub-40-6-1" } ],
+    [ { "id": "k", "nazov": "NÁDOROVÝ MARKER · 40.6.2", "text": ["Ph, t(8;14), t(15;17)"], "trieda": "bx-k", "odkaz": "#sub-40-6-2" } ]
+  ],
+  "sipky": [
+    { "od": "z", "do": "v", "popis": "dávka sa nezmení" },
+    { "od": "z", "do": "n", "popis": "dávka sa zmení" },
+    { "od": "v", "do": "s", "popis": "v somatickej bunke" },
+    { "od": "v", "do": "m", "popis": "v meióze" },
+    { "od": "n", "do": "y" },
+    { "od": "m", "do": "y", "popis": "dieťa" },
+    { "od": "s", "do": "k" }
+  ]
+}

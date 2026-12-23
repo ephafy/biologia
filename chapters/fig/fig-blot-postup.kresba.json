@@ -1,0 +1,19 @@
+{
+  "titul": "Southern blot krok za krokom. 1: reštrikčný enzým rozstrihne genómovú DNA na veľa fragmentov. 2: elektroforéza ich zoradí podľa dĺžky. 3: fragmenty sa prenesú z gélu na nylon alebo nitrocelulózu ako presná replika. 4: po denaturácii sa značená sonda spáruje s komplementárnym fragmentom. 5: nenaviazaná sonda sa odmyje. 6: signál (autorádiogram alebo fluorescencia) ukáže, či úsek vo vzorke je a akú dĺžku má jeho fragment.",
+  "sirka": 720,
+  "rady": [
+    [ { "id": "a1", "nazov": "1 · REŠTRIKCIA", "text": ["enzým rozstrihne DNA", "na veľa fragmentov"], "trieda": "bx-k", "odkaz": "#sec-50-2" },
+      { "id": "a2", "nazov": "2 · ELEKTROFORÉZA", "text": ["fragmenty sa zoradia", "podľa dĺžky"], "trieda": "bx-k", "odkaz": "#sec-50-3" },
+      { "id": "a3", "nazov": "3 · PRENOS", "text": ["replika gélu", "na nylone alebo nitrocelulóze"], "trieda": "bx-k" } ],
+    [ { "id": "b1", "nazov": "4 · SONDA", "text": ["po denaturácii sa spáruje", "s komplementárnym fragmentom"], "trieda": "bx-m" },
+      { "id": "b2", "nazov": "5 · PREMYTIE", "text": ["nenaviazaná sonda", "sa odmyje"], "trieda": "bx-k" },
+      { "id": "b3", "nazov": "6 · SIGNÁL", "text": ["pás = úsek je vo vzorke", "a poloha = jeho dĺžka"], "trieda": "bx-c" } ]
+  ],
+  "sipky": [
+    { "od": "a1", "do": "a2" },
+    { "od": "a2", "do": "a3" },
+    { "od": "a3", "do": "b1" },
+    { "od": "b1", "do": "b2" },
+    { "od": "b2", "do": "b3" }
+  ]
+}
